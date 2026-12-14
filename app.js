@@ -336,13 +336,14 @@ function plim(){
 
 /* corpo inteiro nos momentos especiais; nas falas do turno, só o rosto no balão */
 const POSE_CORPO = new Set(['saudacao','comemora','derrota','mega','lanca']);
-const POSE_MOOD = {explica:'explicando',ensina:'dica',duvida:'pensando',foco:'concentra',comando:'sua vez',confiante:'tranquilo',furia:'atenção',saudacao:'olá!',comemora:'boa!',derrota:'ai...',mega:'mega!',lanca:'vai!'};
+const POSE_MOOD = {explica:'explicação',ensina:'dica',duvida:'pergunta',foco:'leitura do turno',comando:'sua vez',confiante:'análise',furia:'perigo',saudacao:'boas-vindas',comemora:'resultado',derrota:'resultado',mega:'mega evolução',lanca:'ataque'};
+const TONE_MOOD = {good:'acertou',bad:'correção'};
 function piedroPanel(){
   return h('div',{class:'piedro corpo',id:'piedro'},
     h('div',{class:'pfig'}, h('img',{id:'pimg',src:'piedro/saudacao.webp',alt:'Piedro'})),
     h('div',{class:'bubble'},
       h('div',{class:'phead'}, h('div',{class:'avatar',id:'pava'}, h('img',{id:'pface',src:'rosto/explica.webp',alt:''})),
-        h('div',{}, h('span',{class:'who'},'Piedro'), h('span',{class:'mood',id:'pmood'},'olá!'))),
+        h('div',{}, h('span',{class:'who'},'Piedro'), h('span',{class:'mood',id:'pmood'},'boas-vindas'))),
       h('div',{class:'say',id:'say'}), h('div',{class:'nav',id:'pnav'})));
 }
 function setPose(pose, corpo){
@@ -352,7 +353,8 @@ function setPose(pose, corpo){
   const fig=$('#pimg'), face=$('#pface'), ava=$('#pava');
   if(full){ const s='piedro/'+pose+'.webp'; if(fig.getAttribute('src')!==s) fig.src=s; }
   else { const s='rosto/'+pose+'.webp'; if(face.getAttribute('src')!==s){ face.src=s; ava.classList.remove('pop'); void ava.offsetWidth; ava.classList.add('pop'); } }
-  $('#pmood').textContent = POSE_MOOD[pose]||'Piedro';
+  const box2=$('#piedro'); const tone = box2.classList.contains('good')?'good':box2.classList.contains('bad')?'bad':'';
+  $('#pmood').textContent = TONE_MOOD[tone]||POSE_MOOD[pose]||'dica';
 }
 function say(pages, opts={}){
   // mostra páginas; resolve quando a última for fechada (ou imediatamente se opts.noWait)
@@ -513,6 +515,8 @@ function teamPreview(){
         await say(normPages(n.previewCerto? n.previewCerto.map((x,i,a)=> i===a.length-1 && typeof x==='string'? x+extra : x) : [`Isso! O jogador abriu com **${leads.join('** e **')}**.${extra}`],'comemora'),{tone:'good',endLabel:'Começar a batalha'});
         res();
       } else {
+        const alt = sel.find(x=>!leads.includes(x) && n.previewPor && n.previewPor[x]);
+        if(alt){ await say(normPages(n.previewPor[alt],'duvida'),{tone:'bad',endLabel:'Escolher de novo'}); sel=[]; draw(true); return; }
         await say(normPages(n.previewErro||[`${REF()}, a abertura foi **${leads.join('** e **')}**. Pense no que eles fazem logo no turno 1 contra o que o oponente pode trazer. Tente de novo ou toque em Dica.`],'duvida'),{tone:'bad',endLabel:'Tentar de novo'});
         sel=[]; draw(false);
       }
