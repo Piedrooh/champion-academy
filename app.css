@@ -377,7 +377,8 @@ button,a.btn,.slot,.pv{touch-action:manipulation}
   .stage .lousa{order:1}
   .stage .side{order:2}
   .stage .log{order:3;margin-top:0;max-height:160px}
-  .piedro .say{max-height:44vh}
+  .stage .log:empty{display:none}
+  .piedro .say{max-height:none;overflow:visible}
 }
 @media(max-width:640px){
   .wrap{padding:8px 8px 70px}
@@ -410,8 +411,9 @@ button,a.btn,.slot,.pv{touch-action:manipulation}
   .field{aspect-ratio:4/3;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)}
   .slot.me-a,.slot.me-b{width:30%;height:44%}
   .slot.me-a{left:3%}.slot.me-b{left:33%}
-  .slot{width:27%;height:38%}
-  .slot.foe-b{right:30%;top:16%}.slot.foe-a{right:3%;top:14%}
+  .slot{width:28%;height:44%}
+  .slot.foe .spr{max-height:80%}
+  .slot.foe-b{right:31%;top:13%}.slot.foe-a{right:3%;top:11%}
   .hp{min-width:0;width:31%;padding:2px 10px 3px 5px;font-size:9.5px}
   .hp .nm{font-size:11px;overflow:hidden;text-overflow:ellipsis}
   .hp .bar{height:5px}
@@ -420,7 +422,7 @@ button,a.btn,.slot,.pv{touch-action:manipulation}
   .hp.foe-b{right:35%;top:2%}.hp.foe-a{right:2%;top:2%}
   .teambar img{width:22px;height:22px}
   .teambar.me{top:auto;bottom:6px;left:6px}
-  .teambar.foe{bottom:auto;top:30%;right:6px}
+  .teambar.foe{bottom:auto;top:25%;right:auto;left:6px;transform:none}
   .chips{max-width:48%}
   .chips.me{bottom:36px}
   .chip{font-size:9.5px;padding:1px 7px}

@@ -217,7 +217,7 @@ function teamTour(side, gate){
             it? h('div',{class:'kv'}, h('b',{},'Item: '), it, h('small',{}, (D.items[it]||{}).desc||'')) : null,
             ab? h('div',{class:'kv'}, h('b',{},'Habilidade: '), ab, h('small',{}, (D.abilities[ab]||{}).desc||'')) : null)),
         h('div',{class:'mvgrid'}, (mvs.length? mvs : []).map(moveCard)),
-        !mvs.length? h('p',{class:'tec'},'Nenhum golpe revelado no replay.') : null,
+        !mvs.length? h('p',{class:'tec'},'Nenhum golpe revelado no replay.') : '',
         h('div',{class:'crow'},
           h('button',{class:'btn ghost small dark',disabled:i===0,onclick:()=>{i--;draw();}},'Anterior'),
           i<all.length-1? h('button',{class:'btn small',onclick:()=>{plim();i++;draw();}},`Próximo: ${prettySp(all[i+1].species)}`) : null,
@@ -370,6 +370,7 @@ function say(pages, opts={}){
       setPose(pg.pose||'explica', pg.corpo);
       const sy=$('#say'); sy.innerHTML=md(pg.t); sy.scrollTop=0; sy.classList.remove('in'); void sy.offsetWidth; sy.classList.add('in');
       if(opts.onPage) opts.onPage(pg, i);
+      if(estreito() && i>0){ const bx=$('#piedro'); if(bx && bx.getBoundingClientRect().top<0 && bx.scrollIntoView) bx.scrollIntoView({behavior:'smooth',block:'start'}); }
       const nav=$('#pnav'); nav.innerHTML='';
       const dots=h('span',{class:'pg',title:pages.length>1?`${i+1}/${pages.length}`:''});
       if(pages.length>1) for(let d=0; d<pages.length; d++) dots.append(h('i',{class:d===i?'on':''}));
@@ -467,7 +468,9 @@ async function apply(line){
     default: break;
   }
 }
-async function play(lines){ for(const l of lines) await apply(l); renderAll(); }
+const estreito = ()=> window.innerWidth<=820;
+function verCampo(){ if(!estreito()) return; const f=$('#field'); if(f && f.getBoundingClientRect && f.getBoundingClientRect().top<-20 && f.scrollIntoView) f.scrollIntoView({behavior:'smooth',block:'start'}); }
+async function play(lines){ verCampo(); for(const l of lines) await apply(l); renderAll(); }
 
 /* ---------- fluxo ---------- */
 const REF = () => (B && B.bt.ref) || 'No replay';
