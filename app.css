@@ -478,3 +478,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .btn.lang{margin-right:8px;white-space:nowrap}
 .bt-head .btn.lang{margin-right:0}
 @media(max-width:640px){ .btn.lang .lname{display:none} }
+/* modo desafio */
+.bt-head .score{font-family:var(--cond);font-weight:800;text-transform:uppercase;letter-spacing:1px;font-size:13px;padding:3px 14px;background:var(--lime);color:#0b1033;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.bt-head .score.pop{animation:scorepop .45s ease}
+@keyframes scorepop{0%{transform:scale(1)}40%{transform:scale(1.18)}100%{transform:scale(1)}}
+.card .rec{color:var(--muted);font-weight:800}
+.card .fbtns{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:640px){ .bt-head .score{order:2;font-size:12px} .card .foot{flex-wrap:wrap;gap:8px} }

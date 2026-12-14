@@ -149,24 +149,27 @@ function home(){
     const parsed = parseLog(b.log);
     const me=b.lado||'p1', foe=me==='p1'?'p2':'p1';
     const icons = s => parsed.poke[s].map(sp=>h('img',{src:sprite(sp,'icon'),alt:sp,title:sp}));
-    const done = prog['b'+b.id];
+    const done = prog['b'+b.id]; const rec = prog['d'+b.id];
     cards.append(h('div',{class:'card'},
       h('span',{class:'lvl'}, i===0? 'Tutorial' : `${T('Batalha','Battle')} ${i} · ${b.nivel}`),
       h('h3',{},b.titulo),
       h('p',{},b.resumo),
       h('div',{class:'mons'}, icons(me), h('span',{class:'vs'},'vs'), icons(foe)),
-      h('div',{class:'foot'}, h('span',{class:'done'}, done? T('✓ concluída','✓ completed'):''), h('button',{class:'btn lime',onclick:()=>startBattle(i)}, done?T('Jogar de novo','Play again'):T('Começar','Start')))
+      h('div',{class:'foot'}, h('span',{class:'done'}, done? T('✓ concluída','✓ completed'):'', rec? h('span',{class:'rec'}, T(` · recorde ${rec.s}/${rec.t}`,` · best ${rec.s}/${rec.t}`)):''),
+        h('div',{class:'fbtns'}, (done && i>0)? h('button',{class:'btn dark desafio',title:T('Sem dicas, uma chance por jogada','No hints, one try per play'),onclick:()=>startBattle(i,true)},T('Modo desafio','Challenge mode')):null, h('button',{class:'btn lime',onclick:()=>startBattle(i)}, done?T('Jogar de novo','Play again'):T('Começar','Start'))))
     ));
   });
   const how = h('div',{class:'howto',html:EN? `<h3>How it works</h3>
     <b>1.</b> Before each battle, Piedro introduces your team, move by move.<br>
     <b>2.</b> At Team Preview you choose who leads.<br>
     <b>3.</b> Every turn, read what Piedro says, choose each Pokémon's move and target, and confirm. If it matches the replay, the turn plays out. If not, he explains the difference.<br>
-    <b>4.</b> Forgot what a move does? Tap <b>My team</b> at the top of the battle.` : `<h3>Como funciona</h3>
+    <b>4.</b> Forgot what a move does? Tap <b>My team</b> at the top of the battle.<br>
+    <b>5.</b> Finished a battle? Play it again in <b>Challenge mode</b>: no hints, one try per play, and your best score is saved.` : `<h3>Como funciona</h3>
     <b>1.</b> Antes de cada batalha o Piedro apresenta o seu time, golpe por golpe.<br>
     <b>2.</b> No Team Preview você escolhe quem abre a partida.<br>
     <b>3.</b> A cada turno, leia o que o Piedro fala, escolha o golpe e o alvo de cada Pokémon e confirme. Se bater com o replay, o turno acontece. Se não, ele explica a diferença.<br>
-    <b>4.</b> Esqueceu o que um golpe faz? Toque em <b>Meu time</b> no topo da batalha.`});
+    <b>4.</b> Esqueceu o que um golpe faz? Toque em <b>Meu time</b> no topo da batalha.<br>
+    <b>5.</b> Terminou uma batalha? Jogue de novo no <b>Modo desafio</b>: sem dicas, uma chance por jogada, e o seu recorde fica salvo.`});
   const note = h('div',{class:'note',html:EN? 'Pokémon Showdown replays, with HP shown as a percentage, the way spectators see it. Sprites and backgrounds from the Pokémon Showdown client. Piedro\'s explanations are based on the VGC Manual. Fan project, not affiliated with Nintendo, The Pokémon Company or Game Freak.' : 'Replays do Pokémon Showdown, com HP em porcentagem como aparece para quem assiste. Sprites e fundos do cliente do Pokémon Showdown. Explicações do Piedro com base no Manual de VGC (os capítulos aparecem em cada turno). Projeto de fã, sem ligação com a Nintendo, a The Pokémon Company ou a Game Freak.'});
   app.append(h('div',{class:'wrap'}, top, hero, h('h2',{class:'sec'},T('Trilha','The path')), cards, how, note));
 }
@@ -244,12 +247,12 @@ function teamTour(side, gate){
 }
 
 /* ---------- batalha ---------- */
-function startBattle(idx){
+function startBattle(idx, desafio){
   const bt = BATTLES[idx]; const parsed = parseLog(bt.log);
   const me = bt.lado||'p1', foe = me==='p1'?'p2':'p1';
-  B = {idx, bt, parsed, me, foe, st:newState(parsed), notes:bt.notas||{}, turnIdx:-1, logEl:null, busy:false};
+  B = {idx, bt, parsed, me, foe, st:newState(parsed), notes:bt.notas||{}, turnIdx:-1, logEl:null, busy:false, desafio:!!desafio, score:0, total:0};
   B.broughtMe = broughtOf(parsed, me);
-  document.title = bt.titulo+' · '+APP;
+  document.title = (B.desafio? T('Desafio · ','Challenge · '):'')+bt.titulo+' · '+APP;
   mus(['tutorial','arena','champions','champions2','champions','wcs'][idx]||'arena');
   buildBattleUI();
   runIntro();
@@ -260,7 +263,7 @@ function buildBattleUI(){
   const bt=B.bt;
   const head = h('div',{class:'bt-head'},
     h('button',{class:'btn ghost small',onclick:()=>home()},T('← Batalhas','← Battles')),
-    h('span',{class:'t'}, bt.titulo), h('span',{class:'turn',id:'turnlbl'},'Team Preview'), h('span',{class:'sp'}),
+    h('span',{class:'t'}, bt.titulo), h('span',{class:'turn',id:'turnlbl'},'Team Preview'), B.desafio? h('span',{class:'score',id:'scorelbl'}, scoreTxt()) : null, h('span',{class:'sp'}),
     h('div',{class:'settings'}, h('button',{class:'btn ghost small',onclick:()=>teamTour(B.me,false)},T('Meu time','My team')), h('button',{class:'btn ghost small',onclick:()=>teamTour(B.foe,false)},T('Time do oponente',"Opponent's team")), h('button',{class:'btn ghost small',id:'spdbtn',onclick:toggleSpeed}, spdLabel()))
   );
   const field = h('div',{class:'field',id:'field'},
@@ -280,6 +283,11 @@ function buildBattleUI(){
   for(const k of ['foe-b','foe-a','me-a','me-b']) $('#s-'+k).addEventListener('click',()=>slotClick(k));
   renderAll();
 }
+/* ---------- modo desafio ---------- */
+function scoreTxt(){ return T(`Desafio · ${B.score}/${B.total}`,`Challenge · ${B.score}/${B.total}`); }
+function marca(ok){ B.total++; if(ok) B.score++; const l=$('#scorelbl'); if(l){ l.textContent=scoreTxt(); l.classList.remove('pop'); void l.offsetWidth; l.classList.add('pop'); } }
+const WHY = /Por que cada jogada|Why each play/;
+function porque(tn){ const all=[...normPages(tn.antes,'ensina'),...normPages(tn.certo,'ensina')]; let w=all.filter(p=>WHY.test(p.t)); if(!w.length) w=normPages(tn.certo,'ensina'); return w.map(p=>({...p,pose:'ensina'})); }
 function spdLabel(){ return SPEED>=2? T('Animação: rápida','Animation: fast') : SPEED<=0.6? T('Animação: lenta','Animation: slow'):T('Animação: normal','Animation: normal'); }
 function toggleSpeed(){ SPEED = SPEED===1?2:SPEED===2?0.5:1; prog.speed=SPEED; saveProg(); $('#spdbtn').textContent=spdLabel(); }
 const wait = ms => sleep(ms/SPEED);
@@ -496,9 +504,13 @@ async function runIntro(){
   $('#turnlbl').textContent='Team Preview';
   for(const s of ['p1','p2']) for(const m of B.st.sides[s].team) m.seen=true;
   renderTeams();
+  if(B.desafio){
+    await say([{pose:'saudacao',t:T(`**Modo desafio.** É a mesma partida, mas agora **sem as minhas dicas**.\n\nVocê tem **uma chance** em cada jogada: se fizer o mesmo que o jogador fez, ganha 1 ponto. Se errar, eu mostro o que ele fez e por quê, e a batalha segue.\n\nPara rever golpes e sets, toque em \`Meu time\`, \`Time do oponente\` ou nos Pokémon em campo.`,`**Challenge mode.** It's the same match, but now **without my hints**.\n\nYou get **one try** on each play: if you do what the player did, you score 1 point. If you miss, I show you what they did and why, and the battle goes on.\n\nTo review moves and sets, tap \`My team\`, \`Opponent's team\` or the Pokémon on the field.`)}],{endLabel:'Team Preview'});
+  } else {
   await say(normPages(n.intro,'saudacao'),{endLabel:T('Conhecer o meu time','Meet my team')});
   say([{pose:'ensina',t:T(`Antes de escolher quem abre, conheça o seu time. Passe pelos ${B.st.sides[B.me].team.length} Pokémon e leia **para que serve cada golpe**.\n\nDurante a batalha você pode rever tudo em \`Meu time\`, lá em cima.`,`Before choosing your leads, get to know your team. Go through the ${B.st.sides[B.me].team.length} Pokémon and read **what each move is for**.\n\nDuring the battle you can review everything in \`My team\`, at the top.`)}],{noButtonAtEnd:true});
   await teamTour(B.me, true);
+  }
   await teamPreview();
   // começo: entradas
   B.st.sides[B.me].team.forEach(m=>m.seen=false); B.st.sides[B.foe].team.forEach(m=>m.seen=false);
@@ -525,10 +537,17 @@ function teamPreview(){
       ctrl.append(h('h4',{},T('Team Preview · escolha os 2 que abrem a partida','Team Preview · choose the 2 that lead')),
         h('div',{class:'preview'}, h('div',{class:'col'}, h('h5',{},`${T('Seu time','Your team')} (${B.st.sides[me].name})`), mine), h('div',{class:'col'}, h('h5',{},`${T('Oponente','Opponent')} (${B.st.sides[foe].name})`), theirs)),
         h('div',{class:'sum',html: T(`Toque nos dois Pokémon que você quer colocar em campo primeiro. Toque no <b>i</b> de qualquer Pokémon (seu ou do oponente) para ver golpes, item e status.`,`Tap the two Pokémon you want to send out first. Tap the <b>i</b> on any Pokémon (yours or the opponent's) to see its moves, item and stats.`)}),
-        h('div',{class:'crow'}, h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>draw(true)},T('Dica','Hint')), h('button',{class:'btn lime',disabled:sel.length!==2,onclick:check},T('Confirmar abertura','Confirm leads'))));
+        h('div',{class:'crow'}, B.desafio? null : h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>draw(true)},T('Dica','Hint')), h('button',{class:'btn lime',disabled:sel.length!==2,onclick:check},T('Confirmar abertura','Confirm leads'))));
     };
     const check=async()=>{
       const ok = sel.length===2 && sel.every(x=>leads.includes(x));
+      if(B.desafio){
+        ctrl.classList.add('hidden'); marca(ok);
+        const head = ok? T(`Acertou! **${leads.join('** + **')}** foi a abertura da partida. +1 ponto.`,`Correct! **${leads.join('** + **')}** was the lead in the match. +1 point.`) : T(`${REF()}, a abertura foi **${leads.join('** + **')}**.`,`${REF()}, the leads were **${leads.join('** + **')}**.`);
+        const why = normPages(n.previewCerto,'ensina').filter(p=>!/^\*\*[^*]+\*\*\.?\s*$/.test(p.t));
+        await say([{t:head,pose:ok?'comemora':'duvida'}, ...why],{tone:ok?'good':'bad',endLabel:T('Começar a batalha','Start the battle')});
+        return res();
+      }
       if(ok){
         ctrl.classList.add('hidden');
         const back=[...brought].filter(x=>!leads.includes(x));
@@ -542,6 +561,7 @@ function teamPreview(){
         sel=[]; draw(false);
       }
     };
+    if(B.desafio){ draw(false); await say([{pose:'foco',t:T('**Team Preview.** Veja os dois times e escolha os 2 que abrem a partida.','**Team Preview.** Look at both teams and choose the 2 that lead.')}],{noButtonAtEnd:true}); return; }
     draw(!!(n.previewGuiado ?? n.guiado));
     await say(normPages(n.preview,'explica'),{noButtonAtEnd:true});
   });
@@ -560,6 +580,7 @@ async function nextTurn(){
   // falas antes do turno
   const before = normPages(tn.antes,'explica');
   if(!Object.keys(active).length || auto){ await say(before); }
+  else if(B.desafio){ say([{pose:'foco',t:TR(`**Turno ${T.n}.** Sua jogada. Leia o campo e o registro, e escolha o que cada Pokémon faz.`,`**Turn ${T.n}.** Your play. Read the field and the log, and choose what each Pokémon does.`)}],{noButtonAtEnd:true}); await decide(T, exp, active, tn); }
   else { say(before.length?before:[{t:TR(`Turno ${T.n}. Escolha as ações e confirme.`,`Turn ${T.n}. Choose your actions and confirm.`),pose:'foco'}],{noButtonAtEnd:true}); await decide(T, exp, active, tn); }
   // resolução
   $('#ctrl').classList.add('hidden');
@@ -590,9 +611,15 @@ function chooseReplacement(opts, target, pos, tn){
   return new Promise(async res=>{
     const ctrl=$('#ctrl'); ctrl.classList.remove('hidden');
     const draw=(hint)=>{ ctrl.innerHTML='';
-      ctrl.append(h('h4',{},T('Quem entra no lugar?','Who comes in?')), h('div',{class:'sw'}, opts.map(m=>h('button',{class:hint&&m.base===target?'hint':'',onclick:()=>pick(m)}, h('img',{src:sprite(m.species,'icon')}), displayName(m)))), h('div',{class:'crow'}, h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>draw(true)},T('Dica','Hint'))));
+      ctrl.append(h('h4',{},T('Quem entra no lugar?','Who comes in?')), h('div',{class:'sw'}, opts.map(m=>h('button',{class:hint&&m.base===target?'hint':'',onclick:()=>pick(m)}, h('img',{src:sprite(m.species,'icon')}), displayName(m)))), B.desafio? null : h('div',{class:'crow'}, h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>draw(true)},T('Dica','Hint'))));
     };
     const pick=async(m)=>{
+      if(B.desafio){
+        const ok=m.base===target; ctrl.classList.add('hidden'); marca(ok);
+        const why=normPages(tn.trocaCerta,'ensina');
+        await say([{t: ok? T(`Acertou! Entra **${displayName(m)}**. +1 ponto.`,`Correct! **${displayName(m)}** comes in. +1 point.`) : T(`${REF()}, entrou **${target}**.`,`${REF()}, **${target}** came in.`), pose: ok?'comemora':'duvida'}, ...why],{tone:ok?'good':'bad'});
+        return res();
+      }
       if(m.base===target){ ctrl.classList.add('hidden'); await say(normPages(tn.trocaCerta||[T(`Isso, entra **${displayName(m)}**.`,`Right, **${displayName(m)}** comes in.`)],'comemora'),{tone:'good'}); res(); }
       else { await say(normPages(tn.trocaErro||[T(`${REF()}, entrou **${target}**. Pense em quem aguenta melhor o que o oponente tem em campo agora.`,`${REF()}, **${target}** came in. Think about who handles what the opponent has on the field right now.`)],'duvida'),{tone:'bad',endLabel:T('Tentar de novo','Try again')}); draw(false); }
     };
@@ -623,7 +650,7 @@ function decide(T, exp, active, tn){
   return new Promise(res=>{
     const ctrl=$('#ctrl'); ctrl.classList.remove('hidden');
     const order=Object.keys(active).filter(k=>exp[k] && exp[k].kind!=='locked');
-    const choice={}; let step=0, hint=!!B.notes.guiado || !!tn.guiado, tries=0;
+    const choice={}; let step=0, hint=!B.desafio && (!!B.notes.guiado || !!tn.guiado), tries=0;
     const side=B.st.sides[B.me];
     const bench = () => side.team.filter(m=>!m.fainted && !Object.values(side.active).includes(m) && B.broughtMe.has(m.base));
     const draw=()=>{
@@ -650,7 +677,7 @@ function decide(T, exp, active, tn){
       ctrl.append(help);
       const bn=bench();
       ctrl.append(h('div',{class:'sw'}, h('span',{class:'lab'},TR('Trocar:','Switch:')), bn.length? bn.map(x=>h('button',{class:(hint&&e.kind==='switch'&&baseOf(e.species)===x.base?'hint':'')+(c.species===x.species?' sel':''),disabled:Object.values(choice).some(cc=>cc!==c&&cc.kind==='switch'&&cc.species===x.species),onclick:()=>{ c.kind='switch'; c.species=x.species; c.move=null; c.target=null; step++; draw(); }}, h('img',{src:sprite(x.species,'icon')}), displayName(x))) : h('span',{class:'lab'},TR('ninguém no banco','no one on the bench'))));
-      ctrl.append(h('div',{class:'crow'}, step>0? h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>{ step--; const kk=order[step]; choice[kk]={}; draw(); }},TR('Voltar','Back')):null, h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>{ hint=true; draw(); }},TR('Dica','Hint'))));
+      ctrl.append(h('div',{class:'crow'}, step>0? h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>{ step--; const kk=order[step]; choice[kk]={}; draw(); }},TR('Voltar','Back')):null, B.desafio? null : h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>{ hint=true; draw(); }},TR('Dica','Hint'))));
     };
     const drawTarget=(k,m,c)=>{
       const e=exp[k]; const kind=needsTarget(c.move);
@@ -664,7 +691,7 @@ function decide(T, exp, active, tn){
         const slot=$('#s-'+keyOf(pos)); slot.classList.add('pick'); if(hint&&e.target===pos) slot.classList.add('glow');
         slot._pick=()=>{ c.target=pos; step++; draw(); };
       }
-      ctrl.append(tg, h('div',{class:'crow'}, h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>{ c.move=null; draw(); }},TR('Voltar','Back')), h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>{ hint=true; draw(); }},TR('Dica','Hint'))));
+      ctrl.append(tg, h('div',{class:'crow'}, h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>{ c.move=null; draw(); }},TR('Voltar','Back')), B.desafio? null : h('button',{class:'btn ghost small',style:'background:var(--lav);color:var(--indigo)',onclick:()=>{ hint=true; draw(); }},TR('Dica','Hint'))));
     };
     const desc=(k)=>{ const c=choice[k]; const m=active[k]; if(!c||!c.kind) return ''; if(c.kind==='switch') return `<b>${displayName(m)}</b> ${TR('troca para','switches to')} <b>${c.species}</b>`; const t=c.target? ` ${TR('em','on')} ${c.target.slice(0,2)===B.foe?'':TR('aliado ','ally ')}${displayName(B.st.sides[c.target.slice(0,2)].active[c.target[2]])}`:''; return `<b>${displayName(m)}</b>${c.mega?TR(' Mega Evolui e',' Mega Evolves and'):''} ${TR('usa','uses')} <b>${c.move}</b>${t}`; };
     const drawSummary=()=>{
@@ -679,6 +706,23 @@ function decide(T, exp, active, tn){
         else if(e.kind==='switch'){ ok = c.kind==='switch' && baseOf(c.species)===baseOf(e.species); }
         else if(e.kind==='move'){ ok = c.kind==='move' && c.move===e.move && (!!c.mega===!!e.mega || e.megaLivre); if(ok && e.alvoObrigatorio && e.target && c.target!==e.target) ok=false; }
         if(!ok) wrong.push(k);
+      }
+      if(B.desafio){
+        ctrl.classList.add('hidden');
+        const vale = order.some(k=>exp[k].kind!=='any' || exp[k].mega);
+        const ok = !wrong.length;
+        if(vale) marca(ok);
+        const tname = pos => { const tm=B.st.sides[pos.slice(0,2)].active[pos[2]]; return tm? (pos.slice(0,2)===B.foe? '':TR('aliado ','ally '))+displayName(tm) : ''; };
+        const jogou = k => { const e=exp[k], m=active[k];
+          if(e.kind==='switch') return TR(`**${displayName(m)}** trocou por **${e.species}**`,`**${displayName(m)}** switched to **${e.species}**`);
+          if(e.kind==='move') return `**${displayName(m)}**${e.mega?TR(' Mega Evoluiu e',' Mega Evolved and'):''} ${TR('usou','used')} **${e.move}**${e.target&&!e.spread&&needsTarget(e.move)?` ${TR('em','on')} **${tname(e.target)}**`:''}`;
+          return TR(`**${displayName(m)}** Mega Evoluiu`,`**${displayName(m)}** Mega Evolved`); };
+        let head;
+        if(!vale) head = TR('Neste turno qualquer escolha dava no mesmo, então ele não vale ponto.','Any choice led to the same result this turn, so it scores no point.');
+        else if(ok) head = TR('Acertou! +1 ponto.','Correct! +1 point.');
+        else head = `${REF()}: ${wrong.map(jogou).join(TR(' e ',' and '))}.`;
+        await say([{t:head,pose:ok?'comemora':'duvida'}, ...porque(tn)],{tone:ok?'good':'bad',endLabel:TR('Ver o turno','See the turn')});
+        return res(choice);
       }
       if(!wrong.length){
         tries=0; ctrl.classList.add('hidden');
@@ -749,6 +793,15 @@ function showSet(side, m){
 
 async function finish(){
   $('#turnlbl').textContent=T('Fim','End'); mus('resultado');
+  if(B.desafio){
+    const id=B.bt.id, s=B.score, t=B.total, old=prog['d'+id];
+    const recorde = !old || s/t > old.s/old.t;
+    if(recorde){ prog['d'+id]={s,t}; saveProg(); }
+    const pct = t? s/t : 0;
+    const nota = pct===1? T('**Perfeito!** Você jogou igual ao jogador do começo ao fim.','**Perfect!** You played exactly like the player from start to finish.') : pct>=0.75? T('Muito bom. Você leu quase todos os turnos.','Very good. You read almost every turn.') : pct>=0.5? T('Bom. Vale rever os turnos que você errou e tentar de novo.','Good. Review the turns you missed and try again.') : T('Essa é difícil. Jogue de novo com as dicas e depois volte ao desafio.','This one is tough. Play it again with hints, then come back to the challenge.');
+    await say([{pose:pct>=0.5?'comemora':'ensina',t:T(`**Desafio concluído:** você acertou **${s} de ${t}** jogadas.\n\n${nota}${recorde&&old?'\n\nNovo recorde!':''}${!recorde?`\n\nSeu recorde nesta batalha continua ${old.s}/${old.t}.`:''}`,`**Challenge complete:** you got **${s} out of ${t}** plays right.\n\n${nota}${recorde&&old?'\n\nNew best score!':''}${!recorde?`\n\nYour best on this battle is still ${old.s}/${old.t}.`:''}`)}],{tone:pct>=0.5?'good':'',endLabel:T('Voltar para as batalhas','Back to the battles')});
+    return home();
+  }
   prog['b'+B.bt.id]=1; saveProg();
   await say(normPages(B.notes.fim||[T(`Fim da batalha! ${B.parsed.winner||''} venceu.`,`Battle over! ${B.parsed.winner||''} won.`)],'comemora'),{endLabel:T('Voltar para as batalhas','Back to the battles')});
   home();
