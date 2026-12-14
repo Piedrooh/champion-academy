@@ -466,3 +466,10 @@ button,a.btn,.slot,.pv{touch-action:manipulation}
   .hp{font-size:9px}.hp .nm{font-size:10px}
   .lz.comuns,.lz.champs{grid-template-columns:1fr}
 }
+
+/* iOS e Android: textos sem zoom automático, cantos e barra de gestos */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media(max-width:820px){
+  body{padding-top:env(safe-area-inset-top);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom)}
+  .setbox .in,.tour .in{padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+}
