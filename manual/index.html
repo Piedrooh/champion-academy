@@ -35,7 +35,7 @@ const D={"toc": [{"t": "Sobre este manual", "p": 4, "l": 1}, {"t": "Módulo 1 ·
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('toc').innerHTML=D.toc.map(e=>`<li><a class="${e.l===0?'m':''}" href="#p${e.p}" data-p="${e.p}"><span>${esc(e.t)}</span><span>${e.p}</span></a></li>`).join('');
 const pad=n=>String(n).padStart(2,'0');
-document.getElementById('pages').insertAdjacentHTML('beforeend',Array.from({length:D.n},(_,i)=>`<img id="p${i+1}" src="p/${pad(i+1)}.webp" alt="Página ${i+1} do manual" loading="${i<3?'eager':'lazy'}" width="993" height="1404">`).join(''));
+document.getElementById('pages').insertAdjacentHTML('beforeend',Array.from({length:D.n},(_,i)=>`<img id="p${i+1}" src="pg/860/${pad(i+1)}.webp" srcset="${[720,860,1080,1290,1720].map(w=>`pg/${w}/${pad(i+1)}.webp ${w}w`).join(', ')}" sizes="(min-width:900px) min(860px, calc(min(100vw, 1240px) - 349px)), min(860px, calc(100vw - 24px))" alt="Página ${i+1} do manual" loading="${i<3?'eager':'lazy'}" width="993" height="1404">`).join(''));
 const dt=document.getElementById('dt');
 const mq=matchMedia('(max-width:899px)');
 const setOpen=()=>{dt.open=!mq.matches};setOpen();mq.addEventListener('change',setOpen);
