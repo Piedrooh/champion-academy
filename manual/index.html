@@ -46,4 +46,42 @@ document.querySelectorAll('main img').forEach(i=>io.observe(i));
 const go=()=>{const h=location.hash.slice(1);if(/^p\d+$/.test(h)){const t=document.getElementById(h);if(t)t.scrollIntoView()}};
 addEventListener('hashchange',go);go();
 }
+</script><script type="module">
+// Desenha cada página direto do PDF, no tamanho exato da tela (texto vetorial, sem o navegador reduzir imagem).
+// Se algo falhar, ficam as imagens WEBP que já estão na página.
+import * as pdfjsLib from './pdfjs/pdf.min.mjs';
+pdfjsLib.GlobalWorkerOptions.workerSrc = './pdfjs/pdf.worker.min.mjs';
+try{
+  const pdf = await pdfjsLib.getDocument({url:'champions-academy-vgc.pdf', disableAutoFetch:true, rangeChunkSize:262144}).promise;
+  const feito = new Map(), fila = [], vistos = new Set();
+  let ocupado = false;
+  async function desenha(img){
+    const n = +img.id.slice(1), dpr = window.devicePixelRatio || 1;
+    const cssW = img.getBoundingClientRect().width; if(!cssW) return;
+    const alvo = Math.round(cssW * dpr);
+    if(feito.get(img) === alvo) return;
+    const page = await pdf.getPage(n);
+    const vp = page.getViewport({scale: alvo / page.getViewport({scale:1}).width});
+    const cv = document.createElement('canvas'); cv.width = Math.round(vp.width); cv.height = Math.round(vp.height);
+    await page.render({canvasContext: cv.getContext('2d', {alpha:false}), viewport: vp}).promise;
+    const blob = await new Promise(r => cv.toBlob(r, 'image/png'));
+    cv.width = cv.height = 0;
+    const antigo = img.dataset.blob;
+    img.removeAttribute('srcset'); img.removeAttribute('sizes');
+    img.src = img.dataset.blob = URL.createObjectURL(blob);
+    if(antigo) URL.revokeObjectURL(antigo);
+    feito.set(img, alvo);
+  }
+  async function roda(){
+    if(ocupado) return; ocupado = true;
+    while(fila.length){ const img = fila.shift(); try{ await desenha(img); }catch(e){} }
+    ocupado = false;
+  }
+  function pede(img, primeiro){ if(fila.includes(img)) return; primeiro ? fila.unshift(img) : fila.push(img); roda(); }
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if(e.isIntersecting){ vistos.add(e.target); pede(e.target, true); } else vistos.delete(e.target);
+  }), {rootMargin: '1200px 0px'});
+  document.querySelectorAll('main img[id^="p"]').forEach(img => io.observe(img));
+  let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => vistos.forEach(img => pede(img)), 300); });
+}catch(e){ console.warn('PDF viewer: usando as imagens', e); }
 </script><script src="../musica.js" data-faixa="gym"></script></body></html>
