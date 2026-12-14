@@ -71,6 +71,7 @@ try{
     img.src = img.dataset.blob = URL.createObjectURL(blob);
     if(antigo) URL.revokeObjectURL(antigo);
     feito.set(img, alvo);
+    if(location.search.includes('dbg')) img.alt = img.alt.replace(/ \(PDF.*$/,'') + ' (PDF ' + alvo + 'px)';
   }
   async function roda(){
     if(ocupado) return; ocupado = true;
