@@ -222,7 +222,7 @@ function teamTour(side, gate){
   return new Promise(res=>{
     const all = B.st.sides[side].team; let i=0;
     const ov = h('div',{class:'tour'}); const inn=h('div',{class:'in'}); ov.append(inn);
-    const close=()=>{ ov.remove(); res(); };
+    const close=()=>{ ov.remove(); document.body.classList.remove('touring'); res(); };
     const draw=()=>{
       const m=all[i], d=spData(m.species)||{types:[],bs:{}}, set=B.parsed.sets[side][m.base];
       const mvs=movesOf(side,m); const ab = set&&set.ability, it = set&&set.item;
@@ -242,7 +242,7 @@ function teamTour(side, gate){
           i<all.length-1? h('button',{class:'btn small',onclick:()=>{plim();i++;draw();}},`${T('Próximo','Next')}: ${prettySp(all[i+1].species)}`) : null,
           (!gate || i===all.length-1)? h('button',{class:'btn lime small',onclick:close}, gate? T('Ir para o Team Preview','Go to Team Preview') : T('Fechar','Close')) : null));
     };
-    draw(); document.body.append(ov);
+    draw(); document.body.append(ov); document.body.classList.add('touring');
   });
 }
 
@@ -373,8 +373,8 @@ function piedroPanel(){
       h('div',{class:'say',id:'say'}), h('div',{class:'nav',id:'pnav'})));
 }
 /* boca mexendo enquanto o Piedro fala: poses listadas em BOCA têm o quadro piedro/<pose>-b.webp (e rosto/<pose>-b.webp) */
-const BOCA = new Set(['ensina']);
-BOCA.forEach(p=>{ for(const d of ['piedro','rosto']){ const i=new Image(); i.src=`${d}/${p}-b.webp`; } });
+const BOCA = new Set(['ensina','confiante','foco','explica','comando','comemora','derrota','duvida','furia','lanca','mega','saudacao']);
+setTimeout(()=>BOCA.forEach(p=>{ for(const d of POSE_CORPO.has(p)?['rosto','piedro']:['rosto']){ const i=new Image(); i.src=`${d}/${p}-b.webp`; } }),1500);
 let _fala=null;
 function calar(){ if(_fala){ clearInterval(_fala.t); const f=_fala; _fala=null; if(f.img.isConnected) f.img.src=f.base; } }
 function falar(text){
