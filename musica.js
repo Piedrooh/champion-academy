@@ -23,11 +23,12 @@
   let on = true; try{ on = localStorage.getItem(KEY)!=='off'; }catch(e){}
   let player = null, pronto = false, carregando = false, tocandoId = null, gesto = false, fadeT = null, btn = null;
 
-  function rotulo(){ return on ? '♪ Música ligada' : '♪ Música desligada'; }
+  let EN = false; try{ const l=localStorage.getItem('ca-lang'); EN = l ? l==='en' : !/^pt/i.test(navigator.language||''); }catch(e){}
+  function rotulo(){ return EN ? (on ? '♪ Music on' : '♪ Music off') : (on ? '♪ Música ligada' : '♪ Música desligada'); }
   function desenhaBotao(){
     if(btn || !document.body) return;
     btn = document.createElement('button');
-    btn.type='button'; btn.className='ca-musica-btn'; btn.title='Ligar ou desligar a trilha sonora';
+    btn.type='button'; btn.className='ca-musica-btn'; btn.title=EN?'Turn the soundtrack on or off':'Ligar ou desligar a trilha sonora';
     btn.textContent = rotulo();
     btn.addEventListener('click', ev=>{ ev.stopPropagation(); alternar(); });
     const st = document.createElement('style');

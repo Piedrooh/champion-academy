@@ -474,3 +474,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .setbox .in,.tour .in{padding-bottom:calc(18px + env(safe-area-inset-bottom))}
 }
 @media(max-width:640px){ .topbar,.bt-head{padding-right:46px} }
+/* botão de idioma PT/EN */
+.btn.lang{margin-right:8px;white-space:nowrap}
+.bt-head .btn.lang{margin-right:0}
+@media(max-width:640px){ .btn.lang .lname{display:none} }
