@@ -360,3 +360,7 @@ h2.sec::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(
 .lz.champs .big span{font-family:var(--disp);font-style:italic;font-weight:900;font-size:32px;color:var(--cyan);line-height:1;display:block}
 .lz.champs .big small{font-size:12.5px}
 @media(max-width:600px){.lz .cardx{width:31%;padding:6px}.lz .cardx img.big{height:56px}.lz .cardx small{font-size:10.5px}}
+a.btn{display:inline-block;text-decoration:none;cursor:pointer}
+.topbar a.btn.manual{background:transparent;color:var(--cyan);border:1px solid var(--cyan);font-size:13px;padding:7px 18px}
+.topbar a.btn.manual:hover{background:var(--cyan);color:var(--navy)}
+@media (max-width:640px){.topbar a.btn.manual{display:none}}

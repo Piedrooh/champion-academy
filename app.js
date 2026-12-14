@@ -120,12 +120,12 @@ let B = null; // batalha em andamento
 function home(){
   B=null; document.title=APP+' · VGC com o Piedro';
   app.innerHTML='';
-  const top = h('div',{class:'topbar'}, h('div',{class:'logo'}, h('span',{class:'ball'}), h('div',{}, h('div',{class:'brand',html:'Champion <span>Academy</span>'}), h('div',{class:'sub'},'VGC do zero no Pokémon Champions · com o Piedro'))), h('div',{class:'sp'}));
+  const top = h('div',{class:'topbar'}, h('div',{class:'logo'}, h('span',{class:'ball'}), h('div',{}, h('div',{class:'brand',html:'Champion <span>Academy</span>'}), h('div',{class:'sub'},'VGC do zero no Pokémon Champions · com o Piedro'))), h('div',{class:'sp'}), h('a',{class:'btn manual',href:'manual/'},'Manual Champions Academy VGC'));
   const hero = h('div',{class:'hero'}, h('img',{src:'piedro/saudacao.webp',alt:'Piedro'}), h('div',{class:'txt'},
     h('div',{class:'kick'},'Temporada Reg M-D · Duplas'),
     h('h1',{html:'Aprenda VGC <em>jogando batalhas reais</em>'}),
     h('p',{},'Comece pela Aula 0 se você nunca jogou a sério. Depois são cinco partidas de verdade, da mais simples até uma final de Mundial. Em cada turno você escolhe a jogada e o Piedro explica o porquê.'),
-    h('div',{class:'crow',style:'justify-content:flex-start'}, h('button',{class:'btn lime big',onclick:()=>lesson()}, prog.aula?'Rever a Aula 0':'Começar pela Aula 0'))
+    h('div',{class:'crow',style:'justify-content:flex-start'}, h('button',{class:'btn lime big',onclick:()=>lesson()}, prog.aula?'Rever a Aula 0':'Começar pela Aula 0'), h('a',{class:'btn dark big',href:'manual/'},'Manual Champions Academy VGC'))
   ));
   const cards = h('div',{class:'cards'});
   cards.append(h('div',{class:'card aula'},
