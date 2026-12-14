@@ -418,13 +418,14 @@ button,a.btn,.slot,.pv{touch-action:manipulation}
   .hp .nm{font-size:11px;overflow:hidden;text-overflow:ellipsis}
   .hp .bar{height:5px}
   .hp .tag{font-size:8px}
-  .hp.me-a{left:2%;bottom:46%}.hp.me-b{left:35%;bottom:48%}
+  .hp.me-a,.hp.me-b{left:auto;right:2%}
+  .hp.me-a{bottom:21%}.hp.me-b{bottom:5%}
   .hp.foe-b{right:35%;top:2%}.hp.foe-a{right:2%;top:2%}
   .teambar img{width:22px;height:22px}
   .teambar.me{top:auto;bottom:6px;left:6px}
   .teambar.foe{bottom:auto;top:25%;right:auto;left:6px;transform:none}
   .chips{max-width:48%}
-  .chips.me{bottom:36px}
+  .chips.me{bottom:37%}
   .chip{font-size:9.5px;padding:1px 7px}
   .banner{font-size:13px;padding:6px 14px}
   .float{font-size:14px}
