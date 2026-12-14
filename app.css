@@ -473,3 +473,4 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   body{padding-top:env(safe-area-inset-top);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom)}
   .setbox .in,.tour .in{padding-bottom:calc(18px + env(safe-area-inset-bottom))}
 }
+@media(max-width:640px){ .topbar,.bt-head{padding-right:46px} }
