@@ -76,7 +76,7 @@ usos: {
 
 /* Aula 0: primeiros passos, para quem nunca jogou a sério */
 licao: [
- {pose:'saudacao', titulo:'Bem-vindo', t:`Oi! Eu sou o **Piedro**, e esta é a **Champion Academy**.
+ {pose:'saudacao', titulo:'Bem-vindo', t:`Oi! Eu sou o **Piedro**, e vou te guiar aqui na **Champion Academy**.
 
 Aqui você aprende a jogar **VGC**, o formato oficial de campeonato de Pokémon, jogando batalhas de verdade, turno a turno.
 

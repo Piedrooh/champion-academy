@@ -1,4 +1,4 @@
-/* Champion Academy — curso de VGC com o Piedro (Manual de VGC)
+/* Champion Academy — curso de VGC (Manual de VGC)
    Lê replays do Pokémon Showdown (protocolo de batalha) e os transforma em um tutorial turno a turno. */
 (function(){
 'use strict';
@@ -119,9 +119,9 @@ let B = null; // batalha em andamento
 
 const mus = k=>{ try{ if(window.Musica) window.Musica.tocar(k); }catch(e){} };
 function home(){
-  B=null; mus('titulo'); document.title=APP+' · VGC com o Piedro';
+  B=null; mus('titulo'); document.title=APP+' · VGC do zero';
   app.innerHTML='';
-  const top = h('div',{class:'topbar'}, h('div',{class:'logo'}, h('span',{class:'ball'}), h('div',{}, h('div',{class:'brand',html:'Champion <span>Academy</span>'}), h('div',{class:'sub'},'VGC do zero no Pokémon Champions · com o Piedro'))), h('div',{class:'sp'}), h('a',{class:'btn manual',href:'manual/'},'Manual Champions Academy VGC'));
+  const top = h('div',{class:'topbar'}, h('div',{class:'logo'}, h('span',{class:'ball'}), h('div',{}, h('div',{class:'brand',html:'Champion <span>Academy</span>'}), h('div',{class:'sub'},'VGC do zero no Pokémon Champions'))), h('div',{class:'sp'}), h('a',{class:'btn manual',href:'manual/'},'Manual Champions Academy VGC'));
   const hero = h('div',{class:'hero'}, h('img',{src:'piedro/saudacao.webp',alt:'Piedro'}), h('div',{class:'txt'},
     h('div',{class:'kick'},'Temporada Reg M-D · Duplas'),
     h('h1',{html:'Aprenda VGC <em>jogando batalhas reais</em>'}),
