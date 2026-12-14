@@ -373,7 +373,8 @@ function piedroPanel(){
       h('div',{class:'say',id:'say'}), h('div',{class:'nav',id:'pnav'})));
 }
 /* boca mexendo enquanto o Piedro fala: poses listadas em BOCA têm o quadro piedro/<pose>-b.webp (e rosto/<pose>-b.webp) */
-const BOCA = new Set([]);
+const BOCA = new Set(['ensina']);
+BOCA.forEach(p=>{ for(const d of ['piedro','rosto']){ const i=new Image(); i.src=`${d}/${p}-b.webp`; } });
 let _fala=null;
 function calar(){ if(_fala){ clearInterval(_fala.t); const f=_fala; _fala=null; if(f.img.isConnected) f.img.src=f.base; } }
 function falar(text){
