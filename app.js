@@ -117,8 +117,9 @@ const fromOf = p => { const f=p.find(x=>x&&x.startsWith('[from]')); return f? f.
 const app = $('#app');
 let B = null; // batalha em andamento
 
+const mus = k=>{ try{ if(window.Musica) window.Musica.tocar(k); }catch(e){} };
 function home(){
-  B=null; document.title=APP+' · VGC com o Piedro';
+  B=null; mus('titulo'); document.title=APP+' · VGC com o Piedro';
   app.innerHTML='';
   const top = h('div',{class:'topbar'}, h('div',{class:'logo'}, h('span',{class:'ball'}), h('div',{}, h('div',{class:'brand',html:'Champion <span>Academy</span>'}), h('div',{class:'sub'},'VGC do zero no Pokémon Champions · com o Piedro'))), h('div',{class:'sp'}), h('a',{class:'btn manual',href:'manual/'},'Manual Champions Academy VGC'));
   const hero = h('div',{class:'hero'}, h('img',{src:'piedro/saudacao.webp',alt:'Piedro'}), h('div',{class:'txt'},
@@ -174,7 +175,7 @@ function lousa(kind){
   return `<div class="lz vazio"><img src="piedro/lanca.webp" alt=""></div>`;
 }
 async function lesson(){
-  B=null; document.title='Aula 0 · '+APP; app.innerHTML='';
+  B=null; mus('treino'); document.title='Aula 0 · '+APP; app.innerHTML='';
   const head = h('div',{class:'bt-head'}, h('button',{class:'btn ghost small',onclick:()=>home()},'← Início'), h('span',{class:'t'},'Aula 0 · Primeiros passos'), h('span',{class:'turn',id:'turnlbl'},'1/'+AULA.licao.length), h('span',{class:'sp'}));
   const board = h('div',{class:'lousa',id:'lousa'});
   app.append(h('div',{class:'wrap'}, head, h('div',{class:'stage'}, h('div',{}, board), h('div',{class:'side'}, piedroPanel()))));
@@ -233,6 +234,7 @@ function startBattle(idx){
   B = {idx, bt, parsed, me, foe, st:newState(parsed), notes:bt.notas||{}, turnIdx:-1, logEl:null, busy:false};
   B.broughtMe = broughtOf(parsed, me);
   document.title = bt.titulo+' · '+APP;
+  mus(['tutorial','arena','champions','champions2','champions','wcs'][idx]||'arena');
   buildBattleUI();
   runIntro();
 }
@@ -727,7 +729,7 @@ function showSet(side, m){
 }
 
 async function finish(){
-  $('#turnlbl').textContent='Fim';
+  $('#turnlbl').textContent='Fim'; mus('resultado');
   prog['b'+B.bt.id]=1; saveProg();
   await say(normPages(B.notes.fim||[`Fim da batalha! ${B.parsed.winner||''} venceu.`],'comemora'),{endLabel:'Voltar para as batalhas'});
   home();
