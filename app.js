@@ -175,7 +175,7 @@ function home(){
 }
 
 function langBtn(){ return h('button',{class:'btn ghost small lang',title:T('Mudar o idioma','Change language'),onclick:()=>setLang(EN?'pt':'en')}, EN? 'PT' : 'EN', h('span',{class:'lname'}, EN? ' · Português' : ' · English')); }
-const MANUAL = () => T('Manual Champions Academy VGC','VGC Manual (in Portuguese)');
+const MANUAL = () => T('Manual Champions Academy VGC','VGC Manual');
 
 /* ---------- Aula 0 ---------- */
 function lousa(kind){
@@ -372,7 +372,19 @@ function piedroPanel(){
         h('div',{}, h('span',{class:'who'},'Piedro'), h('span',{class:'mood',id:'pmood'},POSE_MOOD.saudacao))),
       h('div',{class:'say',id:'say'}), h('div',{class:'nav',id:'pnav'})));
 }
+/* boca mexendo enquanto o Piedro fala: poses listadas em BOCA têm o quadro piedro/<pose>-b.webp (e rosto/<pose>-b.webp) */
+const BOCA = new Set([]);
+let _fala=null;
+function calar(){ if(_fala){ clearInterval(_fala.t); const f=_fala; _fala=null; if(f.img.isConnected) f.img.src=f.base; } }
+function falar(text){
+  calar(); const box=$('#piedro'); if(!box) return;
+  const full=box.classList.contains('corpo'); const img=full? $('#pimg') : $('#pface'); if(!img) return;
+  const base=img.getAttribute('src')||''; const m=base.match(/^(piedro|rosto)\/([a-z]+)\.webp$/); if(!m || !BOCA.has(m[2])) return;
+  const alt=`${m[1]}/${m[2]}-b.webp`; let on=false, n=0; const max=Math.round(Math.min(3200, 500+String(text||'').length*28)/120);
+  _fala={img, base, t:setInterval(()=>{ on=!on; img.src= on? alt : base; if(++n>=max) calar(); },120)};
+}
 function setPose(pose, corpo){
+  calar();
   const box=$('#piedro'); if(!box) return;
   const full = corpo===undefined? POSE_CORPO.has(pose) : !!corpo;
   box.classList.toggle('corpo', full);
@@ -392,7 +404,7 @@ function say(pages, opts={}){
     const show=()=>{
       const pg=pages[i];
       setPose(pg.pose||'explica', pg.corpo);
-      const sy=$('#say'); sy.innerHTML=md(pg.t); sy.scrollTop=0; sy.classList.remove('in'); void sy.offsetWidth; sy.classList.add('in');
+      const sy=$('#say'); sy.innerHTML=md(pg.t); sy.scrollTop=0; sy.classList.remove('in'); void sy.offsetWidth; sy.classList.add('in'); falar(sy.textContent);
       if(opts.onPage) opts.onPage(pg, i);
       if(estreito() && i>0){ const bx=$('#piedro'); if(bx && bx.getBoundingClientRect().top<0 && bx.scrollIntoView) bx.scrollIntoView({behavior:'smooth',block:'start'}); }
       const nav=$('#pnav'); nav.innerHTML='';
