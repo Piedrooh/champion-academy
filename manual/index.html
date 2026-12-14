@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Champions Academy VGC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef1f6,#0e1424);--ink:light-dark(#141b2d,#e8ecf5);--navy:#1b2a52;--lime:#c6e86a;--side:light-dark(#ffffff,#141c30);--mut:light-dark(#5b6478,#9aa3b8);--line:light-dark(#d8dde8,#26304a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--navy);color:#fff;padding:22px 20px 18px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:end;justify-content:space-between}
+header h1{margin:0;font-size:clamp(26px,4vw,40px);line-height:1.05;font-weight:700}
+header p{margin:4px 0 0;color:#c9d2e8;font-size:15px}
+header .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}header .btn{color:#fff;text-decoration:none;font-weight:600;font-size:13px;border:1px solid rgb(255 255 255 / .35);border-radius:99px;padding:5px 12px}header .btn:hover{background:rgb(255 255 255 / .12)}header .tag{background:var(--lime);color:var(--navy);font-weight:700;font-size:13px;border-radius:99px;padding:5px 12px}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);max-width:1240px;margin:0 auto}
+nav{background:var(--side);border-bottom:1px solid var(--line);padding:10px 14px}
+nav details summary{cursor:pointer;font-weight:600;padding:8px 0;min-height:44px;display:flex;align-items:center}
+nav ol{list-style:none;margin:0;padding:0}
+nav a{display:flex;justify-content:space-between;gap:10px;color:var(--ink);text-decoration:none;padding:6px 8px;border-radius:6px;font-size:14px}
+nav a:hover,nav a:focus-visible{background:light-dark(#eef3dc,#22304d);outline:none}
+nav a.m{font-weight:700;margin-top:8px;color:light-dark(#1b2a52,#c6e86a)}
+nav a span:last-child{color:var(--mut);font-variant-numeric:tabular-nums}
+nav a.on{background:light-dark(#e3efbf,#2b3a5c)}
+main{padding:16px 12px 60px;display:grid;gap:14px;justify-items:center}
+main img{width:100%;max-width:860px;height:auto;aspect-ratio:993/1404;background:#fff;border-radius:6px;box-shadow:0 2px 14px rgb(0 0 0 / .18);display:block}
+.note{font-size:13px;color:var(--mut);text-align:center;max-width:860px}
+@media(min-width:900px){.wrap{grid-template-columns:300px minmax(0,1fr)}nav{position:sticky;top:0;height:100vh;overflow:auto;border-bottom:0;border-right:1px solid var(--line)}nav details summary{display:none}main{padding:24px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head><body>
+<header><div><h1>Champions Academy VGC</h1><p>Do zero ao Master Ball · Pokémon Champions · narrado por Piedro</p></div><div class="acts"><a class="btn" href="../">← Simulador</a><a class="btn" href="champions-academy-vgc.pdf" download>Baixar PDF</a><span class="tag">Edição de dezembro de 2026 · 80 páginas</span></div></header>
+<div class="wrap"><nav><details id="dt" open><summary>Sumário</summary><ol id="toc"></ol></details></nav>
+<main id="pages"><p class="note">Role para ler. O sumário leva direto a cada módulo e capítulo.</p></main></div>
+<script>
+{
+const D={"toc": [{"t": "Sobre este manual", "p": 4, "l": 1}, {"t": "Módulo 1 · Fundamentos", "p": 6, "l": 0}, {"t": "1. O que é VGC e o formato do Champions", "p": 7, "l": 1}, {"t": "2. Como um turno funciona", "p": 11, "l": 1}, {"t": "3. Tipos, dano e status", "p": 13, "l": 1}, {"t": "Módulo 2 · As ferramentas das duplas", "p": 17, "l": 0}, {"t": "4. Controle de velocidade", "p": 18, "l": 1}, {"t": "5. Fake Out, Protect e as peças de suporte", "p": 21, "l": 1}, {"t": "6. Clima e terreno", "p": 23, "l": 1}, {"t": "7. Itens, habilidades e Mega Evolução", "p": 25, "l": 1}, {"t": "Módulo 3 · Teambuilding", "p": 27, "l": 0}, {"t": "8. A mentalidade de quem monta times", "p": 28, "l": 1}, {"t": "9. O processo de montagem", "p": 30, "l": 1}, {"t": "10. Sinergia, cores e modos", "p": 32, "l": 1}, {"t": "11. Arquétipos", "p": 34, "l": 1}, {"t": "12. Spreads, benchmarks e cálculo de dano", "p": 36, "l": 1}, {"t": "13. Armadilhas do teambuilding", "p": 38, "l": 1}, {"t": "Módulo 4 · Meta", "p": 39, "l": 0}, {"t": "14. O que é meta", "p": 40, "l": 1}, {"t": "15. Como identificar o meta", "p": 42, "l": 1}, {"t": "16. Como o meta evolui e como responder", "p": 44, "l": 1}, {"t": "17. Retrato do meta: dezembro de 2026", "p": 46, "l": 1}, {"t": "Módulo 5 · Batalha", "p": 48, "l": 0}, {"t": "18. Team Preview: a partida começa aqui", "p": 49, "l": 1}, {"t": "19. Os primeiros turnos", "p": 51, "l": 1}, {"t": "20. Leitura e predição", "p": 53, "l": 1}, {"t": "21. O meio de jogo", "p": 54, "l": 1}, {"t": "22. O fim de jogo", "p": 55, "l": 1}, {"t": "23. Os erros mais comuns", "p": 56, "l": 1}, {"t": "Módulo 6 · Mente e treino", "p": 57, "l": 0}, {"t": "24. A mentalidade dos campeões", "p": 58, "l": 1}, {"t": "25. Treino por estágio", "p": 59, "l": 1}, {"t": "26. Quem estudar: professores, canais e gravações", "p": 60, "l": 1}, {"t": "Módulo 7 · Aulas resumidas", "p": 62, "l": 0}, {"t": "27. Onze aulas em resumo", "p": 63, "l": 1}, {"t": "Módulo 8 · História", "p": 66, "l": 0}, {"t": "28. Os campeões mundiais de VGC", "p": 67, "l": 1}, {"t": "29. O Mundial 2026, o primeiro no Champions", "p": 69, "l": 1}, {"t": "30. Três finais de Mundial, jogo a jogo", "p": 71, "l": 1}, {"t": "31. Exercícios e gabarito", "p": 74, "l": 1}, {"t": "Apêndice A · Glossário", "p": 76, "l": 0}, {"t": "Apêndice B · Checklist de batalha", "p": 78, "l": 0}, {"t": "Apêndice C · Fontes e créditos", "p": 79, "l": 0}], "n": 80};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('toc').innerHTML=D.toc.map(e=>`<li><a class="${e.l===0?'m':''}" href="#p${e.p}" data-p="${e.p}"><span>${esc(e.t)}</span><span>${e.p}</span></a></li>`).join('');
+const pad=n=>String(n).padStart(2,'0');
+document.getElementById('pages').insertAdjacentHTML('beforeend',Array.from({length:D.n},(_,i)=>`<img id="p${i+1}" src="p/${pad(i+1)}.webp" alt="Página ${i+1} do manual" loading="${i<3?'eager':'lazy'}" width="993" height="1404">`).join(''));
+const dt=document.getElementById('dt');
+const mq=matchMedia('(max-width:899px)');
+const setOpen=()=>{dt.open=!mq.matches};setOpen();mq.addEventListener('change',setOpen);
+document.getElementById('toc').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const t=document.getElementById('p'+a.dataset.p);if(t)t.scrollIntoView();history.replaceState(null,'','#p'+a.dataset.p);if(mq.matches)dt.open=false});
+const links=[...document.querySelectorAll('#toc a')];
+const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){const n=+x.target.id.slice(1);let cur=null;for(const a of links)if(+a.dataset.p<=n)cur=a;links.forEach(a=>a.classList.toggle('on',a===cur))}},{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main img').forEach(i=>io.observe(i));
+const go=()=>{const h=location.hash.slice(1);if(/^p\d+$/.test(h)){const t=document.getElementById(h);if(t)t.scrollIntoView()}};
+addEventListener('hashchange',go);go();
+}
+</script></body></html>
