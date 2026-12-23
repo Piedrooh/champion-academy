@@ -1,0 +1,10245 @@
+{
+ "formato": "gen9championsvgc2026regmd",
+ "nome": "Pokemon Champions VGC 2026 Reg M-D",
+ "atualizadoFonte": "2026-12-18",
+ "fonte": "https://www.pikalytics.com/pokedex/gen9championsvgc2026regmd",
+ "pokemon": [
+  {
+   "rank": 1,
+   "name": "Rillaboom",
+   "usage": 52.49,
+   "win": 49.9,
+   "record": "31340-31422",
+   "moves": [
+    [
+     "Grassy Glide",
+     98.6
+    ],
+    [
+     "Fake Out",
+     98.1
+    ],
+    [
+     "Wood Hammer",
+     92.7
+    ],
+    [
+     "High Horsepower",
+     70
+    ],
+    [
+     "U-turn",
+     32
+    ],
+    [
+     "Protect",
+     3.2
+    ],
+    [
+     "Knock Off",
+     1.4
+    ],
+    [
+     "Drum Beating",
+     0.8
+    ],
+    [
+     "Stomping Tantrum",
+     0.3
+    ],
+    [
+     "Drain Punch",
+     0.3
+    ]
+   ],
+   "items": [
+    [
+     "Assault Vest",
+     83.2
+    ],
+    [
+     "Miracle Seed",
+     7
+    ],
+    [
+     "Life Orb",
+     5.4
+    ],
+    [
+     "Occa Berry",
+     0.6
+    ],
+    [
+     "Grassy Seed",
+     0.5
+    ],
+    [
+     "Choice Band",
+     0.4
+    ]
+   ],
+   "abilities": [
+    [
+     "Grassy Surge",
+     99.4
+    ],
+    [
+     "Overgrow",
+     0.6
+    ]
+   ],
+   "mates": [
+    [
+     "Sneasler",
+     52.2
+    ],
+    [
+     "Heatran",
+     44.6
+    ],
+    [
+     "Incineroar",
+     35
+    ],
+    [
+     "Basculegion",
+     33.4
+    ],
+    [
+     "Salamence",
+     26.1
+    ],
+    [
+     "Floette-Eternal",
+     24.6
+    ]
+   ],
+   "builds": [
+    {
+     "share": 58.6,
+     "teams": 2393,
+     "item": "Assault Vest",
+     "ability": "Grassy Surge",
+     "moves": [
+      "Grassy Glide",
+      "Fake Out",
+      "Wood Hammer",
+      "High Horsepower"
+     ],
+     "win": "50.5% (6024-5909)",
+     "best": "1st, Covert Cloak Champions #1 (12-0, lorcylovesyou)",
+     "with": "Heatran 57.7%, Sneasler 55.8%, Primarina 33.5%"
+    },
+    {
+     "share": 22.9,
+     "teams": 937,
+     "item": "Assault Vest",
+     "ability": "Grassy Surge",
+     "moves": [
+      "Grassy Glide",
+      "Fake Out",
+      "Wood Hammer",
+      "U-turn"
+     ],
+     "win": "48.5% (2159-2292)",
+     "best": "1st, Amyverse VGC Champions Arena #22 ❤️ Cash Prize! (10-0, Mlgreen)",
+     "with": "Heatran 54.5%, Primarina 42.5%, Raichu 30.7%"
+    },
+    {
+     "share": 3.7,
+     "teams": 151,
+     "item": "Miracle Seed",
+     "ability": "Grassy Surge",
+     "moves": [
+      "Grassy Glide",
+      "Fake Out",
+      "Wood Hammer",
+      "High Horsepower"
+     ],
+     "win": "46.1% (311-363)",
+     "best": "1st, 🏆 METAVGC ARENA #6 | REG M-D | $10 🏆 (9-2, Gabeeel)",
+     "with": "Heatran 55.0%, Sneasler 39.7%, Kingambit 31.8%"
+    }
+   ],
+   "weak": [
+    [
+     "Fire",
+     "2x"
+    ],
+    [
+     "Ice",
+     "2x"
+    ],
+    [
+     "Poison",
+     "2x"
+    ],
+    [
+     "Flying",
+     "2x"
+    ],
+    [
+     "Bug",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Electric",
+     "1/2x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Ground",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 2,
+   "name": "Sneasler",
+   "usage": 41.18,
+   "win": 50.8,
+   "record": "25008-24229",
+   "moves": [
+    [
+     "Close Combat",
+     99.7
+    ],
+    [
+     "Protect",
+     82
+    ],
+    [
+     "Dire Claw",
+     73.4
+    ],
+    [
+     "Fake Out",
+     51.9
+    ],
+    [
+     "Gunk Shot",
+     21.6
+    ],
+    [
+     "Rock Slide",
+     16.7
+    ],
+    [
+     "Rock Tomb",
+     15.8
+    ],
+    [
+     "Acrobatics",
+     12.3
+    ],
+    [
+     "Throat Chop",
+     7.9
+    ],
+    [
+     "Poison Jab",
+     3.9
+    ]
+   ],
+   "items": [
+    [
+     "White Herb",
+     46.8
+    ],
+    [
+     "Grassy Seed",
+     27.7
+    ],
+    [
+     "Psychic Seed",
+     12.2
+    ],
+    [
+     "Focus Sash",
+     7.4
+    ],
+    [
+     "Electric Seed",
+     2.2
+    ],
+    [
+     "Normal Gem",
+     0.7
+    ]
+   ],
+   "abilities": [
+    [
+     "Unburden",
+     92.6
+    ],
+    [
+     "Poison Touch",
+     6.7
+    ],
+    [
+     "Pressure",
+     0.6
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     66.5
+    ],
+    [
+     "Basculegion",
+     37.8
+    ],
+    [
+     "Salamence",
+     34.4
+    ],
+    [
+     "Heatran",
+     31.1
+    ],
+    [
+     "Incineroar",
+     30.1
+    ],
+    [
+     "Floette-Eternal",
+     26.9
+    ]
+   ],
+   "builds": [
+    {
+     "share": 18.5,
+     "teams": 502,
+     "item": "White Herb",
+     "ability": "Unburden",
+     "moves": [
+      "Close Combat",
+      "Protect",
+      "Dire Claw",
+      "Fake Out"
+     ],
+     "win": "51.9% (1270-1177)",
+     "best": "1st, Covert Cloak Champions #1 (12-0, lorcylovesyou)",
+     "with": "Rillaboom 69.5%, Heatran 57.0%, Froslass 36.3%"
+    },
+    {
+     "share": 7.6,
+     "teams": 208,
+     "item": "White Herb",
+     "ability": "Unburden",
+     "moves": [
+      "Close Combat",
+      "Protect",
+      "Fake Out",
+      "Gunk Shot"
+     ],
+     "win": "54.0% (555-472)",
+     "best": "1st, Tuesday Throwdowns #5 (8-0, jnrsalvador)",
+     "with": "Rillaboom 73.1%, Basculegion 51.9%, Heatran 34.6%"
+    },
+    {
+     "share": 7.6,
+     "teams": 207,
+     "item": "White Herb",
+     "ability": "Unburden",
+     "moves": [
+      "Close Combat",
+      "Protect",
+      "Gunk Shot",
+      "Rock Tomb"
+     ],
+     "win": "49.7% (520-526)",
+     "best": "1st, Alpensee Tour (Reg M-D) #87 (10-2, ZerkomVGC)",
+     "with": "Whimsicott 88.9%, Regidrago 87.4%, Charizard 87.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Psychic",
+     "4x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ],
+    [
+     "Flying",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Bug",
+     "1/4x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Poison",
+     "1/2x"
+    ],
+    [
+     "Rock",
+     "1/2x"
+    ],
+    [
+     "Dark",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 3,
+   "name": "Heatran",
+   "usage": 29.88,
+   "win": 50,
+   "record": "17849-17870",
+   "moves": [
+    [
+     "Earth Power",
+     96.8
+    ],
+    [
+     "Protect",
+     94.5
+    ],
+    [
+     "Heat Wave",
+     86.5
+    ],
+    [
+     "Flash Cannon",
+     68.4
+    ],
+    [
+     "Magma Storm",
+     17
+    ],
+    [
+     "Substitute",
+     16.8
+    ],
+    [
+     "Power Gem",
+     10
+    ],
+    [
+     "Heavy Slam",
+     4
+    ],
+    [
+     "Flamethrower",
+     1.4
+    ],
+    [
+     "Body Press",
+     0.5
+    ]
+   ],
+   "items": [
+    [
+     "Shuca Berry",
+     52
+    ],
+    [
+     "Heatranite",
+     20.7
+    ],
+    [
+     "Life Orb",
+     12
+    ],
+    [
+     "Leftovers",
+     6.8
+    ],
+    [
+     "Assault Vest",
+     3.5
+    ],
+    [
+     "Air Balloon",
+     1.4
+    ]
+   ],
+   "abilities": [
+    [
+     "Flash Fire",
+     98.9
+    ],
+    [
+     "Flame Body",
+     0.7
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     78.3
+    ],
+    [
+     "Sneasler",
+     42.9
+    ],
+    [
+     "Froslass",
+     40.1
+    ],
+    [
+     "Regieleki",
+     31.1
+    ],
+    [
+     "Primarina",
+     25.3
+    ],
+    [
+     "Basculegion",
+     24.9
+    ]
+   ],
+   "builds": [
+    {
+     "share": 30.3,
+     "teams": 792,
+     "item": "Shuca Berry",
+     "ability": "Flash Fire",
+     "moves": [
+      "Earth Power",
+      "Protect",
+      "Heat Wave",
+      "Flash Cannon"
+     ],
+     "win": "48.6% (1850-1954)",
+     "best": "1st, Friday Fight Night 84! $50 Prize & Team Report M-D (11-2, trashstarqueen)",
+     "with": "Rillaboom 88.8%, Froslass 50.0%, Primarina 45.5%"
+    },
+    {
+     "share": 11.7,
+     "teams": 307,
+     "item": "Life Orb",
+     "ability": "Flash Fire",
+     "moves": [
+      "Earth Power",
+      "Protect",
+      "Heat Wave",
+      "Flash Cannon"
+     ],
+     "win": "49.7% (729-739)",
+     "best": "1st, [$80] Donuts Grand Championship Qualifier #1 (11-1, Shishio_Ax)",
+     "with": "Rillaboom 77.9%, Sneasler 47.6%, Froslass 43.6%"
+    },
+    {
+     "share": 11,
+     "teams": 287,
+     "item": "Heatranite",
+     "ability": "Flash Fire",
+     "moves": [
+      "Protect",
+      "Earth Power",
+      "Heat Wave",
+      "Flash Cannon"
+     ],
+     "win": "43.6% (579-750)",
+     "best": "1st, ⛩️Chadweezy95 VGC | Battle of Mega Heatran TM43!⛩️ (9-1, Sammyyyyy)",
+     "with": "Rillaboom 76.3%, Farigiraf 36.9%, Sneasler 33.1%"
+    }
+   ],
+   "weak": [
+    [
+     "Ground",
+     "4x"
+    ],
+    [
+     "Water",
+     "2x"
+    ],
+    [
+     "Fighting",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Grass",
+     "1/4x"
+    ],
+    [
+     "Ice",
+     "1/4x"
+    ],
+    [
+     "Bug",
+     "1/4x"
+    ],
+    [
+     "Steel",
+     "1/4x"
+    ],
+    [
+     "Fairy",
+     "1/4x"
+    ],
+    [
+     "Normal",
+     "1/2x"
+    ],
+    [
+     "Flying",
+     "1/2x"
+    ],
+    [
+     "Psychic",
+     "1/2x"
+    ],
+    [
+     "Dragon",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Poison",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "Basculegion",
+   "usage": 27.98,
+   "win": 51.1,
+   "record": "17094-16360",
+   "moves": [
+    [
+     "Last Respects",
+     98.5
+    ],
+    [
+     "Aqua Jet",
+     93.6
+    ],
+    [
+     "Wave Crash",
+     85.8
+    ],
+    [
+     "Flip Turn",
+     61.9
+    ],
+    [
+     "Protect",
+     36.2
+    ],
+    [
+     "Liquidation",
+     12.6
+    ],
+    [
+     "Psychic Fangs",
+     2
+    ],
+    [
+     "Muddy Water",
+     1.3
+    ],
+    [
+     "Shadow Ball",
+     1.2
+    ],
+    [
+     "Soak",
+     1
+    ]
+   ],
+   "items": [
+    [
+     "Choice Scarf",
+     43.9
+    ],
+    [
+     "Choice Band",
+     17.7
+    ],
+    [
+     "Focus Sash",
+     14
+    ],
+    [
+     "Life Orb",
+     10.8
+    ],
+    [
+     "Mystic Water",
+     7.5
+    ],
+    [
+     "Sitrus Berry",
+     2.4
+    ]
+   ],
+   "abilities": [
+    [
+     "Adaptability",
+     90.1
+    ],
+    [
+     "Swift Swim",
+     9.8
+    ],
+    [
+     "Mold Breaker",
+     0.1
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     62.6
+    ],
+    [
+     "Sneasler",
+     55.7
+    ],
+    [
+     "Incineroar",
+     45.4
+    ],
+    [
+     "Floette-Eternal",
+     44.7
+    ],
+    [
+     "Salamence",
+     39.6
+    ],
+    [
+     "Heatran",
+     26.6
+    ]
+   ],
+   "builds": [
+    {
+     "share": 37.2,
+     "teams": 550,
+     "item": "Choice Scarf",
+     "ability": "Adaptability",
+     "moves": [
+      "Last Respects",
+      "Aqua Jet",
+      "Wave Crash",
+      "Flip Turn"
+     ],
+     "win": "51.5% (1371-1291)",
+     "best": "1st, [$80] Donuts Grand Championship Qualifier #1 (11-1, Shishio_Ax)",
+     "with": "Rillaboom 73.8%, Heatran 54.2%, Sneasler 35.8%"
+    },
+    {
+     "share": 12.2,
+     "teams": 181,
+     "item": "Choice Band",
+     "ability": "Adaptability",
+     "moves": [
+      "Last Respects",
+      "Aqua Jet",
+      "Wave Crash",
+      "Flip Turn"
+     ],
+     "win": "49.9% (439-440)",
+     "best": "1st, REG. M-D|👑CROWN FIGHT Bo3 TOUR #94👑 (9-1, Leon000)",
+     "with": "Whimsicott 48.6%, Sneasler 39.2%, Rillaboom 37.6%"
+    },
+    {
+     "share": 10.8,
+     "teams": 160,
+     "item": "Focus Sash",
+     "ability": "Adaptability",
+     "moves": [
+      "Last Respects",
+      "Aqua Jet",
+      "Protect",
+      "Liquidation"
+     ],
+     "win": "52.5% (423-383)",
+     "best": "1st, 🏆 METAVGC ARENA #7 | REG M-D | $10 🏆 (10-1, aerxdri)",
+     "with": "Rillaboom 62.5%, Heatran 50.6%, Raichu 48.1%"
+    }
+   ],
+   "weak": [
+    [
+     "Electric",
+     "2x"
+    ],
+    [
+     "Grass",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Poison",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Normal",
+     "0x"
+    ],
+    [
+     "Fighting",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "Incineroar",
+   "usage": 24.18,
+   "win": 48.4,
+   "record": "13992-14921",
+   "moves": [
+    [
+     "Fake Out",
+     98.8
+    ],
+    [
+     "Flare Blitz",
+     95.9
+    ],
+    [
+     "Parting Shot",
+     90.1
+    ],
+    [
+     "Darkest Lariat",
+     45.6
+    ],
+    [
+     "Throat Chop",
+     28.4
+    ],
+    [
+     "Protect",
+     12.6
+    ],
+    [
+     "Snarl",
+     8.9
+    ],
+    [
+     "Helping Hand",
+     5.8
+    ],
+    [
+     "Close Combat",
+     3.6
+    ],
+    [
+     "Taunt",
+     3.3
+    ]
+   ],
+   "items": [
+    [
+     "Sitrus Berry",
+     63.9
+    ],
+    [
+     "Chople Berry",
+     10.2
+    ],
+    [
+     "Assault Vest",
+     5.1
+    ],
+    [
+     "Mirror Herb",
+     4.5
+    ],
+    [
+     "Charcoal",
+     2.8
+    ],
+    [
+     "White Herb",
+     2.4
+    ]
+   ],
+   "abilities": [
+    [
+     "Intimidate",
+     99.8
+    ],
+    [
+     "Blaze",
+     0.1
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     76.1
+    ],
+    [
+     "Basculegion",
+     52.5
+    ],
+    [
+     "Sneasler",
+     51.2
+    ],
+    [
+     "Floette-Eternal",
+     50
+    ],
+    [
+     "Salamence",
+     38.7
+    ],
+    [
+     "Raichu",
+     16.4
+    ]
+   ],
+   "builds": [
+    {
+     "share": 23.2,
+     "teams": 295,
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "moves": [
+      "Fake Out",
+      "Flare Blitz",
+      "Parting Shot",
+      "Throat Chop"
+     ],
+     "win": "55.0% (838-687)",
+     "best": "1st, Tenki's Cart Weekly #131 - Reg M-D (10-1, Evan M)",
+     "with": "Rillaboom 75.3%, Floette-Eternal 57.6%, Basculegion 43.4%"
+    },
+    {
+     "share": 21.9,
+     "teams": 278,
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "moves": [
+      "Fake Out",
+      "Flare Blitz",
+      "Parting Shot",
+      "Darkest Lariat"
+     ],
+     "win": "50.7% (706-687)",
+     "best": "1st, VGC Trainer School; champions M/D #1 (9-1, quantum_ray)",
+     "with": "Rillaboom 69.1%, Floette-Eternal 43.5%, Basculegion 42.8%"
+    },
+    {
+     "share": 5.8,
+     "teams": 73,
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "moves": [
+      "Fake Out",
+      "Flare Blitz",
+      "Parting Shot",
+      "Helping Hand"
+     ],
+     "win": "56.1% (197-154)",
+     "best": "1st, HeroicTitan’s VGC Battle Arena (9-1, TKL)",
+     "with": "Rillaboom 75.3%, Sneasler 53.4%, Floette-Eternal 50.7%"
+    }
+   ],
+   "weak": [
+    [
+     "Water",
+     "2x"
+    ],
+    [
+     "Fighting",
+     "2x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ],
+    [
+     "Rock",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Ghost",
+     "1/2x"
+    ],
+    [
+     "Dark",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Psychic",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 6,
+   "name": "Regidrago",
+   "usage": 21.87,
+   "win": 53.6,
+   "record": "14011-12139",
+   "moves": [
+    [
+     "Dragon Energy",
+     99.9
+    ],
+    [
+     "Earth Power",
+     96.5
+    ],
+    [
+     "Draco Meteor",
+     87.8
+    ],
+    [
+     "Protect",
+     78.4
+    ],
+    [
+     "Dragon Pulse",
+     24.7
+    ],
+    [
+     "Ancient Power",
+     6.1
+    ],
+    [
+     "Hyper Beam",
+     3.1
+    ],
+    [
+     "Explosion",
+     0.8
+    ],
+    [
+     "Breaking Swipe",
+     0.3
+    ],
+    [
+     "Earthquake",
+     0.1
+    ]
+   ],
+   "items": [
+    [
+     "Life Orb",
+     39
+    ],
+    [
+     "Dragon Fang",
+     35.1
+    ],
+    [
+     "Choice Scarf",
+     17.2
+    ],
+    [
+     "Choice Specs",
+     6.1
+    ],
+    [
+     "Iron Ball",
+     0.7
+    ],
+    [
+     "Assault Vest",
+     0.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Dragon's Maw",
+     99.4
+    ]
+   ],
+   "mates": [
+    [
+     "Whimsicott",
+     50.9
+    ],
+    [
+     "Sneasler",
+     49.9
+    ],
+    [
+     "Rillaboom",
+     44.6
+    ],
+    [
+     "Heatran",
+     32.8
+    ],
+    [
+     "Charizard",
+     29.3
+    ],
+    [
+     "Basculegion",
+     25.6
+    ]
+   ],
+   "builds": [
+    {
+     "share": 45.5,
+     "teams": 666,
+     "item": "Life Orb",
+     "ability": "Dragon's Maw",
+     "moves": [
+      "Dragon Energy",
+      "Earth Power",
+      "Draco Meteor",
+      "Protect"
+     ],
+     "win": "51.7% (1733-1616)",
+     "best": "1st, Maddo's Cup #14 | 100€ for the Winner | Reg M-D (13-1, AdityaKS)",
+     "with": "Whimsicott 88.4%, Sneasler 64.3%, Charizard 57.1%"
+    },
+    {
+     "share": 23.9,
+     "teams": 350,
+     "item": "Dragon Fang",
+     "ability": "Dragon's Maw",
+     "moves": [
+      "Dragon Energy",
+      "Earth Power",
+      "Draco Meteor",
+      "Protect"
+     ],
+     "win": "50.3% (867-857)",
+     "best": "1st, 🏆 METAVGC ARENA #7 | REG M-D | $10 🏆 (10-1, aerxdri)",
+     "with": "Whimsicott 67.4%, Sneasler 36.6%, Rillaboom 31.1%"
+    },
+    {
+     "share": 10.1,
+     "teams": 148,
+     "item": "Choice Scarf",
+     "ability": "Dragon's Maw",
+     "moves": [
+      "Dragon Energy",
+      "Earth Power",
+      "Draco Meteor",
+      "Dragon Pulse"
+     ],
+     "win": "50.8% (367-356)",
+     "best": "1st, Palafin Pals Jet Punch Series 🌊✊Reg M-B #5 (8-1, Lethal21)",
+     "with": "Rillaboom 68.9%, Sneasler 49.3%, Heatran 39.9%"
+    }
+   ],
+   "weak": [
+    [
+     "Ice",
+     "2x"
+    ],
+    [
+     "Dragon",
+     "2x"
+    ],
+    [
+     "Fairy",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Electric",
+     "1/2x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 7,
+   "name": "Whimsicott",
+   "usage": 20.11,
+   "win": 50.2,
+   "record": "12071-11970",
+   "moves": [
+    [
+     "Tailwind",
+     99.1
+    ],
+    [
+     "Moonblast",
+     94.8
+    ],
+    [
+     "Encore",
+     78
+    ],
+    [
+     "Protect",
+     75.4
+    ],
+    [
+     "Charm",
+     8.8
+    ],
+    [
+     "Beat Up",
+     8.6
+    ],
+    [
+     "Sunny Day",
+     6.3
+    ],
+    [
+     "Fake Tears",
+     5.3
+    ],
+    [
+     "Helping Hand",
+     4.3
+    ],
+    [
+     "Taunt",
+     2.8
+    ]
+   ],
+   "items": [
+    [
+     "Focus Sash",
+     90.2
+    ],
+    [
+     "Occa Berry",
+     2.5
+    ],
+    [
+     "Fairy Feather",
+     1.6
+    ],
+    [
+     "Mental Herb",
+     1.2
+    ],
+    [
+     "Babiri Berry",
+     1
+    ],
+    [
+     "Sitrus Berry",
+     0.5
+    ]
+   ],
+   "abilities": [
+    [
+     "Prankster",
+     99.4
+    ],
+    [
+     "Chlorophyll",
+     0.5
+    ],
+    [
+     "Infiltrator",
+     0.1
+    ]
+   ],
+   "mates": [
+    [
+     "Regidrago",
+     55.4
+    ],
+    [
+     "Sneasler",
+     38.7
+    ],
+    [
+     "Charizard",
+     37
+    ],
+    [
+     "Gholdengo",
+     30.9
+    ],
+    [
+     "Rillaboom",
+     28.2
+    ],
+    [
+     "Basculegion",
+     22.6
+    ]
+   ],
+   "builds": [
+    {
+     "share": 65.4,
+     "teams": 1030,
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "moves": [
+      "Tailwind",
+      "Moonblast",
+      "Protect",
+      "Encore"
+     ],
+     "win": "50.4% (2590-2551)",
+     "best": "1st, Friday Fight Night 85! $50 Prize & Team Report M-D (12-0, LpZ)",
+     "with": "Regidrago 74.3%, Sneasler 59.9%, Charizard 56.9%"
+    },
+    {
+     "share": 3.2,
+     "teams": 50,
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "moves": [
+      "Tailwind",
+      "Moonblast",
+      "Protect",
+      "Beat Up"
+     ],
+     "win": "36.0% (64-114)",
+     "best": "1st, Meeklosh's Fight Night Friday | REG M-D (6-2, dartsvgc)",
+     "with": "Terrakion 78.0%, Regidrago 46.0%, Charizard 42.0%"
+    },
+    {
+     "share": 2.9,
+     "teams": 46,
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "moves": [
+      "Tailwind",
+      "Moonblast",
+      "Protect",
+      "Sunny Day"
+     ],
+     "win": "38.0% (65-106)",
+     "best": "2nd, 🍋Sitrus-Series🍋|Champions-MD|#85 (10-2, sopheon)",
+     "with": "Regidrago 54.3%, Sneasler 34.8%, Charizard 32.6%"
+    }
+   ],
+   "weak": [
+    [
+     "Poison",
+     "4x"
+    ],
+    [
+     "Fire",
+     "2x"
+    ],
+    [
+     "Ice",
+     "2x"
+    ],
+    [
+     "Flying",
+     "2x"
+    ],
+    [
+     "Steel",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Electric",
+     "1/2x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Ground",
+     "1/2x"
+    ],
+    [
+     "Dark",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Dragon",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 8,
+   "name": "Garchomp",
+   "usage": 18.98,
+   "win": 49.5,
+   "record": "11234-11454",
+   "moves": [
+    [
+     "Protect",
+     66.3
+    ],
+    [
+     "Dragon Claw",
+     61.9
+    ],
+    [
+     "Rock Slide",
+     60.6
+    ],
+    [
+     "Stomping Tantrum",
+     54.8
+    ],
+    [
+     "Earth Power",
+     31.8
+    ],
+    [
+     "Earthquake",
+     30.5
+    ],
+    [
+     "Power Gem",
+     27
+    ],
+    [
+     "Draco Meteor",
+     20.5
+    ],
+    [
+     "Poison Jab",
+     13.1
+    ],
+    [
+     "Dragon Pulse",
+     12.8
+    ]
+   ],
+   "items": [
+    [
+     "Garchompite Z",
+     31.9
+    ],
+    [
+     "Life Orb",
+     28.5
+    ],
+    [
+     "Choice Scarf",
+     21.8
+    ],
+    [
+     "Choice Band",
+     4.4
+    ],
+    [
+     "Assault Vest",
+     4.2
+    ],
+    [
+     "Garchompite",
+     2.7
+    ]
+   ],
+   "abilities": [
+    [
+     "Rough Skin",
+     96.7
+    ],
+    [
+     "Sand Veil",
+     2.3
+    ],
+    [
+     "Levitate",
+     1
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     39.7
+    ],
+    [
+     "Regieleki",
+     33.7
+    ],
+    [
+     "Froslass",
+     33.3
+    ],
+    [
+     "Gholdengo",
+     32.9
+    ],
+    [
+     "Charizard",
+     29.6
+    ],
+    [
+     "Heatran",
+     26.6
+    ]
+   ],
+   "builds": [
+    {
+     "share": 18.9,
+     "teams": 226,
+     "item": "Life Orb",
+     "ability": "Rough Skin",
+     "moves": [
+      "Dragon Claw",
+      "Rock Slide",
+      "Stomping Tantrum",
+      "Protect"
+     ],
+     "win": "49.0% (545-568)",
+     "best": "1st, REG. M-D|👑CROWN FIGHT Bo3 TOUR #94👑 (9-1, Leon000)",
+     "with": "Rillaboom 71.2%, Heatran 61.9%, Froslass 54.0%"
+    },
+    {
+     "share": 18.6,
+     "teams": 222,
+     "item": "Garchompite Z",
+     "ability": "Rough Skin",
+     "moves": [
+      "Protect",
+      "Earth Power",
+      "Power Gem",
+      "Draco Meteor"
+     ],
+     "win": "48.6% (490-519)",
+     "best": "1st, Outlanders: Encampment #2 M-D KICKOFF (8-1, nikolasnaiz)",
+     "with": "Rillaboom 72.1%, Basculegion 44.1%, Heatran 42.8%"
+    },
+    {
+     "share": 11.7,
+     "teams": 139,
+     "item": "Choice Scarf",
+     "ability": "Rough Skin",
+     "moves": [
+      "Dragon Claw",
+      "Rock Slide",
+      "Stomping Tantrum",
+      "Earthquake"
+     ],
+     "win": "47.7% (311-341)",
+     "best": "1st, Off Meta Fight Club #15 (NEW RULES!) (7-1, Flaneurx)",
+     "with": "Charizard 35.3%, Sneasler 35.3%, Rillaboom 30.9%"
+    }
+   ],
+   "weak": [
+    [
+     "Ice",
+     "4x"
+    ],
+    [
+     "Dragon",
+     "2x"
+    ],
+    [
+     "Fairy",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Poison",
+     "1/2x"
+    ],
+    [
+     "Rock",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Electric",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 9,
+   "name": "Froslass",
+   "usage": 17.7,
+   "win": 50.4,
+   "record": "10664-10494",
+   "moves": [
+    [
+     "Blizzard",
+     99.9
+    ],
+    [
+     "Shadow Ball",
+     98.1
+    ],
+    [
+     "Protect",
+     97.8
+    ],
+    [
+     "Aurora Veil",
+     93.4
+    ],
+    [
+     "Haze",
+     2.4
+    ],
+    [
+     "Taunt",
+     1.5
+    ],
+    [
+     "Thunderbolt",
+     1.1
+    ],
+    [
+     "Destiny Bond",
+     0.8
+    ],
+    [
+     "Nasty Plot",
+     0.6
+    ],
+    [
+     "Rain Dance",
+     0.4
+    ]
+   ],
+   "items": [
+    [
+     "Froslassite",
+     99.6
+    ],
+    [
+     "Focus Sash",
+     0.1
+    ],
+    [
+     "Choice Scarf",
+     0
+    ],
+    [
+     "Bright Powder",
+     0
+    ],
+    [
+     "Light Clay",
+     0
+    ],
+    [
+     "Never-Melt Ice",
+     0
+    ]
+   ],
+   "abilities": [
+    [
+     "Cursed Body",
+     82.3
+    ],
+    [
+     "Snow Cloak",
+     15.7
+    ],
+    [
+     "Snow Warning",
+     1.8
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     70.7
+    ],
+    [
+     "Heatran",
+     67.7
+    ],
+    [
+     "Regieleki",
+     59.8
+    ],
+    [
+     "Sneasler",
+     48
+    ],
+    [
+     "Primarina",
+     37.1
+    ],
+    [
+     "Garchomp",
+     35.7
+    ]
+   ],
+   "builds": [
+    {
+     "share": 78.6,
+     "teams": 925,
+     "item": "Froslassite",
+     "ability": "Cursed Body",
+     "moves": [
+      "Blizzard",
+      "Shadow Ball",
+      "Protect",
+      "Aurora Veil"
+     ],
+     "win": "49.7% (2225-2252)",
+     "best": "1st, Friday Fight Night 84! $50 Prize & Team Report M-D (11-2, trashstarqueen)",
+     "with": "Rillaboom 88.8%, Heatran 83.6%, Sneasler 61.9%"
+    },
+    {
+     "share": 11.9,
+     "teams": 140,
+     "item": "Froslassite",
+     "ability": "Snow Cloak",
+     "moves": [
+      "Blizzard",
+      "Shadow Ball",
+      "Protect",
+      "Aurora Veil"
+     ],
+     "win": "43.1% (240-317)",
+     "best": "1st, Meeklosh's Fight Night Friday | REG M-D (8-1, xuanivgc)",
+     "with": "Rillaboom 78.6%, Heatran 64.3%, Sneasler 57.9%"
+    },
+    {
+     "share": 3.3,
+     "teams": 39,
+     "item": "Froslassite",
+     "ability": "Snow Warning",
+     "moves": [
+      "Blizzard",
+      "Shadow Ball",
+      "Protect",
+      "Aurora Veil"
+     ],
+     "win": "43.3% (77-101)",
+     "best": "1st, Sunday Nightmare Invitational 09- MD (5-1, NMR | Doc Hudson)",
+     "with": "Heatran 76.9%, Rillaboom 76.9%, Sneasler 66.7%"
+    }
+   ],
+   "weak": [
+    [
+     "Fire",
+     "2x"
+    ],
+    [
+     "Rock",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ],
+    [
+     "Steel",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Poison",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Normal",
+     "0x"
+    ],
+    [
+     "Fighting",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 10,
+   "name": "Regieleki",
+   "usage": 16.83,
+   "win": 48.3,
+   "record": "9722-10395",
+   "moves": [
+    [
+     "Electroweb",
+     92.5
+    ],
+    [
+     "Volt Switch",
+     90.3
+    ],
+    [
+     "Protect",
+     84
+    ],
+    [
+     "Thunderbolt",
+     82.8
+    ],
+    [
+     "Thunder Cage",
+     7.9
+    ],
+    [
+     "Rising Voltage",
+     6.7
+    ],
+    [
+     "Electro Ball",
+     5.6
+    ],
+    [
+     "Hyper Beam",
+     3.6
+    ],
+    [
+     "Ancient Power",
+     2.4
+    ],
+    [
+     "Round",
+     2.1
+    ]
+   ],
+   "items": [
+    [
+     "Focus Sash",
+     61.4
+    ],
+    [
+     "Magnet",
+     12.7
+    ],
+    [
+     "Choice Specs",
+     10.8
+    ],
+    [
+     "Life Orb",
+     10.1
+    ],
+    [
+     "Choice Scarf",
+     1.3
+    ],
+    [
+     "Light Clay",
+     0.9
+    ]
+   ],
+   "abilities": [
+    [
+     "Transistor",
+     100
+    ]
+   ],
+   "mates": [
+    [
+     "Froslass",
+     62.9
+    ],
+    [
+     "Rillaboom",
+     59.7
+    ],
+    [
+     "Heatran",
+     55.3
+    ],
+    [
+     "Sneasler",
+     41
+    ],
+    [
+     "Garchomp",
+     38
+    ],
+    [
+     "Primarina",
+     30.3
+    ]
+   ],
+   "builds": [
+    {
+     "share": 52.5,
+     "teams": 620,
+     "item": "Focus Sash",
+     "ability": "Transistor",
+     "moves": [
+      "Electroweb",
+      "Volt Switch",
+      "Protect",
+      "Thunderbolt"
+     ],
+     "win": "49.5% (1457-1486)",
+     "best": "1st, Friday Fight Night 84! $50 Prize & Team Report M-D (11-2, trashstarqueen)",
+     "with": "Rillaboom 88.2%, Heatran 82.1%, Froslass 77.3%"
+    },
+    {
+     "share": 6.9,
+     "teams": 81,
+     "item": "Magnet",
+     "ability": "Transistor",
+     "moves": [
+      "Electroweb",
+      "Volt Switch",
+      "Protect",
+      "Thunderbolt"
+     ],
+     "win": "44.9% (172-211)",
+     "best": "1st, ⚔️Torre Lotta Cup #5⚔️ 🏆50€ Amazon Gift Cards🏆 (10-3, Evan Dos santos)",
+     "with": "Rillaboom 61.7%, Froslass 48.1%, Heatran 48.1%"
+    },
+    {
+     "share": 6.2,
+     "teams": 73,
+     "item": "Life Orb",
+     "ability": "Transistor",
+     "moves": [
+      "Electroweb",
+      "Volt Switch",
+      "Protect",
+      "Thunderbolt"
+     ],
+     "win": "47.2% (168-188)",
+     "best": "1st, 🍋Sitrus-Series🍋|Champions-MD|#85 (10-2, YamhVGC)",
+     "with": "Rillaboom 87.7%, Heatran 79.5%, Garchomp 74.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Ground",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Electric",
+     "1/2x"
+    ],
+    [
+     "Flying",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 11,
+   "name": "Raichu",
+   "usage": 16.7,
+   "win": 51.1,
+   "record": "10201-9765",
+   "moves": [
+    [
+     "Fake Out",
+     92.6
+    ],
+    [
+     "Protect",
+     87.7
+    ],
+    [
+     "Zap Cannon",
+     85.4
+    ],
+    [
+     "Focus Blast",
+     84.9
+    ],
+    [
+     "Volt Tackle",
+     10.5
+    ],
+    [
+     "Volt Switch",
+     10
+    ],
+    [
+     "Feint",
+     7
+    ],
+    [
+     "Encore",
+     6.3
+    ],
+    [
+     "Rising Voltage",
+     2
+    ],
+    [
+     "Play Rough",
+     1.1
+    ]
+   ],
+   "items": [
+    [
+     "Raichunite Y",
+     85.5
+    ],
+    [
+     "Raichunite X",
+     12.9
+    ],
+    [
+     "Focus Sash",
+     0.7
+    ],
+    [
+     "Assault Vest",
+     0.1
+    ],
+    [
+     "Sitrus Berry",
+     0.1
+    ],
+    [
+     "Air Balloon",
+     0.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Lightning Rod",
+     97.2
+    ],
+    [
+     "Static",
+     1.2
+    ],
+    [
+     "No Guard",
+     0.9
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     61.6
+    ],
+    [
+     "Heatran",
+     34.8
+    ],
+    [
+     "Sneasler",
+     25.4
+    ],
+    [
+     "Staraptor",
+     24.6
+    ],
+    [
+     "Incineroar",
+     23.7
+    ],
+    [
+     "Primarina",
+     22.5
+    ]
+   ],
+   "builds": [
+    {
+     "share": 83,
+     "teams": 1345,
+     "item": "Raichunite Y",
+     "ability": "Lightning Rod",
+     "moves": [
+      "Focus Blast",
+      "Zap Cannon",
+      "Protect",
+      "Fake Out"
+     ],
+     "win": "51.3% (3501-3322)",
+     "best": "1st, Covert Cloak Champions #1 (12-0, lorcylovesyou)",
+     "with": "Rillaboom 80.0%, Heatran 49.7%, Primarina 42.8%"
+    },
+    {
+     "share": 3.7,
+     "teams": 60,
+     "item": "Raichunite X",
+     "ability": "Lightning Rod",
+     "moves": [
+      "Fake Out",
+      "Volt Tackle",
+      "Volt Switch",
+      "Feint"
+     ],
+     "win": "47.7% (124-136)",
+     "best": "2nd, London Corviknights VGC Weekly Tour 24! (Reg M-D) (6-1, SleepySilverVGC)",
+     "with": "Archaludon 70.0%, Pelipper 68.3%, Sneasler 58.3%"
+    },
+    {
+     "share": 2.3,
+     "teams": 37,
+     "item": "Raichunite Y",
+     "ability": "Lightning Rod",
+     "moves": [
+      "Focus Blast",
+      "Zap Cannon",
+      "Protect",
+      "Encore"
+     ],
+     "win": "53.5% (100-87)",
+     "best": "2nd, Mons at Noon - #1 - $10 Prize! (7-2, shaikhvgc786)",
+     "with": "Rillaboom 83.8%, Basculegion 51.4%, Incineroar 48.6%"
+    }
+   ],
+   "weak": [
+    [
+     "Ground",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Electric",
+     "1/2x"
+    ],
+    [
+     "Flying",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 12,
+   "name": "Salamence",
+   "usage": 16.45,
+   "win": 50.1,
+   "record": "9863-9808",
+   "moves": [
+    [
+     "Protect",
+     97.2
+    ],
+    [
+     "Hyper Voice",
+     89.4
+    ],
+    [
+     "Tailwind",
+     85.3
+    ],
+    [
+     "Draco Meteor",
+     79.3
+    ],
+    [
+     "Double-Edge",
+     13.1
+    ],
+    [
+     "Flamethrower",
+     8.1
+    ],
+    [
+     "Earthquake",
+     6.3
+    ],
+    [
+     "Dragon Pulse",
+     5.6
+    ],
+    [
+     "Dragon Claw",
+     2.3
+    ],
+    [
+     "Heat Wave",
+     1.9
+    ]
+   ],
+   "items": [
+    [
+     "Salamencite",
+     98.8
+    ],
+    [
+     "Life Orb",
+     0.2
+    ],
+    [
+     "Focus Sash",
+     0.1
+    ],
+    [
+     "Choice Scarf",
+     0.1
+    ],
+    [
+     "Sitrus Berry",
+     0.1
+    ],
+    [
+     "Yache Berry",
+     0.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Intimidate",
+     98.9
+    ],
+    [
+     "Aerilate",
+     0.6
+    ],
+    [
+     "Moxie",
+     0.3
+    ]
+   ],
+   "mates": [
+    [
+     "Sneasler",
+     86.2
+    ],
+    [
+     "Rillaboom",
+     83.4
+    ],
+    [
+     "Basculegion",
+     67.3
+    ],
+    [
+     "Incineroar",
+     56.9
+    ],
+    [
+     "Floette-Eternal",
+     54.4
+    ],
+    [
+     "Heatran",
+     24.2
+    ]
+   ],
+   "builds": [
+    {
+     "share": 77.3,
+     "teams": 551,
+     "item": "Salamencite",
+     "ability": "Intimidate",
+     "moves": [
+      "Protect",
+      "Hyper Voice",
+      "Tailwind",
+      "Draco Meteor"
+     ],
+     "win": "51.8% (1421-1323)",
+     "best": "1st, Covert Cloak Champions #1 (12-0, lorcylovesyou)",
+     "with": "Rillaboom 85.1%, Heatran 72.6%, Sneasler 60.4%"
+    },
+    {
+     "share": 3.8,
+     "teams": 27,
+     "item": "Salamencite",
+     "ability": "Intimidate",
+     "moves": [
+      "Protect",
+      "Hyper Voice",
+      "Tailwind",
+      "Dragon Pulse"
+     ],
+     "win": "40.9% (56-81)",
+     "best": "1st, ˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D) (6-2, Smalls)",
+     "with": "Rillaboom 63.0%, Heatran 51.9%, Sneasler 44.4%"
+    },
+    {
+     "share": 3.6,
+     "teams": 26,
+     "item": "Salamencite",
+     "ability": "Intimidate",
+     "moves": [
+      "Protect",
+      "Hyper Voice",
+      "Tailwind",
+      "Double-Edge"
+     ],
+     "win": "48.9% (65-68)",
+     "best": "1st, The Drywalls Series #29 (7-1, 138mysx)",
+     "with": "Rillaboom 84.6%, Primarina 61.5%, Heatran 50.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Ice",
+     "4x"
+    ],
+    [
+     "Rock",
+     "2x"
+    ],
+    [
+     "Dragon",
+     "2x"
+    ],
+    [
+     "Fairy",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Grass",
+     "1/4x"
+    ],
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Ground",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 13,
+   "name": "Primarina",
+   "usage": 16.27,
+   "win": 50.1,
+   "record": "9755-9697",
+   "moves": [
+    [
+     "Hyper Voice",
+     98.5
+    ],
+    [
+     "Moonblast",
+     97.2
+    ],
+    [
+     "Protect",
+     88.6
+    ],
+    [
+     "Calm Mind",
+     49.7
+    ],
+    [
+     "Haze",
+     29.1
+    ],
+    [
+     "Dazzling Gleam",
+     7.9
+    ],
+    [
+     "Aqua Jet",
+     6.7
+    ],
+    [
+     "Hydro Cannon",
+     3.5
+    ],
+    [
+     "Ice Beam",
+     3.2
+    ],
+    [
+     "Energy Ball",
+     3.2
+    ]
+   ],
+   "items": [
+    [
+     "Leftovers",
+     52.7
+    ],
+    [
+     "Life Orb",
+     13.9
+    ],
+    [
+     "Sitrus Berry",
+     12.7
+    ],
+    [
+     "Choice Specs",
+     4.9
+    ],
+    [
+     "Mystic Water",
+     4.4
+    ],
+    [
+     "Assault Vest",
+     4.3
+    ]
+   ],
+   "abilities": [
+    [
+     "Liquid Voice",
+     98.6
+    ],
+    [
+     "Torrent",
+     1.4
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     65.3
+    ],
+    [
+     "Heatran",
+     46.5
+    ],
+    [
+     "Froslass",
+     40.4
+    ],
+    [
+     "Regieleki",
+     31.3
+    ],
+    [
+     "Sneasler",
+     30.7
+    ],
+    [
+     "Garchomp",
+     26.4
+    ]
+   ],
+   "builds": [
+    {
+     "share": 44,
+     "teams": 735,
+     "item": "Leftovers",
+     "ability": "Liquid Voice",
+     "moves": [
+      "Hyper Voice",
+      "Moonblast",
+      "Protect",
+      "Calm Mind"
+     ],
+     "win": "49.7% (1815-1835)",
+     "best": "1st, Covert Cloak Champions #1 (12-0, lorcylovesyou)",
+     "with": "Rillaboom 92.9%, Heatran 61.5%, Raichu 49.8%"
+    },
+    {
+     "share": 9.5,
+     "teams": 158,
+     "item": "Leftovers",
+     "ability": "Liquid Voice",
+     "moves": [
+      "Hyper Voice",
+      "Moonblast",
+      "Protect",
+      "Haze"
+     ],
+     "win": "45.4% (335-403)",
+     "best": "1st, r/VGC Regulation M-D Kickoff Cup (7-0, HollowedHollowed)",
+     "with": "Rillaboom 86.7%, Heatran 63.3%, Froslass 39.2%"
+    },
+    {
+     "share": 8.2,
+     "teams": 137,
+     "item": "Sitrus Berry",
+     "ability": "Liquid Voice",
+     "moves": [
+      "Hyper Voice",
+      "Moonblast",
+      "Protect",
+      "Haze"
+     ],
+     "win": "45.9% (296-349)",
+     "best": "1st, ˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D) (5-1, Pomelo)",
+     "with": "Rillaboom 75.9%, Heatran 67.9%, Glimmora 35.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Electric",
+     "2x"
+    ],
+    [
+     "Grass",
+     "2x"
+    ],
+    [
+     "Poison",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Dark",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Dragon",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 14,
+   "name": "Kingambit",
+   "usage": 16.21,
+   "win": 53.2,
+   "record": "10307-9071",
+   "moves": [
+    [
+     "Sucker Punch",
+     99.1
+    ],
+    [
+     "Kowtow Cleave",
+     97.9
+    ],
+    [
+     "Iron Head",
+     69.7
+    ],
+    [
+     "Protect",
+     56.7
+    ],
+    [
+     "Low Kick",
+     43.1
+    ],
+    [
+     "Swords Dance",
+     28.3
+    ],
+    [
+     "Brick Break",
+     2.3
+    ],
+    [
+     "Assurance",
+     0.8
+    ],
+    [
+     "Poison Jab",
+     0.2
+    ],
+    [
+     "Guillotine",
+     0.2
+    ]
+   ],
+   "items": [
+    [
+     "Life Orb",
+     34.7
+    ],
+    [
+     "Assault Vest",
+     23.2
+    ],
+    [
+     "Chople Berry",
+     17.6
+    ],
+    [
+     "Black Glasses",
+     11.3
+    ],
+    [
+     "Focus Sash",
+     8
+    ],
+    [
+     "Occa Berry",
+     2.2
+    ]
+   ],
+   "abilities": [
+    [
+     "Defiant",
+     97.1
+    ],
+    [
+     "Supreme Overlord",
+     2.5
+    ],
+    [
+     "Pressure",
+     0.1
+    ]
+   ],
+   "mates": [
+    [
+     "Sneasler",
+     53.9
+    ],
+    [
+     "Rillaboom",
+     46.3
+    ],
+    [
+     "Basculegion",
+     31.5
+    ],
+    [
+     "Regidrago",
+     29.8
+    ],
+    [
+     "Heatran",
+     24.7
+    ],
+    [
+     "Whimsicott",
+     21.8
+    ]
+   ],
+   "builds": [
+    {
+     "share": 25.4,
+     "teams": 240,
+     "item": "Life Orb",
+     "ability": "Defiant",
+     "moves": [
+      "Sucker Punch",
+      "Kowtow Cleave",
+      "Protect",
+      "Swords Dance"
+     ],
+     "win": "58.2% (755-542)",
+     "best": "1st, HeroicTitan’s VGC Battle Arena (9-1, TKL)",
+     "with": "Rillaboom 80.8%, Sneasler 76.7%, Heatran 24.6%"
+    },
+    {
+     "share": 24.2,
+     "teams": 229,
+     "item": "Assault Vest",
+     "ability": "Defiant",
+     "moves": [
+      "Sucker Punch",
+      "Kowtow Cleave",
+      "Iron Head",
+      "Low Kick"
+     ],
+     "win": "50.1% (556-554)",
+     "best": "1st, REG. M-D|👑CROWN FIGHT Bo3 TOUR #94👑 (9-1, Leon000)",
+     "with": "Basculegion 47.6%, Sneasler 43.7%, Whimsicott 40.6%"
+    },
+    {
+     "share": 9.9,
+     "teams": 94,
+     "item": "Life Orb",
+     "ability": "Defiant",
+     "moves": [
+      "Sucker Punch",
+      "Kowtow Cleave",
+      "Iron Head",
+      "Protect"
+     ],
+     "win": "53.4% (258-225)",
+     "best": "1st, 🍋Sitrus-Series🍋x USPA 2027|MD|#87|Showdown (9-2, Altkyle)",
+     "with": "Rillaboom 66.0%, Sneasler 47.9%, Raichu 31.9%"
+    }
+   ],
+   "weak": [
+    [
+     "Fighting",
+     "4x"
+    ],
+    [
+     "Fire",
+     "2x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Normal",
+     "1/2x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Flying",
+     "1/2x"
+    ],
+    [
+     "Rock",
+     "1/2x"
+    ],
+    [
+     "Ghost",
+     "1/2x"
+    ],
+    [
+     "Dragon",
+     "1/2x"
+    ],
+    [
+     "Dark",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Poison",
+     "0x"
+    ],
+    [
+     "Psychic",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 15,
+   "name": "Floette-Eternal",
+   "usage": 15.28,
+   "win": 49.7,
+   "record": "9071-9195",
+   "moves": [
+    [
+     "Protect",
+     98.7
+    ],
+    [
+     "Dazzling Gleam",
+     84.7
+    ],
+    [
+     "Calm Mind",
+     77.6
+    ],
+    [
+     "Moonblast",
+     73
+    ],
+    [
+     "Draining Kiss",
+     38.5
+    ],
+    [
+     "Light of Ruin",
+     22.2
+    ],
+    [
+     "Psychic",
+     1.5
+    ],
+    [
+     "Synthesis",
+     0.6
+    ],
+    [
+     "Pollen Puff",
+     0.5
+    ],
+    [
+     "Giga Drain",
+     0.5
+    ]
+   ],
+   "items": [
+    [
+     "Floettite",
+     99.2
+    ],
+    [
+     "Choice Scarf",
+     0.3
+    ],
+    [
+     "Fairy Feather",
+     0.1
+    ],
+    [
+     "Choice Specs",
+     0.1
+    ],
+    [
+     "Life Orb",
+     0
+    ],
+    [
+     "Shuca Berry",
+     0
+    ]
+   ],
+   "abilities": [
+    [
+     "Flower Veil",
+     98
+    ],
+    [
+     "Fairy Aura",
+     1.3
+    ],
+    [
+     "Symbiosis",
+     0.5
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     84.5
+    ],
+    [
+     "Basculegion",
+     82
+    ],
+    [
+     "Incineroar",
+     79.1
+    ],
+    [
+     "Sneasler",
+     72.6
+    ],
+    [
+     "Salamence",
+     58.6
+    ],
+    [
+     "Raichu",
+     11.6
+    ]
+   ],
+   "builds": [
+    {
+     "share": 41.8,
+     "teams": 330,
+     "item": "Floettite",
+     "ability": "Flower Veil",
+     "moves": [
+      "Protect",
+      "Dazzling Gleam",
+      "Calm Mind",
+      "Moonblast"
+     ],
+     "win": "53.7% (918-790)",
+     "best": "1st, ⚔️Torre Lotta Cup #5⚔️ 🏆50€ Amazon Gift Cards🏆 (10-3, Evan Dos santos)",
+     "with": "Rillaboom 87.0%, Incineroar 52.7%, Basculegion 49.7%"
+    },
+    {
+     "share": 24.1,
+     "teams": 190,
+     "item": "Floettite",
+     "ability": "Flower Veil",
+     "moves": [
+      "Protect",
+      "Dazzling Gleam",
+      "Calm Mind",
+      "Draining Kiss"
+     ],
+     "win": "53.7% (475-409)",
+     "best": "1st, Tuesday Throwdowns #5 (8-0, jnrsalvador)",
+     "with": "Rillaboom 77.4%, Incineroar 71.1%, Sneasler 62.6%"
+    },
+    {
+     "share": 16,
+     "teams": 126,
+     "item": "Floettite",
+     "ability": "Flower Veil",
+     "moves": [
+      "Protect",
+      "Dazzling Gleam",
+      "Moonblast",
+      "Light of Ruin"
+     ],
+     "win": "56.5% (371-286)",
+     "best": "1st, 🏆 METAVGC ARENA #7 | REG M-D | $10 🏆 (10-1, aerxdri)",
+     "with": "Whimsicott 72.2%, Basculegion 56.3%, Charizard 46.8%"
+    }
+   ],
+   "weak": [
+    [
+     "Poison",
+     "2x"
+    ],
+    [
+     "Steel",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Dark",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Dragon",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 16,
+   "name": "Charizard",
+   "usage": 14.48,
+   "win": 50.6,
+   "record": "8768-8545",
+   "moves": [
+    [
+     "Protect",
+     97.3
+    ],
+    [
+     "Heat Wave",
+     96.4
+    ],
+    [
+     "Weather Ball",
+     83.7
+    ],
+    [
+     "Solar Beam",
+     50.2
+    ],
+    [
+     "Scorching Sands",
+     41.4
+    ],
+    [
+     "Ancient Power",
+     8.3
+    ],
+    [
+     "Hurricane",
+     4.6
+    ],
+    [
+     "Dragon Pulse",
+     2.8
+    ],
+    [
+     "Air Slash",
+     2.5
+    ],
+    [
+     "Flare Blitz",
+     1.4
+    ]
+   ],
+   "items": [
+    [
+     "Charizardite Y",
+     97
+    ],
+    [
+     "Charizardite X",
+     2.1
+    ],
+    [
+     "Weakness Policy",
+     0.1
+    ],
+    [
+     "Choice Specs",
+     0.1
+    ],
+    [
+     "Life Orb",
+     0.1
+    ],
+    [
+     "Choice Scarf",
+     0.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Blaze",
+     82.8
+    ],
+    [
+     "Solar Power",
+     15.2
+    ],
+    [
+     "Drought",
+     2
+    ]
+   ],
+   "mates": [
+    [
+     "Whimsicott",
+     51.4
+    ],
+    [
+     "Regidrago",
+     44.3
+    ],
+    [
+     "Sneasler",
+     43.5
+    ],
+    [
+     "Garchomp",
+     38.8
+    ],
+    [
+     "Gholdengo",
+     38.7
+    ],
+    [
+     "Archaludon",
+     27.3
+    ]
+   ],
+   "builds": [
+    {
+     "share": 35.9,
+     "teams": 357,
+     "item": "Charizardite Y",
+     "ability": "Blaze",
+     "moves": [
+      "Protect",
+      "Heat Wave",
+      "Weather Ball",
+      "Solar Beam"
+     ],
+     "win": "52.4% (944-856)",
+     "best": "1st, Friday Fight Night 85! $50 Prize & Team Report M-D (12-0, LpZ)",
+     "with": "Whimsicott 80.4%, Regidrago 59.9%, Sneasler 56.6%"
+    },
+    {
+     "share": 32.5,
+     "teams": 323,
+     "item": "Charizardite Y",
+     "ability": "Blaze",
+     "moves": [
+      "Protect",
+      "Heat Wave",
+      "Weather Ball",
+      "Scorching Sands"
+     ],
+     "win": "52.0% (858-792)",
+     "best": "1st, Mons at Noon - #2 - $20 Prize! (11-0, Gus_0Z)",
+     "with": "Whimsicott 83.9%, Regidrago 75.9%, Sneasler 69.3%"
+    },
+    {
+     "share": 5.6,
+     "teams": 56,
+     "item": "Charizardite Y",
+     "ability": "Blaze",
+     "moves": [
+      "Protect",
+      "Heat Wave",
+      "Weather Ball",
+      "Ancient Power"
+     ],
+     "win": "51.0% (133-128)",
+     "best": "2nd, VGC Gemeinde Showdown #15 (5-2, Rayko)",
+     "with": "Whimsicott 58.9%, Regidrago 41.1%, Incineroar 37.5%"
+    }
+   ],
+   "weak": [
+    [
+     "Rock",
+     "4x"
+    ],
+    [
+     "Water",
+     "2x"
+    ],
+    [
+     "Electric",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Grass",
+     "1/4x"
+    ],
+    [
+     "Bug",
+     "1/4x"
+    ],
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Ground",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 17,
+   "name": "Gholdengo",
+   "usage": 13.63,
+   "win": 49.9,
+   "record": "8133-8159",
+   "moves": [
+    [
+     "Make It Rain",
+     99.6
+    ],
+    [
+     "Shadow Ball",
+     99.3
+    ],
+    [
+     "Protect",
+     50.8
+    ],
+    [
+     "Nasty Plot",
+     46.1
+    ],
+    [
+     "Power Gem",
+     43.5
+    ],
+    [
+     "Trick",
+     32.7
+    ],
+    [
+     "Thunderbolt",
+     12.9
+    ],
+    [
+     "Dazzling Gleam",
+     3.6
+    ],
+    [
+     "Steel Beam",
+     2.9
+    ],
+    [
+     "Focus Blast",
+     2.2
+    ]
+   ],
+   "items": [
+    [
+     "Choice Specs",
+     43.2
+    ],
+    [
+     "Life Orb",
+     40.6
+    ],
+    [
+     "Metal Coat",
+     5.4
+    ],
+    [
+     "Choice Scarf",
+     5
+    ],
+    [
+     "White Herb",
+     1.2
+    ],
+    [
+     "Leftovers",
+     0.7
+    ]
+   ],
+   "abilities": [
+    [
+     "Good as Gold",
+     100
+    ]
+   ],
+   "mates": [
+    [
+     "Garchomp",
+     45.9
+    ],
+    [
+     "Whimsicott",
+     45.6
+    ],
+    [
+     "Charizard",
+     41.1
+    ],
+    [
+     "Rillaboom",
+     34.3
+    ],
+    [
+     "Regidrago",
+     33.3
+    ],
+    [
+     "Pelipper",
+     23.8
+    ]
+   ],
+   "builds": [
+    {
+     "share": 40.2,
+     "teams": 338,
+     "item": "Life Orb",
+     "ability": "Good as Gold",
+     "moves": [
+      "Shadow Ball",
+      "Make It Rain",
+      "Protect",
+      "Nasty Plot"
+     ],
+     "win": "51.1% (857-820)",
+     "best": "1st, Sheep Cup#16[Reg M-D](TWD600 to 1st) (11-0, AKImain)",
+     "with": "Rillaboom 50.0%, Staraptor 47.6%, Raichu 37.0%"
+    },
+    {
+     "share": 31.5,
+     "teams": 265,
+     "item": "Choice Specs",
+     "ability": "Good as Gold",
+     "moves": [
+      "Shadow Ball",
+      "Make It Rain",
+      "Power Gem",
+      "Trick"
+     ],
+     "win": "48.6% (622-659)",
+     "best": "1st, Alpensee Tour (Reg M-D) #87 (10-2, ZerkomVGC)",
+     "with": "Whimsicott 95.5%, Regidrago 93.6%, Rillaboom 84.5%"
+    },
+    {
+     "share": 6.5,
+     "teams": 55,
+     "item": "Metal Coat",
+     "ability": "Good as Gold",
+     "moves": [
+      "Shadow Ball",
+      "Make It Rain",
+      "Protect",
+      "Nasty Plot"
+     ],
+     "win": "55.3% (163-132)",
+     "best": "2nd, Texas Throwdown #4 [NTX + STX USPA Tryout] (6-3, QueerCrocodile)",
+     "with": "Regidrago 87.3%, Whimsicott 87.3%, Incineroar 65.5%"
+    }
+   ],
+   "weak": [
+    [
+     "Fire",
+     "2x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Bug",
+     "1/4x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Flying",
+     "1/2x"
+    ],
+    [
+     "Psychic",
+     "1/2x"
+    ],
+    [
+     "Rock",
+     "1/2x"
+    ],
+    [
+     "Dragon",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Normal",
+     "0x"
+    ],
+    [
+     "Fighting",
+     "0x"
+    ],
+    [
+     "Poison",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 18,
+   "name": "Farigiraf",
+   "usage": 12.23,
+   "win": 52.5,
+   "record": "7680-6943",
+   "moves": [
+    [
+     "Trick Room",
+     96.5
+    ],
+    [
+     "Helping Hand",
+     75.3
+    ],
+    [
+     "Psychic",
+     69.5
+    ],
+    [
+     "Protect",
+     64.7
+    ],
+    [
+     "Thunderbolt",
+     19
+    ],
+    [
+     "Hyper Voice",
+     11.1
+    ],
+    [
+     "Imprison",
+     10.1
+    ],
+    [
+     "Twin Beam",
+     9.3
+    ],
+    [
+     "Expanding Force",
+     9
+    ],
+    [
+     "Ally Switch",
+     4.9
+    ]
+   ],
+   "items": [
+    [
+     "Sitrus Berry",
+     81.9
+    ],
+    [
+     "Colbur Berry",
+     8.2
+    ],
+    [
+     "Grassy Seed",
+     2.5
+    ],
+    [
+     "Leftovers",
+     1.3
+    ],
+    [
+     "Focus Sash",
+     1.1
+    ],
+    [
+     "Mental Herb",
+     0.8
+    ]
+   ],
+   "abilities": [
+    [
+     "Armor Tail",
+     99.2
+    ],
+    [
+     "Sap Sipper",
+     0.3
+    ],
+    [
+     "Cud Chew",
+     0.2
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     47.6
+    ],
+    [
+     "Heatran",
+     38.3
+    ],
+    [
+     "Staraptor",
+     29.7
+    ],
+    [
+     "Raichu",
+     29.6
+    ],
+    [
+     "Regidrago",
+     28
+    ],
+    [
+     "Primarina",
+     24.8
+    ]
+   ],
+   "builds": [
+    {
+     "share": 45.4,
+     "teams": 459,
+     "item": "Sitrus Berry",
+     "ability": "Armor Tail",
+     "moves": [
+      "Trick Room",
+      "Helping Hand",
+      "Psychic",
+      "Protect"
+     ],
+     "win": "48.3% (1099-1176)",
+     "best": "1st, ⚔️Torre Lotta Cup #5⚔️ 🏆50€ Amazon Gift Cards🏆 (10-3, Evan Dos santos)",
+     "with": "Rillaboom 67.8%, Primarina 52.9%, Raichu 41.0%"
+    },
+    {
+     "share": 7.2,
+     "teams": 73,
+     "item": "Sitrus Berry",
+     "ability": "Armor Tail",
+     "moves": [
+      "Trick Room",
+      "Helping Hand",
+      "Psychic",
+      "Thunderbolt"
+     ],
+     "win": "33.3% (99-198)",
+     "best": "1st, Circuito VGC #10 REG MD | Z2 Gaming (6-0, rikku)",
+     "with": "Rillaboom 47.9%, Basculegion 31.5%, Torkoal 30.1%"
+    },
+    {
+     "share": 2.7,
+     "teams": 27,
+     "item": "Sitrus Berry",
+     "ability": "Armor Tail",
+     "moves": [
+      "Trick Room",
+      "Psychic",
+      "Protect",
+      "Thunderbolt"
+     ],
+     "win": "58.9% (66-46)",
+     "best": "1st, REG. M-D|👑CROWN FIGHT Bo3 TOUR #93👑 (8-1, FatherOf7)",
+     "with": "Primarina 48.1%, Charizard 37.0%, Rillaboom 33.3%"
+    }
+   ],
+   "weak": [
+    [
+     "Bug",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Psychic",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Ghost",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 19,
+   "name": "Indeedee-F",
+   "usage": 10.06,
+   "win": 50.2,
+   "record": "6036-5990",
+   "moves": [
+    [
+     "Follow Me",
+     98.5
+    ],
+    [
+     "Helping Hand",
+     84.8
+    ],
+    [
+     "Psychic",
+     81.4
+    ],
+    [
+     "Trick Room",
+     71.9
+    ],
+    [
+     "Protect",
+     27.2
+    ],
+    [
+     "Imprison",
+     6.2
+    ],
+    [
+     "Psyshock",
+     5.3
+    ],
+    [
+     "Heal Pulse",
+     5.3
+    ],
+    [
+     "Terrain Pulse",
+     4.4
+    ],
+    [
+     "Mystical Fire",
+     2.4
+    ]
+   ],
+   "items": [
+    [
+     "Rocky Helmet",
+     46.1
+    ],
+    [
+     "Sitrus Berry",
+     23
+    ],
+    [
+     "Psychic Seed",
+     18
+    ],
+    [
+     "Colbur Berry",
+     6.8
+    ],
+    [
+     "Eject Button",
+     1.1
+    ],
+    [
+     "Focus Sash",
+     0.9
+    ]
+   ],
+   "abilities": [
+    [
+     "Psychic Surge",
+     99.4
+    ],
+    [
+     "Synchronize",
+     0.1
+    ],
+    [
+     "Own Tempo",
+     0.1
+    ]
+   ],
+   "mates": [
+    [
+     "Sneasler",
+     48.1
+    ],
+    [
+     "Regidrago",
+     43.2
+    ],
+    [
+     "Whimsicott",
+     34.5
+    ],
+    [
+     "Armarouge",
+     27
+    ],
+    [
+     "Gardevoir",
+     26
+    ],
+    [
+     "Metagross",
+     24.8
+    ]
+   ],
+   "builds": [
+    {
+     "share": 26.6,
+     "teams": 95,
+     "item": "Rocky Helmet",
+     "ability": "Psychic Surge",
+     "moves": [
+      "Follow Me",
+      "Helping Hand",
+      "Psychic",
+      "Trick Room"
+     ],
+     "win": "48.1% (237-256)",
+     "best": "1st, Metal's Meteor Mash-Up #10 (REG M-D) (8-0, averagememer57)",
+     "with": "Sneasler 60.0%, Regidrago 53.7%, Gardevoir 48.4%"
+    },
+    {
+     "share": 15.7,
+     "teams": 56,
+     "item": "Rocky Helmet",
+     "ability": "Psychic Surge",
+     "moves": [
+      "Follow Me",
+      "Helping Hand",
+      "Psychic",
+      "Protect"
+     ],
+     "win": "58.0% (171-124)",
+     "best": "1st, Friday Fight Night 85! $50 Prize & Team Report M-D (12-0, LpZ)",
+     "with": "Sneasler 92.9%, Regidrago 78.6%, Whimsicott 67.9%"
+    },
+    {
+     "share": 10.4,
+     "teams": 37,
+     "item": "Sitrus Berry",
+     "ability": "Psychic Surge",
+     "moves": [
+      "Follow Me",
+      "Helping Hand",
+      "Psychic",
+      "Trick Room"
+     ],
+     "win": "52.6% (102-92)",
+     "best": "1st, VGC Trainer School; champions M/D #2 (8-0, Duckoooo)",
+     "with": "Sneasler 45.9%, Regidrago 40.5%, Whimsicott 40.5%"
+    }
+   ],
+   "weak": [
+    [
+     "Bug",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Psychic",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Ghost",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 20,
+   "name": "Archaludon",
+   "usage": 9.86,
+   "win": 49.5,
+   "record": "5836-5954",
+   "moves": [
+    [
+     "Electro Shot",
+     95.6
+    ],
+    [
+     "Flash Cannon",
+     72.9
+    ],
+    [
+     "Dragon Pulse",
+     71.6
+    ],
+    [
+     "Snarl",
+     56
+    ],
+    [
+     "Protect",
+     42.8
+    ],
+    [
+     "Aura Sphere",
+     27.6
+    ],
+    [
+     "Draco Meteor",
+     23.8
+    ],
+    [
+     "Thunderbolt",
+     3.1
+    ],
+    [
+     "Dark Pulse",
+     0.9
+    ],
+    [
+     "Steel Beam",
+     0.6
+    ]
+   ],
+   "items": [
+    [
+     "Assault Vest",
+     54.6
+    ],
+    [
+     "Leftovers",
+     38.7
+    ],
+    [
+     "Sitrus Berry",
+     1.6
+    ],
+    [
+     "Choice Scarf",
+     0.6
+    ],
+    [
+     "Chople Berry",
+     0.5
+    ],
+    [
+     "Weakness Policy",
+     0.5
+    ]
+   ],
+   "abilities": [
+    [
+     "Stamina",
+     96.4
+    ],
+    [
+     "Sturdy",
+     2.1
+    ],
+    [
+     "Stalwart",
+     1.5
+    ]
+   ],
+   "mates": [
+    [
+     "Pelipper",
+     78.9
+    ],
+    [
+     "Garchomp",
+     48.2
+    ],
+    [
+     "Grimmsnarl",
+     43.9
+    ],
+    [
+     "Charizard",
+     40.1
+    ],
+    [
+     "Gholdengo",
+     32.4
+    ],
+    [
+     "Basculegion",
+     20.7
+    ]
+   ],
+   "builds": [
+    {
+     "share": 26.9,
+     "teams": 125,
+     "item": "Assault Vest",
+     "ability": "Stamina",
+     "moves": [
+      "Electro Shot",
+      "Flash Cannon",
+      "Dragon Pulse",
+      "Snarl"
+     ],
+     "win": "54.3% (318-268)",
+     "best": "1st, Beans VGC! #7 M-D 2x Shiny 2x Legendary Prizes (10-2, Twexxx)",
+     "with": "Pelipper 88.0%, Basculegion 55.2%, Golisopod 42.4%"
+    },
+    {
+     "share": 10.8,
+     "teams": 50,
+     "item": "Leftovers",
+     "ability": "Stamina",
+     "moves": [
+      "Electro Shot",
+      "Flash Cannon",
+      "Dragon Pulse",
+      "Protect"
+     ],
+     "win": "47.7% (106-116)",
+     "best": "2nd, 🍋Sitrus-Series🍋x USPA 2027|MD|#86|Showdown (9-3, DEVIMCCALLION)",
+     "with": "Pelipper 62.0%, Golisopod 40.0%, Grimmsnarl 34.0%"
+    },
+    {
+     "share": 9.7,
+     "teams": 45,
+     "item": "Assault Vest",
+     "ability": "Stamina",
+     "moves": [
+      "Electro Shot",
+      "Flash Cannon",
+      "Snarl",
+      "Draco Meteor"
+     ],
+     "win": "54.2% (109-92)",
+     "best": "1st, ✨👑 King's Gambit #14 | Reg M-D | Shiny Prize 👑✨ (8-1, Tantomisso)",
+     "with": "Pelipper 91.1%, Basculegion 55.6%, Grimmsnarl 48.9%"
+    }
+   ],
+   "weak": [
+    [
+     "Fighting",
+     "2x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Grass",
+     "1/4x"
+    ],
+    [
+     "Normal",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Electric",
+     "1/2x"
+    ],
+    [
+     "Flying",
+     "1/2x"
+    ],
+    [
+     "Psychic",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Rock",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Poison",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 21,
+   "name": "Staraptor",
+   "usage": 9.79,
+   "win": 51.1,
+   "record": "5984-5724",
+   "moves": [
+    [
+     "Close Combat",
+     99.2
+    ],
+    [
+     "Protect",
+     94.1
+    ],
+    [
+     "Brave Bird",
+     92.6
+    ],
+    [
+     "Tailwind",
+     54.8
+    ],
+    [
+     "Roost",
+     40.8
+    ],
+    [
+     "Dual Wingbeat",
+     7.3
+    ],
+    [
+     "Final Gambit",
+     2.9
+    ],
+    [
+     "U-turn",
+     2.5
+    ],
+    [
+     "Blaze Kick",
+     1.9
+    ],
+    [
+     "Quick Attack",
+     0.5
+    ]
+   ],
+   "items": [
+    [
+     "Staraptite",
+     96.3
+    ],
+    [
+     "Choice Scarf",
+     2.5
+    ],
+    [
+     "Choice Band",
+     0.1
+    ],
+    [
+     "Meganiumite",
+     0.1
+    ],
+    [
+     "Focus Sash",
+     0.1
+    ],
+    [
+     "Life Orb",
+     0.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Intimidate",
+     97.2
+    ],
+    [
+     "Contrary",
+     1.5
+    ],
+    [
+     "Reckless",
+     1.2
+    ]
+   ],
+   "mates": [
+    [
+     "Heatran",
+     50.6
+    ],
+    [
+     "Rillaboom",
+     43.8
+    ],
+    [
+     "Raichu",
+     41.9
+    ],
+    [
+     "Farigiraf",
+     37.1
+    ],
+    [
+     "Kingambit",
+     30.7
+    ],
+    [
+     "Basculegion",
+     26.6
+    ]
+   ],
+   "builds": [
+    {
+     "share": 62.5,
+     "teams": 455,
+     "item": "Staraptite",
+     "ability": "Intimidate",
+     "moves": [
+      "Close Combat",
+      "Protect",
+      "Brave Bird",
+      "Tailwind"
+     ],
+     "win": "50.5% (1166-1144)",
+     "best": "1st, Sheep Cup#16[Reg M-D](TWD600 to 1st) (11-0, AKImain)",
+     "with": "Rillaboom 59.6%, Heatran 57.4%, Primarina 43.3%"
+    },
+    {
+     "share": 24.7,
+     "teams": 180,
+     "item": "Staraptite",
+     "ability": "Intimidate",
+     "moves": [
+      "Close Combat",
+      "Protect",
+      "Brave Bird",
+      "Roost"
+     ],
+     "win": "49.5% (410-418)",
+     "best": "1st, ⛩️Chadweezy95 VGC | Battle of Mega Heatran TM43!⛩️ (9-1, Sammyyyyy)",
+     "with": "Whimsicott 68.9%, Regidrago 36.7%, Raichu 27.8%"
+    },
+    {
+     "share": 2.6,
+     "teams": 19,
+     "item": "Staraptite",
+     "ability": "Intimidate",
+     "moves": [
+      "Close Combat",
+      "Protect",
+      "Roost",
+      "Dual Wingbeat"
+     ],
+     "win": "42.6% (29-39)",
+     "best": "6th, Texas Throwdown #3 - Texas USPA Tryout (2-1, Zzythiir)",
+     "with": "Whimsicott 57.9%, Gholdengo 42.1%, Regidrago 42.1%"
+    }
+   ],
+   "weak": [
+    [
+     "Electric",
+     "2x"
+    ],
+    [
+     "Ice",
+     "2x"
+    ],
+    [
+     "Rock",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Ground",
+     "0x"
+    ],
+    [
+     "Ghost",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 22,
+   "name": "Pelipper",
+   "usage": 9.2,
+   "win": 50.5,
+   "record": "5558-5442",
+   "moves": [
+    [
+     "Hurricane",
+     98.1
+    ],
+    [
+     "Weather Ball",
+     84.8
+    ],
+    [
+     "Tailwind",
+     71.6
+    ],
+    [
+     "Wide Guard",
+     69.7
+    ],
+    [
+     "Protect",
+     30.1
+    ],
+    [
+     "Helping Hand",
+     12.4
+    ],
+    [
+     "Muddy Water",
+     10.6
+    ],
+    [
+     "Ice Beam",
+     6
+    ],
+    [
+     "Rain Dance",
+     2.9
+    ],
+    [
+     "U-turn",
+     2.7
+    ]
+   ],
+   "items": [
+    [
+     "Focus Sash",
+     36.6
+    ],
+    [
+     "Damp Rock",
+     25.9
+    ],
+    [
+     "Sitrus Berry",
+     25.4
+    ],
+    [
+     "Choice Scarf",
+     3.5
+    ],
+    [
+     "Life Orb",
+     2.1
+    ],
+    [
+     "Choice Specs",
+     0.8
+    ]
+   ],
+   "abilities": [
+    [
+     "Drizzle",
+     99.5
+    ],
+    [
+     "Keen Eye",
+     0
+    ],
+    [
+     "Rain Dish",
+     0
+    ]
+   ],
+   "mates": [
+    [
+     "Archaludon",
+     84.5
+    ],
+    [
+     "Grimmsnarl",
+     46
+    ],
+    [
+     "Garchomp",
+     44.7
+    ],
+    [
+     "Charizard",
+     42
+    ],
+    [
+     "Gholdengo",
+     35.2
+    ],
+    [
+     "Golisopod",
+     22.2
+    ]
+   ],
+   "builds": [
+    {
+     "share": 21.2,
+     "teams": 96,
+     "item": "Sitrus Berry",
+     "ability": "Drizzle",
+     "moves": [
+      "Hurricane",
+      "Weather Ball",
+      "Tailwind",
+      "Wide Guard"
+     ],
+     "win": "57.4% (274-203)",
+     "best": "1st, Alpensee Tour (Reg M-D) #88 (10-2, Arzcher)",
+     "with": "Archaludon 95.8%, Grimmsnarl 76.0%, Charizard 54.2%"
+    },
+    {
+     "share": 13.3,
+     "teams": 60,
+     "item": "Damp Rock",
+     "ability": "Drizzle",
+     "moves": [
+      "Hurricane",
+      "Weather Ball",
+      "Tailwind",
+      "Wide Guard"
+     ],
+     "win": "52.6% (164-148)",
+     "best": "1st, Beans VGC! #7 M-D 2x Shiny 2x Legendary Prizes (10-2, Twexxx)",
+     "with": "Archaludon 96.7%, Basculegion 75.0%, Sneasler 51.7%"
+    },
+    {
+     "share": 10.4,
+     "teams": 47,
+     "item": "Focus Sash",
+     "ability": "Drizzle",
+     "moves": [
+      "Hurricane",
+      "Weather Ball",
+      "Tailwind",
+      "Protect"
+     ],
+     "win": "46.0% (92-108)",
+     "best": "1st, Hatterene Series Weekly #16 2027 - 7PM UTC - M-D (5-1, Scarlett01)",
+     "with": "Archaludon 80.9%, Golisopod 44.7%, Grimmsnarl 40.4%"
+    }
+   ],
+   "weak": [
+    [
+     "Electric",
+     "4x"
+    ],
+    [
+     "Rock",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Ground",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 23,
+   "name": "Ninetales-Alola",
+   "usage": 5.99,
+   "win": 50.1,
+   "record": "3589-3571",
+   "moves": [
+    [
+     "Blizzard",
+     96.9
+    ],
+    [
+     "Aurora Veil",
+     89
+    ],
+    [
+     "Protect",
+     70.6
+    ],
+    [
+     "Encore",
+     55.8
+    ],
+    [
+     "Freeze-Dry",
+     30.8
+    ],
+    [
+     "Moonblast",
+     23.4
+    ],
+    [
+     "Disable",
+     11.1
+    ],
+    [
+     "Icy Wind",
+     8.4
+    ],
+    [
+     "Dazzling Gleam",
+     3.6
+    ],
+    [
+     "Hypnosis",
+     2.9
+    ]
+   ],
+   "items": [
+    [
+     "Light Clay",
+     69.8
+    ],
+    [
+     "Focus Sash",
+     15.1
+    ],
+    [
+     "Never-Melt Ice",
+     6
+    ],
+    [
+     "Choice Scarf",
+     4.3
+    ],
+    [
+     "Choice Specs",
+     0.7
+    ],
+    [
+     "Life Orb",
+     0.6
+    ]
+   ],
+   "abilities": [
+    [
+     "Snow Warning",
+     98.4
+    ],
+    [
+     "Snow Cloak",
+     1.6
+    ]
+   ],
+   "mates": [
+    [
+     "Heatran",
+     59.7
+    ],
+    [
+     "Rillaboom",
+     53
+    ],
+    [
+     "Basculegion",
+     32.9
+    ],
+    [
+     "Regidrago",
+     26.6
+    ],
+    [
+     "Raichu",
+     25.5
+    ],
+    [
+     "Staraptor",
+     22.3
+    ]
+   ],
+   "builds": [
+    {
+     "share": 29.9,
+     "teams": 147,
+     "item": "Light Clay",
+     "ability": "Snow Warning",
+     "moves": [
+      "Blizzard",
+      "Aurora Veil",
+      "Protect",
+      "Encore"
+     ],
+     "win": "48.3% (344-368)",
+     "best": "1st, Amyverse VGC Champions Arena #22 ❤️ Cash Prize! (10-0, Mlgreen)",
+     "with": "Heatran 86.4%, Rillaboom 84.4%, Basculegion 70.1%"
+    },
+    {
+     "share": 9.1,
+     "teams": 45,
+     "item": "Light Clay",
+     "ability": "Snow Warning",
+     "moves": [
+      "Blizzard",
+      "Aurora Veil",
+      "Encore",
+      "Disable"
+     ],
+     "win": "57.3% (145-108)",
+     "best": "1st, Women's League VGC #23 (6-0, Lestra)",
+     "with": "Heatran 93.3%, Raichu 91.1%, Annihilape 86.7%"
+    },
+    {
+     "share": 7.1,
+     "teams": 35,
+     "item": "Light Clay",
+     "ability": "Snow Warning",
+     "moves": [
+      "Blizzard",
+      "Aurora Veil",
+      "Protect",
+      "Freeze-Dry"
+     ],
+     "win": "47.2% (75-84)",
+     "best": "3rd, Sunday Showdown #9 (4-1, BlazingSolVGC)",
+     "with": "Heatran 77.1%, Rillaboom 74.3%, Sneasler 34.3%"
+    }
+   ],
+   "weak": [
+    [
+     "Steel",
+     "4x"
+    ],
+    [
+     "Fire",
+     "2x"
+    ],
+    [
+     "Poison",
+     "2x"
+    ],
+    [
+     "Rock",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Dark",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Dragon",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 24,
+   "name": "Latias",
+   "usage": 5.92,
+   "win": 48.6,
+   "record": "3439-3639",
+   "moves": [
+    [
+     "Mist Ball",
+     94.4
+    ],
+    [
+     "Tailwind",
+     58.7
+    ],
+    [
+     "Protect",
+     56.9
+    ],
+    [
+     "Draco Meteor",
+     49.2
+    ],
+    [
+     "Dragon Pulse",
+     38.2
+    ],
+    [
+     "Recover",
+     31.6
+    ],
+    [
+     "Calm Mind",
+     29.9
+    ],
+    [
+     "Aura Sphere",
+     8.7
+    ],
+    [
+     "Psych Up",
+     3.8
+    ],
+    [
+     "Stored Power",
+     2.6
+    ]
+   ],
+   "items": [
+    [
+     "Latiasite",
+     60.3
+    ],
+    [
+     "Haban Berry",
+     14.9
+    ],
+    [
+     "Sitrus Berry",
+     8.4
+    ],
+    [
+     "Rocky Helmet",
+     4.3
+    ],
+    [
+     "Leftovers",
+     3.2
+    ],
+    [
+     "Grassy Seed",
+     2.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Levitate",
+     100
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     75.3
+    ],
+    [
+     "Heatran",
+     69.6
+    ],
+    [
+     "Sneasler",
+     60.8
+    ],
+    [
+     "Regieleki",
+     33.4
+    ],
+    [
+     "Froslass",
+     30.1
+    ],
+    [
+     "Kingambit",
+     23.9
+    ]
+   ],
+   "builds": [
+    {
+     "share": 18.7,
+     "teams": 83,
+     "item": "Latiasite",
+     "ability": "Levitate",
+     "moves": [
+      "Mist Ball",
+      "Protect",
+      "Tailwind",
+      "Draco Meteor"
+     ],
+     "win": "52.3% (230-210)",
+     "best": "1st, Hatterene Series Weekly #14 2027 - 7PM UTC - M-D (5-0, Scarlett01)",
+     "with": "Rillaboom 71.1%, Sneasler 62.7%, Heatran 54.2%"
+    },
+    {
+     "share": 13.5,
+     "teams": 60,
+     "item": "Latiasite",
+     "ability": "Levitate",
+     "moves": [
+      "Mist Ball",
+      "Dragon Pulse",
+      "Calm Mind",
+      "Recover"
+     ],
+     "win": "48.4% (150-160)",
+     "best": "2nd, Beans VGC! #7 M-D 2x Shiny 2x Legendary Prizes (10-2, trashstarqueen)",
+     "with": "Rillaboom 81.7%, Regieleki 78.3%, Sneasler 78.3%"
+    },
+    {
+     "share": 11.7,
+     "teams": 52,
+     "item": "Haban Berry",
+     "ability": "Levitate",
+     "moves": [
+      "Mist Ball",
+      "Tailwind",
+      "Draco Meteor",
+      "Protect"
+     ],
+     "win": "48.3% (100-107)",
+     "best": "1st, ˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D) (5-1, Pomelo)",
+     "with": "Rillaboom 92.3%, Heatran 75.0%, Gengar 46.2%"
+    }
+   ],
+   "weak": [
+    [
+     "Ice",
+     "2x"
+    ],
+    [
+     "Bug",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Dragon",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ],
+    [
+     "Fairy",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Electric",
+     "1/2x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Psychic",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 25,
+   "name": "Dondozo",
+   "usage": 5.77,
+   "win": 49.4,
+   "record": "3411-3490",
+   "moves": [
+    [
+     "Order Up",
+     92.7
+    ],
+    [
+     "Protect",
+     86
+    ],
+    [
+     "Wave Crash",
+     80.5
+    ],
+    [
+     "Earthquake",
+     69.5
+    ],
+    [
+     "Body Press",
+     18.2
+    ],
+    [
+     "Liquidation",
+     10.2
+    ],
+    [
+     "Substitute",
+     7.3
+    ],
+    [
+     "Rock Slide",
+     7
+    ],
+    [
+     "Avalanche",
+     6.5
+    ],
+    [
+     "Heavy Slam",
+     3.3
+    ]
+   ],
+   "items": [
+    [
+     "Leftovers",
+     80.9
+    ],
+    [
+     "Assault Vest",
+     7.5
+    ],
+    [
+     "Sitrus Berry",
+     3.8
+    ],
+    [
+     "Life Orb",
+     3.1
+    ],
+    [
+     "Rocky Helmet",
+     0.9
+    ],
+    [
+     "Weakness Policy",
+     0.7
+    ]
+   ],
+   "abilities": [
+    [
+     "Unaware",
+     81.8
+    ],
+    [
+     "Oblivious",
+     16.2
+    ],
+    [
+     "Water Veil",
+     2
+    ]
+   ],
+   "mates": [
+    [
+     "Tatsugiri",
+     72.7
+    ],
+    [
+     "Rillaboom",
+     33.5
+    ],
+    [
+     "Heatran",
+     23.6
+    ],
+    [
+     "Glimmora",
+     21.5
+    ],
+    [
+     "Tatsugiri-Droopy",
+     17.8
+    ],
+    [
+     "Sneasler",
+     15.8
+    ]
+   ],
+   "builds": [
+    {
+     "share": 35.6,
+     "teams": 103,
+     "item": "Leftovers",
+     "ability": "Unaware",
+     "moves": [
+      "Order Up",
+      "Protect",
+      "Wave Crash",
+      "Earthquake"
+     ],
+     "win": "42.2% (193-264)",
+     "best": "2nd, Alpensee Tour (Reg M-D) #87 (11-1, tenki)",
+     "with": "Tatsugiri 90.3%, Glimmora 33.0%, Rillaboom 26.2%"
+    },
+    {
+     "share": 9.7,
+     "teams": 28,
+     "item": "Leftovers",
+     "ability": "Unaware",
+     "moves": [
+      "Order Up",
+      "Protect",
+      "Wave Crash",
+      "Body Press"
+     ],
+     "win": "56.3% (80-62)",
+     "best": "1st, Sunday Nightmare Invitational 09- MD (5-1, NMR | Doc Hudson)",
+     "with": "Rillaboom 64.3%, Tatsugiri-Droopy 57.1%, Tatsugiri 42.9%"
+    },
+    {
+     "share": 8,
+     "teams": 23,
+     "item": "Leftovers",
+     "ability": "Oblivious",
+     "moves": [
+      "Order Up",
+      "Protect",
+      "Wave Crash",
+      "Earthquake"
+     ],
+     "win": "54.4% (68-57)",
+     "best": "1st, VGC Trainer School; champions M/D #1 (9-1, quantum_ray)",
+     "with": "Tatsugiri 91.3%, Rillaboom 39.1%, Heatran 26.1%"
+    }
+   ],
+   "weak": [
+    [
+     "Electric",
+     "2x"
+    ],
+    [
+     "Grass",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 26,
+   "name": "Grimmsnarl",
+   "usage": 5.58,
+   "win": 48.8,
+   "record": "3255-3420",
+   "moves": [
+    [
+     "Light Screen",
+     91.5
+    ],
+    [
+     "Parting Shot",
+     88.9
+    ],
+    [
+     "Reflect",
+     88.5
+    ],
+    [
+     "Spirit Break",
+     85.6
+    ],
+    [
+     "Fake Out",
+     15.2
+    ],
+    [
+     "Sucker Punch",
+     4.4
+    ],
+    [
+     "Fake Tears",
+     4.2
+    ],
+    [
+     "Scary Face",
+     4
+    ],
+    [
+     "Foul Play",
+     3.1
+    ],
+    [
+     "Taunt",
+     2.4
+    ]
+   ],
+   "items": [
+    [
+     "Light Clay",
+     88.6
+    ],
+    [
+     "Sitrus Berry",
+     3.3
+    ],
+    [
+     "Roseli Berry",
+     1.4
+    ],
+    [
+     "Life Orb",
+     0.9
+    ],
+    [
+     "Leftovers",
+     0.8
+    ],
+    [
+     "Rocky Helmet",
+     0.7
+    ]
+   ],
+   "abilities": [
+    [
+     "Prankster",
+     99.1
+    ],
+    [
+     "Frisk",
+     0.5
+    ],
+    [
+     "Pickpocket",
+     0.2
+    ]
+   ],
+   "mates": [
+    [
+     "Archaludon",
+     77.6
+    ],
+    [
+     "Pelipper",
+     75.9
+    ],
+    [
+     "Charizard",
+     66
+    ],
+    [
+     "Garchomp",
+     64.8
+    ],
+    [
+     "Gholdengo",
+     57.5
+    ],
+    [
+     "Rillaboom",
+     10.1
+    ]
+   ],
+   "builds": [
+    {
+     "share": 84,
+     "teams": 199,
+     "item": "Light Clay",
+     "ability": "Prankster",
+     "moves": [
+      "Light Screen",
+      "Reflect",
+      "Parting Shot",
+      "Spirit Break"
+     ],
+     "win": "53.7% (507-438)",
+     "best": "1st, Alpensee Tour (Reg M-D) #88 (10-2, Arzcher)",
+     "with": "Archaludon 76.4%, Pelipper 67.3%, Charizard 41.2%"
+    },
+    {
+     "share": 2.1,
+     "teams": 5,
+     "item": "Light Clay",
+     "ability": "Prankster",
+     "moves": [
+      "Light Screen",
+      "Reflect",
+      "Spirit Break",
+      "Fake Tears"
+     ],
+     "win": "57.7% (15-11)",
+     "best": "2nd, Tartan Takedown 46 - [Champions - Reg M-D] (8-2, AustinMcballs)",
+     "with": "Archaludon 80.0%, Pelipper 80.0%, Sinistcha 80.0%"
+    },
+    {
+     "share": 1.7,
+     "teams": 4,
+     "item": "Light Clay",
+     "ability": "Prankster",
+     "moves": [
+      "Light Screen",
+      "Reflect",
+      "Parting Shot",
+      "Foul Play"
+     ],
+     "win": "47.1% (8-9)",
+     "best": "12th, Sheep Cup#16[Reg M-D](TWD600 to 1st) (5-3, heishouyawang_VCG)",
+     "with": "Charizard 50.0%, Garchomp 50.0%, Pelipper 50.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Poison",
+     "2x"
+    ],
+    [
+     "Steel",
+     "2x"
+    ],
+    [
+     "Fairy",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Dark",
+     "1/4x"
+    ],
+    [
+     "Ghost",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Psychic",
+     "0x"
+    ],
+    [
+     "Dragon",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 27,
+   "name": "Tatsugiri",
+   "usage": 5.26,
+   "win": 49.2,
+   "record": "3091-3197",
+   "moves": [
+    [
+     "Protect",
+     86.9
+    ],
+    [
+     "Muddy Water",
+     83.5
+    ],
+    [
+     "Draco Meteor",
+     71.2
+    ],
+    [
+     "Icy Wind",
+     53.5
+    ],
+    [
+     "Dragon Pulse",
+     44.3
+    ],
+    [
+     "Hydro Pump",
+     13.7
+    ],
+    [
+     "Nasty Plot",
+     12.6
+    ],
+    [
+     "Surf",
+     5.8
+    ],
+    [
+     "Endure",
+     5.5
+    ],
+    [
+     "Taunt",
+     5.1
+    ]
+   ],
+   "items": [
+    [
+     "Tatsugirinite",
+     76.7
+    ],
+    [
+     "Focus Sash",
+     8.2
+    ],
+    [
+     "Choice Scarf",
+     5.6
+    ],
+    [
+     "Toxic Orb",
+     5.4
+    ],
+    [
+     "Sitrus Berry",
+     0.7
+    ],
+    [
+     "Choice Specs",
+     0.5
+    ]
+   ],
+   "abilities": [
+    [
+     "Commander",
+     75.3
+    ],
+    [
+     "Storm Drain",
+     24
+    ]
+   ],
+   "mates": [
+    [
+     "Dondozo",
+     79.8
+    ],
+    [
+     "Rillaboom",
+     29.4
+    ],
+    [
+     "Heatran",
+     22.2
+    ],
+    [
+     "Glimmora",
+     19.7
+    ],
+    [
+     "Sneasler",
+     17.9
+    ],
+    [
+     "Whimsicott",
+     15.9
+    ]
+   ],
+   "builds": [
+    {
+     "share": 20.1,
+     "teams": 69,
+     "item": "Tatsugirinite",
+     "ability": "Commander",
+     "moves": [
+      "Protect",
+      "Muddy Water",
+      "Draco Meteor",
+      "Icy Wind"
+     ],
+     "win": "45.5% (152-182)",
+     "best": "1st, VGC Trainer School; champions M/D #1 (9-1, quantum_ray)",
+     "with": "Dondozo 97.1%, Rillaboom 43.5%, Sneasler 30.4%"
+    },
+    {
+     "share": 12.5,
+     "teams": 43,
+     "item": "Tatsugirinite",
+     "ability": "Commander",
+     "moves": [
+      "Protect",
+      "Muddy Water",
+      "Draco Meteor",
+      "Dragon Pulse"
+     ],
+     "win": "52.0% (105-97)",
+     "best": "2nd, Alpensee Tour (Reg M-D) #87 (11-1, tenki)",
+     "with": "Dondozo 95.3%, Rillaboom 25.6%, Sneasler 23.3%"
+    },
+    {
+     "share": 5.8,
+     "teams": 20,
+     "item": "Tatsugirinite",
+     "ability": "Commander",
+     "moves": [
+      "Protect",
+      "Muddy Water",
+      "Icy Wind",
+      "Dragon Pulse"
+     ],
+     "win": "46.7% (42-48)",
+     "best": "4th, Sunday Showdown #9 (3-2, Aman_VGC)",
+     "with": "Dondozo 95.0%, Rillaboom 65.0%, Whimsicott 40.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Dragon",
+     "2x"
+    ],
+    [
+     "Fairy",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/4x"
+    ],
+    [
+     "Water",
+     "1/4x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 28,
+   "name": "Sylveon",
+   "usage": 5.04,
+   "win": 50.7,
+   "record": "3055-2969",
+   "moves": [
+    [
+     "Hyper Voice",
+     99.1
+    ],
+    [
+     "Hyper Beam",
+     57.6
+    ],
+    [
+     "Detect",
+     53.3
+    ],
+    [
+     "Quick Attack",
+     47
+    ],
+    [
+     "Moonblast",
+     32.9
+    ],
+    [
+     "Protect",
+     28.4
+    ],
+    [
+     "Yawn",
+     21.2
+    ],
+    [
+     "Mystical Fire",
+     15
+    ],
+    [
+     "Calm Mind",
+     14.2
+    ],
+    [
+     "Shadow Ball",
+     7.4
+    ]
+   ],
+   "items": [
+    [
+     "Fairy Feather",
+     69.8
+    ],
+    [
+     "Choice Specs",
+     16.9
+    ],
+    [
+     "Life Orb",
+     5.4
+    ],
+    [
+     "Leftovers",
+     2.8
+    ],
+    [
+     "Sitrus Berry",
+     1.6
+    ],
+    [
+     "Assault Vest",
+     0.8
+    ]
+   ],
+   "abilities": [
+    [
+     "Pixilate",
+     99.7
+    ],
+    [
+     "Cute Charm",
+     0.1
+    ]
+   ],
+   "mates": [
+    [
+     "Raichu",
+     57.7
+    ],
+    [
+     "Farigiraf",
+     50.7
+    ],
+    [
+     "Staraptor",
+     41.6
+    ],
+    [
+     "Rillaboom",
+     41.4
+    ],
+    [
+     "Kingambit",
+     37.1
+    ],
+    [
+     "Heatran",
+     33.8
+    ]
+   ],
+   "builds": [
+    {
+     "share": 20.3,
+     "teams": 53,
+     "item": "Fairy Feather",
+     "ability": "Pixilate",
+     "moves": [
+      "Hyper Voice",
+      "Hyper Beam",
+      "Detect",
+      "Quick Attack"
+     ],
+     "win": "48.7% (130-137)",
+     "best": "1st, Delites Champions Cup #6 (Reg M-D+Shinies to T4) (8-2, tryyourbest 1)",
+     "with": "Rillaboom 67.9%, Heatran 58.5%, Raichu 49.1%"
+    },
+    {
+     "share": 10,
+     "teams": 26,
+     "item": "Fairy Feather",
+     "ability": "Pixilate",
+     "moves": [
+      "Hyper Voice",
+      "Hyper Beam",
+      "Detect",
+      "Yawn"
+     ],
+     "win": "50.4% (68-67)",
+     "best": "1st, VGC Gemeinde Showdown #15 (6-1, FarigiBoy)",
+     "with": "Heatran 65.4%, Rillaboom 65.4%, Basculegion 61.5%"
+    },
+    {
+     "share": 4.6,
+     "teams": 12,
+     "item": "Choice Specs",
+     "ability": "Pixilate",
+     "moves": [
+      "Hyper Voice",
+      "Hyper Beam",
+      "Moonblast",
+      "Mystical Fire"
+     ],
+     "win": "46.5% (33-38)",
+     "best": "3rd, REG. M-D|👑CROWN FIGHT Bo3 TOUR #93👑 (7-1, GielBakker)",
+     "with": "Farigiraf 83.3%, Rillaboom 58.3%, Heatran 50.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Poison",
+     "2x"
+    ],
+    [
+     "Steel",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Dark",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Dragon",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 29,
+   "name": "Gengar",
+   "usage": 5,
+   "win": 51.7,
+   "record": "3089-2888",
+   "moves": [
+    [
+     "Shadow Ball",
+     97.3
+    ],
+    [
+     "Protect",
+     94.1
+    ],
+    [
+     "Sludge Bomb",
+     85.1
+    ],
+    [
+     "Perish Song",
+     51.4
+    ],
+    [
+     "Disable",
+     17.5
+    ],
+    [
+     "Icy Wind",
+     15.5
+    ],
+    [
+     "Substitute",
+     8.1
+    ],
+    [
+     "Destiny Bond",
+     4.4
+    ],
+    [
+     "Sludge Wave",
+     3.2
+    ],
+    [
+     "Will-O-Wisp",
+     2.2
+    ]
+   ],
+   "items": [
+    [
+     "Gengarite",
+     94
+    ],
+    [
+     "Focus Sash",
+     3.9
+    ],
+    [
+     "Choice Scarf",
+     0.4
+    ],
+    [
+     "Life Orb",
+     0.3
+    ],
+    [
+     "Choice Specs",
+     0.1
+    ],
+    [
+     "Air Balloon",
+     0.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Cursed Body",
+     98.9
+    ],
+    [
+     "Shadow Tag",
+     0.9
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     70.6
+    ],
+    [
+     "Incineroar",
+     45
+    ],
+    [
+     "Regidrago",
+     40.9
+    ],
+    [
+     "Sneasler",
+     34.1
+    ],
+    [
+     "Kingambit",
+     30.9
+    ],
+    [
+     "Politoed",
+     21.6
+    ]
+   ],
+   "builds": [
+    {
+     "share": 39,
+     "teams": 108,
+     "item": "Gengarite",
+     "ability": "Cursed Body",
+     "moves": [
+      "Shadow Ball",
+      "Protect",
+      "Sludge Bomb",
+      "Perish Song"
+     ],
+     "win": "54.0% (295-251)",
+     "best": "1st, Off Meta Fight Club #14 ($50+ USD prize pool) (9-0, Kotori)",
+     "with": "Incineroar 91.7%, Rillaboom 86.1%, Primarina 35.2%"
+    },
+    {
+     "share": 15.2,
+     "teams": 42,
+     "item": "Gengarite",
+     "ability": "Cursed Body",
+     "moves": [
+      "Shadow Ball",
+      "Protect",
+      "Sludge Bomb",
+      "Disable"
+     ],
+     "win": "40.5% (64-94)",
+     "best": "2nd, ValkrixVGC Champions League #13 |Shiny Latios| (7-2, Sascha \"Kirin\" E)",
+     "with": "Rillaboom 69.0%, Heatran 66.7%, Cobalion 57.1%"
+    },
+    {
+     "share": 10.1,
+     "teams": 28,
+     "item": "Gengarite",
+     "ability": "Cursed Body",
+     "moves": [
+      "Shadow Ball",
+      "Protect",
+      "Sludge Bomb",
+      "Icy Wind"
+     ],
+     "win": "60.3% (82-54)",
+     "best": "1st, Synchronized Worlds #3 (7-1, Lojica1)",
+     "with": "Regidrago 96.4%, Sneasler 85.7%, Rillaboom 75.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Ground",
+     "2x"
+    ],
+    [
+     "Psychic",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Poison",
+     "1/4x"
+    ],
+    [
+     "Bug",
+     "1/4x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Normal",
+     "0x"
+    ],
+    [
+     "Fighting",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 30,
+   "name": "Sinistcha",
+   "usage": 4.61,
+   "win": 47.4,
+   "record": "2608-2899",
+   "moves": [
+    [
+     "Matcha Gotcha",
+     98.4
+    ],
+    [
+     "Rage Powder",
+     95.1
+    ],
+    [
+     "Protect",
+     58
+    ],
+    [
+     "Trick Room",
+     52.2
+    ],
+    [
+     "Life Dew",
+     37.5
+    ],
+    [
+     "Strength Sap",
+     34.8
+    ],
+    [
+     "Shadow Ball",
+     12.8
+    ],
+    [
+     "Reflect",
+     2
+    ],
+    [
+     "Scald",
+     1.9
+    ],
+    [
+     "Psych Up",
+     1.4
+    ]
+   ],
+   "items": [
+    [
+     "Sitrus Berry",
+     32
+    ],
+    [
+     "Rocky Helmet",
+     22.8
+    ],
+    [
+     "Occa Berry",
+     9.6
+    ],
+    [
+     "Kasib Berry",
+     8.7
+    ],
+    [
+     "Leftovers",
+     7.2
+    ],
+    [
+     "Colbur Berry",
+     6.6
+    ]
+   ],
+   "abilities": [
+    [
+     "Hospitality",
+     98.3
+    ],
+    [
+     "Heatproof",
+     1.3
+    ]
+   ],
+   "mates": [
+    [
+     "Incineroar",
+     25.8
+    ],
+    [
+     "Heatran",
+     21.2
+    ],
+    [
+     "Sneasler",
+     20.8
+    ],
+    [
+     "Tyranitar",
+     17.6
+    ],
+    [
+     "Pelipper",
+     13.6
+    ],
+    [
+     "Archaludon",
+     13.3
+    ]
+   ],
+   "builds": [
+    {
+     "share": 20.6,
+     "teams": 78,
+     "item": "Rocky Helmet",
+     "ability": "Hospitality",
+     "moves": [
+      "Matcha Gotcha",
+      "Rage Powder",
+      "Protect",
+      "Strength Sap"
+     ],
+     "win": "53.4% (217-189)",
+     "best": "1st, Sheep Cup#16[Reg M-D](TWD600 to 1st) (11-0, AKImain)",
+     "with": "Excadrill 97.4%, Tyranitar 97.4%, Staraptor 96.2%"
+    },
+    {
+     "share": 7.4,
+     "teams": 28,
+     "item": "Sitrus Berry",
+     "ability": "Hospitality",
+     "moves": [
+      "Matcha Gotcha",
+      "Rage Powder",
+      "Trick Room",
+      "Life Dew"
+     ],
+     "win": "52.5% (74-67)",
+     "best": "4th, Palafin Pals Jet Punch Series 🌊✊Reg M-B #5 (5-3, Gotou)",
+     "with": "Heatran 64.3%, Kingambit 60.7%, Glimmora 53.6%"
+    },
+    {
+     "share": 6.1,
+     "teams": 23,
+     "item": "Sitrus Berry",
+     "ability": "Hospitality",
+     "moves": [
+      "Matcha Gotcha",
+      "Rage Powder",
+      "Protect",
+      "Trick Room"
+     ],
+     "win": "43.0% (46-61)",
+     "best": "1st, VGC UmbreNews 15.12.2026 #44 - Champion (7-1, ShuckleOnlyFan)",
+     "with": "Tyranitar 34.8%, Excadrill 30.4%, Heatran 30.4%"
+    }
+   ],
+   "weak": [
+    [
+     "Fire",
+     "2x"
+    ],
+    [
+     "Ice",
+     "2x"
+    ],
+    [
+     "Flying",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Electric",
+     "1/2x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Ground",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Normal",
+     "0x"
+    ],
+    [
+     "Fighting",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 31,
+   "name": "Metagross",
+   "usage": 4.56,
+   "win": 49.5,
+   "record": "2696-2754",
+   "moves": [
+    [
+     "Psychic Fangs",
+     95.3
+    ],
+    [
+     "Stomping Tantrum",
+     77.8
+    ],
+    [
+     "Protect",
+     75.9
+    ],
+    [
+     "Iron Head",
+     54.6
+    ],
+    [
+     "Steel Roller",
+     29.4
+    ],
+    [
+     "Bullet Punch",
+     26
+    ],
+    [
+     "Ice Punch",
+     10.6
+    ],
+    [
+     "Meteor Mash",
+     8.8
+    ],
+    [
+     "Body Press",
+     4.6
+    ],
+    [
+     "Earthquake",
+     3.3
+    ]
+   ],
+   "items": [
+    [
+     "Metagrossite",
+     91.1
+    ],
+    [
+     "Assault Vest",
+     4.5
+    ],
+    [
+     "Weakness Policy",
+     1
+    ],
+    [
+     "Choice Band",
+     0.8
+    ],
+    [
+     "Life Orb",
+     0.6
+    ],
+    [
+     "Leftovers",
+     0.3
+    ]
+   ],
+   "abilities": [
+    [
+     "Clear Body",
+     97.9
+    ],
+    [
+     "Tough Claws",
+     1.9
+    ],
+    [
+     "Light Metal",
+     0.3
+    ]
+   ],
+   "mates": [
+    [
+     "Sneasler",
+     59.4
+    ],
+    [
+     "Whimsicott",
+     59.1
+    ],
+    [
+     "Regidrago",
+     56.2
+    ],
+    [
+     "Indeedee-F",
+     54.7
+    ],
+    [
+     "Charizard",
+     35.3
+    ],
+    [
+     "Rillaboom",
+     21.6
+    ]
+   ],
+   "builds": [
+    {
+     "share": 49.5,
+     "teams": 144,
+     "item": "Metagrossite",
+     "ability": "Clear Body",
+     "moves": [
+      "Psychic Fangs",
+      "Protect",
+      "Stomping Tantrum",
+      "Iron Head"
+     ],
+     "win": "55.3% (408-330)",
+     "best": "1st, Friday Fight Night 85! $50 Prize & Team Report M-D (12-0, LpZ)",
+     "with": "Whimsicott 81.3%, Regidrago 77.1%, Sneasler 67.4%"
+    },
+    {
+     "share": 16.8,
+     "teams": 49,
+     "item": "Metagrossite",
+     "ability": "Clear Body",
+     "moves": [
+      "Psychic Fangs",
+      "Protect",
+      "Stomping Tantrum",
+      "Steel Roller"
+     ],
+     "win": "61.2% (164-104)",
+     "best": "1st, Tartan Takedown 46 - [Champions - Reg M-D] (9-1, OshawottMasterPaolo)",
+     "with": "Regidrago 79.6%, Whimsicott 77.6%, Sneasler 69.4%"
+    },
+    {
+     "share": 5.2,
+     "teams": 15,
+     "item": "Metagrossite",
+     "ability": "Clear Body",
+     "moves": [
+      "Psychic Fangs",
+      "Stomping Tantrum",
+      "Steel Roller",
+      "Bullet Punch"
+     ],
+     "win": "57.5% (42-31)",
+     "best": "1st, ⛩️Chadweezy95 VGC|Battle of Regidrago! TM Ep44!⛩️ (7-1, MehrzweckKarton)",
+     "with": "Regidrago 100.0%, Whimsicott 100.0%, Sneasler 93.3%"
+    }
+   ],
+   "weak": [
+    [
+     "Fire",
+     "2x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Psychic",
+     "1/4x"
+    ],
+    [
+     "Normal",
+     "1/2x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Flying",
+     "1/2x"
+    ],
+    [
+     "Rock",
+     "1/2x"
+    ],
+    [
+     "Dragon",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Poison",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 32,
+   "name": "Golisopod",
+   "usage": 3.73,
+   "win": 55.3,
+   "record": "2466-1991",
+   "moves": [
+    [
+     "Leech Life",
+     97
+    ],
+    [
+     "Iron Head",
+     81.6
+    ],
+    [
+     "Protect",
+     77.3
+    ],
+    [
+     "Sucker Punch",
+     60.8
+    ],
+    [
+     "Drill Run",
+     26.3
+    ],
+    [
+     "Swords Dance",
+     18.3
+    ],
+    [
+     "First Impression",
+     10.9
+    ],
+    [
+     "Liquidation",
+     8.5
+    ],
+    [
+     "Aqua Jet",
+     4.6
+    ],
+    [
+     "Close Combat",
+     4.5
+    ]
+   ],
+   "items": [
+    [
+     "Golisopite",
+     97.3
+    ],
+    [
+     "Life Orb",
+     0.8
+    ],
+    [
+     "Assault Vest",
+     0.3
+    ],
+    [
+     "Sitrus Berry",
+     0.2
+    ],
+    [
+     "Focus Sash",
+     0.2
+    ],
+    [
+     "Choice Band",
+     0.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Emergency Exit",
+     98.7
+    ],
+    [
+     "Tough Claws",
+     1.3
+    ]
+   ],
+   "mates": [
+    [
+     "Pelipper",
+     54.8
+    ],
+    [
+     "Archaludon",
+     53.2
+    ],
+    [
+     "Sneasler",
+     31.7
+    ],
+    [
+     "Basculegion",
+     28.3
+    ],
+    [
+     "Raichu",
+     27.3
+    ],
+    [
+     "Rillaboom",
+     21
+    ]
+   ],
+   "builds": [
+    {
+     "share": 44.8,
+     "teams": 120,
+     "item": "Golisopite",
+     "ability": "Emergency Exit",
+     "moves": [
+      "Leech Life",
+      "Protect",
+      "Iron Head",
+      "Sucker Punch"
+     ],
+     "win": "51.4% (285-269)",
+     "best": "1st, Beans VGC! #7 M-D 2x Shiny 2x Legendary Prizes (10-2, Twexxx)",
+     "with": "Archaludon 75.8%, Pelipper 75.8%, Raichu 52.5%"
+    },
+    {
+     "share": 21.6,
+     "teams": 58,
+     "item": "Golisopite",
+     "ability": "Emergency Exit",
+     "moves": [
+      "Leech Life",
+      "Protect",
+      "Iron Head",
+      "Drill Run"
+     ],
+     "win": "54.7% (170-141)",
+     "best": "1st, REG. M-D|👑CROWN FIGHT Bo3 TOUR #93👑 (8-1, FatherOf7)",
+     "with": "Archaludon 56.9%, Pelipper 53.4%, Farigiraf 41.4%"
+    },
+    {
+     "share": 6,
+     "teams": 16,
+     "item": "Golisopite",
+     "ability": "Emergency Exit",
+     "moves": [
+      "Leech Life",
+      "Protect",
+      "Sucker Punch",
+      "Swords Dance"
+     ],
+     "win": "54.3% (38-32)",
+     "best": "2nd, Practica Merida #1 (1-0, MarioCsGamer)",
+     "with": "Archaludon 56.3%, Pelipper 50.0%, Rillaboom 50.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Electric",
+     "2x"
+    ],
+    [
+     "Flying",
+     "2x"
+    ],
+    [
+     "Rock",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Ground",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 33,
+   "name": "Milotic",
+   "usage": 3.19,
+   "win": 46.2,
+   "record": "1765-2053",
+   "moves": [
+    [
+     "Protect",
+     77.8
+    ],
+    [
+     "Scald",
+     74.2
+    ],
+    [
+     "Ice Beam",
+     60.7
+    ],
+    [
+     "Icy Wind",
+     44.7
+    ],
+    [
+     "Haze",
+     37.3
+    ],
+    [
+     "Muddy Water",
+     26.1
+    ],
+    [
+     "Coil",
+     20.1
+    ],
+    [
+     "Hypnosis",
+     19.3
+    ],
+    [
+     "Recover",
+     16
+    ],
+    [
+     "Life Dew",
+     8.9
+    ]
+   ],
+   "items": [
+    [
+     "Leftovers",
+     50.4
+    ],
+    [
+     "Sitrus Berry",
+     28.3
+    ],
+    [
+     "Rindo Berry",
+     9.3
+    ],
+    [
+     "Adrenaline Orb",
+     2.2
+    ],
+    [
+     "Flame Orb",
+     2.1
+    ],
+    [
+     "Psychic Seed",
+     1.2
+    ]
+   ],
+   "abilities": [
+    [
+     "Competitive",
+     96.9
+    ],
+    [
+     "Marvel Scale",
+     2.9
+    ],
+    [
+     "Cute Charm",
+     0.2
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     46.2
+    ],
+    [
+     "Sneasler",
+     27
+    ],
+    [
+     "Gholdengo",
+     26.1
+    ],
+    [
+     "Tyranitar",
+     22.6
+    ],
+    [
+     "Incineroar",
+     21
+    ],
+    [
+     "Heatran",
+     20.4
+    ]
+   ],
+   "builds": [
+    {
+     "share": 17.9,
+     "teams": 57,
+     "item": "Sitrus Berry",
+     "ability": "Competitive",
+     "moves": [
+      "Protect",
+      "Scald",
+      "Ice Beam",
+      "Icy Wind"
+     ],
+     "win": "55.8% (150-119)",
+     "best": "1st, Sheep Cup#16[Reg M-D](TWD600 to 1st) (11-0, AKImain)",
+     "with": "Excadrill 89.5%, Tyranitar 89.5%, Gholdengo 78.9%"
+    },
+    {
+     "share": 9.7,
+     "teams": 31,
+     "item": "Leftovers",
+     "ability": "Competitive",
+     "moves": [
+      "Protect",
+      "Muddy Water",
+      "Coil",
+      "Hypnosis"
+     ],
+     "win": "57.9% (95-69)",
+     "best": "1st, Amyverse VGC Champions Arena #22 ❤️ Cash Prize! (10-0, Mlgreen)",
+     "with": "Rillaboom 90.3%, Sneasler 54.8%, Heatran 41.9%"
+    },
+    {
+     "share": 9.4,
+     "teams": 30,
+     "item": "Sitrus Berry",
+     "ability": "Competitive",
+     "moves": [
+      "Protect",
+      "Scald",
+      "Ice Beam",
+      "Haze"
+     ],
+     "win": "45.3% (62-75)",
+     "best": "1st, VGC UmbreNews 08.12.2026 #43 - Champion M-D (9-0, Unknown User)",
+     "with": "Excadrill 66.7%, Tyranitar 66.7%, Salamence 46.7%"
+    }
+   ],
+   "weak": [
+    [
+     "Electric",
+     "2x"
+    ],
+    [
+     "Grass",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 34,
+   "name": "Latios",
+   "usage": 3.14,
+   "win": 47.7,
+   "record": "1791-1961",
+   "moves": [
+    [
+     "Luster Purge",
+     95.4
+    ],
+    [
+     "Draco Meteor",
+     75.5
+    ],
+    [
+     "Protect",
+     58.6
+    ],
+    [
+     "Tailwind",
+     44.4
+    ],
+    [
+     "Aura Sphere",
+     32
+    ],
+    [
+     "Dragon Pulse",
+     20.3
+    ],
+    [
+     "Flip Turn",
+     13.4
+    ],
+    [
+     "Ice Beam",
+     10
+    ],
+    [
+     "Trick",
+     9.5
+    ],
+    [
+     "Simple Beam",
+     6.4
+    ]
+   ],
+   "items": [
+    [
+     "Latiosite",
+     29.2
+    ],
+    [
+     "Life Orb",
+     28.8
+    ],
+    [
+     "Choice Scarf",
+     22.6
+    ],
+    [
+     "Focus Sash",
+     5.1
+    ],
+    [
+     "Choice Specs",
+     5
+    ],
+    [
+     "Haban Berry",
+     2.2
+    ]
+   ],
+   "abilities": [
+    [
+     "Levitate",
+     100
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     47.3
+    ],
+    [
+     "Heatran",
+     37.3
+    ],
+    [
+     "Sneasler",
+     20.8
+    ],
+    [
+     "Primarina",
+     18.3
+    ],
+    [
+     "Raichu",
+     17.7
+    ],
+    [
+     "Incineroar",
+     17.2
+    ]
+   ],
+   "builds": [
+    {
+     "share": 27.8,
+     "teams": 80,
+     "item": "Life Orb",
+     "ability": "Levitate",
+     "moves": [
+      "Luster Purge",
+      "Draco Meteor",
+      "Protect",
+      "Tailwind"
+     ],
+     "win": "55.5% (223-179)",
+     "best": "1st, Liga Charmeleon Steaam prize!! - Copa Zapdos (M-D) (6-0, UsagiFoo)",
+     "with": "Rillaboom 88.8%, Heatran 81.3%, Raichu 70.0%"
+    },
+    {
+     "share": 6.6,
+     "teams": 19,
+     "item": "Choice Scarf",
+     "ability": "Levitate",
+     "moves": [
+      "Luster Purge",
+      "Draco Meteor",
+      "Aura Sphere",
+      "Trick"
+     ],
+     "win": "45.8% (44-52)",
+     "best": "2nd, Thavorian Trials 16 M-D (4-2, BigBear)",
+     "with": "Heatran 100.0%, Rillaboom 89.5%, Basculegion 52.6%"
+    },
+    {
+     "share": 5.6,
+     "teams": 16,
+     "item": "Latiosite",
+     "ability": "Levitate",
+     "moves": [
+      "Luster Purge",
+      "Protect",
+      "Draco Meteor",
+      "Tailwind"
+     ],
+     "win": "39.0% (32-50)",
+     "best": "4th, Hanta Cup #1 (5-3, Ayanakoji)",
+     "with": "Rillaboom 93.8%, Heatran 75.0%, Primarina 56.3%"
+    }
+   ],
+   "weak": [
+    [
+     "Ice",
+     "2x"
+    ],
+    [
+     "Bug",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Dragon",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ],
+    [
+     "Fairy",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Electric",
+     "1/2x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Psychic",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 35,
+   "name": "Glimmora",
+   "usage": 3.13,
+   "win": 52,
+   "record": "1948-1795",
+   "moves": [
+    [
+     "Power Gem",
+     95.3
+    ],
+    [
+     "Earth Power",
+     93
+    ],
+    [
+     "Sludge Bomb",
+     90.7
+    ],
+    [
+     "Spiky Shield",
+     85.3
+    ],
+    [
+     "Mortal Spin",
+     21.1
+    ],
+    [
+     "Sludge Wave",
+     3
+    ],
+    [
+     "Toxic Spikes",
+     2.8
+    ],
+    [
+     "Protect",
+     1.7
+    ],
+    [
+     "Venoshock",
+     1.4
+    ],
+    [
+     "Toxic",
+     0.8
+    ]
+   ],
+   "items": [
+    [
+     "Glimmoranite",
+     53.6
+    ],
+    [
+     "Focus Sash",
+     21.7
+    ],
+    [
+     "Assault Vest",
+     10.3
+    ],
+    [
+     "Life Orb",
+     8.6
+    ],
+    [
+     "Shuca Berry",
+     3.2
+    ],
+    [
+     "Air Balloon",
+     0.8
+    ]
+   ],
+   "abilities": [
+    [
+     "Toxic Debris",
+     97.9
+    ],
+    [
+     "Corrosion",
+     1.1
+    ],
+    [
+     "Adaptability",
+     1
+    ]
+   ],
+   "mates": [
+    [
+     "Dondozo",
+     39.6
+    ],
+    [
+     "Whimsicott",
+     34.7
+    ],
+    [
+     "Tatsugiri",
+     33
+    ],
+    [
+     "Kingambit",
+     28.1
+    ],
+    [
+     "Staraptor",
+     27.7
+    ],
+    [
+     "Rillaboom",
+     23.5
+    ]
+   ],
+   "builds": [
+    {
+     "share": 63.6,
+     "teams": 189,
+     "item": "Glimmoranite",
+     "ability": "Toxic Debris",
+     "moves": [
+      "Power Gem",
+      "Earth Power",
+      "Sludge Bomb",
+      "Spiky Shield"
+     ],
+     "win": "47.1% (419-471)",
+     "best": "2nd, 🍋Sitrus-Series🍋|Champions-MD|#85 (10-2, sopheon)",
+     "with": "Rillaboom 57.1%, Primarina 38.6%, Heatran 33.9%"
+    },
+    {
+     "share": 9.1,
+     "teams": 27,
+     "item": "Life Orb",
+     "ability": "Toxic Debris",
+     "moves": [
+      "Sludge Bomb",
+      "Power Gem",
+      "Earth Power",
+      "Spiky Shield"
+     ],
+     "win": "51.7% (76-71)",
+     "best": "2nd, Alpensee Tour (Reg M-D) #86 (9-3, liamvgc1)",
+     "with": "Whimsicott 85.2%, Charizard 66.7%, Primarina 29.6%"
+    },
+    {
+     "share": 8.1,
+     "teams": 24,
+     "item": "Focus Sash",
+     "ability": "Toxic Debris",
+     "moves": [
+      "Sludge Bomb",
+      "Power Gem",
+      "Earth Power",
+      "Spiky Shield"
+     ],
+     "win": "50.8% (62-60)",
+     "best": "5th, ⛩️Chadweezy95 VGC|Battle of Regidrago! TM Ep44!⛩️ (4-2, Ronak)",
+     "with": "Rillaboom 45.8%, Dondozo 25.0%, Primarina 25.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Ground",
+     "4x"
+    ],
+    [
+     "Water",
+     "2x"
+    ],
+    [
+     "Psychic",
+     "2x"
+    ],
+    [
+     "Steel",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Poison",
+     "1/4x"
+    ],
+    [
+     "Normal",
+     "1/2x"
+    ],
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Flying",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 36,
+   "name": "Tyranitar",
+   "usage": 3.12,
+   "win": 49,
+   "record": "1826-1903",
+   "moves": [
+    [
+     "Rock Slide",
+     97.6
+    ],
+    [
+     "Knock Off",
+     96.2
+    ],
+    [
+     "Protect",
+     85.3
+    ],
+    [
+     "Dragon Dance",
+     43.4
+    ],
+    [
+     "Low Kick",
+     33.2
+    ],
+    [
+     "Ice Punch",
+     12.4
+    ],
+    [
+     "High Horsepower",
+     10.6
+    ],
+    [
+     "Crunch",
+     2.5
+    ],
+    [
+     "Earthquake",
+     2.3
+    ],
+    [
+     "Fire Punch",
+     1.5
+    ]
+   ],
+   "items": [
+    [
+     "Tyranitarite",
+     78.1
+    ],
+    [
+     "Assault Vest",
+     9.7
+    ],
+    [
+     "Chople Berry",
+     2.8
+    ],
+    [
+     "Weakness Policy",
+     2.3
+    ],
+    [
+     "Choice Scarf",
+     1.6
+    ],
+    [
+     "Life Orb",
+     1.3
+    ]
+   ],
+   "abilities": [
+    [
+     "Sand Stream",
+     99.3
+    ],
+    [
+     "Unnerve",
+     0.7
+    ]
+   ],
+   "mates": [
+    [
+     "Excadrill",
+     66.6
+    ],
+    [
+     "Rillaboom",
+     33.6
+    ],
+    [
+     "Sinistcha",
+     26
+    ],
+    [
+     "Salamence",
+     23.4
+    ],
+    [
+     "Milotic",
+     23.1
+    ],
+    [
+     "Sneasler",
+     21.3
+    ]
+   ],
+   "builds": [
+    {
+     "share": 51,
+     "teams": 200,
+     "item": "Tyranitarite",
+     "ability": "Sand Stream",
+     "moves": [
+      "Protect",
+      "Rock Slide",
+      "Knock Off",
+      "Dragon Dance"
+     ],
+     "win": "48.7% (469-495)",
+     "best": "1st, Sheep Cup#16[Reg M-D](TWD600 to 1st) (11-0, AKImain)",
+     "with": "Excadrill 91.0%, Milotic 51.5%, Sinistcha 40.0%"
+    },
+    {
+     "share": 24.7,
+     "teams": 97,
+     "item": "Tyranitarite",
+     "ability": "Sand Stream",
+     "moves": [
+      "Protect",
+      "Rock Slide",
+      "Knock Off",
+      "Low Kick"
+     ],
+     "win": "49.9% (233-234)",
+     "best": "2nd, VGC Indigo League #9 (Prize: Shiny Heatran) (9-1, Rusticolus)",
+     "with": "Excadrill 89.7%, Rillaboom 51.5%, Salamence 36.1%"
+    },
+    {
+     "share": 3.6,
+     "teams": 14,
+     "item": "Tyranitarite",
+     "ability": "Sand Stream",
+     "moves": [
+      "Protect",
+      "Rock Slide",
+      "Knock Off",
+      "High Horsepower"
+     ],
+     "win": "60.0% (42-28)",
+     "best": "3rd, VGC Trainer School; champions M/D #1 (7-2, daviduv)",
+     "with": "Excadrill 78.6%, Staraptor 64.3%, Milotic 50.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Fighting",
+     "4x"
+    ],
+    [
+     "Water",
+     "2x"
+    ],
+    [
+     "Grass",
+     "2x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ],
+    [
+     "Bug",
+     "2x"
+    ],
+    [
+     "Steel",
+     "2x"
+    ],
+    [
+     "Fairy",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Normal",
+     "1/2x"
+    ],
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Poison",
+     "1/2x"
+    ],
+    [
+     "Flying",
+     "1/2x"
+    ],
+    [
+     "Ghost",
+     "1/2x"
+    ],
+    [
+     "Dark",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Psychic",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 37,
+   "name": "Armarouge",
+   "usage": 3.09,
+   "win": 51,
+   "record": "1884-1810",
+   "moves": [
+    [
+     "Expanding Force",
+     91.3
+    ],
+    [
+     "Armor Cannon",
+     70.7
+    ],
+    [
+     "Protect",
+     59.1
+    ],
+    [
+     "Wide Guard",
+     39.5
+    ],
+    [
+     "Heat Wave",
+     34
+    ],
+    [
+     "Aura Sphere",
+     24
+    ],
+    [
+     "Trick Room",
+     20.5
+    ],
+    [
+     "Stored Power",
+     19.5
+    ],
+    [
+     "Endure",
+     18
+    ],
+    [
+     "Scorching Sands",
+     4.8
+    ]
+   ],
+   "items": [
+    [
+     "Weakness Policy",
+     55.6
+    ],
+    [
+     "Focus Sash",
+     17.8
+    ],
+    [
+     "Life Orb",
+     17.4
+    ],
+    [
+     "Psychic Seed",
+     1.8
+    ],
+    [
+     "Choice Specs",
+     0.9
+    ],
+    [
+     "Focus Band",
+     0.7
+    ]
+   ],
+   "abilities": [
+    [
+     "Weak Armor",
+     63.7
+    ],
+    [
+     "Flash Fire",
+     36.3
+    ]
+   ],
+   "mates": [
+    [
+     "Indeedee-F",
+     88
+    ],
+    [
+     "Sneasler",
+     50.8
+    ],
+    [
+     "Primarina",
+     32.7
+    ],
+    [
+     "Gardevoir",
+     23.1
+    ],
+    [
+     "Regidrago",
+     22.7
+    ],
+    [
+     "Raichu",
+     14.9
+    ]
+   ],
+   "builds": [
+    {
+     "share": 9.5,
+     "teams": 14,
+     "item": "Focus Sash",
+     "ability": "Flash Fire",
+     "moves": [
+      "Expanding Force",
+      "Armor Cannon",
+      "Wide Guard",
+      "Trick Room"
+     ],
+     "win": "46.2% (24-28)",
+     "best": "3rd, Malaysia Poke Ball League #14 (Regulation M-D) (4-1, SyedMikano)",
+     "with": "Primarina 64.3%, Farigiraf 57.1%, Kommo-o 57.1%"
+    },
+    {
+     "share": 6.8,
+     "teams": 10,
+     "item": "Weakness Policy",
+     "ability": "Weak Armor",
+     "moves": [
+      "Expanding Force",
+      "Armor Cannon",
+      "Protect",
+      "Wide Guard"
+     ],
+     "win": "38.2% (13-21)",
+     "best": "16th, 🍬 CARAMELO RARO #9 - Prize Shiny Heatran & Latias (3-4, LordSamVGC)",
+     "with": "Latios 70.0%, Indeedee-F 60.0%, Primarina 50.0%"
+    },
+    {
+     "share": 6.1,
+     "teams": 9,
+     "item": "Life Orb",
+     "ability": "Flash Fire",
+     "moves": [
+      "Expanding Force",
+      "Armor Cannon",
+      "Protect",
+      "Wide Guard"
+     ],
+     "win": "43.6% (17-22)",
+     "best": "17th, VGC Trainer School; champions M/D #1 (3-3, LukasRamos09)",
+     "with": "Indeedee-F 66.7%, Excadrill 55.6%, Tyranitar 55.6%"
+    }
+   ],
+   "weak": [
+    [
+     "Water",
+     "2x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ],
+    [
+     "Rock",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Psychic",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 38,
+   "name": "Gardevoir",
+   "usage": 3,
+   "win": 50.6,
+   "record": "1814-1774",
+   "moves": [
+    [
+     "Protect",
+     94.7
+    ],
+    [
+     "Hyper Voice",
+     93.7
+    ],
+    [
+     "Expanding Force",
+     87.3
+    ],
+    [
+     "Thunderbolt",
+     21.5
+    ],
+    [
+     "Calm Mind",
+     15.1
+    ],
+    [
+     "Mystical Fire",
+     14
+    ],
+    [
+     "Trick Room",
+     13.8
+    ],
+    [
+     "Aura Sphere",
+     13.4
+    ],
+    [
+     "Moonblast",
+     12.6
+    ],
+    [
+     "Psychic",
+     7.9
+    ]
+   ],
+   "items": [
+    [
+     "Gardevoirite",
+     95.7
+    ],
+    [
+     "Choice Scarf",
+     1.2
+    ],
+    [
+     "Focus Sash",
+     0.7
+    ],
+    [
+     "Fairy Feather",
+     0.4
+    ],
+    [
+     "Choice Specs",
+     0.4
+    ],
+    [
+     "Life Orb",
+     0.3
+    ]
+   ],
+   "abilities": [
+    [
+     "Trace",
+     69.6
+    ],
+    [
+     "Synchronize",
+     18.4
+    ],
+    [
+     "Telepathy",
+     11.1
+    ]
+   ],
+   "mates": [
+    [
+     "Indeedee-F",
+     87.1
+    ],
+    [
+     "Regidrago",
+     44
+    ],
+    [
+     "Sneasler",
+     39.3
+    ],
+    [
+     "Basculegion",
+     33.8
+    ],
+    [
+     "Talonflame",
+     23.8
+    ],
+    [
+     "Armarouge",
+     23.8
+    ]
+   ],
+   "builds": [
+    {
+     "share": 10.3,
+     "teams": 21,
+     "item": "Gardevoirite",
+     "ability": "Trace",
+     "moves": [
+      "Protect",
+      "Hyper Voice",
+      "Expanding Force",
+      "Thunderbolt"
+     ],
+     "win": "45.8% (49-58)",
+     "best": "1st, Circuito Z2R - DESAFIO MICHAEL DOUGLAS (PRIZE 💰) (9-1, Z2R VOVOZADA)",
+     "with": "Indeedee-F 52.4%, Sneasler 52.4%, Whimsicott 42.9%"
+    },
+    {
+     "share": 10.3,
+     "teams": 21,
+     "item": "Gardevoirite",
+     "ability": "Trace",
+     "moves": [
+      "Protect",
+      "Hyper Voice",
+      "Expanding Force",
+      "Mystical Fire"
+     ],
+     "win": "46.9% (38-43)",
+     "best": "3rd, Malaysia Poke Ball League #14 (Regulation M-D) (4-1, SyedMikano)",
+     "with": "Hawlucha 57.1%, Indeedee 57.1%, Snorlax 57.1%"
+    },
+    {
+     "share": 9.4,
+     "teams": 19,
+     "item": "Gardevoirite",
+     "ability": "Trace",
+     "moves": [
+      "Protect",
+      "Hyper Voice",
+      "Expanding Force",
+      "Calm Mind"
+     ],
+     "win": "46.8% (44-50)",
+     "best": "2nd, 🏆 METAVGC ARENA #6 | REG M-D | $10 🏆 (8-3, Furnoz)",
+     "with": "Sneasler 68.4%, Indeedee-F 52.6%, Indeedee 47.4%"
+    }
+   ],
+   "weak": [
+    [
+     "Poison",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Steel",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fighting",
+     "1/4x"
+    ],
+    [
+     "Psychic",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Dragon",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 39,
+   "name": "Camerupt",
+   "usage": 2.49,
+   "win": 53.3,
+   "record": "1588-1392",
+   "moves": [
+    [
+     "Earth Power",
+     99.4
+    ],
+    [
+     "Protect",
+     97.3
+    ],
+    [
+     "Heat Wave",
+     93.4
+    ],
+    [
+     "Ancient Power",
+     86.7
+    ],
+    [
+     "Eruption",
+     14.8
+    ],
+    [
+     "Flamethrower",
+     1.7
+    ],
+    [
+     "Flash Cannon",
+     1.3
+    ],
+    [
+     "Rock Slide",
+     0.7
+    ],
+    [
+     "Solar Beam",
+     0.5
+    ],
+    [
+     "Earthquake",
+     0.3
+    ]
+   ],
+   "items": [
+    [
+     "Cameruptite",
+     99.3
+    ],
+    [
+     "Life Orb",
+     0.3
+    ],
+    [
+     "Charcoal",
+     0.1
+    ],
+    [
+     "Focus Sash",
+     0.1
+    ],
+    [
+     "Quick Claw",
+     0.1
+    ],
+    [
+     "Sitrus Berry",
+     0.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Solid Rock",
+     90.6
+    ],
+    [
+     "Magma Armor",
+     5.4
+    ],
+    [
+     "Anger Point",
+     2.2
+    ]
+   ],
+   "mates": [
+    [
+     "Farigiraf",
+     79.9
+    ],
+    [
+     "Rillaboom",
+     63.6
+    ],
+    [
+     "Primarina",
+     49.9
+    ],
+    [
+     "Incineroar",
+     44.2
+    ],
+    [
+     "Raichu",
+     43.8
+    ],
+    [
+     "Kingambit",
+     16.4
+    ]
+   ],
+   "builds": [
+    {
+     "share": 81.5,
+     "teams": 224,
+     "item": "Cameruptite",
+     "ability": "Solid Rock",
+     "moves": [
+      "Earth Power",
+      "Protect",
+      "Heat Wave",
+      "Ancient Power"
+     ],
+     "win": "49.0% (569-592)",
+     "best": "1st, ⚔️Torre Lotta Cup #5⚔️ 🏆50€ Amazon Gift Cards🏆 (10-3, Evan Dos santos)",
+     "with": "Farigiraf 91.1%, Rillaboom 81.7%, Primarina 63.8%"
+    },
+    {
+     "share": 6.2,
+     "teams": 17,
+     "item": "Cameruptite",
+     "ability": "Magma Armor",
+     "moves": [
+      "Earth Power",
+      "Protect",
+      "Heat Wave",
+      "Ancient Power"
+     ],
+     "win": "48.1% (37-40)",
+     "best": "2nd, Tenki's Cart Weekly #129 - Reg M-D (8-2, Peppe)",
+     "with": "Farigiraf 94.1%, Rillaboom 70.6%, Incineroar 47.1%"
+    },
+    {
+     "share": 2.9,
+     "teams": 8,
+     "item": "Cameruptite",
+     "ability": "Solid Rock",
+     "moves": [
+      "Earth Power",
+      "Protect",
+      "Heat Wave",
+      "Eruption"
+     ],
+     "win": "43.9% (18-23)",
+     "best": "2nd, Sunday Nightmare Invitational 09- MD (5-1, kenzinn)",
+     "with": "Farigiraf 62.5%, Primarina 37.5%, Rillaboom 37.5%"
+    }
+   ],
+   "weak": [
+    [
+     "Water",
+     "4x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Poison",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Electric",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 40,
+   "name": "Excadrill",
+   "usage": 2.4,
+   "win": 48.4,
+   "record": "1386-1477",
+   "moves": [
+    [
+     "Iron Head",
+     98.8
+    ],
+    [
+     "Protect",
+     96.6
+    ],
+    [
+     "High Horsepower",
+     93.4
+    ],
+    [
+     "Rock Slide",
+     83.7
+    ],
+    [
+     "Earthquake",
+     14.5
+    ],
+    [
+     "Megahorn",
+     2.6
+    ],
+    [
+     "Poison Jab",
+     1.9
+    ],
+    [
+     "Swords Dance",
+     1.1
+    ],
+    [
+     "Drill Run",
+     0.8
+    ],
+    [
+     "Rock Tomb",
+     0.8
+    ]
+   ],
+   "items": [
+    [
+     "Focus Sash",
+     88.1
+    ],
+    [
+     "Life Orb",
+     4.6
+    ],
+    [
+     "Excadrite",
+     3.3
+    ],
+    [
+     "Choice Band",
+     0.9
+    ],
+    [
+     "Choice Scarf",
+     0.8
+    ],
+    [
+     "Assault Vest",
+     0.2
+    ]
+   ],
+   "abilities": [
+    [
+     "Sand Rush",
+     95.5
+    ],
+    [
+     "Mold Breaker",
+     3.4
+    ],
+    [
+     "Sand Force",
+     0.8
+    ]
+   ],
+   "mates": [
+    [
+     "Tyranitar",
+     86.8
+    ],
+    [
+     "Rillaboom",
+     30.6
+    ],
+    [
+     "Salamence",
+     26.8
+    ],
+    [
+     "Milotic",
+     26.3
+    ],
+    [
+     "Sinistcha",
+     25.3
+    ],
+    [
+     "Staraptor",
+     23.6
+    ]
+   ],
+   "builds": [
+    {
+     "share": 80.7,
+     "teams": 271,
+     "item": "Focus Sash",
+     "ability": "Sand Rush",
+     "moves": [
+      "Iron Head",
+      "Protect",
+      "High Horsepower",
+      "Rock Slide"
+     ],
+     "win": "50.5% (658-646)",
+     "best": "1st, Sheep Cup#16[Reg M-D](TWD600 to 1st) (11-0, AKImain)",
+     "with": "Tyranitar 99.6%, Milotic 48.7%, Rillaboom 40.2%"
+    },
+    {
+     "share": 6.5,
+     "teams": 22,
+     "item": "Focus Sash",
+     "ability": "Sand Rush",
+     "moves": [
+      "Iron Head",
+      "Protect",
+      "High Horsepower",
+      "Earthquake"
+     ],
+     "win": "43.6% (58-75)",
+     "best": "3rd, Champions Collective #20 (6-3, Zephyr0811)",
+     "with": "Tyranitar 100.0%, Salamence 50.0%, Sneasler 36.4%"
+    },
+    {
+     "share": 1.5,
+     "teams": 5,
+     "item": "Excadrite",
+     "ability": "Mold Breaker",
+     "moves": [
+      "Protect",
+      "Iron Head",
+      "High Horsepower",
+      "Rock Slide"
+     ],
+     "win": "50.0% (14-14)",
+     "best": "7th, 제5회 너클시티 챌린저스 [Hammerlocke Challengers] (3-3, CHS)",
+     "with": "Whimsicott 100.0%, Charizard 80.0%, Hydreigon 60.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Fire",
+     "2x"
+    ],
+    [
+     "Water",
+     "2x"
+    ],
+    [
+     "Fighting",
+     "2x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Rock",
+     "1/4x"
+    ],
+    [
+     "Normal",
+     "1/2x"
+    ],
+    [
+     "Flying",
+     "1/2x"
+    ],
+    [
+     "Psychic",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Dragon",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Electric",
+     "0x"
+    ],
+    [
+     "Poison",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 41,
+   "name": "Terrakion",
+   "usage": 2.38,
+   "win": 47.7,
+   "record": "1355-1486",
+   "moves": [
+    [
+     "Rock Slide",
+     95.9
+    ],
+    [
+     "Protect",
+     75.5
+    ],
+    [
+     "Sacred Sword",
+     56.3
+    ],
+    [
+     "Close Combat",
+     45.2
+    ],
+    [
+     "High Horsepower",
+     43.4
+    ],
+    [
+     "Poison Jab",
+     17
+    ],
+    [
+     "Iron Head",
+     13.9
+    ],
+    [
+     "Earthquake",
+     13
+    ],
+    [
+     "Upper Hand",
+     6.6
+    ],
+    [
+     "Head Smash",
+     6.4
+    ]
+   ],
+   "items": [
+    [
+     "Life Orb",
+     45.1
+    ],
+    [
+     "Focus Sash",
+     10.9
+    ],
+    [
+     "Choice Band",
+     10.3
+    ],
+    [
+     "Choice Scarf",
+     7.2
+    ],
+    [
+     "Assault Vest",
+     4.8
+    ],
+    [
+     "Chople Berry",
+     3.5
+    ]
+   ],
+   "abilities": [
+    [
+     "Justified",
+     100
+    ]
+   ],
+   "mates": [
+    [
+     "Whimsicott",
+     68.5
+    ],
+    [
+     "Regidrago",
+     42.8
+    ],
+    [
+     "Rillaboom",
+     32.4
+    ],
+    [
+     "Charizard",
+     27.6
+    ],
+    [
+     "Gholdengo",
+     20.1
+    ],
+    [
+     "Basculegion",
+     18.3
+    ]
+   ],
+   "builds": [
+    {
+     "share": 10.4,
+     "teams": 17,
+     "item": "Life Orb",
+     "ability": "Justified",
+     "moves": [
+      "Rock Slide",
+      "Protect",
+      "Close Combat",
+      "High Horsepower"
+     ],
+     "win": "43.9% (25-32)",
+     "best": "1st, Chilled Beans - M-D VGC Testfire 4x Heatran Prizes (5-0, CueshiSsj)",
+     "with": "Whimsicott 82.4%, Gholdengo 41.2%, Rillaboom 41.2%"
+    },
+    {
+     "share": 8.6,
+     "teams": 14,
+     "item": "Focus Sash",
+     "ability": "Justified",
+     "moves": [
+      "Rock Slide",
+      "Protect",
+      "Close Combat",
+      "High Horsepower"
+     ],
+     "win": "50.0% (39-39)",
+     "best": "1st, Maddo's Cup #14 | 100€ for the Winner | Reg M-D (13-1, AdityaKS)",
+     "with": "Rillaboom 71.4%, Incineroar 50.0%, Floette-Eternal 35.7%"
+    },
+    {
+     "share": 8.6,
+     "teams": 14,
+     "item": "Life Orb",
+     "ability": "Justified",
+     "moves": [
+      "Rock Slide",
+      "Protect",
+      "High Horsepower",
+      "Sacred Sword"
+     ],
+     "win": "45.8% (22-26)",
+     "best": "3rd, VGC Trainer School; champions M/D #2 (4-3, LukasRamos09)",
+     "with": "Whimsicott 78.6%, Regidrago 35.7%, Rillaboom 35.7%"
+    }
+   ],
+   "weak": [
+    [
+     "Water",
+     "2x"
+    ],
+    [
+     "Grass",
+     "2x"
+    ],
+    [
+     "Fighting",
+     "2x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ],
+    [
+     "Psychic",
+     "2x"
+    ],
+    [
+     "Steel",
+     "2x"
+    ],
+    [
+     "Fairy",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Normal",
+     "1/2x"
+    ],
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Poison",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Rock",
+     "1/2x"
+    ],
+    [
+     "Dark",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 42,
+   "name": "Zangoose",
+   "usage": 2.31,
+   "win": 49.3,
+   "record": "1360-1397",
+   "moves": [
+    [
+     "Facade",
+     98
+    ],
+    [
+     "Fake Out",
+     87.5
+    ],
+    [
+     "Close Combat",
+     57.7
+    ],
+    [
+     "Knock Off",
+     52
+    ],
+    [
+     "Protect",
+     33.8
+    ],
+    [
+     "Detect",
+     17.5
+    ],
+    [
+     "Feint",
+     15.3
+    ],
+    [
+     "Quick Attack",
+     9
+    ],
+    [
+     "Throat Chop",
+     7.3
+    ],
+    [
+     "Rock Slide",
+     2.8
+    ]
+   ],
+   "items": [
+    [
+     "Toxic Orb",
+     97.7
+    ],
+    [
+     "Choice Scarf",
+     1.3
+    ],
+    [
+     "Life Orb",
+     0.1
+    ],
+    [
+     "Silk Scarf",
+     0.1
+    ],
+    [
+     "Sitrus Berry",
+     0.1
+    ],
+    [
+     "Iron Ball",
+     0.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Toxic Boost",
+     99.2
+    ],
+    [
+     "Immunity",
+     0.8
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     37.9
+    ],
+    [
+     "Heatran",
+     33
+    ],
+    [
+     "Whimsicott",
+     27.1
+    ],
+    [
+     "Farigiraf",
+     23.5
+    ],
+    [
+     "Regidrago",
+     17.3
+    ],
+    [
+     "Basculegion",
+     15.1
+    ]
+   ],
+   "builds": [
+    {
+     "share": 23.4,
+     "teams": 33,
+     "item": "Toxic Orb",
+     "ability": "Toxic Boost",
+     "moves": [
+      "Facade",
+      "Fake Out",
+      "Close Combat",
+      "Knock Off"
+     ],
+     "win": "34.1% (47-91)",
+     "best": "5th, SNT Reg M-D Tour #1 (1-0, MoodyOfThings)",
+     "with": "Heatran 42.4%, Rillaboom 42.4%, Regieleki 33.3%"
+    },
+    {
+     "share": 13.5,
+     "teams": 19,
+     "item": "Toxic Orb",
+     "ability": "Toxic Boost",
+     "moves": [
+      "Facade",
+      "Fake Out",
+      "Close Combat",
+      "Protect"
+     ],
+     "win": "50.6% (43-42)",
+     "best": "3rd, Tuesday Throwdowns #5 (5-2, Byfrost1)",
+     "with": "Rillaboom 84.2%, Heatran 68.4%, Basculegion 63.2%"
+    },
+    {
+     "share": 11.3,
+     "teams": 16,
+     "item": "Toxic Orb",
+     "ability": "Toxic Boost",
+     "moves": [
+      "Facade",
+      "Fake Out",
+      "Knock Off",
+      "Protect"
+     ],
+     "win": "51.2% (43-41)",
+     "best": "2nd, Tenki's Cart Weekly #129 - Reg M-D (8-2, Peppe)",
+     "with": "Gardevoir 18.8%, Gholdengo 18.8%, Heatran 18.8%"
+    }
+   ],
+   "weak": [
+    [
+     "Fighting",
+     "2x"
+    ]
+   ],
+   "resist": [],
+   "immune": [
+    [
+     "Ghost",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 43,
+   "name": "Talonflame",
+   "usage": 2.29,
+   "win": 52.6,
+   "record": "1441-1301",
+   "moves": [
+    [
+     "Tailwind",
+     99
+    ],
+    [
+     "Flare Blitz",
+     72.4
+    ],
+    [
+     "Protect",
+     64
+    ],
+    [
+     "Dual Wingbeat",
+     48.9
+    ],
+    [
+     "Brave Bird",
+     39.7
+    ],
+    [
+     "Quick Guard",
+     25.4
+    ],
+    [
+     "Taunt",
+     8.7
+    ],
+    [
+     "Acrobatics",
+     7.4
+    ],
+    [
+     "Will-O-Wisp",
+     5.6
+    ],
+    [
+     "Upper Hand",
+     5.2
+    ]
+   ],
+   "items": [
+    [
+     "Sharp Beak",
+     35.6
+    ],
+    [
+     "Focus Sash",
+     23.5
+    ],
+    [
+     "Life Orb",
+     13.4
+    ],
+    [
+     "Expert Belt",
+     12.7
+    ],
+    [
+     "Nothing",
+     2.7
+    ],
+    [
+     "Charcoal",
+     2.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Gale Wings",
+     99.1
+    ],
+    [
+     "Flame Body",
+     0.6
+    ]
+   ],
+   "mates": [
+    [
+     "Regidrago",
+     42.6
+    ],
+    [
+     "Garchomp",
+     33.6
+    ],
+    [
+     "Indeedee-F",
+     32.5
+    ],
+    [
+     "Gardevoir",
+     31.1
+    ],
+    [
+     "Basculegion",
+     28.1
+    ],
+    [
+     "Rillaboom",
+     21.2
+    ]
+   ],
+   "builds": [
+    {
+     "share": 11.5,
+     "teams": 15,
+     "item": "Sharp Beak",
+     "ability": "Gale Wings",
+     "moves": [
+      "Tailwind",
+      "Flare Blitz",
+      "Protect",
+      "Brave Bird"
+     ],
+     "win": "52.9% (46-41)",
+     "best": "1st, Palafin Pals Jet Punch Series 🌊✊Reg M-B #5 (8-1, Lethal21)",
+     "with": "Regidrago 73.3%, Rillaboom 40.0%, Garchomp 33.3%"
+    },
+    {
+     "share": 8.4,
+     "teams": 11,
+     "item": "Expert Belt",
+     "ability": "Gale Wings",
+     "moves": [
+      "Tailwind",
+      "Flare Blitz",
+      "Protect",
+      "Dual Wingbeat"
+     ],
+     "win": "53.7% (29-25)",
+     "best": "1st, Maddo's Cup #14 | 100€ for the Winner | Reg M-D (13-1, AdityaKS)",
+     "with": "Regidrago 90.9%, Delphox 36.4%, Floette-Eternal 36.4%"
+    },
+    {
+     "share": 7.6,
+     "teams": 10,
+     "item": "Sharp Beak",
+     "ability": "Gale Wings",
+     "moves": [
+      "Tailwind",
+      "Flare Blitz",
+      "Protect",
+      "Dual Wingbeat"
+     ],
+     "win": "48.9% (22-23)",
+     "best": "1st, Texas Throwdown #3 - Texas USPA Tryout (4-0, Storm2184)",
+     "with": "Regidrago 60.0%, Gardevoir 40.0%, Sneasler 40.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Rock",
+     "4x"
+    ],
+    [
+     "Water",
+     "2x"
+    ],
+    [
+     "Electric",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Grass",
+     "1/4x"
+    ],
+    [
+     "Bug",
+     "1/4x"
+    ],
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Ground",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 44,
+   "name": "Annihilape",
+   "usage": 2.23,
+   "win": 47.9,
+   "record": "1278-1392",
+   "moves": [
+    [
+     "Rage Fist",
+     82.4
+    ],
+    [
+     "Drain Punch",
+     72.8
+    ],
+    [
+     "Protect",
+     69.3
+    ],
+    [
+     "Bulk Up",
+     58.4
+    ],
+    [
+     "Close Combat",
+     22.6
+    ],
+    [
+     "Ice Punch",
+     15.6
+    ],
+    [
+     "Rock Slide",
+     11.1
+    ],
+    [
+     "Phantom Force",
+     10.7
+    ],
+    [
+     "Storm Throw",
+     7.6
+    ],
+    [
+     "Shadow Claw",
+     6.5
+    ]
+   ],
+   "items": [
+    [
+     "Sitrus Berry",
+     38.1
+    ],
+    [
+     "Leftovers",
+     20.5
+    ],
+    [
+     "Choice Scarf",
+     12.5
+    ],
+    [
+     "Assault Vest",
+     11.4
+    ],
+    [
+     "Life Orb",
+     3.8
+    ],
+    [
+     "Focus Sash",
+     2
+    ]
+   ],
+   "abilities": [
+    [
+     "Defiant",
+     98.8
+    ],
+    [
+     "Inner Focus",
+     0.6
+    ],
+    [
+     "Vital Spirit",
+     0.3
+    ]
+   ],
+   "mates": [
+    [
+     "Rillaboom",
+     56.3
+    ],
+    [
+     "Heatran",
+     44.9
+    ],
+    [
+     "Raichu",
+     37.8
+    ],
+    [
+     "Ninetales-Alola",
+     34.6
+    ],
+    [
+     "Latias",
+     27
+    ],
+    [
+     "Incineroar",
+     17.1
+    ]
+   ],
+   "builds": [
+    {
+     "share": 43.3,
+     "teams": 61,
+     "item": "Sitrus Berry",
+     "ability": "Defiant",
+     "moves": [
+      "Rage Fist",
+      "Protect",
+      "Drain Punch",
+      "Bulk Up"
+     ],
+     "win": "55.3% (182-147)",
+     "best": "1st, Women's League VGC #23 (6-0, Lestra)",
+     "with": "Raichu 86.9%, Heatran 85.2%, Ninetales-Alola 83.6%"
+    },
+    {
+     "share": 19.1,
+     "teams": 27,
+     "item": "Leftovers",
+     "ability": "Defiant",
+     "moves": [
+      "Rage Fist",
+      "Protect",
+      "Drain Punch",
+      "Bulk Up"
+     ],
+     "win": "57.9% (92-67)",
+     "best": "2nd, Off Meta Fight Club #14 ($50+ USD prize pool) (8-1, LandBlade)",
+     "with": "Rillaboom 55.6%, Heatran 37.0%, Grimmsnarl 29.6%"
+    },
+    {
+     "share": 2.1,
+     "teams": 3,
+     "item": "Choice Scarf",
+     "ability": "Defiant",
+     "moves": [
+      "Close Combat",
+      "Ice Punch",
+      "Shadow Claw",
+      "Poison Jab"
+     ],
+     "win": "52.9% (9-8)",
+     "best": "5th, Tartan Takedown 46 - [Champions - Reg M-D] (6-2, Rahzar)",
+     "with": "Excadrill 66.7%, Primarina 66.7%, Rillaboom 66.7%"
+    }
+   ],
+   "weak": [
+    [
+     "Flying",
+     "2x"
+    ],
+    [
+     "Psychic",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Fairy",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Bug",
+     "1/4x"
+    ],
+    [
+     "Poison",
+     "1/2x"
+    ],
+    [
+     "Rock",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Normal",
+     "0x"
+    ],
+    [
+     "Fighting",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 45,
+   "name": "Arcanine-Hisui",
+   "usage": 2.23,
+   "win": 47.5,
+   "record": "1266-1400",
+   "moves": [
+    [
+     "Flare Blitz",
+     98.7
+    ],
+    [
+     "Extreme Speed",
+     85.6
+    ],
+    [
+     "Head Smash",
+     83.2
+    ],
+    [
+     "Protect",
+     74.1
+    ],
+    [
+     "Rock Slide",
+     31.1
+    ],
+    [
+     "Close Combat",
+     8
+    ],
+    [
+     "Wild Charge",
+     6.6
+    ],
+    [
+     "Will-O-Wisp",
+     3.7
+    ],
+    [
+     "Iron Head",
+     2
+    ],
+    [
+     "Psychic Fangs",
+     1.3
+    ]
+   ],
+   "items": [
+    [
+     "Focus Sash",
+     68
+    ],
+    [
+     "Choice Band",
+     13.4
+    ],
+    [
+     "Life Orb",
+     4.8
+    ],
+    [
+     "Choice Scarf",
+     4.5
+    ],
+    [
+     "Shuca Berry",
+     3.8
+    ],
+    [
+     "Assault Vest",
+     1.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Rock Head",
+     85.3
+    ],
+    [
+     "Intimidate",
+     14.3
+    ],
+    [
+     "Flash Fire",
+     0.5
+    ]
+   ],
+   "mates": [
+    [
+     "Raichu",
+     68
+    ],
+    [
+     "Staraptor",
+     54.1
+    ],
+    [
+     "Kingambit",
+     51.3
+    ],
+    [
+     "Rillaboom",
+     42.1
+    ],
+    [
+     "Sylveon",
+     34.4
+    ],
+    [
+     "Farigiraf",
+     33.4
+    ]
+   ],
+   "builds": [
+    {
+     "share": 56,
+     "teams": 56,
+     "item": "Focus Sash",
+     "ability": "Rock Head",
+     "moves": [
+      "Flare Blitz",
+      "Extreme Speed",
+      "Head Smash",
+      "Protect"
+     ],
+     "win": "63.2% (203-118)",
+     "best": "1st, 🍋Sitrus-Series🍋x USPA 2027|MD|#87|Showdown (9-2, Altkyle)",
+     "with": "Rillaboom 87.5%, Raichu 76.8%, Kingambit 50.0%"
+    },
+    {
+     "share": 7,
+     "teams": 7,
+     "item": "Focus Sash",
+     "ability": "Rock Head",
+     "moves": [
+      "Flare Blitz",
+      "Head Smash",
+      "Protect",
+      "Rock Slide"
+     ],
+     "win": "37.5% (15-25)",
+     "best": "6th, Maddo's Cup #14 | 100€ for the Winner | Reg M-D (9-3, Magic_rana)",
+     "with": "Gardevoir 71.4%, Indeedee 57.1%, Cobalion 42.9%"
+    },
+    {
+     "share": 5,
+     "teams": 5,
+     "item": "Choice Band",
+     "ability": "Intimidate",
+     "moves": [
+      "Flare Blitz",
+      "Extreme Speed",
+      "Head Smash",
+      "Rock Slide"
+     ],
+     "win": "53.6% (15-13)",
+     "best": "2nd, Tartan Takedown 46 - [Champions - Reg M-D] (8-2, AustinMcballs)",
+     "with": "Rillaboom 60.0%, Flamigo 40.0%, Indeedee 40.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Water",
+     "4x"
+    ],
+    [
+     "Ground",
+     "4x"
+    ],
+    [
+     "Fighting",
+     "2x"
+    ],
+    [
+     "Rock",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/4x"
+    ],
+    [
+     "Normal",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Poison",
+     "1/2x"
+    ],
+    [
+     "Flying",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 46,
+   "name": "Venusaur",
+   "usage": 2.14,
+   "win": 51.8,
+   "record": "1326-1234",
+   "moves": [
+    [
+     "Sludge Bomb",
+     93.5
+    ],
+    [
+     "Protect",
+     83.8
+    ],
+    [
+     "Earth Power",
+     62.6
+    ],
+    [
+     "Sleep Powder",
+     56.4
+    ],
+    [
+     "Giga Drain",
+     37.4
+    ],
+    [
+     "Leaf Storm",
+     36.5
+    ],
+    [
+     "Energy Ball",
+     6.3
+    ],
+    [
+     "Solar Beam",
+     6.3
+    ],
+    [
+     "Leech Seed",
+     5.6
+    ],
+    [
+     "Weather Ball",
+     2.5
+    ]
+   ],
+   "items": [
+    [
+     "Focus Sash",
+     38.7
+    ],
+    [
+     "Venusaurite",
+     33.2
+    ],
+    [
+     "Life Orb",
+     12.7
+    ],
+    [
+     "Wide Lens",
+     6
+    ],
+    [
+     "Leftovers",
+     2
+    ],
+    [
+     "Sitrus Berry",
+     1.8
+    ]
+   ],
+   "abilities": [
+    [
+     "Chlorophyll",
+     96.1
+    ],
+    [
+     "Overgrow",
+     3.9
+    ]
+   ],
+   "mates": [
+    [
+     "Charizard",
+     59.9
+    ],
+    [
+     "Garchomp",
+     28.4
+    ],
+    [
+     "Archaludon",
+     26.8
+    ],
+    [
+     "Grimmsnarl",
+     24.2
+    ],
+    [
+     "Pelipper",
+     23.7
+    ],
+    [
+     "Farigiraf",
+     21
+    ]
+   ],
+   "builds": [
+    {
+     "share": 34.4,
+     "teams": 67,
+     "item": "Focus Sash",
+     "ability": "Chlorophyll",
+     "moves": [
+      "Sludge Bomb",
+      "Protect",
+      "Sleep Powder",
+      "Leaf Storm"
+     ],
+     "win": "52.4% (166-151)",
+     "best": "1st, Tenki's Cart Weekly #130 - Reg M-D (9-2, Testing444)",
+     "with": "Charizard 83.6%, Archaludon 47.8%, Grimmsnarl 47.8%"
+    },
+    {
+     "share": 12.8,
+     "teams": 25,
+     "item": "Venusaurite",
+     "ability": "Chlorophyll",
+     "moves": [
+      "Sludge Bomb",
+      "Giga Drain",
+      "Protect",
+      "Earth Power"
+     ],
+     "win": "47.9% (58-63)",
+     "best": "5th, SoCal USPA Tryouts v1 (5-2, Mentalsyndrome)",
+     "with": "Archaludon 40.0%, Basculegion 40.0%, Grimmsnarl 40.0%"
+    },
+    {
+     "share": 12.3,
+     "teams": 24,
+     "item": "Focus Sash",
+     "ability": "Chlorophyll",
+     "moves": [
+      "Sludge Bomb",
+      "Protect",
+      "Sleep Powder",
+      "Earth Power"
+     ],
+     "win": "60.9% (78-50)",
+     "best": "2nd, Amyverse VGC Champions Arena #22 ❤️ Cash Prize! (9-1, Testing444)",
+     "with": "Charizard 95.8%, Archaludon 75.0%, Grimmsnarl 70.8%"
+    }
+   ],
+   "weak": [
+    [
+     "Fire",
+     "2x"
+    ],
+    [
+     "Ice",
+     "2x"
+    ],
+    [
+     "Flying",
+     "2x"
+    ],
+    [
+     "Psychic",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Grass",
+     "1/4x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Electric",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 47,
+   "name": "Dragonite",
+   "usage": 2.1,
+   "win": 49.8,
+   "record": "1248-1258",
+   "moves": [
+    [
+     "Protect",
+     50.5
+    ],
+    [
+     "Extreme Speed",
+     46.3
+    ],
+    [
+     "Dragon Pulse",
+     37.1
+    ],
+    [
+     "Tailwind",
+     33.5
+    ],
+    [
+     "Dragon Claw",
+     27.5
+    ],
+    [
+     "Heat Wave",
+     24.1
+    ],
+    [
+     "Stomping Tantrum",
+     19.7
+    ],
+    [
+     "Ice Spinner",
+     17.1
+    ],
+    [
+     "Low Kick",
+     12.1
+    ],
+    [
+     "Hurricane",
+     9.5
+    ]
+   ],
+   "items": [
+    [
+     "Dragoninite",
+     45.1
+    ],
+    [
+     "Choice Band",
+     23.3
+    ],
+    [
+     "Life Orb",
+     12.5
+    ],
+    [
+     "Weakness Policy",
+     3.9
+    ],
+    [
+     "Assault Vest",
+     3.4
+    ],
+    [
+     "Sitrus Berry",
+     1.4
+    ]
+   ],
+   "abilities": [
+    [
+     "Inner Focus",
+     57.4
+    ],
+    [
+     "Multiscale",
+     42.6
+    ]
+   ],
+   "mates": [
+    [
+     "Sneasler",
+     39.3
+    ],
+    [
+     "Basculegion",
+     36.4
+    ],
+    [
+     "Kingambit",
+     36
+    ],
+    [
+     "Rillaboom",
+     29.7
+    ],
+    [
+     "Garchomp",
+     20.8
+    ],
+    [
+     "Heatran",
+     17.4
+    ]
+   ],
+   "builds": [
+    {
+     "share": 11,
+     "teams": 16,
+     "item": "Dragoninite",
+     "ability": "Multiscale",
+     "moves": [
+      "Protect",
+      "Dragon Pulse",
+      "Tailwind",
+      "Heat Wave"
+     ],
+     "win": "52.3% (46-42)",
+     "best": "5th, 🍬 CARAMELO RARO #9 - Prize Shiny Heatran & Latias (6-2, IamS)",
+     "with": "Rillaboom 68.8%, Sneasler 68.8%, Kingambit 31.3%"
+    },
+    {
+     "share": 9.7,
+     "teams": 14,
+     "item": "Dragoninite",
+     "ability": "Inner Focus",
+     "moves": [
+      "Protect",
+      "Dragon Pulse",
+      "Tailwind",
+      "Heat Wave"
+     ],
+     "win": "30.9% (21-47)",
+     "best": "1st, Pre-Vegas Reg MC #2 (6-2, spudspud)",
+     "with": "Basculegion 85.7%, Kingambit 71.4%, Delphox 64.3%"
+    },
+    {
+     "share": 4.8,
+     "teams": 7,
+     "item": "Life Orb",
+     "ability": "Inner Focus",
+     "moves": [
+      "Low Kick",
+      "Ice Spinner",
+      "Haze",
+      "Scale Shot"
+     ],
+     "win": "36.7% (11-19)",
+     "best": "6th, Thavorian Trials 15 (M-D) (3-3, Heils)",
+     "with": "Gholdengo 100.0%, Regieleki 100.0%, Whimsicott 100.0%"
+    }
+   ],
+   "weak": [
+    [
+     "Ice",
+     "4x"
+    ],
+    [
+     "Rock",
+     "2x"
+    ],
+    [
+     "Dragon",
+     "2x"
+    ],
+    [
+     "Fairy",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Grass",
+     "1/4x"
+    ],
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Bug",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Ground",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 48,
+   "name": "Delphox",
+   "usage": 2.08,
+   "win": 52.4,
+   "record": "1302-1183",
+   "moves": [
+    [
+     "Protect",
+     94.9
+    ],
+    [
+     "Heat Wave",
+     94.1
+    ],
+    [
+     "Psychic",
+     72.8
+    ],
+    [
+     "Nasty Plot",
+     61.5
+    ],
+    [
+     "Psyshock",
+     14.4
+    ],
+    [
+     "Scorching Sands",
+     10.9
+    ],
+    [
+     "Encore",
+     10.8
+    ],
+    [
+     "Expanding Force",
+     8.5
+    ],
+    [
+     "Dazzling Gleam",
+     4.7
+    ],
+    [
+     "Flamethrower",
+     3
+    ]
+   ],
+   "items": [
+    [
+     "Delphoxite",
+     97.5
+    ],
+    [
+     "Life Orb",
+     0.7
+    ],
+    [
+     "Focus Sash",
+     0.3
+    ],
+    [
+     "Psychic Seed",
+     0.3
+    ],
+    [
+     "Choice Specs",
+     0.1
+    ],
+    [
+     "Choice Scarf",
+     0.1
+    ]
+   ],
+   "abilities": [
+    [
+     "Blaze",
+     87.9
+    ],
+    [
+     "Magician",
+     11.2
+    ],
+    [
+     "Levitate",
+     0.9
+    ]
+   ],
+   "mates": [
+    [
+     "Kingambit",
+     50.7
+    ],
+    [
+     "Sneasler",
+     48.3
+    ],
+    [
+     "Rillaboom",
+     28.3
+    ],
+    [
+     "Whimsicott",
+     21.4
+    ],
+    [
+     "Garchomp",
+     21.3
+    ],
+    [
+     "Basculegion",
+     17.8
+    ]
+   ],
+   "builds": [
+    {
+     "share": 48.2,
+     "teams": 81,
+     "item": "Delphoxite",
+     "ability": "Blaze",
+     "moves": [
+      "Protect",
+      "Heat Wave",
+      "Nasty Plot",
+      "Psychic"
+     ],
+     "win": "45.5% (165-198)",
+     "best": "2nd, Sunday Showdown #8 (6-1, Everett98)",
+     "with": "Sneasler 58.0%, Kingambit 50.6%, Garchomp 48.1%"
+    },
+    {
+     "share": 11.9,
+     "teams": 20,
+     "item": "Delphoxite",
+     "ability": "Blaze",
+     "moves": [
+      "Protect",
+      "Heat Wave",
+      "Nasty Plot",
+      "Psyshock"
+     ],
+     "win": "55.4% (51-41)",
+     "best": "1st, London Corviknights VGC Weekly Tour 25! (Reg M-D) (6-1, j29reborn)",
+     "with": "Sneasler 55.0%, Rillaboom 45.0%, Farigiraf 35.0%"
+    },
+    {
+     "share": 8.3,
+     "teams": 14,
+     "item": "Delphoxite",
+     "ability": "Blaze",
+     "moves": [
+      "Protect",
+      "Heat Wave",
+      "Psychic",
+      "Encore"
+     ],
+     "win": "60.3% (41-27)",
+     "best": "2nd, ˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D) (5-2, IamS)",
+     "with": "Sneasler 57.1%, Kingambit 50.0%, Whimsicott 42.9%"
+    }
+   ],
+   "weak": [
+    [
+     "Water",
+     "2x"
+    ],
+    [
+     "Ground",
+     "2x"
+    ],
+    [
+     "Rock",
+     "2x"
+    ],
+    [
+     "Ghost",
+     "2x"
+    ],
+    [
+     "Dark",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Grass",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Fighting",
+     "1/2x"
+    ],
+    [
+     "Psychic",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ],
+    [
+     "Fairy",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  },
+  {
+   "rank": 49,
+   "name": "Swampert",
+   "usage": 2.05,
+   "win": 44.1,
+   "record": "1082-1374",
+   "moves": [
+    [
+     "Protect",
+     88.4
+    ],
+    [
+     "Wave Crash",
+     82.7
+    ],
+    [
+     "Ice Punch",
+     75.2
+    ],
+    [
+     "High Horsepower",
+     64.3
+    ],
+    [
+     "Earthquake",
+     35.1
+    ],
+    [
+     "Liquidation",
+     8.2
+    ],
+    [
+     "Flip Turn",
+     7.5
+    ],
+    [
+     "Wide Guard",
+     7.4
+    ],
+    [
+     "Rock Slide",
+     3.3
+    ],
+    [
+     "Yawn",
+     3.3
+    ]
+   ],
+   "items": [
+    [
+     "Swampertite",
+     88.7
+    ],
+    [
+     "Leftovers",
+     3.6
+    ],
+    [
+     "Sitrus Berry",
+     3
+    ],
+    [
+     "Life Orb",
+     1
+    ],
+    [
+     "Rindo Berry",
+     0.8
+    ],
+    [
+     "Assault Vest",
+     0.6
+    ]
+   ],
+   "abilities": [
+    [
+     "Torrent",
+     68.3
+    ],
+    [
+     "Damp",
+     29.7
+    ],
+    [
+     "Swift Swim",
+     2
+    ]
+   ],
+   "mates": [
+    [
+     "Pelipper",
+     70.4
+    ],
+    [
+     "Archaludon",
+     65.1
+    ],
+    [
+     "Grimmsnarl",
+     21.1
+    ],
+    [
+     "Charizard",
+     20.4
+    ],
+    [
+     "Sneasler",
+     19.7
+    ],
+    [
+     "Incineroar",
+     19
+    ]
+   ],
+   "builds": [
+    {
+     "share": 35.3,
+     "teams": 54,
+     "item": "Swampertite",
+     "ability": "Torrent",
+     "moves": [
+      "Protect",
+      "Wave Crash",
+      "Ice Punch",
+      "High Horsepower"
+     ],
+     "win": "56.4% (158-122)",
+     "best": "1st, Tenki's Cart Weekly #130 - Reg M-D (9-2, Testing444)",
+     "with": "Archaludon 79.6%, Pelipper 74.1%, Grimmsnarl 44.4%"
+    },
+    {
+     "share": 12.4,
+     "teams": 19,
+     "item": "Swampertite",
+     "ability": "Damp",
+     "moves": [
+      "Protect",
+      "Wave Crash",
+      "Ice Punch",
+      "High Horsepower"
+     ],
+     "win": "43.5% (47-61)",
+     "best": "4th, ˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D) (3-3, Mordern_Magnet)",
+     "with": "Pelipper 89.5%, Archaludon 52.6%, Regidrago 36.8%"
+    },
+    {
+     "share": 11.8,
+     "teams": 18,
+     "item": "Swampertite",
+     "ability": "Torrent",
+     "moves": [
+      "Protect",
+      "Wave Crash",
+      "Ice Punch",
+      "Earthquake"
+     ],
+     "win": "49.3% (36-37)",
+     "best": "1st, Talon's FIGHT CLUB #114 POKEMON CHAMPIONS REG M-D (4-0, RelentlessRogue)",
+     "with": "Pelipper 88.9%, Archaludon 66.7%, Rillaboom 33.3%"
+    }
+   ],
+   "weak": [
+    [
+     "Grass",
+     "4x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Poison",
+     "1/2x"
+    ],
+    [
+     "Rock",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": [
+    [
+     "Electric",
+     "0x"
+    ]
+   ]
+  },
+  {
+   "rank": 50,
+   "name": "Politoed",
+   "usage": 1.92,
+   "win": 45.1,
+   "record": "1034-1258",
+   "moves": [
+    [
+     "Protect",
+     86.2
+    ],
+    [
+     "Weather Ball",
+     78.4
+    ],
+    [
+     "Ice Beam",
+     46.4
+    ],
+    [
+     "Muddy Water",
+     45.6
+    ],
+    [
+     "Perish Song",
+     36.7
+    ],
+    [
+     "Haze",
+     20.4
+    ],
+    [
+     "Icy Wind",
+     17.1
+    ],
+    [
+     "Encore",
+     15.9
+    ],
+    [
+     "Helping Hand",
+     13.7
+    ],
+    [
+     "Hypnosis",
+     10
+    ]
+   ],
+   "items": [
+    [
+     "Sitrus Berry",
+     44.6
+    ],
+    [
+     "Mystic Water",
+     19.7
+    ],
+    [
+     "Leftovers",
+     9.8
+    ],
+    [
+     "Life Orb",
+     4.5
+    ],
+    [
+     "Damp Rock",
+     4.3
+    ],
+    [
+     "Choice Scarf",
+     3.7
+    ]
+   ],
+   "abilities": [
+    [
+     "Drizzle",
+     98.2
+    ],
+    [
+     "Water Absorb",
+     1.8
+    ],
+    [
+     "Damp",
+     0.1
+    ]
+   ],
+   "mates": [
+    [
+     "Archaludon",
+     73.2
+    ],
+    [
+     "Rillaboom",
+     63.4
+    ],
+    [
+     "Gengar",
+     56.5
+    ],
+    [
+     "Incineroar",
+     56.2
+    ],
+    [
+     "Garchomp",
+     38.3
+    ],
+    [
+     "Golisopod",
+     13.9
+    ]
+   ],
+   "builds": [
+    {
+     "share": 12.9,
+     "teams": 12,
+     "item": "Mystic Water",
+     "ability": "Drizzle",
+     "moves": [
+      "Protect",
+      "Weather Ball",
+      "Ice Beam",
+      "Muddy Water"
+     ],
+     "win": "38.0% (19-31)",
+     "best": "5th, 🍋Sitrus-Series🍋x USPA 2027|MD|#87|Showdown (7-2, KingNoahC17)",
+     "with": "Archaludon 75.0%, Charizard 58.3%, Grimmsnarl 50.0%"
+    },
+    {
+     "share": 8.6,
+     "teams": 8,
+     "item": "Sitrus Berry",
+     "ability": "Drizzle",
+     "moves": [
+      "Protect",
+      "Weather Ball",
+      "Ice Beam",
+      "Haze"
+     ],
+     "win": "63.8% (30-17)",
+     "best": "2nd, 🍋Sitrus-Series🍋x USPA 2027|MD|#86|Showdown (9-3, DEVIMCCALLION)",
+     "with": "Garchomp 100.0%, Grimmsnarl 100.0%, Archaludon 87.5%"
+    },
+    {
+     "share": 8.6,
+     "teams": 8,
+     "item": "Sitrus Berry",
+     "ability": "Drizzle",
+     "moves": [
+      "Protect",
+      "Weather Ball",
+      "Perish Song",
+      "Encore"
+     ],
+     "win": "64.1% (25-14)",
+     "best": "1st, Off Meta Fight Club #14 ($50+ USD prize pool) (9-0, Kotori)",
+     "with": "Gengar 100.0%, Rillaboom 100.0%, Incineroar 87.5%"
+    }
+   ],
+   "weak": [
+    [
+     "Electric",
+     "2x"
+    ],
+    [
+     "Grass",
+     "2x"
+    ]
+   ],
+   "resist": [
+    [
+     "Fire",
+     "1/2x"
+    ],
+    [
+     "Water",
+     "1/2x"
+    ],
+    [
+     "Ice",
+     "1/2x"
+    ],
+    [
+     "Steel",
+     "1/2x"
+    ]
+   ],
+   "immune": []
+  }
+ ],
+ "cores": {
+  "2": [
+   {
+    "core": [
+     "Rillaboom",
+     "Sneasler"
+    ],
+    "teams": 1835,
+    "usage": "26.8%"
+   },
+   {
+    "core": [
+     "Heatran",
+     "Rillaboom"
+    ],
+    "teams": 1748,
+    "usage": "25.5%"
+   },
+   {
+    "core": [
+     "Primarina",
+     "Rillaboom"
+    ],
+    "teams": 1428,
+    "usage": "20.9%"
+   },
+   {
+    "core": [
+     "Raichu-Mega-Y",
+     "Rillaboom"
+    ],
+    "teams": 1174,
+    "usage": "17.2%"
+   },
+   {
+    "core": [
+     "Regidrago",
+     "Whimsicott"
+    ],
+    "teams": 1030,
+    "usage": "15.0%"
+   }
+  ],
+  "3": [
+   {
+    "core": [
+     "Heatran",
+     "Rillaboom",
+     "Sneasler"
+    ],
+    "teams": 885,
+    "usage": "12.9%"
+   },
+   {
+    "core": [
+     "Froslass-Mega",
+     "Heatran",
+     "Rillaboom"
+    ],
+    "teams": 827,
+    "usage": "12.1%"
+   },
+   {
+    "core": [
+     "Heatran",
+     "Primarina",
+     "Rillaboom"
+    ],
+    "teams": 822,
+    "usage": "12.0%"
+   },
+   {
+    "core": [
+     "Froslass-Mega",
+     "Rillaboom",
+     "Sneasler"
+    ],
+    "teams": 634,
+    "usage": "9.3%"
+   },
+   {
+    "core": [
+     "Heatran",
+     "Regieleki",
+     "Rillaboom"
+    ],
+    "teams": 622,
+    "usage": "9.1%"
+   }
+  ],
+  "4": [
+   {
+    "core": [
+     "Froslass-Mega",
+     "Heatran",
+     "Regieleki",
+     "Rillaboom"
+    ],
+    "teams": 556,
+    "usage": "8.1%"
+   },
+   {
+    "core": [
+     "Froslass-Mega",
+     "Heatran",
+     "Rillaboom",
+     "Sneasler"
+    ],
+    "teams": 532,
+    "usage": "7.8%"
+   },
+   {
+    "core": [
+     "Charizard-Mega-Y",
+     "Regidrago",
+     "Sneasler",
+     "Whimsicott"
+    ],
+    "teams": 417,
+    "usage": "6.1%"
+   },
+   {
+    "core": [
+     "Froslass-Mega",
+     "Heatran",
+     "Primarina",
+     "Rillaboom"
+    ],
+    "teams": 397,
+    "usage": "5.8%"
+   },
+   {
+    "core": [
+     "Heatran",
+     "Regieleki",
+     "Rillaboom",
+     "Sneasler"
+    ],
+    "teams": 396,
+    "usage": "5.8%"
+   }
+  ]
+ },
+ "geradoEm": "2026-12-23T16:13:31.543Z"
+}
