@@ -65,7 +65,7 @@ table.st{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
 .xh h3{margin:0}
 .t2{margin:8px 0}
 .extra .two{margin:8px 0}
-.ml{display:grid;gap:6px;margin-top:10px}
+.mlist{display:grid;gap:6px;margin-top:10px}
 .mr{display:grid;grid-template-columns:48px 130px 1fr 92px;gap:10px;align-items:center;padding:6px 10px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line);cursor:pointer}
 .mr:hover{border-color:var(--lime)}
 .mr .spr{width:48px;height:48px}
@@ -223,7 +223,7 @@ function extraHTML(){const L=STL[H.lang];const list=vsMeta();const cm=curMove();
  return `<section class="card extra"><div class="xh"><h3>${H.t('Contra o meta','Against the meta')}</h3><div class="tabs t2"><button class="tab${X.modo==='seu'?' on':''}" data-xm="seu">${H.t('Seu golpe no meta','Your move vs meta')}</button><button class="tab${X.modo==='meta'?' on':''}" data-xm="meta">${H.t('O meta em você','The meta vs you')}</button></div></div>
   <p class="note">${X.modo==='seu'?H.t(`${H.esc(S.a.name)} usando <b>${H.esc(myMv)}</b> (o golpe do atacante marcado nos resultados) contra os mais usados, com o set do meta de cada um.`,`${H.esc(S.a.name)} using <b>${H.esc(myMv)}</b> (the attacker move picked in the results) against the most used, each with its meta set.`):H.t(`O golpe mais forte de cada um dos mais usados contra o seu ${H.esc(S.a.name)} (ataque máximo, set do meta).`,`Each top Pokémon's strongest move against your ${H.esc(S.a.name)} (max attack, meta set).`)}</p>
   <div class="two"><select id="xn">${[10,20,30,50].map(n=>`<option value="${n}"${X.n===n?' selected':''}>Top ${n}</option>`).join('')}</select>${X.modo==='seu'?`<select id="xs">${[['zero',H.t('Defensores sem bulk','Defenders: no bulk')],['hp',H.t('Defensores com 32 PS','Defenders: 32 HP')],['bulk',H.t('Defensores com bulk máximo','Defenders: max bulk')]].map(([v,l])=>`<option value="${v}"${X.spread===v?' selected':''}>${l}</option>`).join('')}</select>`:'<span></span>'}</div>
-  <div class="ml">${list.map(rowM).join('')||`<p class="muted">${H.t('Escolha um golpe para o atacante.','Pick a move for the attacker.')}</p>`}</div></section>
+  <div class="mlist">${list.map(rowM).join('')||`<p class="muted">${H.t('Escolha um golpe para o atacante.','Pick a move for the attacker.')}</p>`}</div></section>
  <section class="card extra"><h3>${H.t('Otimizador de stat points','Stat point optimizer')}</h3>
   <p class="note">${cm?H.t(`Usa o golpe marcado nos resultados: <b>${H.esc(S[cm.from].name)}</b> com <b>${H.esc(cm.mv)}</b> em <b>${H.esc(S[cm.to].name)}</b>.`,`Uses the move picked in the results: <b>${H.esc(S[cm.from].name)}</b>'s <b>${H.esc(cm.mv)}</b> on <b>${H.esc(S[cm.to].name)}</b>.`):H.t('Escolha um golpe que cause dano nos resultados.','Pick a damaging move in the results.')}</p>
   <div class="tabs t2"><button class="tab${X.goal==='ko'?' on':''}" data-xg="ko">${H.t('Quanto preciso pra nocautear','How much to KO')}</button><button class="tab${X.goal==='bulk'?' on':''}" data-xg="bulk">${H.t('Quanto preciso pra aguentar','How much to survive')}</button></div>
