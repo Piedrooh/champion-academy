@@ -30,6 +30,7 @@ svg.lines line.on{stroke:var(--lime);stroke-width:3}
 .opt.on{transform:translate(-50%,-50%) scale(1.08);background:linear-gradient(#ecf88f,var(--lime) 50%);color:var(--navy);border-color:#fff;box-shadow:0 0 28px rgba(212,232,58,.6)}
 .opt.on::before{border:0;width:26px;height:26px;margin-top:-13px;left:17px;background:radial-gradient(circle,#fff 0 3px,#0b1033 3px 5px,transparent 5px),linear-gradient(#e63946 0 46%,#0b1033 46% 54%,#fff 54%);border-radius:50%;box-shadow:0 0 0 2px #0b1033;animation:hop .5s ease-in-out infinite alternate}
 @keyframes hop{to{margin-top:-17px}}
+.opt .d{display:none}
 .opt:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
 .cap{position:fixed;left:0;right:0;bottom:58px;text-align:center;font-size:clamp(16px,1.9vw,23px);font-weight:800;padding:0 20px;text-shadow:0 2px 6px #000,0 0 2px #000;min-height:1.4em;transition:opacity .3s}
 .hint{position:fixed;left:0;right:0;bottom:16px;text-align:center;font-size:14px;color:#c8c4f0}
@@ -45,7 +46,12 @@ svg.lines line.on{stroke:var(--lime);stroke-width:3}
  .stage{position:relative;inset:auto;left:0;top:0;width:100%;height:auto;transform:none!important;display:flex;flex-direction:column;align-items:center;gap:12px;padding:72px 16px 130px}
  svg.lines{display:none}
  .logo{position:static;transform:none;width:min(300px,70vw);order:-1;margin-bottom:6px}
- .opt{position:static;transform:none;width:min(420px,100%);height:50px;font-size:22px}
+ .opt{position:relative;left:auto!important;top:auto!important;transform:none;width:min(440px,100%);height:auto;min-height:50px;flex-direction:column;gap:4px;padding:12px 18px 12px 52px;font-size:22px;white-space:normal;text-align:center}
+ .opt .d{display:block;font:700 13px/1.35 Nunito,sans-serif;font-style:normal;color:#c9c5f2;letter-spacing:0}
+ .opt.on .d{color:#1b2050}
+ .opt::before{top:24px;margin-top:-7px}
+ .opt.on::before{top:24px}
+ .cap{display:none}
  .opt.on{transform:scale(1.03)}
  html,body{overflow:auto;height:auto;min-height:100%}
  .cap{bottom:42px;background:linear-gradient(transparent,rgba(5,8,30,.9) 40%);padding:24px 16px 6px}
@@ -89,7 +95,7 @@ let musicOn=store.get('ca-musica')!=='off';
 let sel=-1, front=$('bgA'), back=$('bgB'), curArt='';
 const stage=$('stage'), audio=$('audio'); audio.volume=.45;
 for(const o of OPTS){const n=new Image();n.src='hub/art/'+o.art+'.webp';}
-stage.insertAdjacentHTML('beforeend',OPTS.map((o,i)=>`<a class="opt" data-i="${i}" style="left:${o.x}px;top:${o.y}px" href="${o.href}"${o.ext?' target="_blank" rel="noopener"':''}><span class="t"></span></a>`).join(''));
+stage.insertAdjacentHTML('beforeend',OPTS.map((o,i)=>`<a class="opt" data-i="${i}" style="left:${o.x}px;top:${o.y}px" href="${o.href}"${o.ext?' target="_blank" rel="noopener"':''}><span class="t"></span><span class="d"></span></a>`).join(''));
 $('lines').innerHTML=OPTS.map(o=>{const dx=o.x-640,dy=o.y-352;return `<line x1="${640+dx*.36}" y1="${352+dy*.36}" x2="${640+dx*.86}" y2="${352+dy*.86}"/>`}).join('');
 const btns=[...stage.querySelectorAll('.opt')], lines=[...$('lines').querySelectorAll('line')];
 function setArt(name){if(name===curArt)return;curArt=name;back.style.backgroundImage=`url(hub/art/${name}.webp)`;back.classList.add('on');front.classList.remove('on');[front,back]=[back,front];}
@@ -97,7 +103,7 @@ let ac=null;function plim(){if(!musicOn)return;try{ac=ac||new (window.AudioConte
 function choose(i,sound){if(i===sel)return;sel=i;btns.forEach((b,j)=>b.classList.toggle('on',j===i));lines.forEach((l,j)=>l.classList.toggle('on',j===i));setArt(OPTS[i].art);$('cap').textContent=OPTS[i][lang][1];if(sound)plim();}
 let toastT;function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),2200);}
 function render(){document.documentElement.lang=lang==='pt'?'pt-BR':'en';const L=T[lang];
- btns.forEach((b,i)=>{b.querySelector('.t').textContent=OPTS[i][lang][0];const s=b.querySelector('.soon');if(s)s.textContent=L.soon;});
+ btns.forEach((b,i)=>{b.querySelector('.t').textContent=OPTS[i][lang][0];b.querySelector('.d').textContent=OPTS[i][lang][1];const s=b.querySelector('.soon');if(s)s.textContent=L.soon;});
  if(sel>=0)$('cap').textContent=OPTS[sel][lang][1];
  $('hint').innerHTML=L.hint;
  $('mus').textContent=musicOn?L.on:L.off;$('mus').classList.toggle('off',!musicOn);
