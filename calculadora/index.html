@@ -58,6 +58,23 @@ table.st{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
 .chks{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px}
 .note{font-size:12px;color:var(--muted);font-weight:700;margin-top:10px}
 .loading{padding:40px;text-align:center;font-weight:800}
+.myteam{padding:16px;margin-bottom:14px}
+.myteam h3{margin:0;font:800 italic 22px/1 Saira,sans-serif}
+.myteam .btn{cursor:pointer;height:38px;font-size:14px}
+.imsg{font-size:14px!important;color:var(--ink)!important}
+.imsg.busy::before{content:"";display:inline-block;width:12px;height:12px;margin-right:8px;border:2px solid var(--lime);border-right-color:transparent;border-radius:50%;animation:spin 1s linear infinite;vertical-align:-1px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.tm{padding:12px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line);font-size:13px}
+.tmh{display:grid;grid-template-columns:56px 1fr;gap:8px;align-items:center}
+.tmh .spr{width:56px;height:56px}
+.tmh b{display:block;font-size:15px;margin-bottom:4px}
+.tmh input{height:30px;font-size:13px}
+.tmi{color:var(--muted);font-weight:700;margin-top:6px}
+.tmm{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:8px}
+.tmm span{padding:4px 8px;border-radius:8px;background:rgba(255,255,255,.06);font-weight:700}
+@media (max-width:900px){.tgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.tgrid{grid-template-columns:1fr}}
 .extras{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;margin-top:14px;align-items:start}
 .extra{padding:16px}
 .extra h3{margin:0 0 10px;font:800 italic 22px/1 Saira,sans-serif}
@@ -89,6 +106,7 @@ table.st{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
 <main id="main"><div class="card loading" id="ld">…</div></main>
 <datalist id="dlS"></datalist><datalist id="dlM"></datalist><datalist id="dlI"></datalist><datalist id="dlA"></datalist>
 <script src="calc.min.js?v=1"></script>
+<script src="importar.js?v=1"></script>
 <script src="../hub/hub.js?v=3"></script>
 <script>
 (async()=>{
@@ -169,9 +187,11 @@ function resHTML(){const from=dir,to=dir==='a'?'d':'a',list=results(from,to),cur
  <p class="note">${H.t('Motor: calculadora da Smogon (a mesma do Showdown), atualizada toda semana.','Engine: the Smogon calculator (same as Showdown), updated weekly.')}</p></section>`;}
 // ---------- Contra o meta e otimizador de SP ----------
 const X={n:10,modo:'seu',spread:'hp',goal:'ko',hits:1,rel:100,nat:true,res:null};
-function megaName(name,item){const base=spOf(name);if(!base||!item||!/ite( [XYZ])?$/.test(item)||/Eviolite/.test(item))return base?base.n:name;
- const megas=Object.values(E.especies).filter(s=>s.base===base.n&&/-Mega/.test(s.n));if(!megas.length)return base.n;
- const suf=(item.match(/ ([XYZ])$/)||[])[1];return (suf&&megas.find(s=>s.n.endsWith('-'+suf)))?.n||megas.find(s=>/-Mega$/.test(s.n))?.n||base.n;}
+function megaFor(name,item){const base=spOf(name);if(!base)return name;if(!item||!/ite( [XYZ])?$/.test(item)||/Eviolite/.test(item))return base.n;
+ const suf=(item.match(/ ([XYZ])$/)||[])[1];const stem=H.toID(item).slice(0,4);
+ const megas=Object.values(E.especies).filter(s=>/-Mega/.test(s.n)&&(s.base===base.n||H.toID(s.n).startsWith(stem)));if(!megas.length)return base.n;
+ return (suf&&megas.find(s=>s.n.endsWith('-'+suf)))?.n||megas.find(s=>/-Mega$/.test(s.n))?.n||megas[0].n;}
+const megaName=megaFor;
 function metaSet(mp){const b=(mp.builds&&mp.builds[0])||{};const item=b.item||(mp.items[0]||[''])[0];
  return {name:megaName(mp.name,item),label:mp.name,item,ability:b.ability||(mp.abilities[0]||[''])[0],moves:(b.moves||mp.moves.slice(0,4).map(m=>m[0]))};}
 function spreadFor(name,kind){const sp=spOf(name);const s={name:sp?sp.n:name};spread(s,kind==='atk'?'atk':kind==='bulk'?'bulk':'zero');
@@ -243,7 +263,69 @@ function wireExtra(){const box=main.querySelector('.extras');
  const ap=box.querySelector('#apl');if(ap)ap.onclick=()=>{const R=X.res,s=S[R.side];if(R.goal==='ko'){s.sp[R.stat]=R.v;s.nature=R.nat;}else{s.sp.hp=R.hp;s.sp[R.stat]=R.d;s.nature=R.nat;}X.res=null;build();H.toast(H.t('Stat points aplicados.','Stat points applied.'));};
  box.querySelectorAll('.mr').forEach(r=>r.onclick=()=>{const mp=M.pokemon.find(p=>p.name===r.dataset.p);if(!mp)return;loadMeta(S.d,mp.name);const ms=metaSet(mp);S.d.name=ms.name;spread(S.d,X.modo==='seu'?(X.spread==='bulk'?'bulk':X.spread==='hp'?'zero':'zero'):'atk');if(X.modo==='seu'&&X.spread==='hp'){S.d.sp={hp:32,atk:0,def:0,spa:0,spd:0,spe:0};}build();scrollTo({top:0,behavior:'smooth'});});}
 
-function build(){const y=scrollY;main.innerHTML=`<div class="wrap">${sideHTML('a')}${resHTML()}${sideHTML('d')}</div><div class="extras">${extraHTML()}</div>`;scrollTo(0,y);wire();wireExtra();}
+// ---------- Seu time (importado por print) ----------
+let MY=null;try{MY=JSON.parse(localStorage.getItem('ca-meu-time')||'null');}catch(e){}
+const IMP={open:false,msg:'',busy:false,files:[]};
+function impDicts(){const names=Object.values(E.especies).map(s=>s.n);const sp=new Map(names.map(n=>[ImportTeam.toID(n),n]));
+ for(const n of names){const b=n.split('-')[0];if(!sp.has(ImportTeam.toID(b))&&!/-Mega/.test(n))sp.set(ImportTeam.toID(b),n);}
+ return {moves:ImportTeam.makeDict(E.golpes),items:ImportTeam.makeDict(E.itens),abilities:ImportTeam.makeDict(E.habilidades),species:sp};}
+let tessP=null;function tess(){return tessP||(tessP=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/tesseract.js@7/dist/tesseract.min.js';s.onload=()=>ok(window.Tesseract);s.onerror=()=>no(new Error('ocr'));document.head.appendChild(s);}));}
+async function ocrWords(file,worker){const {data}=await worker.recognize(file,{},{blocks:true});const words=[];
+ for(const b of data.blocks||[])for(const p of b.paragraphs)for(const l of p.lines)for(const x of l.words)words.push({t:x.text,x0:x.bbox.x0,y0:x.bbox.y0,x1:x.bbox.x1,y1:x.bbox.y1});return words;}
+const NAT_UP={atk:'Adamant',def:'Impish',spa:'Modest',spd:'Careful',spe:'Jolly'},NAT_DN={atk:'Modest',def:'Lonely',spa:'Adamant',spd:'Naughty',spe:'Brave'};
+function statFnFor(name){return (k,sp,m)=>{try{const p=new Pokemon(gen,name,{level:50,nature:m===1?'Serious':m>1?NAT_UP[k]:NAT_DN[k],evs:{[k]:sp}});return p.rawStats[k];}catch(e){return 0;}};}
+async function importFiles(files){IMP.busy=true;IMP.msg=H.t('Carregando o leitor de texto…','Loading the text reader…');renderTeam();
+ try{const T=await tess();const worker=await T.createWorker('eng');const D=impDicts();let movesTeam=null,stats=null;
+  for(let i=0;i<files.length;i++){IMP.msg=H.t(`Lendo o print ${i+1} de ${files.length}…`,`Reading screenshot ${i+1} of ${files.length}…`);renderTeam();
+   const words=await ocrWords(files[i],worker);const mt=ImportTeam.parseMoves(words,D);const st=ImportTeam.parseStats(words,D);
+   const statRows=st.filter(a=>Object.keys(a.raw).length>=4);
+   if(mt.length>=statRows.length&&mt.length>=2)movesTeam=mt;else if(statRows.length)stats=statRows;}
+  await worker.terminate();
+  const n=Math.max(movesTeam?movesTeam.length:0,stats?stats.length:0);if(!n)throw new Error('nada');
+  const team=[];for(let i=0;i<n;i++){const m=movesTeam&&movesTeam[i],s=stats&&stats[i];
+   let name=s?s.species:'';const inf=m?ImportTeam.inferSpecies(m,{D,meta:M?M.pokemon:[],especies:E.especies}):'';
+   if(inf&&(!name||H.toID(inf).startsWith(H.toID(name.split('-')[0]))))name=inf||name;if(!name)name=inf;
+   const e={name,nick:m?m.nick:'',item:m?m.item:'',ability:m?m.ability:'',moves:m?[...m.moves,'','','',''].slice(0,4):['','','',''],nature:'Serious',sp:{hp:0,atk:0,def:0,spa:0,spd:0,spe:0},hasStats:!!s};
+   if(s&&spOf(name)){const r=ImportTeam.solveStats(s.raw,statFnFor(spOf(name).n));e.sp=r.sp;e.nature=r.nature;}
+   team.push(e);}
+  if(MY&&MY.length===team.length){
+   if(!movesTeam&&stats){team.forEach((e,i)=>{const o=MY[i];const nm=o.name&&H.toID(o.name).startsWith(H.toID(e.name.split('-')[0]))?o.name:e.name;
+     const r=spOf(nm)?ImportTeam.solveStats(stats[i].raw,statFnFor(spOf(nm).n)):null;Object.assign(o,{name:nm,hasStats:true},r?{sp:r.sp,nature:r.nature}:{});});team.splice(0,team.length,...MY);movesTeam=true;}
+   else if(movesTeam&&!stats&&MY.some(e=>e.hasStats)){team.forEach((e,i)=>{const o=MY[i];if(o.hasStats&&H.toID(o.name).slice(0,5)===H.toID(e.name).slice(0,5)){e.sp=o.sp;e.nature=o.nature;e.hasStats=true;}});stats=true;}}
+  MY=team;try{localStorage.setItem('ca-meu-time',JSON.stringify(MY));}catch(e){}
+  IMP.msg=(movesTeam&&stats)?H.t('Pronto! Time importado com golpes e stat points. Confira e corrija o que precisar.','Done! Team imported with moves and stat points. Check it and fix anything needed.'):
+   movesTeam?H.t('Importei os golpes. Mande também o print da aba Stats pra pegar os stat points e a natureza.','Moves imported. Add the Stats tab screenshot to get stat points and nature.'):
+   H.t('Importei os stat points. Mande também o print da aba Moves & More pra pegar golpes, item e habilidade.','Stat points imported. Add the Moves & More screenshot to get moves, item and ability.');
+  if(movesTeam&&!stats&&MY)IMP.keepMoves=true;
+ }catch(e){IMP.msg=H.t('Não consegui ler esse print. Tente um print da tela de time do Champions, sem cortes.','Could not read this screenshot. Try a full screenshot of the Champions team screen.');}
+ IMP.busy=false;renderTeam();}
+function mergeInto(files){// se já tem time com golpes e chegou só a aba Stats, junta os dois
+ importFiles(files);}
+function teamPaste(){return (MY||[]).map(e=>{const ev=ST.filter(k=>e.sp[k]).map(k=>`${e.sp[k]} ${{hp:'HP',atk:'Atk',def:'Def',spa:'SpA',spd:'SpD',spe:'Spe'}[k]}`).join(' / ');
+ return [`${e.nick&&H.toID(e.nick)!==H.toID(e.name)?e.nick+' ('+e.name+')':e.name}${e.item?' @ '+e.item:''}`,e.ability?'Ability: '+e.ability:'','Level: 50',ev?'EVs: '+ev:'',e.nature&&e.nature!=='Serious'?e.nature+' Nature':'',...e.moves.filter(Boolean).map(m=>'- '+m)].filter(Boolean).join('\n');}).join('\n\n');}
+function useMine(i,side){const e=MY[i];const s=S[side];s.name=megaFor(e.name,e.item);s.item=e.item;s.ability=e.ability;s.moves=[...e.moves];s.nature=e.nature||'Serious';s.sp={...e.sp};s.b={atk:0,def:0,spa:0,spd:0,spe:0};s.status='';s.hp=100;build();scrollTo({top:0,behavior:'smooth'});H.toast(H.t(`${e.nick||e.name} carregado.`,`${e.nick||e.name} loaded.`));}
+function teamHTML(){const L=STL[H.lang];
+ const cards=(MY||[]).map((e,i)=>`<div class="tm"><div class="tmh">${H.sprite(e.name)}<div><b>${H.esc(e.nick||e.name)}</b><input list="dlS" data-ti="${i}" data-tf="name" value="${H.esc(e.name)}"></div></div>
+  <div class="tmi">${H.esc(e.item||'—')} · ${H.esc(e.ability||'—')}${e.hasStats?` · ${H.esc(e.nature)}`:''}</div>
+  ${e.hasStats?`<div class="tmi">${ST.filter(k=>e.sp[k]).map(k=>`${e.sp[k]} ${L[k]}`).join(' · ')||'—'}</div>`:''}
+  <div class="tmm">${e.moves.filter(Boolean).map(m=>`<span>${H.esc(m)}</span>`).join('')}</div>
+  <div class="preset"><button class="mini" data-use="${i}" data-side="a">${H.t('Atacante','Attacker')}</button><button class="mini" data-use="${i}" data-side="d">${H.t('Defensor','Defender')}</button></div></div>`).join('');
+ return `<section class="card myteam"><div class="xh"><h3>${H.t('Seu time','Your team')}</h3><div class="preset">
+  <label class="btn${MY?' ghost':''}" for="impf">📷 ${MY?H.t('Importar outro print','Import another screenshot'):H.t('Importar time por print','Import team from screenshot')}</label><input type="file" id="impf" accept="image/*" multiple hidden>
+  ${MY?`<button class="mini" id="tcp">${H.t('Copiar pro Showdown','Copy for Showdown')}</button><button class="mini" id="tclr">${H.t('Apagar time','Clear team')}</button>`:''}</div></div>
+  ${!MY&&!IMP.msg?`<p class="note">${H.t('Tire print da tela de time do Pokémon Champions, nas abas <b>Moves & More</b> e <b>Stats</b>, e escolha as duas imagens aqui (ou cole com Ctrl+V). A calculadora descobre cada Pokémon, mesmo com apelido, e já preenche item, habilidade, golpes, natureza e stat points.','Screenshot the Pokémon Champions team screen on the <b>Moves & More</b> and <b>Stats</b> tabs, then pick both images here (or paste with Ctrl+V). The calculator works out each Pokémon, even with nicknames, and fills item, ability, moves, nature and stat points.')}</p>`:''}
+  ${IMP.msg?`<p class="note imsg${IMP.busy?' busy':''}">${H.esc(IMP.msg)}</p>`:''}
+  ${MY?`<div class="tgrid">${cards}</div>`:''}</section>`;}
+function renderTeam(){const box=main.querySelector('.myteam');if(!box)return;const tmp=document.createElement('div');tmp.innerHTML=teamHTML();box.replaceWith(tmp.firstElementChild);wireTeam();}
+function wireTeam(){const box=main.querySelector('.myteam');if(!box)return;
+ const f=box.querySelector('#impf');if(f)f.onchange=()=>{const fs=[...f.files];if(fs.length)importFiles(fs);};
+ const cp=box.querySelector('#tcp');if(cp)cp.onclick=()=>H.copy(teamPaste(),H.t('Time copiado! Cole no Teambuilder do Showdown.','Team copied! Paste it into the Showdown Teambuilder.'));
+ const cl=box.querySelector('#tclr');if(cl)cl.onclick=()=>{MY=null;IMP.msg='';try{localStorage.removeItem('ca-meu-time')}catch(e){}renderTeam();};
+ box.querySelectorAll('[data-use]').forEach(b=>b.onclick=()=>useMine(+b.dataset.use,b.dataset.side));
+ box.querySelectorAll('[data-tf=name]').forEach(el=>el.onchange=()=>{const sp=spOf(el.value);if(!sp){H.toast(H.t('Pokémon não encontrado.','Pokémon not found.'));return;}MY[+el.dataset.ti].name=sp.n;try{localStorage.setItem('ca-meu-time',JSON.stringify(MY));}catch(e){}renderTeam();});}
+document.addEventListener('paste',e=>{const fs=[...(e.clipboardData&&e.clipboardData.files||[])].filter(f=>/^image\//.test(f.type));if(fs.length){e.preventDefault();importFiles(fs);}});
+
+function build(){const y=scrollY;main.innerHTML=`${teamHTML()}<div class="wrap">${sideHTML('a')}${resHTML()}${sideHTML('d')}</div><div class="extras">${extraHTML()}</div>`;scrollTo(0,y);wire();wireExtra();wireTeam();}
 let exT;function refreshRes(){const old=main.querySelector('.res');const tmp=document.createElement('div');tmp.innerHTML=resHTML();old.replaceWith(tmp.firstElementChild);wireRes();X.res=null;clearTimeout(exT);exT=setTimeout(refreshExtra,250);}
 function wire(){
  main.querySelectorAll('[data-f],[data-sp],[data-b],[data-mv]').forEach(el=>{const k=el.dataset.k;if(!k)return;
