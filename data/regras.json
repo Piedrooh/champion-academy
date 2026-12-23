@@ -1,0 +1,43 @@
+{
+ "atual": {
+  "nome": "M-D",
+  "inicio": "2026-12-02",
+  "fim": "2027-03-03",
+  "revisar": false,
+  "resumo": {
+   "pt": "Formato oficial das partidas ranqueadas e da maioria dos eventos de VGC, incluindo o Mundial da Europa de 2027 (EUIC).",
+   "en": "Official format for Ranked Battles and most VGC events, including the 2027 Europe International Championships (EUIC)."
+  },
+  "regras": [
+   {"icone": "2v2", "pt": ["Batalha em duplas", "Dois Pokémon de cada lado ao mesmo tempo."], "en": ["Double Battles", "Two Pokémon on each side at the same time."]},
+   {"icone": "6-4", "pt": ["Leve 6, escolha 4", "Você mostra 6 no Team Preview e escolhe 4 para lutar."], "en": ["Bring 6, pick 4", "You show 6 at Team Preview and pick 4 to battle."]},
+   {"icone": "50", "pt": ["Nível 50", "Todo Pokémon é ajustado para o nível 50."], "en": ["Level 50", "Every Pokémon is set to level 50."]},
+   {"icone": "item", "pt": ["Item Clause", "Dois Pokémon não podem segurar o mesmo item."], "en": ["Item Clause", "No two Pokémon may hold the same item."]},
+   {"icone": "dex", "pt": ["Species Clause", "Não pode repetir o mesmo número da Pokédex no time."], "en": ["Species Clause", "No two Pokémon with the same Pokédex number."]},
+   {"icone": "mega", "pt": ["Mega Evolução liberada", "Só alguns Pokémon podem megaevoluir, um por batalha."], "en": ["Mega Evolution allowed", "Only certain Pokémon can Mega Evolve, one per battle."]},
+   {"icone": "bo3", "pt": ["Melhor de 3 no top cut", "O suíço pode ser Bo1 ou Bo3; o top cut é sempre Bo3."], "en": ["Best of 3 in top cut", "Swiss can be Bo1 or Bo3; top cut is always Bo3."]},
+   {"icone": "ots", "pt": ["Lista de time aberta", "Nos eventos oficiais, os dois jogadores trocam a lista do time."], "en": ["Open team lists", "At official events, both players swap team lists."]}
+  ],
+  "tempos": [
+   {"pt": "Team Preview", "en": "Team Preview", "valor": "90 s"},
+   {"pt": "Por jogada", "en": "Per move", "valor": "45 s"},
+   {"pt": "Seu tempo total", "en": "Your total time", "valor": "7 min"},
+   {"pt": "Tempo da partida", "en": "Game time", "valor": "20 min"}
+  ],
+  "novidades": [
+   {"pt": "Megas novas: Latias, Latios, Heatran e Tatsugiri.", "en": "New Megas: Latias, Latios, Heatran and Tatsugiri."},
+   {"pt": "Itens novos liberados: Choice Band, Choice Specs, Assault Vest, Weakness Policy, Mirror Herb, Adrenaline Orb, Toxic Orb e Flame Orb.", "en": "Newly allowed items: Choice Band, Choice Specs, Assault Vest, Weakness Policy, Mirror Herb, Adrenaline Orb, Toxic Orb and Flame Orb."},
+   {"pt": "26 Pokémon novos em relação à M-C.", "en": "26 new Pokémon compared with M-C."}
+  ]
+ },
+ "temporadas": [
+  {"nome": "M-A", "inicio": "2026-04-08", "fim": "2026-06-17"},
+  {"nome": "M-B", "inicio": "2026-06-17", "fim": "2026-09-09"},
+  {"nome": "M-C", "inicio": "2026-09-09", "fim": "2026-12-02"},
+  {"nome": "M-D", "inicio": "2026-12-02", "fim": "2027-03-03"}
+ ],
+ "proxima": null,
+ "historico": [],
+ "formatoShowdown": "gen9championsvgc2026regmd",
+ "fonte": "https://victoryroad.pro/champions-regulations/"
+}
