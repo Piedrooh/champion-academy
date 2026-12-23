@@ -18,6 +18,7 @@ H.fb=img=>{const f=(img.dataset.f||'').split('|').filter(Boolean);if(!f.length){
 const TYPES_PT={Normal:'Normal',Fire:'Fogo',Water:'Água',Electric:'Elétrico',Grass:'Planta',Ice:'Gelo',Fighting:'Lutador',Poison:'Veneno',Ground:'Terra',Flying:'Voador',Psychic:'Psíquico',Bug:'Inseto',Rock:'Pedra',Ghost:'Fantasma',Dragon:'Dragão',Dark:'Sombrio',Steel:'Aço',Fairy:'Fada'};
 H.type=t=>`<span class="chip t-${t.toLowerCase()}">${H.lang==='pt'?(TYPES_PT[t]||t):t}</span>`;
 H.json=async name=>{const v=Math.floor(Date.now()/36e5);const r=await fetch(BASE+'data/'+name+'?h='+v);if(!r.ok)throw new Error(name);return r.json();};
+H.status=async()=>{try{return await H.json('status.json');}catch(e){return {};}};
 let especies=null;H.especies=async()=>especies||(especies=await H.json('especies.json'));
 H.date=(iso,opts={day:'2-digit',month:'2-digit',year:'numeric'})=>{if(!iso)return '';const d=new Date(iso.length===10?iso+'T12:00:00':iso);return d.toLocaleDateString(H.lang==='pt'?'pt-BR':'en-US',opts);};
 H.ago=iso=>{if(!iso)return '';const m=Math.max(1,Math.round((Date.now()-new Date(iso))/6e4));if(m<60)return H.t(`há ${m} min`,`${m} min ago`);const h=Math.round(m/60);if(h<48)return H.t(`há ${h} h`,`${h} h ago`);return H.t(`há ${Math.round(h/24)} dias`,`${Math.round(h/24)} days ago`);};

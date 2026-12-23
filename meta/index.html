@@ -7,7 +7,7 @@
 <meta name="description" content="Os Pokémon mais usados na temporada atual de Pokémon Champions VGC, atualizados sozinhos a partir do Pikalytics: golpes, itens, habilidades e parceiros.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../icone.png?v=17">
-<link rel="stylesheet" href="../hub/hub.css?v=1">
+<link rel="stylesheet" href="../hub/hub.css?v=2">
 <style>
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
 .tools input{max-width:320px}
@@ -78,13 +78,13 @@ dialog::backdrop{background:rgba(4,6,24,.72);backdrop-filter:blur(3px)}
 <body>
 <main id="main"><p class="muted">…</p></main>
 <dialog id="dlg"><div class="dl" id="dlb"></div></dialog>
-<script src="../hub/hub.js?v=1"></script>
+<script src="../hub/hub.js?v=2"></script>
 <script>
 (async()=>{
 const H=HUB, $=id=>document.getElementById(id), main=$('main');
-let M=null, TM=null, E=null, q='', tipo='';
+let M=null, TM=null, E=null, SS={}, q='', tipo='';
 H.mount({art:'03-painel-do-meta',titulo:{pt:'Painel do meta',en:'Meta dashboard'},selo:()=>M?('Reg '+(M.nome.match(/Reg ([A-Z]-[A-Z])/)||[,''])[1]):'',render:draw});
-try{[M,TM,E]=await Promise.all([H.json('meta.json'),H.json('times.json').catch(()=>null),H.especies()]);}catch(e){main.innerHTML=`<div class="card err">${H.t('Não consegui carregar os dados agora. Tente de novo em instantes.','Could not load the data right now. Please try again shortly.')}</div>`;return;}
+try{[M,TM,E,SS]=await Promise.all([H.json('meta.json'),H.json('times.json').catch(()=>null),H.especies(),H.status()]);}catch(e){main.innerHTML=`<div class="card err">${H.t('Não consegui carregar os dados agora. Tente de novo em instantes.','Could not load the data right now. Please try again shortly.')}</div>`;return;}
 const types=n=>{const s=E.especies[H.toID(n)];return s?s.t:[];};
 const pct=v=>(+v).toFixed(1).replace('.',H.lang==='pt'?',':'.')+'%';
 function card(p,big){const ty=types(p.name).map(H.type).join('');
@@ -96,7 +96,7 @@ function draw(){if(!M)return;
  const cores=n=>(M.cores[n]||[]).slice(0,6).map(c=>`<div class="core">${c.core.map(x=>H.sprite(x)).join('')}<span class="n">${c.core.map(H.esc).join(' + ')}</span><span class="p">${H.esc(c.usage)}</span></div>`).join('');
  const est=TM&&TM.estilos?TM.estilos.map(s=>`<div class="style"><b>${H.esc(estiloNome(s.nome))}</b><span>${H.esc(s.share)}</span> <span class="muted">${H.t('dos times campeões','of top teams')}</span></div>`).join(''):'';
  main.innerHTML=`
- <p class="lead"><span class="live">${H.t('Atualiza sozinho com o Pikalytics','Updates itself from Pikalytics')}</span><span>${H.t('Dados de','Data from')} ${H.date(M.atualizadoFonte)}</span><span>${H.t('Conferido','Checked')} ${H.ago(M.geradoEm)}</span><a href="${H.esc(M.fonte)}" target="_blank" rel="noopener">${H.esc(M.nome)} ↗</a></p>
+ <p class="lead"><span class="live">${H.t('Atualiza sozinho com o Pikalytics','Updates itself from Pikalytics')}</span><span>${H.t('Dados de','Data from')} ${H.date(M.atualizadoFonte)}</span><span>${H.t('Conferido','Checked')} ${H.ago(SS.conferidoEm||M.geradoEm)}</span><a href="${H.esc(M.fonte)}" target="_blank" rel="noopener">${H.esc(M.nome)} ↗</a></p>
  <h2>${H.t('Os 6 que mais aparecem','The 6 most used')}</h2>
  <div class="podium">${all.slice(0,6).map(p=>card(p,1)).join('')}</div>
  <h2>${H.t('Top 50 da temporada','Season top 50')} <span class="sub">${H.t('toque para ver o set completo','tap to see the full set')}</span></h2>

@@ -7,7 +7,7 @@
 <meta name="description" content="Times que acabaram de ganhar torneios de Pokémon Champions VGC, prontos para copiar e colar no Pokémon Showdown. Atualiza sozinho.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../icone.png?v=17">
-<link rel="stylesheet" href="../hub/hub.css?v=1">
+<link rel="stylesheet" href="../hub/hub.css?v=2">
 <style>
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .fbtn{height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:rgba(11,16,51,.7);font:800 13px/1 Nunito,sans-serif;cursor:pointer}
@@ -50,13 +50,13 @@
 </head>
 <body>
 <main id="main"><p class="muted">…</p></main>
-<script src="../hub/hub.js?v=1"></script>
+<script src="../hub/hub.js?v=2"></script>
 <script>
 (async()=>{
 const H=HUB,$=id=>document.getElementById(id),main=$('main');
-let D=null,filtro='',abertos=new Set();
+let D=null,SS={},filtro='',abertos=new Set();
 H.mount({art:'04-times-prontos',titulo:{pt:'Times prontos',en:'Ready teams'},selo:()=>D?H.t('times campeões da semana','this week\u2019s winning teams'):'',render:draw});
-try{D=await H.json('times.json');}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os times agora. Tente de novo em instantes.','Could not load the teams right now. Please try again shortly.')}</div>`;return;}
+try{[D,SS]=await Promise.all([H.json('times.json'),H.status()]);}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os times agora. Tente de novo em instantes.','Could not load the teams right now. Please try again shortly.')}</div>`;return;}
 const NOMES={tailwind:['Tailwind','Tailwind'],'trick-room':['Trick Room','Trick Room'],sun:['Sol','Sun'],rain:['Chuva','Rain'],sand:['Areia','Sand'],snow:['Neve','Snow'],'perish-trap':['Perish Trap','Perish Trap']};
 const nomeEstilo=k=>{const n=NOMES[k]||[k,k];return H.lang==='pt'?n[0]:n[1];};
 function draw(){if(!D)return;
@@ -69,7 +69,7 @@ function draw(){if(!D)return;
   <div class="sets">${t.sets.map(s=>`<div class="set"><div class="hd">${H.sprite(s.species)}<div><b>${H.esc(s.species)}</b><small>${H.esc(s.item)}</small></div></div><div class="meta">${H.esc(s.ability)}${s.nature?' · '+H.esc(s.nature):''}</div><ul>${s.moves.map(m=>`<li>${H.esc(m)}</li>`).join('')}</ul></div>`).join('')}</div>
   ${t.link?`<p class="muted" style="margin:10px 0 0;font-size:13px">${H.t('Lista original do torneio','Original tournament list')}: <a href="${H.esc(t.link)}" target="_blank" rel="noopener">Limitless ↗</a></p>`:''}</article>`;
  const mini=(t,i)=>`<div class="mini"><span class="r">#${t.rank??i+1}</span><div class="s">${t.pokemon.map(p=>H.sprite(p)).join('')}</div><div class="i">${t.autor?`<b>${H.esc(t.autor)} · ${H.esc(t.record)}</b>${H.esc(t.torneio)}`:`<b>${t.usos} ${H.t('times','teams')}</b>${H.t('vitórias','win rate')} ${H.esc(t.win)}`}</div></div>`;
- main.innerHTML=`<p class="lead"><span class="live">${H.t('Atualiza sozinho com os torneios mais recentes','Updates itself with the latest tournaments')}</span><span>${H.t('Dados de','Data from')} ${H.date(D.atualizadoFonte)}</span><span>${H.t('Conferido','Checked')} ${H.ago(D.geradoEm)}</span><a href="${H.esc(D.fonte)}" target="_blank" rel="noopener">Pikalytics ↗</a></p>
+ main.innerHTML=`<p class="lead"><span class="live">${H.t('Atualiza sozinho com os torneios mais recentes','Updates itself with the latest tournaments')}</span><span>${H.t('Dados de','Data from')} ${H.date(D.atualizadoFonte)}</span><span>${H.t('Conferido','Checked')} ${H.ago(SS.conferidoEm||D.geradoEm)}</span><a href="${H.esc(D.fonte)}" target="_blank" rel="noopener">Pikalytics ↗</a></p>
  <h2>${H.t('Como usar um time','How to use a team')}</h2>
  <div class="how"><div><b>1</b>${H.t('Aperte "Copiar pro Showdown" no time que quiser.','Press "Copy for Showdown" on the team you want.')}</div><div><b>2</b>${H.t('No Showdown, abra o Teambuilder e crie um time novo.','On Showdown, open the Teambuilder and create a new team.')}</div><div><b>3</b>${H.t('Clique em "Import from text", cole e salve.','Click "Import from text", paste and save.')}</div><div><b>4</b>${H.t('Escolha o formato da temporada e jogue.','Pick the season format and play.')} <a href="https://play.pokemonshowdown.com/teambuilder" target="_blank" rel="noopener">${H.t('Abrir o Showdown','Open Showdown')} ↗</a></div></div>
  <p class="muted" style="font-size:13px">${H.t('As listas de torneio mostram golpes, item, habilidade e natureza. Os pontos de status (stat points) não são públicos: ajuste no Showdown.','Tournament lists show moves, item, ability and nature. Stat points are not public: adjust them on Showdown.')}</p>

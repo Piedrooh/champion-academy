@@ -186,8 +186,9 @@ async function writeIfChanged(name, obj) {
   console.log('atualizado:', name); return true;
 }
 
-let slug = null; let erros = 0;
-try { const m = await meta(); slug = m.formato; await writeIfChanged('meta.json', m); } catch (e) { erros++; console.error('META', e.message); }
-try { const t = await times(slug || (await readJson('meta.json'))?.formato); await writeIfChanged('times.json', t); } catch (e) { erros++; console.error('TIMES', e.message); }
-try { const ant = await readJson('regras.json'); if (ant) await writeIfChanged('regras.json', await regras(ant, slug)); } catch (e) { erros++; console.error('REGRAS', e.message); }
+let slug = null; let erros = 0; const falhas = [];
+try { const m = await meta(); slug = m.formato; await writeIfChanged('meta.json', m); } catch (e) { erros++; falhas.push('meta'); console.error('META', e.message); }
+try { const t = await times(slug || (await readJson('meta.json'))?.formato); await writeIfChanged('times.json', t); } catch (e) { erros++; falhas.push('times'); console.error('TIMES', e.message); }
+try { const ant = await readJson('regras.json'); if (ant) await writeIfChanged('regras.json', await regras(ant, slug)); } catch (e) { erros++; falhas.push('regras'); console.error('REGRAS', e.message); }
+await fs.writeFile(new URL('status.json', OUT), JSON.stringify({ conferidoEm: new Date().toISOString(), falhas }) + '\n');
 if (erros === 3) process.exit(1);

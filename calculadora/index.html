@@ -7,7 +7,7 @@
 <meta name="description" content="Calculadora de dano do Pokémon Champions VGC (nível 50, duplas, stat points), com os sets do meta prontos para carregar.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../icone.png?v=17">
-<link rel="stylesheet" href="../hub/hub.css?v=1">
+<link rel="stylesheet" href="../hub/hub.css?v=2">
 <style>
 main{max-width:1380px}
 .wrap{display:grid;grid-template-columns:minmax(300px,1fr) minmax(340px,1.15fr) minmax(300px,1fr);gap:14px;align-items:start}
@@ -66,7 +66,7 @@ table.st{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
 <main id="main"><div class="card loading" id="ld">…</div></main>
 <datalist id="dlS"></datalist><datalist id="dlM"></datalist><datalist id="dlI"></datalist><datalist id="dlA"></datalist>
 <script src="calc.min.js?v=1"></script>
-<script src="../hub/hub.js?v=1"></script>
+<script src="../hub/hub.js?v=2"></script>
 <script>
 (async()=>{
 const H=HUB,$=id=>document.getElementById(id),main=$('main');
@@ -113,7 +113,7 @@ function results(from,to){const A=mon(S[from]),D=mon(S[to]);if(!A||!D)return [];
  return S[from].moves.map((mv,i)=>{if(!mv||!gen.moves.get(H.toID(mv)))return null;
   try{const r=calculate(gen,A,D,new Move(gen,mv,{isCrit:S[from].crit}),field(from));const [lo,hi]=r.range();const hp=D.maxHP();
    let ko='';try{ko=r.kochance().text;}catch(e){}let desc='';try{desc=r.desc();}catch(e){desc=`${mv}: 0-0`;}
-   return {i,mv,type:r.move.type,lo,hi,pl:lo/hp*100,ph:hi/hp*100,ko,desc,cur:D.curHP()/hp*100};}catch(e){return {i,mv,err:true};}}).filter(Boolean);}
+   return {i,mv,type:r.move.type,st:r.move.category==='Status',lo,hi,pl:lo/hp*100,ph:hi/hp*100,ko,desc,cur:D.curHP()/hp*100};}catch(e){return {i,mv,err:true};}}).filter(Boolean);}
 function finalStats(s){const p=mon(s);return p?p.stats:null;}
 function sideHTML(k){const s=S[k],sp=spOf(s.name),mp=metaOf(s.name),st=finalStats(s),L=STL[H.lang];
  const raw=mon(Object.assign({},s,{b:{atk:0,def:0,spa:0,spd:0,spe:0}}));const tot=ST.reduce((a,x)=>a+(+s.sp[x]||0),0);
@@ -132,9 +132,9 @@ function sideHTML(k){const s=S[k],sp=spOf(s.name),mp=metaOf(s.name),st=finalStat
 function resHTML(){const from=dir,to=dir==='a'?'d':'a',list=results(from,to),cur=list.find(r=>r.i===sel[from])||list[0];
  const nA=S.a.name||'?',nD=S.d.name||'?';
  const row=r=>r.err?`<div class="r"><div class="mn">${H.esc(r.mv)}</div><div class="muted">${H.t('Não deu pra calcular esse golpe.','Could not calculate this move.')}</div></div>`:
-  `<div class="r${cur&&cur.i===r.i?' sel':''}" data-i="${r.i}"><div class="top1"><span class="mn">${H.type(r.type)} ${H.esc(r.mv)}</span><span class="pc">${r.pl.toFixed(1)} – ${r.ph.toFixed(1)}%</span></div>
+  `<div class="r${cur&&cur.i===r.i?' sel':''}" data-i="${r.i}"><div class="top1"><span class="mn">${H.type(r.type)} ${H.esc(r.mv)}</span><span class="pc">${r.st?"—":`${r.pl.toFixed(1)} – ${r.ph.toFixed(1)}%`}</span></div>
   <div class="hp"><span class="mx" style="width:${Math.min(100,r.ph)}%"></span><span class="mn2" style="width:${Math.min(100,r.pl)}%"></span></div>
-  <div class="ko ${/OHKO|1 golpe/.test(r.ko)?'k1':/2HKO|2 golpes/.test(r.ko)?'k2':''}">${H.esc(koPT(r.ko))||(r.hi===0?H.t('Não causa dano','No damage'):'')}</div></div>`;
+  <div class="ko ${/OHKO|1 golpe/.test(r.ko)?'k1':/2HKO|2 golpes/.test(r.ko)?'k2':''}">${r.st?H.t('Golpe de status: não causa dano','Status move: deals no damage'):(H.esc(koPT(r.ko))||(r.hi===0?H.t('Não causa dano (imune)','No damage (immune)'):''))}</div></div>`;
  return `<section class="card res"><div class="tabs"><button class="tab${dir==='a'?' on':''}" data-dir="a">${H.esc(nA)} → ${H.esc(nD)}</button><button class="tab${dir==='d'?' on':''}" data-dir="d">${H.esc(nD)} → ${H.esc(nA)}</button></div>
  ${list.length?list.map(row).join(''):`<p class="muted">${H.t('Escolha os Pokémon e os golpes para ver o dano.','Pick the Pokémon and moves to see the damage.')}</p>`}
  ${cur&&!cur.err?`<div class="desc" id="desc">${H.esc(cur.desc)}</div><div class="preset"><button class="mini" id="cpd">${H.t('Copiar texto do cálculo','Copy calc text')}</button><button class="mini" id="swap">${H.t('Trocar os lados','Swap sides')}</button></div>`:''}

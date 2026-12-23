@@ -7,7 +7,7 @@
 <meta name="description" content="A regulação que vale agora no Pokémon Champions VGC: formato, cláusulas, tempos, datas e o que mudou. Atualiza sozinho quando sai regulação nova.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../icone.png?v=17">
-<link rel="stylesheet" href="../hub/hub.css?v=1">
+<link rel="stylesheet" href="../hub/hub.css?v=2">
 <style>
 .hero{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:24px 26px}
 .hero .k{font:800 13px/1 Nunito,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--cyan)}
@@ -48,18 +48,18 @@
 </head>
 <body>
 <main id="main"><p class="muted">…</p></main>
-<script src="../hub/hub.js?v=1"></script>
+<script src="../hub/hub.js?v=2"></script>
 <script>
 (async()=>{
-const H=HUB,$=id=>document.getElementById(id),main=$('main');let R=null;
+const H=HUB,$=id=>document.getElementById(id),main=$('main');let R=null,SS={};
 H.mount({art:'08-regras',titulo:{pt:'Regras da temporada',en:'Season rules'},selo:()=>R?('Regulation '+R.atual.nome):'',render:draw});
-try{R=await H.json('regras.json');}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar as regras agora.','Could not load the rules right now.')}</div>`;return;}
+try{[R,SS]=await Promise.all([H.json('regras.json'),H.status()]);}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar as regras agora.','Could not load the rules right now.')}</div>`;return;}
 const day=s=>new Date(s+'T12:00:00');
 function draw(){if(!R)return;const a=R.atual,hoje=new Date();
  const tot=(day(a.fim)-day(a.inicio))/864e5, foi=Math.min(tot,Math.max(0,(hoje-day(a.inicio))/864e5)), faltam=Math.max(0,Math.ceil((day(a.fim)-hoje)/864e5));
  const L=x=>x?(x[H.lang]||x.pt):'';
  const seg=s=>{const st=day(s.fim)<hoje?'past':day(s.inicio)>hoje?'next':'now';return `<div class="seg ${st}"><b>${H.esc(s.nome)}</b>${H.date(s.inicio,{day:'2-digit',month:'short'})} → ${H.date(s.fim,{day:'2-digit',month:'short',year:'numeric'})}${st==='now'?`<br>${H.t('valendo agora','in force now')}`:st==='next'?`<br>${H.t('próxima','next')}`:''}</div>`;};
- main.innerHTML=`<p class="lead"><span class="live">${H.t('Atualiza sozinho quando sai regulação nova','Updates itself when a new regulation comes out')}</span><span>${H.t('Conferido','Checked')} ${H.ago(R.geradoEm)}</span></p>
+ main.innerHTML=`<p class="lead"><span class="live">${H.t('Atualiza sozinho quando sai regulação nova','Updates itself when a new regulation comes out')}</span><span>${H.t('Conferido','Checked')} ${H.ago(SS.conferidoEm||R.geradoEm)}</span></p>
  <section class="card hero"><div><div class="k">Pokémon Champions · VGC</div><h2>Regulation Set <em>${H.esc(a.nome)}</em></h2><p>${H.esc(L(a.resumo))}</p></div>
   <div class="days"><b>${faltam}</b><span>${H.t(faltam===1?'dia restante':'dias restantes',faltam===1?'day left':'days left')}</span></div>
   <div class="prog"><div class="bar"><i style="width:${(foi/tot*100).toFixed(1)}%"></i></div><div class="ends"><span>${H.t('Começou','Started')} ${H.date(a.inicio)}</span><span>${H.t('Termina','Ends')} ${H.date(a.fim)}</span></div></div></section>

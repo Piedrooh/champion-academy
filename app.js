@@ -130,7 +130,7 @@ const mus = k=>{ try{ if(window.Musica) window.Musica.tocar(k); }catch(e){} };
 function home(){
   B=null; mus('titulo'); document.title=APP+T(' · VGC do zero',' · VGC from scratch');
   app.innerHTML='';
-  const top = h('div',{class:'topbar'}, h('div',{class:'logo'}, h('img',{class:'logoimg',src:'logo.webp',alt:'Champion Academy',width:926,height:438}), h('div',{class:'sub'},T('VGC do zero no Pokémon Champions','VGC from scratch in Pokémon Champions'))), h('div',{class:'sp'}), langBtn(), h('a',{class:'btn manual',href:'manual/'},MANUAL()));
+  const top = h('div',{class:'topbar'}, h('div',{class:'logo'}, h('img',{class:'logoimg',src:'logo.webp',alt:'Champion Academy',width:926,height:438}), h('div',{class:'sub'},T('VGC do zero no Pokémon Champions','VGC from scratch in Pokémon Champions'))), h('div',{class:'sp'}), h('a',{class:'btn ghost small',href:'./'},T('← Hub','← Hub')), langBtn(), h('a',{class:'btn manual',href:'manual/'},MANUAL()));
   const hero = h('div',{class:'hero'}, h('img',{src:'piedro/saudacao.webp',alt:'Piedro'}), h('div',{class:'txt'},
     h('div',{class:'kick'},T('Temporada Reg M-D · Duplas','Reg M-D season · Doubles')),
     h('h1',{html:T('Aprenda VGC <em>jogando batalhas reais</em>','Learn VGC <em>by playing real battles</em>')}),
