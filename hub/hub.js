@@ -11,7 +11,8 @@ H.spriteId=name=>{const n=String(name).toLowerCase().replace(/[’']/g,'').repla
  for(const b of HYPHEN_BASE)if(n===b||n.startsWith(b+'-')){const r=n.slice(b.length+1);return b.replace(/-/g,'')+(r?'-'+r.replace(/-/g,''):'');}
  const i=n.indexOf('-');return i<0?H.toID(n):H.toID(n.slice(0,i))+'-'+H.toID(n.slice(i+1));};
 const SPR='https://play.pokemonshowdown.com/sprites/';
-H.sprite=(name,cls='spr',alt)=>{const id=H.spriteId(name);const base=id.split('-')[0];
+const SPR_FIX={'floette-eternal':'floette'};
+H.sprite=(name,cls='spr',alt)=>{let id=H.spriteId(name);id=SPR_FIX[id]||id;const base=id.split('-')[0];
  const chain=[SPR+'home-centered/'+id+'.png',SPR+'gen5/'+id+'.png',SPR+'home-centered/'+base+'.png'];
  return `<img class="${cls}" src="${chain[0]}" data-f="${chain.slice(1).join('|')}" alt="${H.esc(alt??name)}" loading="lazy" onerror="HUB.fb(this)">`;};
 H.fb=img=>{const f=(img.dataset.f||'').split('|').filter(Boolean);if(!f.length){img.onerror=null;img.style.visibility='hidden';return;}img.src=f.shift();img.dataset.f=f.join('|');};
