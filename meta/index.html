@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel do meta · Champion Academy</title>
+<meta name="description" content="Os Pokémon mais usados na temporada atual de Pokémon Champions VGC, atualizados sozinhos a partir do Pikalytics: golpes, itens, habilidades e parceiros.">
+<meta name="theme-color" content="#0b1033">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../icone.png?v=17">
+<link rel="stylesheet" href="../hub/hub.css?v=1">
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+.tools input{max-width:320px}
+.tools select{max-width:200px}
+.podium{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.pk{position:relative;display:grid;grid-template-columns:64px 1fr;gap:4px 12px;align-items:center;padding:12px 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);cursor:pointer;text-align:left;transition:transform .15s,border-color .15s,box-shadow .15s;width:100%}
+.pk:hover,.pk:focus-visible{transform:translateY(-3px);border-color:var(--lime);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.pk .spr{width:64px;height:64px;grid-row:span 3}
+.pk .rk{position:absolute;top:8px;right:12px;font:800 italic 15px/1 Saira,sans-serif;color:var(--muted)}
+.pk .nm{font:800 17px/1.1 Nunito,sans-serif;padding-right:30px}
+.pk .ty{display:flex;gap:4px}
+.pk .ty .chip{height:18px;font-size:10px;padding:0 7px}
+.pk .us{display:flex;align-items:center;gap:8px;font:800 14px/1 Nunito,sans-serif}
+.pk .us .bar{flex:1}
+.podium .pk{grid-template-columns:1fr;justify-items:center;text-align:center;padding:16px 10px 14px}
+.podium .pk .spr{width:104px;height:104px;grid-row:auto}
+.podium .pk .nm{padding:0;font-size:18px}
+.podium .pk .big{font:800 italic 30px/1 Saira,sans-serif;color:var(--lime)}
+.podium .pk .rk{font-size:22px;color:var(--lime);left:12px;right:auto}
+.podium .pk .wr{font-size:13px;color:var(--muted);font-weight:700}
+.cores{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.core{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.core:last-child{border:0}
+.core .spr{width:48px;height:48px}
+.core .n{flex:1;font-weight:800}
+.core .p{font:800 italic 18px/1 Saira,sans-serif;color:var(--lime)}
+.styles{display:flex;flex-wrap:wrap;gap:10px}
+.style{flex:1 1 160px;padding:14px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.style b{display:block;font:800 italic 20px/1 Saira,sans-serif;margin-bottom:4px}
+.style span{color:var(--lime);font:800 26px/1 Nunito,sans-serif}
+dialog{width:min(860px,96vw);max-height:92vh;padding:0;border:1px solid var(--violet);border-radius:22px;background:linear-gradient(170deg,#1d1760,#0c1036 60%);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(4,6,24,.72);backdrop-filter:blur(3px)}
+.dl{padding:22px 24px 26px;overflow:auto;max-height:92vh}
+.dh{display:grid;grid-template-columns:140px 1fr auto;gap:16px;align-items:center}
+.dh .spr{width:140px;height:140px}
+.dh h3{margin:0 0 6px;font:800 italic 34px/1 Saira,sans-serif}
+.dh .ty{display:flex;gap:6px;margin-bottom:10px}
+.stats{display:flex;gap:22px;flex-wrap:wrap}
+.stats div{font:700 13px/1.2 Nunito,sans-serif;color:var(--muted)}
+.stats b{display:block;font:800 italic 26px/1.1 Saira,sans-serif;color:var(--ink)}
+.x{align-self:start;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:rgba(0,0,0,.25);font-size:22px;cursor:pointer}
+.set{margin:18px 0 6px;padding:16px;border-radius:16px;background:rgba(212,232,58,.07);border:1px solid rgba(212,232,58,.4)}
+.set h4,.col h4{margin:0 0 10px;font:800 13px/1 Nunito,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--lime)}
+.set .row{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:700}
+.set .row em{font-style:normal;color:var(--muted);margin-right:4px}
+.mvs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.mv{padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.06);font-weight:800}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.li{display:grid;grid-template-columns:1fr 54px;gap:4px 10px;align-items:center;margin-bottom:8px;font-weight:700;font-size:14px}
+.li .bar{grid-column:1/-1;height:6px}
+.li span:nth-child(2){text-align:right;color:var(--cyan);font-weight:800}
+.mates{display:flex;flex-wrap:wrap;gap:6px}
+.mate{display:flex;flex-direction:column;align-items:center;width:84px;padding:6px 2px;border-radius:12px;border:1px solid transparent;background:rgba(255,255,255,.04);cursor:pointer;font:700 12px/1.2 Nunito,sans-serif;text-align:center}
+.mate:hover{border-color:var(--lime)}
+.mate .spr{width:56px;height:56px}
+.mate i{font-style:normal;color:var(--cyan);font-weight:800}
+.weak{display:flex;flex-wrap:wrap;gap:6px}
+.weak .chip b{margin-left:4px;font-weight:900}
+.alt{margin-top:14px;font-size:14px;color:var(--muted)}
+.alt b{color:var(--ink)}
+.err{padding:30px;text-align:center}
+@media (max-width:980px){.podium{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.podium{grid-template-columns:repeat(2,1fr)}.cores,.cols{grid-template-columns:1fr}.dh{grid-template-columns:90px 1fr auto}.dh .spr{width:90px;height:90px}.dh h3{font-size:26px}.mvs{grid-template-columns:1fr}.dl{padding:16px}}
+</style>
+</head>
+<body>
+<main id="main"><p class="muted">…</p></main>
+<dialog id="dlg"><div class="dl" id="dlb"></div></dialog>
+<script src="../hub/hub.js?v=1"></script>
+<script>
+(async()=>{
+const H=HUB, $=id=>document.getElementById(id), main=$('main');
+let M=null, TM=null, E=null, q='', tipo='';
+H.mount({art:'03-painel-do-meta',titulo:{pt:'Painel do meta',en:'Meta dashboard'},selo:()=>M?('Reg '+(M.nome.match(/Reg ([A-Z]-[A-Z])/)||[,''])[1]):'',render:draw});
+try{[M,TM,E]=await Promise.all([H.json('meta.json'),H.json('times.json').catch(()=>null),H.especies()]);}catch(e){main.innerHTML=`<div class="card err">${H.t('Não consegui carregar os dados agora. Tente de novo em instantes.','Could not load the data right now. Please try again shortly.')}</div>`;return;}
+const types=n=>{const s=E.especies[H.toID(n)];return s?s.t:[];};
+const pct=v=>(+v).toFixed(1).replace('.',H.lang==='pt'?',':'.')+'%';
+function card(p,big){const ty=types(p.name).map(H.type).join('');
+ if(big)return `<button class="pk" data-n="${H.esc(p.name)}"><span class="rk">#${p.rank}</span>${H.sprite(p.name)}<span class="nm">${H.esc(p.name)}</span><span class="ty">${ty}</span><span class="big">${pct(p.usage)}</span><span class="wr">${H.t('vitórias','win rate')} ${pct(p.win)}</span></button>`;
+ return `<button class="pk" data-n="${H.esc(p.name)}"><span class="rk">#${p.rank}</span>${H.sprite(p.name)}<span class="nm">${H.esc(p.name)}</span><span class="ty">${ty}</span><span class="us"><span class="bar"><i style="width:${Math.min(100,p.usage/M.pokemon[0].usage*100)}%"></i></span>${pct(p.usage)}</span></button>`;}
+function draw(){if(!M)return;
+ const all=M.pokemon, alltypes=[...new Set(all.flatMap(p=>types(p.name)))].sort();
+ const list=all.filter(p=>(!q||H.toID(p.name).includes(H.toID(q)))&&(!tipo||types(p.name).includes(tipo)));
+ const cores=n=>(M.cores[n]||[]).slice(0,6).map(c=>`<div class="core">${c.core.map(x=>H.sprite(x)).join('')}<span class="n">${c.core.map(H.esc).join(' + ')}</span><span class="p">${H.esc(c.usage)}</span></div>`).join('');
+ const est=TM&&TM.estilos?TM.estilos.map(s=>`<div class="style"><b>${H.esc(estiloNome(s.nome))}</b><span>${H.esc(s.share)}</span> <span class="muted">${H.t('dos times campeões','of top teams')}</span></div>`).join(''):'';
+ main.innerHTML=`
+ <p class="lead"><span class="live">${H.t('Atualiza sozinho com o Pikalytics','Updates itself from Pikalytics')}</span><span>${H.t('Dados de','Data from')} ${H.date(M.atualizadoFonte)}</span><span>${H.t('Conferido','Checked')} ${H.ago(M.geradoEm)}</span><a href="${H.esc(M.fonte)}" target="_blank" rel="noopener">${H.esc(M.nome)} ↗</a></p>
+ <h2>${H.t('Os 6 que mais aparecem','The 6 most used')}</h2>
+ <div class="podium">${all.slice(0,6).map(p=>card(p,1)).join('')}</div>
+ <h2>${H.t('Top 50 da temporada','Season top 50')} <span class="sub">${H.t('toque para ver o set completo','tap to see the full set')}</span></h2>
+ <div class="tools"><input id="q" type="search" placeholder="${H.t('Buscar Pokémon…','Search Pokémon…')}" value="${H.esc(q)}"><select id="tp"><option value="">${H.t('Todos os tipos','All types')}</option>${alltypes.map(t=>`<option value="${t}"${t===tipo?' selected':''}>${H.lang==='pt'?H.type(t).replace(/<[^>]+>/g,''):t}</option>`).join('')}</select></div>
+ <div class="grid">${list.map(p=>card(p)).join('')||`<p class="muted">${H.t('Nenhum Pokémon com esse filtro.','No Pokémon match this filter.')}</p>`}</div>
+ <h2>${H.t('Duplas e trios que mais aparecem juntos','Most common pairs and trios')}</h2>
+ <div class="cores"><div class="card">${cores(2)}</div><div class="card">${cores(3)}</div></div>
+ ${est?`<h2>${H.t('Estilos de time que estão ganhando','Team styles that are winning')}</h2><div class="styles">${est}</div><p class="acts"><a class="btn ghost" href="../times/">${H.t('Ver os times campeões','See the winning teams')} →</a></p>`:''}
+ <p class="foot">${H.t('Fonte: Pikalytics (batalhas do Showdown e torneios). Uso = em quantos times o Pokémon aparece.','Source: Pikalytics (Showdown battles and tournaments). Usage = share of teams that bring the Pokémon.')}</p>`;
+ main.querySelectorAll('.pk').forEach(b=>b.onclick=()=>open(b.dataset.n));
+ const qi=$('q');qi.oninput=()=>{q=qi.value;const pos=qi.selectionStart;draw();const n=$('q');n.focus();n.setSelectionRange(pos,pos);};
+ $('tp').onchange=e=>{tipo=e.target.value;draw();};
+ if(dlgOpen)open(dlgOpen,true);
+}
+function estiloNome(n){const pt={'Tailwind':'Tailwind','Trick Room':'Trick Room','Sun':'Sol','Rain':'Chuva','Sand':'Areia','Snow':'Neve','Perish Trap':'Perish Trap'};return H.lang==='pt'?(pt[n]||n):n;}
+function pasteOf(p,b){return [`${p.name}${b.item?' @ '+b.item:''}`,b.ability?`Ability: ${b.ability}`:'','Level: 50',...(b.moves||[]).map(m=>'- '+m)].filter(Boolean).join('\n');}
+let dlgOpen=null;
+function open(name,keep){const p=M.pokemon.find(x=>x.name===name);if(!p)return;dlgOpen=name;
+ const b=p.builds&&p.builds[0]||{item:p.items[0]&&p.items[0][0],ability:p.abilities[0]&&p.abilities[0][0],moves:p.moves.slice(0,4).map(m=>m[0])};
+ const li=arr=>arr.map(([n,v])=>`<div class="li"><span>${H.esc(n)}</span><span>${pct(v)}</span><span class="bar"><i style="width:${v}%"></i></span></div>`).join('');
+ const calc=`../calculadora/?a=${encodeURIComponent(p.name)}&ai=${encodeURIComponent(b.item||'')}&aa=${encodeURIComponent(b.ability||'')}&am=${encodeURIComponent((b.moves||[]).join('|'))}`;
+ const finish=b.best?`<div class="alt">${H.t('Melhor resultado com esse set','Best finish with this set')}: <b>${H.esc(b.best)}</b></div>`:'';
+ const others=(p.builds||[]).slice(1).map((x,i)=>`<div class="alt"><b>${H.t('Set','Set')} ${i+2} (${pct(x.share)})</b>: ${H.esc(x.item)} · ${H.esc(x.ability)} · ${x.moves.map(H.esc).join(', ')}</div>`).join('');
+ $('dlb').innerHTML=`<div class="dh">${H.sprite(p.name)}<div><h3>${H.esc(p.name)}</h3><div class="ty">${types(p.name).map(H.type).join('')}</div><div class="stats"><div><b>${pct(p.usage)}</b>${H.t('dos times','of teams')}</div><div><b>${pct(p.win)}</b>${H.t('de vitórias','win rate')}</div><div><b>#${p.rank}</b>${H.t('no ranking','rank')}</div></div></div><button class="x" id="x" aria-label="${H.t('Fechar','Close')}">×</button></div>
+ <div class="set"><h4>${H.t('Set mais usado','Most used set')}${b.share?` · ${pct(b.share)} ${H.t('dos times','of teams')}`:''}</h4>
+  <div class="row"><span><em>${H.t('Item','Item')}</em>${H.esc(b.item||'—')}</span><span><em>${H.t('Habilidade','Ability')}</em>${H.esc(b.ability||'—')}</span>${b.win?`<span><em>${H.t('Vitórias em torneio','Tournament win rate')}</em>${H.esc(b.win.split(' ')[0])}</span>`:''}</div>
+  <div class="mvs">${(b.moves||[]).map(m=>`<div class="mv">${H.esc(m)}</div>`).join('')}</div>
+  <div class="acts"><button class="btn" id="cp">${H.t('Copiar set pro Showdown','Copy set for Showdown')}</button><a class="btn ghost" href="${calc}">${H.t('Abrir na calculadora','Open in the calculator')}</a></div>${finish}${others}</div>
+ <div class="cols"><div><h4 class="lbl">${H.t('Golpes','Moves')}</h4>${li(p.moves.slice(0,8))}</div><div><h4 class="lbl">${H.t('Itens','Items')}</h4>${li(p.items.slice(0,5))}<h4 class="lbl" style="margin-top:16px">${H.t('Habilidades','Abilities')}</h4>${li(p.abilities)}</div></div>
+ <div class="cols"><div><h4 class="lbl">${H.t('Parceiros mais comuns','Most common partners')}</h4><div class="mates">${p.mates.map(([n,v])=>`<button class="mate" data-n="${H.esc(n)}">${H.sprite(n)}${H.esc(n)}<i>${pct(v)}</i></button>`).join('')}</div></div>
+ <div><h4 class="lbl">${H.t('Toma dano extra de','Weak to')}</h4><div class="weak">${(p.weak||[]).map(([t,x])=>H.type(t).replace('</span>',`<b>${H.esc(x.replace('x','×'))}</b></span>`)).join('')||'—'}</div>
+ <h4 class="lbl" style="margin-top:16px">${H.t('Resiste a','Resists')}</h4><div class="weak">${(p.resist||[]).map(([t])=>H.type(t)).join('')||'—'}</div>
+ ${(p.immune||[]).length?`<h4 class="lbl" style="margin-top:16px">${H.t('Imune a','Immune to')}</h4><div class="weak">${p.immune.map(([t])=>H.type(t)).join('')}</div>`:''}</div></div>`;
+ $('dlb').querySelectorAll('h4.lbl').forEach(h=>{h.style.cssText+=';margin:0 0 10px;font:800 13px/1 Nunito,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--lime)'});
+ $('x').onclick=()=>$('dlg').close();
+ $('cp').onclick=()=>H.copy(pasteOf(p,b),H.t('Set copiado! Cole no Teambuilder do Showdown.','Set copied! Paste it into the Showdown Teambuilder.'));
+ $('dlb').querySelectorAll('.mate').forEach(m=>m.onclick=()=>{if(M.pokemon.find(x=>x.name===m.dataset.n))open(m.dataset.n);else H.toast(H.t('Esse parceiro está fora do top 50.','This partner is outside the top 50.'));});
+ if(!keep||!$('dlg').open){$('dlg').showModal();$('dlb').scrollTop=0;}
+}
+$('dlg').addEventListener('close',()=>{dlgOpen=null;});
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close();});
+H.render();
+const pre=new URLSearchParams(location.search).get('p');if(pre)open(pre);
+})();
+</script>
+</body>
+</html>

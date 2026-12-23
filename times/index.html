@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Times prontos · Champion Academy</title>
+<meta name="description" content="Times que acabaram de ganhar torneios de Pokémon Champions VGC, prontos para copiar e colar no Pokémon Showdown. Atualiza sozinho.">
+<meta name="theme-color" content="#0b1033">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../icone.png?v=17">
+<link rel="stylesheet" href="../hub/hub.css?v=1">
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.fbtn{height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:rgba(11,16,51,.7);font:800 13px/1 Nunito,sans-serif;cursor:pointer}
+.fbtn.on{background:var(--lime);color:var(--navy);border-color:var(--lime)}
+.fbtn small{opacity:.7;margin-left:4px}
+.team{margin-bottom:14px;padding:16px 18px}
+.th{display:grid;grid-template-columns:auto 1fr auto;gap:6px 16px;align-items:center}
+.rk{font:800 italic 34px/1 Saira,sans-serif;color:var(--lime);min-width:56px}
+.who b{font:800 18px/1.2 Nunito,sans-serif}
+.who .rec{margin-left:8px;padding:2px 8px;border-radius:8px;background:rgba(94,227,138,.15);color:var(--green);font-weight:800;font-size:13px}
+.who .tn{color:var(--muted);font-size:13px;font-weight:700}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.tags .chip{background:var(--violet)}
+.six{display:flex;flex-wrap:wrap;gap:2px;margin-top:10px}
+.six .spr{width:66px;height:66px}
+.tacts{display:flex;flex-direction:column;gap:8px}
+.sets{display:none;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.team.open .sets{display:grid}
+.set{padding:12px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-size:14px}
+.set .hd{display:flex;align-items:center;gap:8px}
+.set .hd .spr{width:56px;height:56px}
+.set .hd b{font:800 16px/1.15 Nunito,sans-serif}
+.set .hd small{display:block;color:var(--cyan);font-weight:800}
+.set .meta{color:var(--muted);font-weight:700;margin:6px 0}
+.set ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.set li{padding:4px 8px;border-radius:8px;background:rgba(255,255,255,.06);font-weight:700;font-size:13px}
+.mini{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.mini:last-child{border:0}
+.mini .r{font:800 italic 20px/1 Saira,sans-serif;color:var(--muted)}
+.mini .s{display:flex;flex-wrap:wrap}
+.mini .s .spr{width:46px;height:46px}
+.mini .i{font-size:13px;color:var(--muted);font-weight:700;text-align:right}
+.mini .i b{color:var(--ink);display:block;font-size:14px}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.how div{padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-weight:700;font-size:14px}
+.how b{display:block;font:800 italic 26px/1 Saira,sans-serif;color:var(--lime);margin-bottom:4px}
+@media (max-width:900px){.sets{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.th{grid-template-columns:auto 1fr}.tacts{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.sets{grid-template-columns:1fr}.six .spr{width:50px;height:50px}.mini{grid-template-columns:34px 1fr}.mini .i{grid-column:2;text-align:left}}
+</style>
+</head>
+<body>
+<main id="main"><p class="muted">…</p></main>
+<script src="../hub/hub.js?v=1"></script>
+<script>
+(async()=>{
+const H=HUB,$=id=>document.getElementById(id),main=$('main');
+let D=null,filtro='',abertos=new Set();
+H.mount({art:'04-times-prontos',titulo:{pt:'Times prontos',en:'Ready teams'},selo:()=>D?H.t('times campeões da semana','this week\u2019s winning teams'):'',render:draw});
+try{D=await H.json('times.json');}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os times agora. Tente de novo em instantes.','Could not load the teams right now. Please try again shortly.')}</div>`;return;}
+const NOMES={tailwind:['Tailwind','Tailwind'],'trick-room':['Trick Room','Trick Room'],sun:['Sol','Sun'],rain:['Chuva','Rain'],sand:['Areia','Sand'],snow:['Neve','Snow'],'perish-trap':['Perish Trap','Perish Trap']};
+const nomeEstilo=k=>{const n=NOMES[k]||[k,k];return H.lang==='pt'?n[0]:n[1];};
+function draw(){if(!D)return;
+ const estilos={};D.times.forEach(t=>t.estilos.forEach(e=>estilos[e]=(estilos[e]||0)+1));
+ const ok=t=>!filtro||t.estilos.includes(filtro);
+ const completos=D.times.filter(t=>t.sets&&ok(t)), outros=D.times.filter(t=>!t.sets&&ok(t));
+ const team=t=>`<article class="card team${abertos.has(t.rank)?' open':''}" data-r="${t.rank}"><div class="th"><span class="rk">#${t.rank}</span><div class="who"><b>${H.esc(t.autor)}</b><span class="rec">${H.esc(t.record)}</span><div class="tn">${H.esc(t.torneio)}</div><div class="tags">${t.estilos.map(e=>`<span class="chip">${H.esc(nomeEstilo(e))}</span>`).join('')}</div></div>
+  <div class="tacts"><button class="btn cp">${H.t('Copiar pro Showdown','Copy for Showdown')}</button><button class="btn ghost ver">${abertos.has(t.rank)?H.t('Esconder sets','Hide sets'):H.t('Ver os sets','See the sets')}</button></div></div>
+  <div class="six">${t.pokemon.map(p=>H.sprite(p)).join('')}</div>
+  <div class="sets">${t.sets.map(s=>`<div class="set"><div class="hd">${H.sprite(s.species)}<div><b>${H.esc(s.species)}</b><small>${H.esc(s.item)}</small></div></div><div class="meta">${H.esc(s.ability)}${s.nature?' · '+H.esc(s.nature):''}</div><ul>${s.moves.map(m=>`<li>${H.esc(m)}</li>`).join('')}</ul></div>`).join('')}</div>
+  ${t.link?`<p class="muted" style="margin:10px 0 0;font-size:13px">${H.t('Lista original do torneio','Original tournament list')}: <a href="${H.esc(t.link)}" target="_blank" rel="noopener">Limitless ↗</a></p>`:''}</article>`;
+ const mini=(t,i)=>`<div class="mini"><span class="r">#${t.rank??i+1}</span><div class="s">${t.pokemon.map(p=>H.sprite(p)).join('')}</div><div class="i">${t.autor?`<b>${H.esc(t.autor)} · ${H.esc(t.record)}</b>${H.esc(t.torneio)}`:`<b>${t.usos} ${H.t('times','teams')}</b>${H.t('vitórias','win rate')} ${H.esc(t.win)}`}</div></div>`;
+ main.innerHTML=`<p class="lead"><span class="live">${H.t('Atualiza sozinho com os torneios mais recentes','Updates itself with the latest tournaments')}</span><span>${H.t('Dados de','Data from')} ${H.date(D.atualizadoFonte)}</span><span>${H.t('Conferido','Checked')} ${H.ago(D.geradoEm)}</span><a href="${H.esc(D.fonte)}" target="_blank" rel="noopener">Pikalytics ↗</a></p>
+ <h2>${H.t('Como usar um time','How to use a team')}</h2>
+ <div class="how"><div><b>1</b>${H.t('Aperte "Copiar pro Showdown" no time que quiser.','Press "Copy for Showdown" on the team you want.')}</div><div><b>2</b>${H.t('No Showdown, abra o Teambuilder e crie um time novo.','On Showdown, open the Teambuilder and create a new team.')}</div><div><b>3</b>${H.t('Clique em "Import from text", cole e salve.','Click "Import from text", paste and save.')}</div><div><b>4</b>${H.t('Escolha o formato da temporada e jogue.','Pick the season format and play.')} <a href="https://play.pokemonshowdown.com/teambuilder" target="_blank" rel="noopener">${H.t('Abrir o Showdown','Open Showdown')} ↗</a></div></div>
+ <p class="muted" style="font-size:13px">${H.t('As listas de torneio mostram golpes, item, habilidade e natureza. Os pontos de status (stat points) não são públicos: ajuste no Showdown.','Tournament lists show moves, item, ability and nature. Stat points are not public: adjust them on Showdown.')}</p>
+ <h2>${H.t('Filtrar por estilo','Filter by style')}</h2>
+ <div class="filters"><button class="fbtn${!filtro?' on':''}" data-f="">${H.t('Todos','All')}<small>${D.times.length}</small></button>${Object.entries(estilos).sort((a,b)=>b[1]-a[1]).map(([e,n])=>`<button class="fbtn${filtro===e?' on':''}" data-f="${H.esc(e)}">${H.esc(nomeEstilo(e))}<small>${n}</small></button>`).join('')}</div>
+ <h2>${H.t('Times completos pra copiar','Full teams to copy')} <span class="sub">${completos.length}</span></h2>
+ ${completos.map(team).join('')||`<p class="muted">${H.t('Nenhum time completo com esse estilo agora.','No full team with this style right now.')}</p>`}
+ ${outros.length?`<h2>${H.t('Outros times campeões','More winning teams')} <span class="sub">${outros.length}</span></h2><div class="card">${outros.map(mini).join('')}</div>`:''}
+ ${D.composicoes&&D.composicoes.length&&!filtro?`<h2>${H.t('Os times mais repetidos no Showdown','Most repeated teams on Showdown')}</h2><div class="card">${D.composicoes.slice(0,10).map(mini).join('')}</div>`:''}
+ <p class="foot">${H.t('Fontes: Pikalytics (top teams e uso por time) e Limitless (listas dos torneios).','Sources: Pikalytics (top teams and team usage) and Limitless (tournament lists).')}</p>`;
+ main.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;draw();});
+ main.querySelectorAll('.team').forEach(el=>{const t=D.times.find(x=>x.rank===+el.dataset.r);
+  el.querySelector('.cp').onclick=()=>H.copy(t.paste,H.t('Time copiado! Cole no Teambuilder do Showdown.','Team copied! Paste it into the Showdown Teambuilder.'));
+  el.querySelector('.ver').onclick=()=>{abertos.has(t.rank)?abertos.delete(t.rank):abertos.add(t.rank);el.classList.toggle('open');el.querySelector('.ver').textContent=abertos.has(t.rank)?H.t('Esconder sets','Hide sets'):H.t('Ver os sets','See the sets');};});
+}
+H.render();
+})();
+</script>
+</body>
+</html>
