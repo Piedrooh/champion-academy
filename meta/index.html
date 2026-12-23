@@ -7,7 +7,7 @@
 <meta name="description" content="Os Pokémon mais usados na temporada atual de Pokémon Champions VGC, atualizados sozinhos a partir do Pikalytics: golpes, itens, habilidades e parceiros.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../icone.png?v=17">
-<link rel="stylesheet" href="../hub/hub.css?v=2">
+<link rel="stylesheet" href="../hub/hub.css?v=3">
 <style>
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
 .tools input{max-width:320px}
@@ -72,13 +72,13 @@ dialog::backdrop{background:rgba(4,6,24,.72);backdrop-filter:blur(3px)}
 .alt b{color:var(--ink)}
 .err{padding:30px;text-align:center}
 @media (max-width:980px){.podium{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:640px){.podium{grid-template-columns:repeat(2,1fr)}.cores,.cols{grid-template-columns:1fr}.dh{grid-template-columns:90px 1fr auto}.dh .spr{width:90px;height:90px}.dh h3{font-size:26px}.mvs{grid-template-columns:1fr}.dl{padding:16px}}
+@media (max-width:640px){.podium{grid-template-columns:repeat(2,1fr)}.cores,.cols{grid-template-columns:1fr}.dh{grid-template-columns:80px 1fr auto;gap:10px}.dh .spr{width:80px;height:80px}.dh h3{font-size:24px}.stats{gap:12px;flex-wrap:nowrap}.stats b{font-size:19px}.stats div{font-size:11px}.pk .nm{font-size:16px}.mvs{grid-template-columns:1fr}.dl{padding:16px}}
 </style>
 </head>
 <body>
 <main id="main"><p class="muted">…</p></main>
 <dialog id="dlg"><div class="dl" id="dlb"></div></dialog>
-<script src="../hub/hub.js?v=2"></script>
+<script src="../hub/hub.js?v=3"></script>
 <script>
 (async()=>{
 const H=HUB, $=id=>document.getElementById(id), main=$('main');

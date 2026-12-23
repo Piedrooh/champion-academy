@@ -7,7 +7,7 @@
 <meta name="description" content="Calculadora de dano do Pokémon Champions VGC (nível 50, duplas, stat points), com os sets do meta prontos para carregar.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../icone.png?v=17">
-<link rel="stylesheet" href="../hub/hub.css?v=2">
+<link rel="stylesheet" href="../hub/hub.css?v=3">
 <style>
 main{max-width:1380px}
 .wrap{display:grid;grid-template-columns:minmax(300px,1fr) minmax(340px,1.15fr) minmax(300px,1fr);gap:14px;align-items:start}
@@ -59,14 +59,16 @@ table.st{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
 .note{font-size:12px;color:var(--muted);font-weight:700;margin-top:10px}
 .loading{padding:40px;text-align:center;font-weight:800}
 @media (max-width:1100px){.wrap{grid-template-columns:1fr 1fr}.res{grid-column:1/-1;grid-row:1;position:static}}
-@media (max-width:680px){.wrap{grid-template-columns:1fr}}
+@media (max-width:680px){.wrap{grid-template-columns:1fr}.r .pc{font-size:19px}.r .mn{font-size:15px}.res{padding:12px}.tab{font-size:12px;height:46px;line-height:1.15;padding:0 6px}}
+.jump{display:none;gap:6px;margin:0 0 10px}
+@media (max-width:1100px){.jump{display:flex}.jump .mini{flex:1}}
 </style>
 </head>
 <body>
 <main id="main"><div class="card loading" id="ld">…</div></main>
 <datalist id="dlS"></datalist><datalist id="dlM"></datalist><datalist id="dlI"></datalist><datalist id="dlA"></datalist>
 <script src="calc.min.js?v=1"></script>
-<script src="../hub/hub.js?v=2"></script>
+<script src="../hub/hub.js?v=3"></script>
 <script>
 (async()=>{
 const H=HUB,$=id=>document.getElementById(id),main=$('main');
@@ -135,7 +137,7 @@ function resHTML(){const from=dir,to=dir==='a'?'d':'a',list=results(from,to),cur
   `<div class="r${cur&&cur.i===r.i?' sel':''}" data-i="${r.i}"><div class="top1"><span class="mn">${H.type(r.type)} ${H.esc(r.mv)}</span><span class="pc">${r.st?"—":`${r.pl.toFixed(1)} – ${r.ph.toFixed(1)}%`}</span></div>
   <div class="hp"><span class="mx" style="width:${Math.min(100,r.ph)}%"></span><span class="mn2" style="width:${Math.min(100,r.pl)}%"></span></div>
   <div class="ko ${/OHKO|1 golpe/.test(r.ko)?'k1':/2HKO|2 golpes/.test(r.ko)?'k2':''}">${r.st?H.t('Golpe de status: não causa dano','Status move: deals no damage'):(H.esc(koPT(r.ko))||(r.hi===0?H.t('Não causa dano (imune)','No damage (immune)'):''))}</div></div>`;
- return `<section class="card res"><div class="tabs"><button class="tab${dir==='a'?' on':''}" data-dir="a">${H.esc(nA)} → ${H.esc(nD)}</button><button class="tab${dir==='d'?' on':''}" data-dir="d">${H.esc(nD)} → ${H.esc(nA)}</button></div>
+ return `<section class="card res"><div class="jump"><button class="mini" data-go="att">${H.t('Mudar atacante','Edit attacker')} ↓</button><button class="mini" data-go="def">${H.t('Mudar defensor','Edit defender')} ↓</button></div><div class="tabs"><button class="tab${dir==='a'?' on':''}" data-dir="a">${H.esc(nA)} → ${H.esc(nD)}</button><button class="tab${dir==='d'?' on':''}" data-dir="d">${H.esc(nD)} → ${H.esc(nA)}</button></div>
  ${list.length?list.map(row).join(''):`<p class="muted">${H.t('Escolha os Pokémon e os golpes para ver o dano.','Pick the Pokémon and moves to see the damage.')}</p>`}
  ${cur&&!cur.err?`<div class="desc" id="desc">${H.esc(cur.desc)}</div><div class="preset"><button class="mini" id="cpd">${H.t('Copiar texto do cálculo','Copy calc text')}</button><button class="mini" id="swap">${H.t('Trocar os lados','Swap sides')}</button></div>`:''}
  <div class="field"><span class="lb">${H.t('Campo','Field')}</span>
@@ -169,6 +171,7 @@ function wireRes(){
  main.querySelectorAll('.r[data-i]').forEach(r=>r.onclick=()=>{sel[dir]=+r.dataset.i;refreshRes();});
  main.querySelectorAll('[data-fl]').forEach(el=>el.addEventListener('change',()=>{F[el.dataset.fl]=el.type==='checkbox'?el.checked:el.value;refreshRes();}));
  const c=$('cpd');if(c)c.onclick=()=>H.copy($('desc').textContent);
+ main.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>main.querySelector('.side.'+b.dataset.go).scrollIntoView({behavior:'smooth'}));
  const sw=$('swap');if(sw)sw.onclick=()=>{[S.a,S.d]=[S.d,S.a];build();};}
 build();
 })();

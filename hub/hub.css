@@ -47,5 +47,5 @@ option{background:var(--navy2)}
 .toast.on{opacity:1;transform:translateX(-50%)}
 .foot{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
 .t-normal{background:#9a9a7a}.t-fire{background:#ee7f30}.t-water{background:#5f8fee}.t-electric{background:#e8c51e;color:#2a2400}.t-grass{background:#6cbf43}.t-ice{background:#79cfcf;color:#062a2a}.t-fighting{background:#c1312a}.t-poison{background:#9b3f9b}.t-ground{background:#d9b763;color:#2b2208}.t-flying{background:#9a85ec}.t-psychic{background:#f5567e}.t-bug{background:#a3b31e}.t-rock{background:#b49c3a}.t-ghost{background:#6b5897}.t-dragon{background:#6e3df5}.t-dark{background:#6d5848}.t-steel{background:#b3b3cc;color:#1d1d2b}.t-fairy{background:#e690ad;color:#3a0b1c}
-@media (max-width:640px){.top{padding:8px 10px;gap:8px}.top .back span{display:none}.top .back{padding:0 10px}.top h1 small{display:none}.tbtn{padding:0 10px}main{padding:16px 12px 70px}}
+@media (max-width:640px){.top{padding:8px 10px;gap:8px}.top .back span{display:none}.top .back{padding:0 8px}.top h1{font-size:19px;white-space:normal;line-height:1.05}.top h1 small{display:none}.tbtn{padding:0 10px}.tbtn .ml{display:none}#hbMus{font-size:17px;width:40px;padding:0}main{padding:16px 12px 70px}h2{font-size:21px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

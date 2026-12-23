@@ -49,7 +49,7 @@ H.render=()=>{const p=H.page;document.documentElement.lang=H.lang==='pt'?'pt-BR'
  document.getElementById('hbBack').textContent=H.t('Hub','Hub');
  document.getElementById('hbTitle').innerHTML=H.esc(p.titulo[H.lang])+(p.selo?`<small>${H.esc(typeof p.selo==='function'?p.selo():p.selo)}</small>`:'');
  document.title=p.titulo[H.lang]+' · Champion Academy';
- const m=document.getElementById('hbMus');m.textContent=H.musicOn?H.t('♪ Música ligada','♪ Music on'):H.t('♪ Música desligada','♪ Music off');m.classList.toggle('off',!H.musicOn);
+ const m=document.getElementById('hbMus');m.innerHTML='♪<span class="ml"> '+(H.musicOn?H.t('Música ligada','Music on'):H.t('Música desligada','Music off'))+'</span>';m.title=H.musicOn?H.t('Desligar a música','Turn music off'):H.t('Ligar a música','Turn music on');m.classList.toggle('off',!H.musicOn);
  document.querySelectorAll('#hbLang b').forEach(b=>b.classList.toggle('on',b.dataset.l===H.lang));
  if(p.render)p.render();};
 })();
