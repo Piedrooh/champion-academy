@@ -87,8 +87,9 @@ const L=(a)=>H.lang==='pt'?a[0]:a[1];
 const dayIdx=()=>{const d=new Date();return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/864e5)%P.length;};
 const st={pi:dayIdx(),pick:null,tp:{team:null,src:'',rival:null,sel:[],done:false}};
 let E,M,T;
-H.mount({art:'02-academia',titulo:{pt:'Treino',en:'Training'},selo:()=>tab==='puzzle'?H.t('Puzzle de turno','Turn puzzle'):H.t('Team preview','Team preview'),render:()=>draw()});
 const hpColor=h=>h>50?'#5ee38a':h>20?'#f6c35a':'#ff6b6b';
+let ready=false;
+H.mount({art:'10-treino',titulo:{pt:'Treino',en:'Training'},selo:()=>tab==='puzzle'?H.t('Puzzle de turno','Turn puzzle'):H.t('Team preview','Team preview'),render:()=>{if(ready)draw();}});
 
 // ---------- puzzles ----------
 function monHTML(m,foe){return `<div class="mn${m.me?' act':''}">${H.sprite(m.n)}<b>${H.esc(m.n)}</b><small>${H.esc(m.i||'')} · ${m.hp}%</small><div class="hpb"><i style="width:${m.hp}%;background:${hpColor(m.hp)}"></i></div>${m.note?`<span class="note" style="grid-column:1/-1">${H.esc(L(m.note))}</span>`:''}</div>`;}
@@ -161,10 +162,10 @@ function wirePreview(){
  const an=$('ana');if(an)an.onclick=()=>{if(st.tp.sel.length!==4)return;an.textContent=H.t('Calculando…','Calculating…');setTimeout(()=>{st.tp.done=true;draw();const h=main.querySelectorAll('h2');if(h.length)h[h.length-1].scrollIntoView({behavior:'smooth'});},30);};
  const c=$('clr');if(c)c.onclick=()=>{st.tp.sel=[];st.tp.done=false;draw();};}
 
-function draw(){main.innerHTML=`<div class="tabs"><button class="tab${tab==='puzzle'?' on':''}" data-t="puzzle" type="button">🧩 ${H.t('Puzzle do dia','Daily puzzle')}</button><button class="tab${tab==='preview'?' on':''}" data-t="preview" type="button">👀 ${H.t('Team preview','Team preview')}</button></div>${tab==='puzzle'?puzzleHTML():previewHTML()}`;
+function draw(){if(!ready)return;main.innerHTML=`<div class="tabs"><button class="tab${tab==='puzzle'?' on':''}" data-t="puzzle" type="button">🧩 ${H.t('Puzzle do dia','Daily puzzle')}</button><button class="tab${tab==='preview'?' on':''}" data-t="preview" type="button">👀 ${H.t('Team preview','Team preview')}</button></div>${tab==='puzzle'?puzzleHTML():previewHTML()}`;
  main.querySelectorAll('.tab').forEach(b=>b.onclick=async()=>{tab=b.dataset.t;history.replaceState(null,'',tab==='preview'?'#preview':'#');H.render();if(tab==='preview'&&!E){try{await data();}catch(e){}H.render();}});
  if(tab==='puzzle')wirePuzzle();else wirePreview();}
-H.render();
+ready=true;H.render();
 if(tab==='preview'){try{await data();}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os dados agora.','Could not load the data right now.')}</div>`;return;}H.render();}
 })();
 </script>

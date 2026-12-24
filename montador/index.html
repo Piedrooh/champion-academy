@@ -100,7 +100,7 @@ textarea{width:100%;min-height:160px;font:600 13px/1.4 ui-monospace,Consolas,mon
 const H=HUB,V=VGC,$=id=>document.getElementById(id),main=$('main');
 let E,M,T;let tab=location.hash==='#raiox'?'raiox':'sugerir';
 const st={seeds:['',''],style:'auto',opts:null,raiox:null,src:'',paste:'',spd:'normal',busy:false};
-H.mount({art:'04-times-prontos',titulo:{pt:'Montador de times',en:'Team builder'},selo:()=>tab==='raiox'?H.t('Raio-X do time','Team X-ray'):H.t('Sugestões pro meta atual','Suggestions for the current meta'),render:()=>{if(M)draw();}});
+H.mount({art:'09-montador',titulo:{pt:'Montador de times',en:'Team builder'},selo:()=>tab==='raiox'?H.t('Raio-X do time','Team X-ray'):H.t('Sugestões pro meta atual','Suggestions for the current meta'),render:()=>{if(M)draw();}});
 try{[E,M,T]=await Promise.all([H.especies(),H.json('meta.json'),H.json('times.json').catch(()=>null)]);}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os dados agora. Tente de novo em instantes.','Could not load the data right now. Please try again shortly.')}</div>`;return;}
 V.init({calc:window.calc,E,M,T});
 $('dlS').innerHTML=[...M.pokemon.map(p=>p.name),...Object.values(E.especies).map(s=>s.n).filter(n=>!/-Mega/.test(n)&&!M.pokemon.some(p=>p.name===n))].map(n=>`<option value="${H.esc(n)}">`).join('');
