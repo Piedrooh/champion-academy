@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png?v=17"><link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=17"><link rel="shortcut icon" href="favicon.ico?v=17"><link rel="apple-touch-icon" href="hub/app-180.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
 <title>Champion Academy · Hub</title>
-<meta name="claude:search" content="Menu inicial do Champion Academy, um site para aprender VGC de Pokémon Champions. O logo fica no centro com sete atalhos em volta, como um menu de DVD: Academia, Painel do meta, Times prontos, Manual, Arena, Calculadora de dano e Regras da temporada. Cada opção troca a arte de fundo em fade e toca a música do título em loop.">
+<meta name="claude:search" content="Menu inicial do Champion Academy, um site para aprender VGC de Pokémon Champions. O logo fica no centro com nove atalhos em volta, como um menu de DVD: Academia, Painel do meta, Times prontos, Montador de times, Manual, Arena, Calculadora de dano, Treino e Regras da temporada. Cada opção troca a arte de fundo em fade e toca a música do título em loop.">
 <style>
 @font-face{font-family:Saira;src:url(fonts/saira-latin-800-italic.woff2) format('woff2');font-weight:800;font-style:italic}
 @font-face{font-family:Nunito;src:url(fonts/nunito-latin-700-normal.woff2) format('woff2');font-weight:700}
@@ -79,13 +79,15 @@ svg.lines line.on{stroke:var(--lime);stroke-width:3}
 <script>
 {
 const OPTS=[
- {k:'academia',art:'02-academia',x:640,y:105,href:'academia.html',pt:['ACADEMIA','Comece do zero com o Piedro: Aula 0, cinco batalhas guiadas e o modo desafio.'],en:['ACADEMY','Start from zero with Piedro: Lesson 0, five guided battles and challenge mode.']},
- {k:'meta',art:'03-painel-do-meta',x:270,y:215,href:'meta/',pt:['PAINEL DO META','Quem domina a temporada agora: os 50 mais usados, com golpes, itens e parceiros.'],en:['META DASHBOARD','Who rules the season right now: the top 50 Pokémon, with moves, items and partners.']},
- {k:'times',art:'04-times-prontos',x:232,y:365,href:'times/',pt:['TIMES PRONTOS','Times que acabaram de ganhar torneios, prontos pra copiar e jogar no Showdown.'],en:['READY TEAMS','Teams that just won tournaments, ready to copy and play on Showdown.']},
- {k:'manual',art:'05-manual',x:270,y:515,href:'manual/',pt:['MANUAL','Todas as regras e mecânicas do VGC explicadas passo a passo.'],en:['MANUAL','Every VGC rule and mechanic explained step by step.']},
- {k:'arena',art:'06-arena',x:1010,y:215,href:'https://play.pokemonshowdown.com/',ext:1,pt:['ARENA','Hora da batalha de verdade: abre o Pokémon Showdown numa aba nova.'],en:['ARENA','Time for a real battle: opens Pokémon Showdown in a new tab.']},
- {k:'calc',art:'07-calculadora',x:1048,y:365,href:'calculadora/',pt:['CALCULADORA DE DANO','Descubra se o golpe nocauteia antes de apertar o botão.'],en:['DAMAGE CALCULATOR','Find out if a move knocks out before you press the button.']},
- {k:'regras',art:'08-regras',x:1010,y:515,href:'regras/',pt:['REGRAS DA TEMPORADA','A regulação que vale agora, as datas e o que mudou.'],en:['SEASON RULES','The regulation in force now, its dates and what changed.']}
+ {k:'academia',art:'02-academia',x:640,y:95,href:'academia.html',pt:['ACADEMIA','Comece do zero com o Piedro: Aula 0, cinco batalhas guiadas e o modo desafio.'],en:['ACADEMY','Start from zero with Piedro: Lesson 0, five guided battles and challenge mode.']},
+ {k:'meta',art:'03-painel-do-meta',x:270,y:190,href:'meta/',pt:['PAINEL DO META','Quem domina a temporada agora: os 50 mais usados, com golpes, itens e parceiros.'],en:['META DASHBOARD','Who rules the season right now: the top 50 Pokémon, with moves, items and partners.']},
+ {k:'times',art:'04-times-prontos',x:232,y:310,href:'times/',pt:['TIMES PRONTOS','Times que acabaram de ganhar torneios, prontos pra copiar e jogar no Showdown.'],en:['READY TEAMS','Teams that just won tournaments, ready to copy and play on Showdown.']},
+ {k:'montador',art:'09-montador',x:232,y:430,href:'montador/',pt:['MONTADOR DE TIMES','Um botão sugere times pro meta atual, e o raio-x mostra os pontos fracos do seu.'],en:['TEAM BUILDER','One button suggests teams for the current meta, and the X-ray shows your team’s weak spots.']},
+ {k:'manual',art:'05-manual',x:270,y:550,href:'manual/',pt:['MANUAL','Todas as regras e mecânicas do VGC explicadas passo a passo.'],en:['MANUAL','Every VGC rule and mechanic explained step by step.']},
+ {k:'arena',art:'06-arena',x:1010,y:190,href:'https://play.pokemonshowdown.com/',ext:1,pt:['ARENA','Hora da batalha de verdade: abre o Pokémon Showdown numa aba nova.'],en:['ARENA','Time for a real battle: opens Pokémon Showdown in a new tab.']},
+ {k:'calc',art:'07-calculadora',x:1048,y:310,href:'calculadora/',pt:['CALCULADORA DE DANO','Descubra se o golpe nocauteia antes de apertar o botão.'],en:['DAMAGE CALCULATOR','Find out if a move knocks out before you press the button.']},
+ {k:'treino',art:'10-treino',x:1048,y:430,href:'treino/',pt:['TREINO','Um puzzle de turno por dia e o treino de team preview: escolha 4 e compare.'],en:['TRAINING','A daily turn puzzle and team preview practice: pick 4 and compare.']},
+ {k:'regras',art:'08-regras',x:1010,y:550,href:'regras/',pt:['REGRAS DA TEMPORADA','A regulação que vale agora, as datas e o que mudou.'],en:['SEASON RULES','The regulation in force now, its dates and what changed.']}
 ];
 const T={pt:{on:'\u266A Música ligada',off:'\u266A Música desligada',soon:'Em breve',soonMsg:'Essa parte ainda está sendo montada. Volte logo!',hint:'<kbd>\u2191</kbd> <kbd>\u2193</kbd> escolher \u00b7 <kbd>Enter</kbd> entrar'},
          en:{on:'\u266A Music on',off:'\u266A Music off',soon:'Soon',soonMsg:'This part is still being built. Come back soon!',hint:'<kbd>\u2191</kbd> <kbd>\u2193</kbd> choose \u00b7 <kbd>Enter</kbd> open'}};

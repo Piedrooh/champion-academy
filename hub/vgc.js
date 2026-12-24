@@ -19,7 +19,7 @@ function megaFor0(name,item){const base=V.spOf(name);if(!base)return name;if(!V.
  const suf=(item.match(/ ([XYZ])$/)||[])[1];const stem=toID(item).slice(0,4);const bn=base.base||base.n;
  const megas=Object.values(E.especies).filter(s=>/-Mega/.test(s.n)&&(s.base===bn||toID(s.n).startsWith(stem)));if(!megas.length)return base.n;
  return (suf&&megas.find(s=>s.n.endsWith('-'+suf)))?.n||megas.find(s=>/-Mega$/.test(s.n))?.n||megas[0].n;}
-V.baseName=n=>{const sp=V.spOf(n);if(!sp)return n;if(/-Mega/.test(sp.n)&&sp.base)return sp.base;return sp.n;};
+V.baseName=n=>{let sp=V.spOf(n);if(!sp){const b=String(n).replace(/-Mega(-[XYZ])?$/,'');sp=V.spOf(b);if(!sp)return n;}if(/-Mega/.test(sp.n)&&sp.base)return sp.base;return sp.n;};
 const mv=n=>{try{return G.moves.get(toID(n));}catch(e){return null;}};
 V.move=mv;
 V.isDamaging=n=>{const m=mv(n);return !!m&&m.category&&m.category!=='Status'&&(m.basePower>0||/seismictoss|nightshade|superfang|ruination/.test(m.id));};
@@ -43,7 +43,8 @@ V.spreadFor=(name,moves,style)=>{const sp=V.spOf(name);if(!sp)return{nature:'Ser
 // Builds do meta de um Pokémon (os mais usados primeiro).
 V.builds=name=>{const mp=V.metaOf(name);if(!mp)return[];const out=(mp.builds||[]).map(b=>({item:b.item,ability:b.ability,moves:b.moves.slice(0,4),share:b.share||0}));
  if(!out.length)out.push({item:(mp.items[0]||[''])[0],ability:(mp.abilities[0]||[''])[0],moves:mp.moves.slice(0,4).map(m=>m[0]),share:100});return out;};
-V.setFrom=(name,build,style)=>{const b=build||V.builds(name)[0]||{item:'',ability:(V.spOf(name)||{a:['']}).a[0],moves:[]};const base=V.baseName(name);
+V.setFrom=(name,build,style)=>{if(!build&&/-Mega/.test(name)){const bs=V.builds(V.baseName(name));build=bs.find(x=>V.isMega(x.item));if(!build){const mp=V.metaOf(V.baseName(name));const it=mp&&(mp.items||[]).map(i=>i[0]).find(V.isMega);if(it)build={...(bs[0]||{ability:'',moves:[]}),item:it};}}
+ const b=build||V.builds(name)[0]||{item:'',ability:(V.spOf(name)||{a:['']}).a[0],moves:[]};const base=V.baseName(name);
  const sp=V.spreadFor(V.megaFor(base,b.item),b.moves,style);return{name:base,item:b.item||'',ability:b.ability||'',nature:sp.nature,sp:sp.sp,moves:[...b.moves]};};
 
 // ---------- calculadora ----------
