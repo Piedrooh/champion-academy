@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guias · Champion Academy</title>
+<meta name="description" content="Guia de cada Pokémon do meta de Pokémon Champions VGC: função no time, como jogar, melhores parceiros, quem bate nele e quem ele vence. Atualiza sozinho com o Pikalytics.">
+<meta name="theme-color" content="#0b1033">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../hub/hub.css?v=4">
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}.tools input{max-width:320px}
+.tg{margin:0 0 22px}
+.tg h3{display:flex;align-items:center;gap:10px;margin:0 0 10px;font:800 italic 22px/1 Saira,sans-serif}
+.tl{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;font:800 italic 24px/1 Saira,sans-serif;color:#0b1033}
+.tl.S{background:#ff6b6b}.tl.A{background:#ffb347}.tl.B{background:#d4e83a}.tl.C{background:#5ee0a0}.tl.D{background:#7aa7ff}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.mi{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px 10px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);font:800 13px/1.15 Nunito,sans-serif;text-align:center;transition:transform .15s,border-color .15s}
+.mi:hover,.mi:focus-visible{transform:translateY(-3px);border-color:var(--lime)}
+.mi .spr{width:64px;height:64px}
+.mi small{color:var(--muted);font-weight:700}
+.gh{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;margin-bottom:6px}
+.gh .spr{width:150px;height:150px}
+.gh h2{margin:0 0 6px;font:800 italic 38px/1 Saira,sans-serif;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.gh .ty{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.stats{display:flex;gap:22px;flex-wrap:wrap}
+.stats div{font:700 13px/1.2 Nunito,sans-serif;color:var(--muted)}
+.stats b{display:block;font:800 italic 26px/1.1 Saira,sans-serif;color:var(--ink)}
+.mv{font:800 13px/1 Nunito,sans-serif;padding:4px 10px;border-radius:12px}
+.mv.up{background:rgba(94,224,160,.16);color:#5ee0a0}.mv.dn{background:rgba(255,107,107,.16);color:#ff8a8a}
+.role{margin:16px 0 0;padding:16px 18px;border-radius:16px;background:rgba(212,232,58,.07);border:1px solid rgba(212,232,58,.4)}
+.role p{margin:0 0 10px;font:800 19px/1.35 Nunito,sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.rc{display:inline-flex;align-items:center;height:26px;padding:0 11px;border-radius:13px;background:rgba(56,225,255,.12);border:1px solid rgba(56,225,255,.45);font:800 12px/1 Nunito,sans-serif;color:var(--cyan)}
+.sec{margin-top:26px}
+.sec>h3{margin:0 0 12px;font:800 13px/1 Nunito,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--lime)}
+.tips{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.tips li{padding:11px 14px;border-radius:12px;background:rgba(255,255,255,.05);line-height:1.45}
+.tips li b{color:var(--ink)}
+.tips li .k{display:inline-block;min-width:0;margin-right:6px;font-weight:900;color:var(--cyan)}
+.set{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:700}
+.set em{font-style:normal;color:var(--muted);margin-right:4px}
+.mvs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.mvs div{padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.06);font-weight:800}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pl{display:grid;gap:6px}
+.pr{display:grid;grid-template-columns:48px 1fr auto;gap:10px;align-items:center;padding:6px 10px 6px 4px;border-radius:12px;background:rgba(255,255,255,.04);text-decoration:none;color:var(--ink)}
+a.pr:hover{background:rgba(212,232,58,.1)}
+.pr .spr{width:48px;height:48px}
+.pr b{display:block;font:800 15px/1.15 Nunito,sans-serif}
+.pr small{display:block;color:var(--muted);font-weight:700;font-size:12px;line-height:1.3}
+.pr .v{font:800 italic 18px/1 Saira,sans-serif;color:var(--lime);text-align:right}
+.pr .v.bad{color:#ff8a8a}.pr .v.good{color:#5ee0a0}
+.weak{display:flex;flex-wrap:wrap;gap:6px}.weak .chip b{margin-left:4px;font-weight:900}
+.spd{display:grid;gap:4px}
+.sr{display:grid;grid-template-columns:40px 1fr auto;gap:10px;align-items:center;padding:3px 8px;border-radius:10px;font-weight:700}
+.sr .spr{width:36px;height:36px}
+.sr.me{background:rgba(212,232,58,.16);border:1px solid var(--lime)}
+.sr .n{font:800 italic 17px/1 Saira,sans-serif}
+.note{color:var(--muted);font-size:13px;margin:8px 0 0}
+.trend{display:flex;align-items:flex-end;gap:6px;height:70px;margin-top:6px}
+.trend i{flex:1;max-width:46px;border-radius:6px 6px 0 0;background:var(--violet);position:relative}
+.trend i span{position:absolute;top:-18px;left:0;right:0;text-align:center;font:800 11px/1 Nunito,sans-serif;color:var(--muted);font-style:normal}
+.trend i:last-child{background:var(--lime)}
+.err{padding:30px;text-align:center}
+.back2{display:inline-flex;margin:0 0 14px;color:var(--cyan);font-weight:800;text-decoration:none}
+@media (max-width:700px){.cols{grid-template-columns:1fr}.gh{grid-template-columns:90px 1fr;gap:12px}.gh .spr{width:90px;height:90px}.gh h2{font-size:26px}.stats{gap:6px 16px}.stats b{font-size:19px}.stats div{font-size:11px}.mvs{grid-template-columns:1fr}.role p{font-size:16px}.mini{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}}
+</style>
+</head>
+<body>
+<main id="main"><p class="muted">…</p></main>
+<script src="../hub/hub.js?v=5"></script>
+<script src="../calculadora/calc.min.js?v=1"></script>
+<script src="../hub/vgc.js?v=3"></script>
+<script src="dicas.js?v=1"></script>
+<script>
+(async()=>{
+const H=HUB,V=VGC,D=window.DICAS,$=id=>document.getElementById(id),main=$('main');
+let E,M,T,G,TL,HI,q='';
+const cur=()=>new URLSearchParams(location.search).get('p');
+H.mount({art:'03-painel-do-meta',titulo:{pt:'Guias',en:'Guides'},selo:()=>cur()||H.t('Cada Pokémon do meta','Every meta Pokémon'),render:()=>{if(G)draw();}});
+try{[E,M,T,G,TL,HI]=await Promise.all([H.especies(),H.json('meta.json'),H.json('times.json').catch(()=>null),H.json('guias.json'),H.json('tier.json'),H.json('tier-historico.json').catch(()=>null)]);}
+catch(e){main.innerHTML=`<div class="card err">${H.t('Não consegui carregar os dados agora. Tente de novo em instantes.','Could not load the data right now. Please try again shortly.')}</div>`;return;}
+V.init({calc:window.calc,E,M,T});
+const L=(pt,en)=>H.lang==='pt'?pt:en, D2=a=>a?(H.lang==='pt'?a[0]:a[1]):'';
+const pct=v=>v==null?'—':(+v).toFixed(1).replace(/\.0$/,'').replace('.',H.lang==='pt'?',':'.')+'%';
+const tierOf={};for(const k of 'SABCD')(TL.tiers[k]||[]).forEach(p=>tierOf[p.name]={...p,tier:k});
+const moveOf={};for(const p of [...TL.sobe,...TL.cai])moveOf[p.name]=p;
+const names=()=>{const s=new Set([...Object.keys(tierOf),...M.pokemon.map(p=>p.name)]);return [...s].filter(n=>G.pokemon[n]||V.metaOf(n));};
+const link=n=>`?p=${encodeURIComponent(n)}`;
+const typePT=t=>H.lang==='pt'?V.typePT(t):t;
+const BERRY={'Shuca Berry':'Ground','Chople Berry':'Fighting','Occa Berry':'Fire','Colbur Berry':'Dark','Haban Berry':'Dragon','Roseli Berry':'Fairy','Rindo Berry':'Grass','Yache Berry':'Ice','Passho Berry':'Water','Wacan Berry':'Electric','Coba Berry':'Flying','Kasib Berry':'Ghost','Babiri Berry':'Steel','Charti Berry':'Rock','Kebia Berry':'Poison','Payapa Berry':'Psychic','Tanga Berry':'Bug','Chilan Berry':'Normal'};
+const TITEM={'Miracle Seed':'Grass','Dragon Fang':'Dragon','Fairy Feather':'Fairy','Magnet':'Electric','Metal Coat':'Steel','Never-Melt Ice':'Ice','Charcoal':'Fire','Sharp Beak':'Flying','Mystic Water':'Water','Soft Sand':'Ground','Black Belt':'Fighting','Poison Barb':'Poison','Spell Tag':'Ghost','Twisted Spoon':'Psychic','Silver Powder':'Bug','Hard Stone':'Rock','Black Glasses':'Dark','Silk Scarf':'Normal'};
+
+// ---------- cálculos que não mudam com o idioma ----------
+const CACHE={};
+function metaSpeeds(){if(CACHE.spd)return CACHE.spd;const meta=V.metaSets(30);
+ return CACHE.spd=meta.map(s=>{if((s.moves||[]).includes('Trick Room')){const t=V.setFrom(s.name,{item:s.item,ability:s.ability,moves:s.moves},'trickroom');return{name:V.megaFor(s.name,s.item),base:s.name,spe:V.speed(t),tr:true};}
+  return{name:V.megaFor(s.name,s.item),base:s.name,spe:V.speed({...s,nature:'Serious',sp:{...s.sp,spe:32}})};}).filter(x=>x.spe);}
+function study(name){if(CACHE[name])return CACHE[name];
+ const mp=V.metaOf(name),b=V.builds(name)[0];let set=mp?V.setFrom(name,b,'auto'):null;if(set&&V.spOf(V.megaFor(set.name,set.item))&&V.roles(set).trickroom)set=V.setFrom(name,b,'trickroom');
+ const out={name,mp,b,set};
+ if(set&&V.spOf(V.megaFor(set.name,set.item))){
+  out.mega=V.megaFor(set.name,set.item);out.types=V.typesOf(set);out.ability=V.abilityOf(set);out.spe=V.speed(set);out.roles=V.roles(set);
+  const meta=V.metaSets(30).filter(m=>m.name!==set.name);
+  out.hitBy=meta.map(m=>({m,h:V.best(m,set)})).filter(x=>x.h).sort((a,b)=>b.h.pHi-a.h.pHi);
+  out.hits=meta.map(m=>{const d={...m,sp:{hp:32,atk:0,def:0,spa:0,spd:0,spe:0},nature:'Serious'};return{m,h:V.best(set,d)};}).filter(x=>x.h).sort((a,b)=>b.h.pHi-a.h.pHi);
+  const dm=(set.moves||[]).map(n=>V.move(n)).filter(m=>m&&m.basePower>0);
+  out.phys=dm.filter(m=>m.category==='Physical').length;out.spec=dm.filter(m=>m.category==='Special').length;out.dmg=dm.length;
+ }else{const sp=V.spOf(name);out.types=sp?sp.t:[];out.mega=name;}
+ return CACHE[name]=out;}
+
+// ---------- texto ----------
+function funcao(S){const r=S.roles,base=V.spOf(S.mega),spe=base?base.b.spe:80;const sup=S.dmg<=1||((r.fakeout+r.tailwind+r.trickroom+r.redirect+r.helping+r.screens+r.disrupt)>=2&&S.dmg<=2);
+ const kind=sup?L('Suporte','Support'):S.phys>S.spec?L('Atacante físico','Physical attacker'):S.spec>S.phys?L('Atacante especial','Special attacker'):L('Atacante misto','Mixed attacker');
+ const tr=r.trickroom||(spe<=60&&!r.tailwind);
+ const vel=tr?L('lento, feito pro Trick Room','slow, built for Trick Room'):spe>=100?L('rápido','fast'):spe>=70?L('de velocidade média','mid-speed'):L('lento','slow');
+ const parts=[];
+ if(r.fakeout)parts.push(L('dá Fake Out no turno 1','opens with Fake Out'));
+ if(r.tailwind)parts.push(L('arma o Tailwind','sets Tailwind'));
+ if(r.trickroom)parts.push(L('arma o Trick Room','sets Trick Room'));
+ if(r.redirect)parts.push(L('puxa os ataques pro parceiro respirar','redirects attacks away from its partner'));
+ if(r.intimidate)parts.push(L('enfraquece os atacantes físicos com Intimidate','weakens physical attackers with Intimidate'));
+ if(r.weather)parts.push(L({sun:'traz o sol',rain:'traz a chuva',sand:'traz a areia',snow:'traz a neve'}[r.weather],{sun:'brings sun',rain:'brings rain',sand:'brings sand',snow:'brings snow'}[r.weather]));
+ if(r.speedctrl&&!r.tailwind&&!r.trickroom)parts.push(L('deixa os rivais mais lentos','slows the foes down'));
+ if(r.priority&&!sup){const pm=(S.set.moves||[]).find(m=>V.ROLES.priority.includes(m));parts.push(L(`finaliza com prioridade (${pm})`,`finishes with priority (${pm})`));}
+ if(r.spread&&!sup)parts.push(L('bate nos dois rivais de uma vez','hits both foes at once'));
+ if(r.pivot)parts.push(L('entra e sai de campo sem perder turno','pivots in and out without losing a turn'));
+ if(r.helping)parts.push(L('reforça o golpe do parceiro com Helping Hand','powers up its partner with Helping Hand'));
+ if(r.disrupt&&sup)parts.push(L('atrapalha o plano do rival','disrupts the foe\u2019s plan'));
+ const list=parts.slice(0,3);const join=list.length>1?list.slice(0,-1).join(', ')+L(' e ',' and ')+list[list.length-1]:list[0]||'';
+ const mega=r.mega?L(` Vira ${S.mega} na batalha.`,` Mega Evolves into ${S.mega}.`):'';
+ return `${kind} ${vel}${join?L(' que ',' that ')+join:''}.${mega}`;}
+function chips(S){const r=S.roles,o=[];const C=(k,pt,en)=>{if(r[k])o.push(L(pt,en));};
+ C('fakeout','Fake Out','Fake Out');C('tailwind','Tailwind','Tailwind');C('trickroom','Trick Room','Trick Room');C('speedctrl','Controle de velocidade','Speed control');C('redirect','Puxa ataques','Redirection');C('intimidate','Intimidate','Intimidate');C('priority','Prioridade','Priority');C('spread','Ataque em área','Spread damage');C('pivot','Troca rápida','Pivot');C('helping','Helping Hand','Helping Hand');C('wideguard','Wide Guard','Wide Guard');C('screens','Barreiras','Screens');C('disrupt','Atrapalha o rival','Disruption');C('protect','Protect','Protect');C('prankster','Prankster','Prankster');C('mega','Mega','Mega');
+ if(r.weather)o.push(L({sun:'Sol',rain:'Chuva',sand:'Areia',snow:'Neve'}[r.weather],r.weather[0].toUpperCase()+r.weather.slice(1)));
+ return o.map(x=>`<span class="rc">${H.esc(x)}</span>`).join('');}
+function itemTip(it){if(!it)return '';if(V.isMega(it))return D2(D.mega);if(BERRY[it])return D2(D.fruta).replace('{t}',typePT(BERRY[it]));if(TITEM[it])return D2(D.tipoItem).replace('{t}',typePT(TITEM[it]));return D2(D.item[it]);}
+function tips(S,g){const o=[];const set=S.set;
+ if(g&&g.winLead!=null&&g.winAtras!=null){const d=g.winLead-g.winAtras;
+  o.push(['🎬',d>=2?L(`Rende mais começando em campo: ganha ${pct(g.winLead)} quando é lead e ${pct(g.winAtras)} quando entra depois. Começa em campo em ${pct(g.lead)} das partidas.`,`Better as a lead: wins ${pct(g.winLead)} when leading and ${pct(g.winAtras)} from the back. It leads ${pct(g.lead)} of games.`)
+   :d<=-2?L(`Rende mais vindo de trás: ganha ${pct(g.winAtras)} quando entra depois e ${pct(g.winLead)} quando começa. Começa em campo em ${pct(g.lead)} das partidas.`,`Better from the back: wins ${pct(g.winAtras)} coming in later and ${pct(g.winLead)} when leading. It leads ${pct(g.lead)} of games.`)
+   :L(`Funciona igual começando ou vindo de trás (${pct(g.winLead)} contra ${pct(g.winAtras)}). Começa em campo em ${pct(g.lead)} das partidas.`,`Works the same leading or from the back (${pct(g.winLead)} vs ${pct(g.winAtras)}). It leads ${pct(g.lead)} of games.`)]);
+  const lp=(g.leads||[]).filter(x=>x.jogos>=200).sort((a,b)=>b.win-a.win)[0];
+  if(lp)o.push(['🤝',L(`Melhor dupla para começar: com <a href="${link(lp.name)}">${H.esc(lp.name)}</a>, que ganhou ${pct(lp.win)} de ${lp.jogos.toLocaleString('pt-BR')} partidas.`,`Best lead partner: <a href="${link(lp.name)}">${H.esc(lp.name)}</a>, winning ${pct(lp.win)} of ${lp.jogos.toLocaleString('en-US')} games.`)]);
+  if(g.bring!=null&&g.bring<55)o.push(['🪑',L(`Fica no banco com frequência: só é levado em ${pct(g.bring)} das partidas em que está no time. Os jogadores escolhem levar quando o confronto ajuda.`,`Often benched: it is brought in only ${pct(g.bring)} of the games where it is on the team. Players bring it when the matchup favors it.`)]);}
+ if(set){for(const m of set.moves||[]){const t=D.golpe[m];if(t)o.push(['⚔️',`<b>${H.esc(m)}</b>: ${H.esc(D2(t))}`]);}
+  const ab=S.ability;if(ab&&D.habilidade[ab])o.push(['✨',`<b>${H.esc(ab)}</b>: ${H.esc(D2(D.habilidade[ab]))}`]);
+  const it=itemTip(set.item);if(it)o.push(['🎒',`<b>${H.esc(set.item)}</b>: ${H.esc(it)}`]);}
+ return o;}
+
+// ---------- telas ----------
+function draw(){const n=cur();if(n&&(G.pokemon[n]||V.metaOf(n)||tierOf[n]))guide(n);else lista();window.scrollTo(0,0);}
+function lista(){const all=names();const f=x=>!q||H.toID(x).includes(H.toID(q));
+ const grp=k=>{const xs=(TL.tiers[k]||[]).map(p=>p.name).filter(f);if(!xs.length)return '';
+  return `<div class="tg"><h3><span class="tl ${k}">${k}</span>${H.t('Tier','Tier')} ${k}</h3><div class="mini">${xs.map(x=>`<a class="mi" href="${link(x)}">${H.sprite(x)}${H.esc(x)}<small>#${tierOf[x].rank}</small></a>`).join('')}</div></div>`;};
+ const rest=all.filter(x=>!tierOf[x]&&f(x));
+ main.innerHTML=`${H.metaTabs('guia')}
+ <p class="lead"><span class="live">${H.t('Atualiza sozinho com o Pikalytics','Updates itself from Pikalytics')}</span><span>${H.t('Dados de','Data from')} ${H.date(G.atualizadoFonte)}</span></p>
+ <p>${H.t('Escolha um Pokémon para ver a função dele no time, como jogar, os melhores parceiros, quem bate nele e quem ele vence.','Pick a Pokémon to see its role, how to play it, its best partners, what beats it and what it beats.')}</p>
+ <div class="tools"><input id="q" type="search" placeholder="${H.t('Buscar Pokémon…','Search Pokémon…')}" value="${H.esc(q)}"></div>
+ ${[...'SABCD'].map(grp).join('')}
+ ${rest.length?`<div class="tg"><h3>${H.t('Outros do top 50','Other top 50')}</h3><div class="mini">${rest.map(x=>`<a class="mi" href="${link(x)}">${H.sprite(x)}${H.esc(x)}</a>`).join('')}</div></div>`:''}
+ <p class="foot">${H.t('Fonte: Pikalytics (batalhas do Showdown e torneios) e a calculadora da Smogon.','Source: Pikalytics (Showdown battles and tournaments) and the Smogon damage calculator.')}</p>`;
+ const qi=$('q');qi.oninput=()=>{q=qi.value;const pos=qi.selectionStart;lista();const k=$('q');k.focus();k.setSelectionRange(pos,pos);};
+ main.querySelectorAll('a.mi').forEach(a=>a.onclick=e=>{e.preventDefault();history.pushState(null,'',a.getAttribute('href'));H.render();window.scrollTo(0,0);});}
+function pr(name,sub,val,cls=''){const ok=G.pokemon[name]||V.metaOf(name);const tag=ok?'a':'div';return `<${tag} class="pr"${ok?` href="${link(name)}"`:''}>${H.sprite(name)}<span><b>${H.esc(name)}</b><small>${sub}</small></span><span class="v ${cls}">${val}</span></${tag}>`;}
+function guide(name){const S=study(name),g=G.pokemon[name],t=tierOf[name],mv=moveOf[name],mp=S.mp;
+ const nf=x=>x.toLocaleString(H.lang==='pt'?'pt-BR':'en-US');
+ const tierB=t?`<span class="tl ${t.tier}" title="Tier">${t.tier}</span>`:'';
+ const mvB=mv?`<span class="mv ${mv.passo>0?'up':'dn'}">${mv.passo>0?'▲':'▼'} ${Math.abs(mv.passo)} ${H.t('posições','spots')}${mv.de?` · ${mv.de} → ${mv.tier}`:''}</span>`:'';
+ const st=[];
+ if(mp)st.push([pct(mp.usage),H.t('dos times','of teams')]);else if(t)st.push([pct(t.usage),H.t('dos times','of teams')]);
+ if(g&&g.bring!=null)st.push([pct(g.bring),H.t('levado pra batalha','brought to battle')]);
+ if(g&&g.winLevado!=null)st.push([pct(g.winLevado),H.t('vitórias quando vai','wins when brought')]);
+ if(t)st.push(['#'+t.rank,H.t('na tier list','tier list rank')]);
+ // Como jogar
+ const tp=tips(S,g);
+ // set
+ const b=S.b,set=S.set;
+ const calc=b?`../calculadora/?a=${encodeURIComponent(name)}&ai=${encodeURIComponent(b.item||'')}&aa=${encodeURIComponent(b.ability||'')}&am=${encodeURIComponent((b.moves||[]).join('|'))}`:'';
+ const STL={pt:{hp:'PS',atk:'Atq',def:'Def',spa:'At.E',spd:'Df.E',spe:'Vel'},en:{hp:'HP',atk:'Atk',def:'Def',spa:'SpA',spd:'SpD',spe:'Spe'}};
+ const spTxt=set?['hp','atk','def','spa','spd','spe'].filter(k=>set.sp&&set.sp[k]).map(k=>`${set.sp[k]} ${STL[H.lang][k]}`).join(' · '):'';
+ const setHTML=b?`<div class="sec"><h3>${H.t('Set mais usado','Most used set')}${b.share?` · ${pct(b.share)} ${H.t('dos times','of teams')}`:''}</h3><div class="card">
+  <div class="set"><span><em>${H.t('Item','Item')}</em>${H.esc(b.item||'—')}</span><span><em>${H.t('Habilidade','Ability')}</em>${H.esc(b.ability||'—')}</span><span><em>${H.t('Natureza','Nature')}</em>${H.esc(set.nature)}</span><span><em>SP</em>${H.esc(spTxt)}</span></div>
+  <div class="mvs">${(b.moves||[]).map(m=>`<div>${H.esc(m)}</div>`).join('')}</div>
+  <div class="acts"><button class="btn" id="cp">${H.t('Copiar pro Showdown','Copy for Showdown')}</button><a class="btn ghost" href="${calc}">${H.t('Abrir na calculadora','Open in the calculator')}</a><a class="btn ghost" href="../meta/?p=${encodeURIComponent(name)}">${H.t('Golpes e itens em %','Moves and items in %')}</a></div>
+  <p class="note">${H.t('Os SP (pontos de status) são uma sugestão nossa para esse set; o Pikalytics não mostra a distribuição.','The SP spread is our suggestion for this set; Pikalytics does not show spreads.')}</p></div></div>`:`<p class="note">${H.t('Esse Pokémon está fora do top 50 de uso, então não temos o set detalhado dele.','This Pokémon is outside the top 50 by usage, so we don\u2019t have its detailed set.')}</p>`;
+ // parceiros
+ const mates=(mp?mp.mates:[]).slice(0,6).map(([n,v])=>pr(n,H.t('aparece junto em','teamed with in'),pct(v)));
+ const combina=(g?g.parceiros:[]).filter(p=>p.times>=200).slice(0,6).map(p=>pr(p.name,H.t(`${p.razao.toString().replace('.',',')}× mais junto que o normal · ganham ${pct(p.win)}`,`${p.razao}× more often than usual · win ${pct(p.win)}`),pct(p.win),p.win>=(g.winLevado||50)?'good':''));
+ // quem bate nele
+ const avg=g&&g.winLevado;
+ const contras=(g?g.contras:[]).slice(0,6).map(c=>pr(c.name,H.t(`com ele do outro lado, ${name} ganha ${pct(c.win)} (média ${pct(avg)}) · ${nf(c.jogos)} jogos`,`with it on the other side, ${name} wins ${pct(c.win)} (avg ${pct(avg)}) · ${nf(c.jogos)} games`),(c.dif>0?'+':'')+c.dif.toString().replace('.',H.lang==='pt'?',':'.'),'bad'));
+ const vence=(g?g.vence:[]).slice(0,6).map(c=>pr(c.name,H.t(`${name} ganha ${pct(c.win)} contra ele · ${nf(c.jogos)} jogos`,`${name} wins ${pct(c.win)} against it · ${nf(c.jogos)} games`),'+'+c.dif.toString().replace('.',H.lang==='pt'?',':'.'),'good'));
+ const ohkoBy=(S.hitBy||[]).filter(x=>x.h.ko1>=.5).slice(0,6).map(x=>pr(V.megaFor(x.m.name,x.m.item),`${H.esc(x.h.move)} · ${Math.round(x.h.pLo)}–${Math.round(x.h.pHi)}%${x.h.ko1<1?H.t(' (às vezes)',' (sometimes)'):''}`,H.t('1 golpe','OHKO'),'bad'));
+ const ohko=(S.hits||[]).filter(x=>x.h.ko1>=.5).slice(0,6).map(x=>pr(V.megaFor(x.m.name,x.m.item),`${H.esc(x.h.move)} · ${Math.round(x.h.pLo)}–${Math.round(x.h.pHi)}%${x.h.ko1<1?H.t(' (às vezes)',' (sometimes)'):''}`,H.t('1 golpe','OHKO'),'good'));
+ // fraquezas
+ const tys=S.types||[];const TY=V.TYPES||[];const wk=TY.map(ty=>[ty,V.eff(ty,tys,S.ability)]).filter(x=>x[1]>1).sort((a,b)=>b[1]-a[1]);const im=TY.filter(ty=>V.eff(ty,tys,S.ability)===0);
+ const wkHTML=`<div class="weak">${wk.map(([ty,x])=>H.type(ty).replace('</span>',`<b>${x}×</b></span>`)).join('')||'—'}</div>${im.length?`<p class="note">${H.t('Imune a','Immune to')}: ${im.map(typePT).join(', ')}</p>`:''}`;
+ // velocidade
+ let spdHTML='';
+ if(S.spe){const ms=metaSpeeds().filter(x=>x.base!==S.set.name);const me={name:S.mega,spe:S.spe,me:true};const all=[...ms,me].sort((a,b)=>b.spe-a.spe);const i=all.indexOf(me);
+  const faster=ms.filter(x=>x.spe<S.spe&&!x.tr).length,tot=ms.filter(x=>!x.tr).length;const win=all.slice(Math.max(0,i-3),i+4);
+  const slower=ms.filter(x=>x.spe>S.spe).length;const trTxt=S.roles.trickroom||(V.spOf(S.mega)||{b:{spe:99}}).b.spe<=60;
+  spdHTML=`<div class="sec"><h3>${H.t('Velocidade','Speed')}</h3><div class="card"><p style="margin:0 0 10px;font-weight:800">${trTxt?H.t(`Com esse set ele fica em ${S.spe} de velocidade. Sob Trick Room, quanto mais lento melhor: ele age antes de ${slower} de ${ms.length} do top 30.`,`With this set it sits at ${S.spe} Speed. Under Trick Room slower is better: it moves before ${slower} of ${ms.length} in the top 30.`):H.t(`Com esse set ele chega a ${S.spe} de velocidade: mais rápido que ${faster} de ${tot} do top 30 (sem contar quem joga de Trick Room).`,`With this set it reaches ${S.spe} Speed: faster than ${faster} of ${tot} in the top 30 (not counting Trick Room users).`)}</p>
+  <div class="spd">${win.map(x=>`<div class="sr${x.me?' me':''}">${H.sprite(x.name)}<span>${H.esc(x.name)}${x.tr?` <small class="muted">${H.t('(Trick Room)','(Trick Room)')}</small>`:''}</span><span class="n">${x.spe}</span></div>`).join('')}</div>
+  <p class="note">${H.t('Rivais calculados com 32 SP em velocidade e natureza neutra. Com Tailwind, a velocidade dobra.','Foes calculated with 32 Speed SP and a neutral nature. Tailwind doubles Speed.')}</p></div></div>`;}
+ // tendência
+ let trend='';const wk2=(HI&&HI.semanas||[]).filter(s=>s.formato===TL.formato&&s.r[name]);
+ if(wk2.length>=2){const mx=Math.max(...wk2.map(s=>s.r[name][2]));trend=`<div class="sec"><h3>${H.t('Uso semana a semana','Usage week by week')}</h3><div class="card"><div class="trend">${wk2.map(s=>`<i style="height:${Math.max(6,s.r[name][2]/mx*100)}%" title="${H.esc(s.semana)}"><span>${pct(s.r[name][2])}</span></i>`).join('')}</div></div></div>`;}
+ else if(mv){trend=`<p class="note">${mv.passo>0?H.t(`Subiu ${mv.passo} posições`,`Up ${mv.passo} spots`):H.t(`Caiu ${-mv.passo} posições`,`Down ${-mv.passo} spots`)} ${H.t('em relação à semana passada','since last week')}${mv.de?H.t(`, e passou da tier ${mv.de} para a ${mv.tier}`,`, moving from tier ${mv.de} to ${mv.tier}`):''}.</p>`;}
+ main.innerHTML=`${H.metaTabs('guia')}<a class="back2" href="./">← ${H.t('Todos os guias','All guides')}</a>
+ <div class="gh">${H.sprite(S.mega||name)}<div><h2>${H.esc(name)} ${tierB} ${mvB}</h2><div class="ty">${(S.types||[]).map(H.type).join('')}</div><div class="stats">${st.map(([v,l])=>`<div><b>${v}</b>${l}</div>`).join('')}</div></div></div>
+ ${trend}
+ ${S.roles?`<div class="role"><p>${H.esc(funcao(S))}</p><div class="chips">${chips(S)}</div></div>`:''}
+ ${tp.length?`<div class="sec"><h3>${H.t('Como jogar','How to play it')}</h3><ul class="tips">${tp.map(([k,x])=>`<li><span class="k">${k}</span>${x}</li>`).join('')}</ul></div>`:''}
+ ${setHTML}
+ ${(mates.length||combina.length)?`<div class="sec"><h3>${H.t('Melhores parceiros','Best partners')}</h3><div class="cols">${mates.length?`<div><p class="note" style="margin:0 0 8px">${H.t('Os mais comuns no mesmo time','Most common on the same team')}</p><div class="pl">${mates.join('')}</div></div>`:''}${combina.length?`<div><p class="note" style="margin:0 0 8px">${H.t('Os que mais combinam (aparecem juntos bem mais que o esperado)','Best fits (paired far more than expected)')}</p><div class="pl">${combina.join('')}</div></div>`:''}</div></div>`:''}
+ <div class="sec"><h3>${H.t('Quem bate nele','What beats it')}</h3><div class="cols">${contras.length?`<div><p class="note" style="margin:0 0 8px">${H.t('Rivais que mais derrubam a vitória dele (pontos abaixo da média)','Foes that drop its win rate the most (points below average)')}</p><div class="pl">${contras.join('')}</div></div>`:''}
+  <div>${ohkoBy.length?`<p class="note" style="margin:0 0 8px">${H.t('Do top 30, quem derruba ele com um golpe (sets comuns, contra o set acima)','Top 30 Pokémon that OHKO it (common sets, against the set above)')}</p><div class="pl">${ohkoBy.join('')}</div>`:S.set?`<p class="note">${H.t('Nenhum do top 30 derruba ele com um golpe só, com os sets comuns e sem bônus.','None of the top 30 OHKO it with common sets and no boosts.')}</p>`:''}
+  <p class="note" style="margin:14px 0 8px">${H.t('Toma dano extra de','Weak to')}</p>${wkHTML}</div></div></div>
+ ${(vence.length||ohko.length)?`<div class="sec"><h3>${H.t('Quem ele vence','What it beats')}</h3><div class="cols">${vence.length?`<div><p class="note" style="margin:0 0 8px">${H.t('Rivais contra quem ele mais ganha (pontos acima da média)','Foes it beats most often (points above average)')}</p><div class="pl">${vence.join('')}</div></div>`:''}${ohko.length?`<div><p class="note" style="margin:0 0 8px">${H.t('Do top 30, quem ele derruba com um golpe (rival com 32 SP em PS)','Top 30 Pokémon it OHKOs (foe with 32 HP SP)')}</p><div class="pl">${ohko.join('')}</div></div>`:''}</div></div>`:''}
+ ${spdHTML}
+ <p class="foot">${H.t('Vitórias, parceiros e confrontos: Pikalytics, de','Win rates, partners and matchups: Pikalytics, as of')} ${H.date(G.atualizadoFonte)} (${nf(TL.jogos)} ${H.t('partidas','games')}). ${H.t('Dano e velocidade: calculadora da Smogon.','Damage and Speed: Smogon calculator.')}</p>`;
+ const cp=$('cp');if(cp)cp.onclick=()=>H.copy(V.toPaste([set]),H.t('Set copiado! Cole no Teambuilder do Showdown.','Set copied! Paste it into the Showdown Teambuilder.'));
+ main.querySelectorAll('a.pr,.tips a,a.back2').forEach(a=>a.onclick=e=>{e.preventDefault();history.pushState(null,'',a.getAttribute('href'));H.render();window.scrollTo(0,0);});
+}
+addEventListener('popstate',()=>H.render());
+H.render();
+})();
+</script>
+</body>
+</html>

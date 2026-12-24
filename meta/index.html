@@ -7,7 +7,7 @@
 <meta name="description" content="Os Pokémon mais usados na temporada atual de Pokémon Champions VGC, atualizados sozinhos a partir do Pikalytics: golpes, itens, habilidades e parceiros.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="../hub/hub.css?v=3">
+<link rel="stylesheet" href="../hub/hub.css?v=4">
 <style>
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
 .tools input{max-width:320px}
@@ -78,7 +78,7 @@ dialog::backdrop{background:rgba(4,6,24,.72);backdrop-filter:blur(3px)}
 <body>
 <main id="main"><p class="muted">…</p></main>
 <dialog id="dlg"><div class="dl" id="dlb"></div></dialog>
-<script src="../hub/hub.js?v=4"></script>
+<script src="../hub/hub.js?v=5"></script>
 <script>
 (async()=>{
 const H=HUB, $=id=>document.getElementById(id), main=$('main');
@@ -95,7 +95,7 @@ function draw(){if(!M)return;
  const list=all.filter(p=>(!q||H.toID(p.name).includes(H.toID(q)))&&(!tipo||types(p.name).includes(tipo)));
  const cores=n=>(M.cores[n]||[]).slice(0,6).map(c=>`<div class="core">${c.core.map(x=>H.sprite(x)).join('')}<span class="n">${c.core.map(H.esc).join(' + ')}</span><span class="p">${H.esc(c.usage)}</span></div>`).join('');
  const est=TM&&TM.estilos?TM.estilos.map(s=>`<div class="style"><b>${H.esc(estiloNome(s.nome))}</b><span>${H.esc(s.share)}</span> <span class="muted">${H.t('dos times campeões','of top teams')}</span></div>`).join(''):'';
- main.innerHTML=`
+ main.innerHTML=`${H.metaTabs('meta')}
  <p class="lead"><span class="live">${H.t('Atualiza sozinho com o Pikalytics','Updates itself from Pikalytics')}</span><span>${H.t('Dados de','Data from')} ${H.date(M.atualizadoFonte)}</span><span>${H.t('Conferido','Checked')} ${H.ago(SS.conferidoEm||M.geradoEm)}</span><a href="${H.esc(M.fonte)}" target="_blank" rel="noopener">${H.esc(M.nome)} ↗</a></p>
  <h2>${H.t('Os 6 que mais aparecem','The 6 most used')}</h2>
  <div class="podium">${all.slice(0,6).map(p=>card(p,1)).join('')}</div>
@@ -124,7 +124,7 @@ function open(name,keep){const p=M.pokemon.find(x=>x.name===name);if(!p)return;d
  <div class="set"><h4>${H.t('Set mais usado','Most used set')}${b.share?` · ${pct(b.share)} ${H.t('dos times','of teams')}`:''}</h4>
   <div class="row"><span><em>${H.t('Item','Item')}</em>${H.esc(b.item||'—')}</span><span><em>${H.t('Habilidade','Ability')}</em>${H.esc(b.ability||'—')}</span>${b.win?`<span><em>${H.t('Vitórias em torneio','Tournament win rate')}</em>${H.esc(b.win.split(' ')[0])}</span>`:''}</div>
   <div class="mvs">${(b.moves||[]).map(m=>`<div class="mv">${H.esc(m)}</div>`).join('')}</div>
-  <div class="acts"><button class="btn" id="cp">${H.t('Copiar set pro Showdown','Copy set for Showdown')}</button><a class="btn ghost" href="${calc}">${H.t('Abrir na calculadora','Open in the calculator')}</a></div>${finish}${others}</div>
+  <div class="acts"><button class="btn" id="cp">${H.t('Copiar set pro Showdown','Copy set for Showdown')}</button><a class="btn ghost" href="${calc}">${H.t('Abrir na calculadora','Open in the calculator')}</a><a class="btn ghost" href="../guia/?p=${encodeURIComponent(p.name)}">📖 ${H.t('Guia completo','Full guide')}</a></div>${finish}${others}</div>
  <div class="cols"><div><h4 class="lbl">${H.t('Golpes','Moves')}</h4>${li(p.moves.slice(0,8))}</div><div><h4 class="lbl">${H.t('Itens','Items')}</h4>${li(p.items.slice(0,5))}<h4 class="lbl" style="margin-top:16px">${H.t('Habilidades','Abilities')}</h4>${li(p.abilities)}</div></div>
  <div class="cols"><div><h4 class="lbl">${H.t('Parceiros mais comuns','Most common partners')}</h4><div class="mates">${p.mates.map(([n,v])=>`<button class="mate" data-n="${H.esc(n)}">${H.sprite(n)}${H.esc(n)}<i>${pct(v)}</i></button>`).join('')}</div></div>
  <div><h4 class="lbl">${H.t('Toma dano extra de','Weak to')}</h4><div class="weak">${(p.weak||[]).map(([t,x])=>H.type(t).replace('</span>',`<b>${H.esc(x.replace('x','×'))}</b></span>`)).join('')||'—'}</div>

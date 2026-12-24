@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tier list · Champion Academy</title>
+<meta name="description" content="Tier list S a D de Pokémon Champions VGC, com quem subiu e quem caiu na semana. Atualiza sozinha com o Pikalytics.">
+<meta name="theme-color" content="#0b1033">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../hub/hub.css?v=4">
+<style>
+.mvcols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mvcols h3{margin:0 0 10px;font:800 italic 22px/1 Saira,sans-serif}
+.mvcols .up h3{color:#5ee0a0}.mvcols .dn h3{color:#ff8a8a}
+.mc{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;padding:6px 12px 6px 4px;margin-bottom:6px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.mc:hover{border-color:var(--lime)}
+.mc .spr{width:52px;height:52px}
+.mc b{display:block;font:800 16px/1.1 Nunito,sans-serif}
+.mc small{color:var(--muted);font-weight:700;font-size:12px}
+.mc .st{font:800 italic 20px/1 Saira,sans-serif;text-align:right}
+.mc .st i{display:block;font:700 11px/1.2 Nunito,sans-serif;font-style:normal;color:var(--muted)}
+.up .st{color:#5ee0a0}.dn .st{color:#ff8a8a}
+.tchg{display:inline-flex;gap:3px;align-items:center;margin-left:4px;font:800 11px/1 Nunito,sans-serif;color:var(--muted)}
+.tl{display:inline-grid;place-items:center;border-radius:10px;font:800 italic 1em/1 Saira,sans-serif;color:#0b1033;min-width:1.6em;height:1.6em;padding:0 .2em}
+.tl.S{background:#ff6b6b}.tl.A{background:#ffb347}.tl.B{background:#d4e83a}.tl.C{background:#5ee0a0}.tl.D{background:#7aa7ff}
+.trow{display:grid;grid-template-columns:86px 1fr;gap:0;margin-bottom:10px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.trow>.tl{border-radius:0;height:auto;font-size:44px;min-height:100%}
+.tp{display:grid;grid-template-columns:repeat(auto-fill,minmax(116px,1fr));gap:6px;padding:10px}
+.tc{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 4px 8px;border-radius:12px;text-decoration:none;color:var(--ink);font:800 13px/1.15 Nunito,sans-serif;text-align:center;border:1px solid transparent}
+.tc:hover,.tc:focus-visible{border-color:var(--lime);background:rgba(212,232,58,.08)}
+.tc .spr{width:64px;height:64px}
+.tc small{color:var(--muted);font-weight:700;font-size:11px;line-height:1.3}
+.tc .ar{position:absolute;top:4px;right:6px;font:800 11px/1 Nunito,sans-serif}
+.tc .ar.u{color:#5ee0a0}.tc .ar.d{color:#ff8a8a}
+.tc .rk{position:absolute;top:4px;left:6px;font:800 italic 12px/1 Saira,sans-serif;color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.fact{display:grid;grid-template-columns:56px 1fr;gap:10px;align-items:center;padding:10px 12px 10px 6px;border-radius:14px;background:var(--card);border:1px solid var(--line);line-height:1.4}
+.fact .spr{width:56px;height:56px}
+.fact b{display:block;font:800 13px/1.2 Nunito,sans-serif;letter-spacing:.5px;text-transform:uppercase;color:var(--lime);margin-bottom:3px}
+.how{line-height:1.5}
+.err{padding:30px;text-align:center}
+@media (max-width:700px){.mvcols{grid-template-columns:1fr}.trow{grid-template-columns:52px 1fr}.trow>.tl{font-size:30px}.tp{grid-template-columns:repeat(auto-fill,minmax(92px,1fr));padding:6px}.tc .spr{width:54px;height:54px}.tc{font-size:12px}}
+</style>
+</head>
+<body>
+<main id="main"><p class="muted">…</p></main>
+<script src="../hub/hub.js?v=5"></script>
+<script>
+(async()=>{
+const H=HUB,$=id=>document.getElementById(id),main=$('main');
+let TL,SS;
+H.mount({art:'03-painel-do-meta',titulo:{pt:'Tier list',en:'Tier list'},selo:()=>TL?('Reg '+TL.formato.replace(/^Reg\s*/,'')):'',render:draw});
+try{[TL,SS]=await Promise.all([H.json('tier.json'),H.status()]);}catch(e){main.innerHTML=`<div class="card err">${H.t('Não consegui carregar os dados agora. Tente de novo em instantes.','Could not load the data right now. Please try again shortly.')}</div>`;return;}
+const pct=v=>(+v).toFixed(1).replace(/\.0$/,'').replace('.',H.lang==='pt'?',':'.')+'%';
+const nf=x=>(+x).toLocaleString(H.lang==='pt'?'pt-BR':'en-US');
+const g=n=>`../guia/?p=${encodeURIComponent(n)}`;
+const semana=s=>{if(!s)return '';const m=s.match(/Week (\d+)/i);if(!m)return s;const live=/live/i.test(s);return H.t(`Semana ${m[1]}${live?' (parcial, ainda contando)':''}`,`Week ${m[1]}${live?' (live)':''}`);};
+const mv={};for(const p of [...TL.sobe,...TL.cai])mv[p.name]=p;
+function mcard(p,up){return `<a class="mc" href="${g(p.name)}">${H.sprite(p.name)}<span><b>${H.esc(p.name)} <span class="tl ${p.tier}">${p.tier}</span>${p.de?`<span class="tchg">${H.t('era','was')} <span class="tl ${p.de}">${p.de}</span></span>`:''}</b><small>#${p.rank} · ${H.t('uso','usage')} ${pct(p.usage)} · ${H.t('vence','wins')} ${pct(p.win)}</small></span><span class="st">${up?'▲':'▼'} ${Math.abs(p.passo)}<i>${H.t('posições','spots')}</i></span></a>`;}
+function facts(){const N=TL.notas||{},o=[];
+ if(N.melhorLead)o.push([N.melhorLead.a,H.t('Melhor dupla de lead','Best lead pair'),H.t(`${N.melhorLead.a} + ${N.melhorLead.b} começando juntos ganharam ${pct(N.melhorLead.win)} de ${nf(N.melhorLead.jogos)} partidas.`,`${N.melhorLead.a} + ${N.melhorLead.b} leading together won ${pct(N.melhorLead.win)} of ${nf(N.melhorLead.jogos)} games.`)]);
+ if(N.maiorGanho)o.push([N.maiorGanho.name,H.t('Faz mais diferença em campo','Biggest impact when brought'),H.t(`Times com ${N.maiorGanho.name} ganham ${pct(N.maiorGanho.levado)} quando levam ele e ${pct(N.maiorGanho.banco)} quando deixam no banco.`,`Teams with ${N.maiorGanho.name} win ${pct(N.maiorGanho.levado)} when they bring it and ${pct(N.maiorGanho.banco)} when it sits on the bench.`)]);
+ if(N.joia)o.push([N.joia.name,H.t('Joia escondida','Hidden gem'),H.t(`${N.joia.name} está em só ${pct(N.joia.usage)} dos times, mas ganha ${pct(N.joia.win)} quando vai pra batalha.`,`${N.joia.name} is on only ${pct(N.joia.usage)} of teams but wins ${pct(N.joia.win)} when brought.`)]);
+ if(N.piorConfronto)o.push([N.piorConfronto.name,H.t('Pior confronto do top 20','Worst matchup in the top 20'),H.t(`${N.piorConfronto.name} ganha ${pct(N.piorConfronto.win)} no geral, mas só ${pct(N.piorConfronto.contra)} quando ${N.piorConfronto.rival} está do outro lado.`,`${N.piorConfronto.name} wins ${pct(N.piorConfronto.win)} overall but only ${pct(N.piorConfronto.contra)} when ${N.piorConfronto.rival} is on the other side.`)]);
+ if(N.maisNoBanco)o.push([N.maisNoBanco.name,H.t('Mais deixado no banco','Most often benched'),H.t(`${N.maisNoBanco.name} está em ${pct(N.maisNoBanco.usage)} dos times, mas só vai pra batalha em ${pct(N.maisNoBanco.bring)} das partidas.`,`${N.maisNoBanco.name} is on ${pct(N.maisNoBanco.usage)} of teams but is brought in only ${pct(N.maisNoBanco.bring)} of games.`)]);
+ if(N.melhorNoBanco)o.push([N.melhorNoBanco.name,H.t('Ganha mais no banco','Wins more benched'),H.t(`Times com ${N.melhorNoBanco.name} ganham ${pct(N.melhorNoBanco.banco)} quando ele fica no banco e ${pct(N.melhorNoBanco.levado)} quando vai.`,`Teams with ${N.melhorNoBanco.name} win ${pct(N.melhorNoBanco.banco)} when it stays benched and ${pct(N.melhorNoBanco.levado)} when it is brought.`)]);
+ return o.map(([n,t,x])=>`<a class="fact" href="${g(n)}" style="text-decoration:none;color:var(--ink)">${H.sprite(n)}<span><b>${H.esc(t)}</b>${H.esc(x)}</span></a>`).join('');}
+function draw(){if(!TL)return;
+ const row=k=>{const xs=TL.tiers[k]||[];if(!xs.length)return '';return `<div class="trow"><span class="tl ${k}">${k}</span><div class="tp">${xs.map(p=>{const m=mv[p.name];return `<a class="tc" href="${g(p.name)}" title="${H.t('Uso','Usage')} ${pct(p.usage)} · ${H.t('levado','brought')} ${pct(p.bring)} · ${H.t('vence','wins')} ${pct(p.win)}"><span class="rk">#${p.rank}</span>${m?`<span class="ar ${m.passo>0?'u':'d'}">${m.passo>0?'▲':'▼'}${Math.abs(m.passo)}</span>`:''}${H.sprite(p.name)}${H.esc(p.name)}<small>${H.t('uso','usage')} ${pct(p.usage)}<br>${H.t('vence','wins')} ${pct(p.win)}</small></a>`;}).join('')}</div></div>`;};
+ const cmp=TL.comparacao;
+ main.innerHTML=`${H.metaTabs('tier')}
+ <p class="lead"><span class="live">${H.t('Atualiza sozinha com o Pikalytics','Updates itself from Pikalytics')}</span><span>${semana(TL.janela)}</span><span>${nf(TL.jogos)} ${H.t('partidas','games')}</span><span>${H.t('Dados de','Data from')} ${H.date(TL.atualizadoFonte)}</span><span>${H.t('Conferido','Checked')} ${H.ago(SS.conferidoEm||TL.geradoEm)}</span><a href="${H.esc(TL.fonte)}" target="_blank" rel="noopener">Pikalytics ↗</a></p>
+ <h2>${H.t('Quem subiu e quem caiu','Risers and fallers')} <span class="sub">${cmp?H.t(`${semana(cmp.agora).replace(/ \(.*\)/,'')} contra ${semana(cmp.antes)}`,`${semana(cmp.agora).replace(/ \(.*\)/,'')} vs ${semana(cmp.antes)}`):''}</span></h2>
+ <div class="mvcols"><div class="up"><h3>▲ ${H.t('Subindo','Rising')}</h3>${TL.sobe.map(p=>mcard(p,1)).join('')||`<p class="muted">${H.t('Ninguém subiu muito esta semana.','No big risers this week.')}</p>`}</div>
+ <div class="dn"><h3>▼ ${H.t('Caindo','Falling')}</h3>${TL.cai.map(p=>mcard(p,0)).join('')||`<p class="muted">${H.t('Ninguém caiu muito esta semana.','No big fallers this week.')}</p>`}</div></div>
+ <h2>${H.t('Tier list','Tier list')} <span class="sub">${H.t('toque para abrir o guia','tap to open the guide')}</span></h2>
+ ${[...'SABCD'].map(row).join('')}
+ ${facts()?`<h2>${H.t('Curiosidades da semana','This week\u2019s numbers')}</h2><div class="facts">${facts()}</div>`:''}
+ <h2>${H.t('Como a tier é feita','How the tiers are made')}</h2>
+ <div class="card how">${H.t('O Pikalytics monta as tiers juntando o uso entre os melhores jogadores e a taxa de vitória, em batalhas ranqueadas do Showdown e times de torneio. <b>Uso</b> é em quantos times o Pokémon aparece. <b>Vence</b> é quanto o time ganha quando leva ele pra batalha. A seta mostra quantas posições ele andou desde a semana passada.','Pikalytics builds the tiers from usage among top players and win rate, using rated Showdown battles and tournament teams. <b>Usage</b> is the share of teams that include it. <b>Wins</b> is how often teams win when they bring it. The arrow shows how many spots it moved since last week.')}</div>
+ <p class="foot">${H.t('Fonte: Pikalytics.','Source: Pikalytics.')}</p>`;
+}
+H.render();
+})();
+</script>
+</body>
+</html>

@@ -53,4 +53,7 @@ H.render=()=>{const p=H.page;document.documentElement.lang=H.lang==='pt'?'pt-BR'
  const m=document.getElementById('hbMus');m.innerHTML='♪<span class="ml"> '+(H.musicOn?H.t('Música ligada','Music on'):H.t('Música desligada','Music off'))+'</span>';m.title=H.musicOn?H.t('Desligar a música','Turn music off'):H.t('Ligar a música','Turn music on');m.classList.toggle('off',!H.musicOn);
  document.querySelectorAll('#hbLang b').forEach(b=>b.classList.toggle('on',b.dataset.l===H.lang));
  if(p.render)p.render();};
+// Abas do painel do meta (Mais usados · Tier list · Guias)
+H.metaTabs=on=>{const T=[['meta','📊',['Mais usados','Most used']],['tier','🏆',['Tier list','Tier list']],['guia','📖',['Guias','Guides']]];
+ return `<nav class="mtabs">${T.map(([k,i,n])=>`<a class="mtab${k===on?' on':''}" href="${BASE}${k}/">${i} ${H.t(n[0],n[1])}</a>`).join('')}</nav>`;};
 })();
