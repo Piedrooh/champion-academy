@@ -395,10 +395,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "North America",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -415,10 +412,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "North America",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -435,10 +429,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "North America",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -555,10 +546,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "Europe",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -575,10 +563,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "Europe",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -595,10 +580,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "Europe",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -615,10 +597,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "Europe",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -735,10 +714,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "Latin America",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -755,10 +731,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "Latin America",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -775,10 +748,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "Latin America",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -795,10 +765,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "Latin America",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -875,10 +842,7 @@
    "grupo": "Regional-level events",
    "subgrupo": "Oceania",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": true,
    "cts": false,
@@ -1178,10 +1142,7 @@
    "grupo": "Official online events",
    "subgrupo": "Regional ladder competitions",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": false,
    "cts": true,
@@ -1199,10 +1160,7 @@
    "grupo": "Official online events",
    "subgrupo": "Regional ladder competitions",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": false,
    "cts": true,
@@ -1220,10 +1178,7 @@
    "grupo": "Official online events",
    "subgrupo": "Regional ladder competitions",
    "vencedor": null,
-   "status": {
-    "pt": "!",
-    "en": "!"
-   },
+   "status": null,
    "reg": null,
    "ots": false,
    "cts": true,
@@ -1628,5 +1583,5 @@
    "bo1": false
   }
  ],
- "geradoEm": "2026-12-24T11:58:20.150Z"
+ "geradoEm": "2026-12-24T12:04:17.230Z"
 }
