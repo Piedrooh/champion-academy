@@ -36,6 +36,7 @@ V.spreadFor=(name,moves,style)=>{const sp=V.spOf(name);if(!sp)return{nature:'Ser
   if(b.spe>=90)return{nature:'Timid',sp:{hp:32,atk:0,def:0,spa:0,spd:2,spe:32}};
   return{nature:N('spd','atk'),sp:{hp:32,atk:0,def:17,spa:0,spd:17,spe:0}};}
  if(tr)return{nature:N(atkK,'spe'),sp:{hp:32,atk:atkK==='atk'?32:0,def:0,spa:atkK==='spa'?32:0,spd:2,spe:0}};
+ if(b.spe<70){const s={hp:32,atk:0,def:0,spa:0,spd:0,spe:2};s[atkK]=32;return{nature:N(atkK,offK),sp:s};}
  const s={hp:2,atk:0,def:0,spa:0,spd:0,spe:32};s[atkK]=32;
  const fastTier=b.spe>=75&&b.spe<=110;
  return{nature:fastTier?N('spe',offK):N(atkK,offK),sp:s};};

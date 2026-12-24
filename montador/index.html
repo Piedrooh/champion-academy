@@ -21,6 +21,7 @@
 .oh .chip{background:var(--violet)}
 .oh .sp{flex:1}
 .oh .btn{height:38px;font-size:14px;padding:0 14px}
+.oh .acts{display:flex;gap:8px;flex-wrap:wrap}
 .mems{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .mem{padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
 .mem .hd{display:flex;gap:10px;align-items:center}
@@ -85,7 +86,7 @@ textarea{width:100%;min-height:160px;font:600 13px/1.4 ui-monospace,Consolas,mon
 .ro.no{border-color:#ff6b6b}.ro.no b{color:#ff8b8b}
 .empty{padding:24px;text-align:center}
 @media (max-width:900px){.mems{grid-template-columns:1fr 1fr}.ctl{grid-template-columns:1fr 1fr}.ctl .go{grid-column:1/-1}}
-@media (max-width:560px){.mems{grid-template-columns:1fr}.ctl{grid-template-columns:1fr}.tab{flex:1;font-size:16px;padding:0 10px}.oh .sp{display:none}.oh .btn{flex:1}.lr{grid-template-columns:44px 34px 1fr auto}}
+@media (max-width:560px){.mems{grid-template-columns:1fr}.ctl{grid-template-columns:1fr}.tab{flex:1;font-size:16px;padding:0 10px}.oh .sp{display:none}.oh .acts{width:100%;flex-wrap:nowrap}.oh .btn{flex:1 1 0;min-width:0;font-size:12px;padding:0 6px;white-space:normal;line-height:1.1;height:40px}.lr{grid-template-columns:44px 34px 1fr auto}}
 </style>
 </head>
 <body>
@@ -93,7 +94,7 @@ textarea{width:100%;min-height:160px;font:600 13px/1.4 ui-monospace,Consolas,mon
 <datalist id="dlS"></datalist>
 <script src="../calculadora/calc.min.js?v=1"></script>
 <script src="../hub/hub.js?v=4"></script>
-<script src="../hub/vgc.js?v=1"></script>
+<script src="../hub/vgc.js?v=2"></script>
 <script>
 (async()=>{
 const H=HUB,V=VGC,$=id=>document.getElementById(id),main=$('main');
@@ -125,7 +126,7 @@ function sugerirHTML(){
   <div class="go"><button class="btn" id="go" type="button" style="width:100%">✨ ${opts?H.t('Sugerir outros','Suggest others'):H.t('Sugerir time','Suggest a team')}</button></div>
  </div><p class="muted" style="margin:10px 0 0;font-size:13px">${H.t('Cada aperto monta 3 opções diferentes. As escolhas seguem as duplas que mais aparecem juntas, os itens e golpes mais usados, e evitam fraquezas repetidas. Os stat points são sugestão: ajuste à vontade.','Each press builds 3 different options. Picks follow the pairs that show up together most, the most used items and moves, and avoid stacked weaknesses. Stat points are a suggestion: adjust freely.')}</p></div>
  ${opts?opts.map((o,i)=>`<section class="card opt" data-i="${i}"><div class="oh"><b>${H.t('Opção','Option')} ${i+1}</b><span class="chip">${sName(o.style)}</span><span class="sp"></span>
-   <button class="btn cp" type="button">${H.t('Copiar pro Showdown','Copy for Showdown')}</button><button class="btn ghost rx" type="button">${H.t('Raio-X','X-ray')}</button><button class="btn ghost sv" type="button">${H.t('Usar na calculadora','Use in calculator')}</button></div>
+   <span class="acts"><button class="btn cp" type="button">${H.t('Copiar pro Showdown','Copy for Showdown')}</button><button class="btn ghost rx" type="button">${H.t('Raio-X','X-ray')}</button><button class="btn ghost sv" type="button">${H.t('Usar na calculadora','Use in calculator')}</button></span></div>
    <div class="mems">${o.members.map(s=>memHTML(s,o.reasons[s.name])).join('')}</div>
    ${o.like&&o.like.length?`<p class="like">${H.t('Parecido com times que jogam de verdade','Close to real teams')}: ${o.like.map(x=>`<span class="s">${x.t.pokemon.map(p=>H.sprite(p)).join('')}</span>${x.t.kind==='torneio'?`${H.esc(x.t.autor)} ${H.esc(x.t.record)}`:`${x.t.usos} ${H.t('times no Showdown','Showdown teams')}`} (${x.n}/6)`).join(' · ')}</p>`:''}
  </section>`).join(''):`<div class="card empty muted" style="margin-top:16px">${H.t('Aperte "Sugerir time" para ver 3 opções.','Press "Suggest a team" to see 3 options.')}</div>`}`;}
