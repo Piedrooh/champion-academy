@@ -62,7 +62,7 @@ export function parseCalendar(html) {
     if (inLink) cidade = full.replace(inLink.trim(), '').trim();
     else if (pais) { const parts = ev.split(`{{${pais}}}`).map(plain); if (parts[0] && parts[1]) { nome = parts[0]; cidade = parts[1]; } else nome = parts.filter(Boolean).join(' '); }
     const w = c[2]; const wp = (w.match(/\{\{([A-Z]{3})\}\}/) || [])[1];
-    const wtxt = plain(w).replace(/All info here!?/i, '').trim();
+    const wtxt = plain(w).replace(/All info\s*here!?/i, '').replace(/^[!.\s]+$/, '').trim();
     const vencedor = wp && !/sign|tbd|qualif|ongoing|info|open/i.test(wtxt) ? { nome: wtxt, pais: wp } : null;
     const fmt = plain(c[3]);
     out.push({

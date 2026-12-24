@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arena · Champion Academy</title>
+<meta name="description" content="Jogue no Pokémon Showdown e acompanhe o calendário de torneios de VGC, o ladder ao vivo e as notícias da temporada. Atualiza sozinho.">
+<meta name="theme-color" content="#0b1033">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../hub/hub.css?v=4">
+<style>
+.play{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 20px;margin:0 0 18px;border-radius:20px;background:linear-gradient(120deg,rgba(212,232,58,.16),rgba(56,225,255,.1));border:1px solid rgba(212,232,58,.5)}
+.play b{display:block;font:800 italic 26px/1.1 Saira,sans-serif}
+.play span{color:var(--muted);font-weight:700}
+.play .btn{height:50px;font-size:17px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.tab{height:46px;padding:0 20px;border-radius:23px;border:2px solid var(--violet);background:rgba(36,26,99,.55);font:800 italic 18px/1 Saira,sans-serif;cursor:pointer;color:var(--ink)}
+.tab.on{border-color:var(--lime);background:rgba(212,232,58,.14);color:var(--lime)}
+.next{display:grid;grid-template-columns:1fr auto;gap:10px 18px;align-items:center;padding:18px 20px;border-radius:20px;background:var(--card);border:1px solid var(--lime);margin-bottom:18px}
+.next small{display:block;font:800 12px/1 Nunito,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--lime);margin-bottom:6px}
+.next h3{margin:0 0 4px;font:800 italic 26px/1.1 Saira,sans-serif}
+.next .cd{text-align:center;font:800 italic 46px/1 Saira,sans-serif;color:var(--lime)}
+.next .cd i{display:block;font:800 13px/1.2 Nunito,sans-serif;font-style:normal;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.fbtn{height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:rgba(11,16,51,.7);font:800 13px/1 Nunito,sans-serif;cursor:pointer;color:var(--ink)}
+.fbtn.on{background:var(--lime);color:var(--navy);border-color:var(--lime)}
+.mes{margin:18px 0 8px;font:800 13px/1 Nunito,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.ev{display:grid;grid-template-columns:86px 1fr auto;gap:12px;align-items:center;padding:10px 14px;margin-bottom:6px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+a.ev:hover{border-color:var(--lime)}
+.ev .d{font:800 italic 17px/1.1 Saira,sans-serif;text-align:center}
+.ev .d i{display:block;font:700 11px/1.2 Nunito,sans-serif;font-style:normal;color:var(--muted);margin-top:3px}
+.ev b{display:block;font:800 16px/1.2 Nunito,sans-serif}
+.ev small{color:var(--muted);font-weight:700;font-size:12px}
+.ev .st{text-align:right;font:800 12px/1.3 Nunito,sans-serif;max-width:150px}
+.ev .st .chip{background:var(--violet)}
+.ev .st .chip.ok{background:#2f8f5b}.ev .st .chip.now{background:#c0392b}
+.ev.br{border-color:rgba(94,224,160,.6)}
+.flag{font-size:18px;margin-right:4px}
+.win{color:#5ee0a0;font-weight:800}
+table.lad{width:100%;border-collapse:collapse;font-weight:700}
+.lad th{text-align:left;font:800 12px/1 Nunito,sans-serif;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);padding:8px 6px;border-bottom:1px solid var(--line)}
+.lad td{padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.06)}
+.lad td.n{font:800 italic 18px/1 Saira,sans-serif;color:var(--muted);width:44px}
+.lad tr:nth-child(-n+3) td.n{color:var(--lime)}
+.lad td.e{font:800 italic 18px/1 Saira,sans-serif}
+.lad a{color:var(--ink);text-decoration:none}.lad a:hover{color:var(--cyan)}
+.lad .r{text-align:right}
+.news{display:grid;gap:10px}
+.nw{display:block;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nw:hover{border-color:var(--lime)}
+.nw small{color:var(--muted);font-weight:800;font-size:12px}
+.nw b{display:block;margin:4px 0;font:800 18px/1.25 Nunito,sans-serif}
+.nw p{margin:0;color:var(--muted);line-height:1.45}
+.nw .en{font-size:11px;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.1);margin-left:6px}
+.err{padding:30px;text-align:center}
+@media (max-width:640px){.next{grid-template-columns:1fr}.next .cd{text-align:left}.ev{grid-template-columns:64px 1fr;}.ev .st{grid-column:2;text-align:left;max-width:none}.tab{flex:1;font-size:15px;padding:0 8px}.lad .hm{display:none}.play b{font-size:21px}}
+</style>
+</head>
+<body>
+<main id="main"><p class="muted">…</p></main>
+<script src="../hub/hub.js?v=5"></script>
+<script>
+(async()=>{
+const H=HUB,$=id=>document.getElementById(id),main=$('main');
+let TO=null,NO=null,LA=null,live=false,tab=(location.hash||'#torneios').slice(1),filtro='proximos';
+H.mount({art:'06-arena',titulo:{pt:'Arena',en:'Arena'},selo:()=>({torneios:H.t('Calendário de torneios','Tournament calendar'),ladder:H.t('Ladder ao vivo','Live ladder'),noticias:H.t('Notícias da temporada','Season news')})[tab]||'',render:draw});
+const [a,b,c]=await Promise.allSettled([H.json('torneios.json'),H.json('noticias.json'),H.json('ladder.json')]);
+TO=a.value||null;NO=b.value||null;LA=c.value||null;
+// ladder ao vivo direto do Showdown, se o navegador deixar
+if(LA){const ctl=new AbortController();setTimeout(()=>ctl.abort(),6000);
+ fetch(`https://pokemonshowdown.com/ladder/${LA.formato}.json`,{signal:ctl.signal}).then(r=>r.ok?r.json():null).then(js=>{if(js&&js.toplist&&js.toplist.length){LA={...LA,top:js.toplist.slice(0,100).map((p,i)=>({pos:i+1,nome:p.username,w:p.w,l:p.l,gxe:p.gxe,elo:Math.round(p.elo),glicko:Math.round(p.rpr||p.r)}))};live=true;if(tab==='ladder')draw();}}).catch(()=>{});}
+const MESES={pt:['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']};
+const MESL={pt:['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+const I3={USA:'US',BRA:'BR',MEX:'MX',ARG:'AR',CHL:'CL',PER:'PE',COL:'CO',GBR:'GB',DEU:'DE',FRA:'FR',ITA:'IT',ESP:'ES',PRT:'PT',POL:'PL',NLD:'NL',CZE:'CZ',AUS:'AU',NZL:'NZ',JPN:'JP',KOR:'KR',TWN:'TW',HKG:'HK',SGP:'SG',MYS:'MY',THA:'TH',IDN:'ID',PHL:'PH',IND:'IN',ZAF:'ZA',CAN:'CA',BEL:'BE',SWE:'SE',NOR:'NO',DNK:'DK',FIN:'FI',AUT:'AT',CHE:'CH',IRL:'IE',URY:'UY',ECU:'EC',CRI:'CR',GTM:'GT',PRI:'PR',SAU:'SA',ARE:'AE',TUR:'TR',CHN:'CN',VEN:'VE',BOL:'BO',PRY:'PY',PAN:'PA',SLV:'SV',DOM:'DO',HUN:'HU',ROU:'RO',GRC:'GR',UKR:'UA',VNM:'VN'};
+const flag=c=>{const i=I3[c];return i?`<span class="flag" title="${c}">${String.fromCodePoint(...[...i].map(x=>127397+x.charCodeAt(0)))}</span>`:'';};
+const LATAM=new Set(['BRA','MEX','ARG','CHL','PER','COL','URY','ECU','CRI','GTM','PRI','VEN','BOL','PRY','PAN','SLV','DOM']);
+const GR={'World Championships':['Mundial','Worlds'],'International Championships':['Internacional','International'],'National Championships':['Nacional','National'],'Regional-level events':['Regional','Regional'],'Official online events':['Online oficial','Official online'],'Victory Road online events':['Online','Online'],'Other non-circuit events':['Outros','Other']};
+const SUB={'North America':'América do Norte','Europe':'Europa','Latin America':'América Latina','Oceania':'Oceania','Middle East and South Africa':'Oriente Médio e África do Sul','Asia-Pacific':'Ásia-Pacífico','Global ladder competitions':'Desafios globais','Regional ladder competitions':'Qualificatórias online'};
+const grp=e=>{const k=Object.keys(GR).find(k=>(e.grupo||'').includes(k));return k?(H.lang==='pt'?GR[k][0]:GR[k][1]):e.grupo;};
+const sub=e=>e.subgrupo?(H.lang==='pt'?(SUB[e.subgrupo]||e.subgrupo):e.subgrupo):'';
+function nomePT(n){if(H.lang!=='pt')return n;let m;
+ if((m=n.match(/^(.+) Regional$/)))return 'Regional de '+m[1];
+ if((m=n.match(/^(.+) SC$/)))return 'Special Championship de '+m[1];
+ if((m=n.match(/^(.+) Premier Ball League$/)))return 'Premier Ball League de '+m[1];
+ if((m=n.match(/^(.+) Master Ball League$/)))return 'Master Ball League de '+m[1];
+ return n.replace('Latin America International','Internacional da América Latina').replace('Europe International','Internacional da Europa').replace('North America International','Internacional da América do Norte').replace('World Championships','Mundial').replace('Japan Championships','Campeonato Japonês').replace(/^Season (M-\d+)$/,'Temporada $1 da ranqueada');}
+const today=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));today.setHours(0,0,0,0);
+const D=s=>new Date(s+'T12:00:00');
+const days=s=>Math.round((D(s)-today)/864e5);
+function dataTxt(e){if(!e.inicio)return H.t('A definir','TBD');const a=D(e.inicio),b=D(e.fim||e.inicio),M=MESES[H.lang];
+ if(e.aprox)return `${M[a.getMonth()]} ${a.getFullYear()}`;
+ if(e.inicio===e.fim)return `${a.getDate()} ${M[a.getMonth()]}`;
+ if(a.getMonth()===b.getMonth())return `${a.getDate()}–${b.getDate()} ${M[a.getMonth()]}`;
+ return `${a.getDate()} ${M[a.getMonth()]}–${b.getDate()} ${M[b.getMonth()]}`;}
+const quando=e=>{if(!e.inicio||e.aprox)return '';const d0=days(e.inicio),d1=days(e.fim||e.inicio);if(d0<=0&&d1>=0)return H.t('acontecendo agora','happening now');if(d0===1)return H.t('amanhã','tomorrow');if(d0>1)return H.t(`em ${d0} dias`,`in ${d0} days`);return '';};
+const stTxt=s=>{if(!s)return '';let t=H.lang==='pt'?s.pt:s.en;if(H.lang==='pt')t=t.replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*/g,x=>MESES.pt[MESES.en.indexOf(x.slice(0,3))]);return t;};
+const isMajor=e=>/World|International|Regional|Official online|National/.test(e.grupo||'');
+function evHTML(e){const now=quando(e)===H.t('acontecendo agora','happening now');const br=LATAM.has(e.pais)||e.subgrupo==='Latin America';
+ const st=e.vencedor?`<span class="win">🏆 ${flag(e.vencedor.pais)}${H.esc(e.vencedor.nome)}</span>`:e.status?`<span class="chip${/abert|open/i.test(e.status.en)?' ok':''}${now?' now':''}">${H.esc(stTxt(e.status))}</span>`:'';
+ const meta=[grp(e)+(sub(e)?' · '+sub(e):''),e.reg?'Reg '+e.reg:'',e.ots?H.t('lista aberta','open team sheets'):'',e.bo1?'Bo1':''].filter(Boolean).join(' · ');
+ const tag=e.link?'a':'div';
+ return `<${tag} class="ev${br?' br':''}"${e.link?` href="${H.esc(e.link)}" target="_blank" rel="noopener"`:''}><span class="d">${dataTxt(e)}<i>${H.esc(quando(e))}</i></span><span><b>${flag(e.pais)}${H.esc(nomePT(e.nome))}</b><small>${e.cidade?H.esc(e.cidade)+' · ':''}${H.esc(meta)}</small></span><span class="st">${st}</span></${tag}>`;}
+function torneios(){if(!TO)return `<div class="card err">${H.t('O calendário ainda não carregou. Tente de novo em instantes.','The calendar has not loaded yet. Try again shortly.')}</div>`;
+ const ev=TO.eventos.filter(e=>!/Ranked Battles|Other ladder/.test(e.subgrupo||''));
+ const fut=ev.filter(e=>e.inicio&&days(e.fim||e.inicio)>=0).sort((a,b)=>a.inicio.localeCompare(b.inicio));
+ const nx=fut.find(e=>!e.aprox&&isMajor(e));
+ const nb=fut.find(e=>!e.aprox&&(LATAM.has(e.pais)));
+ const F={proximos:e=>true,presencial:e=>/World|International|Regional|National/.test(e.grupo),online:e=>/online/i.test(e.grupo),latam:e=>LATAM.has(e.pais)||e.subgrupo==='Latin America'};
+ const list=fut.filter(F[filtro]);
+ let lastM='',rows='';for(const e of list){const d=D(e.inicio);const k=d.getFullYear()+'-'+d.getMonth();if(k!==lastM){rows+=`<div class="mes">${MESL[H.lang][d.getMonth()]} ${d.getFullYear()}</div>`;lastM=k;}rows+=evHTML(e);}
+ const tbd=ev.filter(e=>!e.inicio&&F[filtro](e));
+ const past=ev.filter(e=>e.vencedor&&e.fim&&days(e.fim)<0&&F[filtro](e)).sort((a,b)=>b.fim.localeCompare(a.fim)).slice(0,8);
+ const big=e=>`<div class="next"><div><small>${e===nb&&e!==nx?H.t('Próximo na América Latina','Next in Latin America'):H.t('Próximo grande evento','Next big event')}</small><h3>${flag(e.pais)}${H.esc(nomePT(e.nome))}</h3><span class="muted">${dataTxt(e)}${e.cidade?' · '+H.esc(e.cidade):''}${e.reg?' · Reg '+e.reg:''}</span>${e.status?`<div style="margin-top:8px"><span class="chip">${H.esc(stTxt(e.status))}</span></div>`:''}</div><div class="cd">${days(e.inicio)<=0?'🔴':days(e.inicio)}<i>${days(e.inicio)<=0?H.t('acontecendo agora','happening now'):days(e.inicio)===1?H.t('dia','day'):H.t('dias','days')}</i></div></div>`;
+ return `${nx?big(nx):''}${nb&&nb!==nx?big(nb):''}
+ <div class="filters">${[['proximos',H.t('Todos','All')],['presencial',H.t('Presenciais','In person')],['online',H.t('Online','Online')],['latam',H.t('América Latina','Latin America')]].map(([k,n])=>`<button class="fbtn${filtro===k?' on':''}" data-f="${k}">${n}</button>`).join('')}</div>
+ ${rows||`<p class="muted">${H.t('Nenhum evento com esse filtro por enquanto.','No events with this filter yet.')}</p>`}
+ ${tbd.length?`<div class="mes">${H.t('Sem data ainda','No date yet')}</div>${tbd.map(evHTML).join('')}`:''}
+ ${past.length?`<h2>${H.t('Resultados recentes','Recent results')}</h2>${past.map(evHTML).join('')}`:''}
+ <p class="foot">${H.t('Fonte: calendário do Victory Road, conferido a cada 6 horas. Toque num evento para ver os detalhes no site deles.','Source: Victory Road calendar, checked every 6 hours. Tap an event for details on their site.')} <a href="${H.esc(TO.fonte)}" target="_blank" rel="noopener">Victory Road ↗</a></p>`;}
+function ladder(){if(!LA)return `<div class="card err">${H.t('O ladder ainda não carregou.','The ladder has not loaded yet.')}</div>`;
+ const rep=n=>`https://replay.pokemonshowdown.com/?user=${encodeURIComponent(n)}&format=${LA.formato}`;
+ return `<p class="lead"><span class="live">${live?H.t('Ao vivo do Showdown agora','Live from Showdown now'):H.t('Do Showdown, atualizado a cada 6 horas','From Showdown, updated every 6 hours')}</span>${!live&&LA.geradoEm?`<span>${H.t('Atualizado','Updated')} ${H.ago(LA.geradoEm)}</span>`:''}<a href="${H.esc(LA.fonte)}" target="_blank" rel="noopener">${H.t('Ladder completo','Full ladder')} ↗</a></p>
+ <div class="card" style="padding:6px 10px;overflow-x:auto"><table class="lad"><thead><tr><th>#</th><th>${H.t('Jogador','Player')}</th><th class="r">Elo</th><th class="r">GXE</th><th class="r hm">${H.t('V–D','W–L')}</th></tr></thead><tbody>
+ ${LA.top.slice(0,100).map(p=>`<tr><td class="n">${p.pos}</td><td><a href="${rep(p.nome)}" target="_blank" rel="noopener">${H.esc(p.nome)}</a></td><td class="r e">${p.elo}</td><td class="r">${(+p.gxe).toFixed(1).replace('.',H.lang==='pt'?',':'.')}%</td><td class="r hm muted">${p.w}–${p.l}</td></tr>`).join('')}</tbody></table></div>
+ <p class="foot">${H.t('Elo sobe e desce a cada partida ranqueada do Showdown no formato da temporada. GXE é a chance estimada de ganhar de um jogador qualquer do ladder. Toque num nome para ver as partidas gravadas dele.','Elo moves with every rated Showdown game in the season format. GXE is the estimated chance of beating a random ladder player. Tap a name to see their saved replays.')}</p>`;}
+function noticias(){if(!NO)return `<div class="card err">${H.t('As notícias ainda não carregaram.','The news has not loaded yet.')}</div>`;
+ return `<div class="news">${NO.noticias.map(n=>{const pt=H.lang==='pt';const t=pt&&n.tituloPt?n.tituloPt:n.titulo;const r=pt&&n.resumoPt?n.resumoPt:n.resumo;const en=pt&&(!n.tituloPt||!n.resumoPt);
+  return `<a class="nw" href="${H.esc(n.link)}" target="_blank" rel="noopener"><small>${H.date(n.data,{day:'2-digit',month:'short',year:'numeric'})}${en?'<span class="en">'+H.t('em inglês','')+'</span>':''}</small><b>${H.esc(t)}</b><p>${H.esc(r)}</p></a>`;}).join('')}</div>
+ <p class="foot">${H.t('Fonte: Victory Road, o maior site de cobertura de VGC. Conferido a cada 6 horas. Quando não conseguimos resumir em português, o texto aparece como veio, em inglês.','Source: Victory Road, the biggest VGC coverage site. Checked every 6 hours.')}</p>`;}
+function draw(){
+ const T=[['torneios','📅',H.t('Torneios','Tournaments')],['ladder','🏆','Ladder'],['noticias','📰',H.t('Notícias','News')]];
+ main.innerHTML=`<div class="play"><div><b>${H.t('Hora da batalha de verdade','Time for a real battle')}</b><span>${H.t('Abre o Pokémon Showdown numa aba nova, no formato da temporada.','Opens Pokémon Showdown in a new tab, in the season format.')}</span></div><a class="btn" href="https://play.pokemonshowdown.com/" target="_blank" rel="noopener">⚔️ ${H.t('Jogar no Showdown','Play on Showdown')}</a></div>
+ <div class="tabs">${T.map(([k,i,n])=>`<button class="tab${tab===k?' on':''}" data-t="${k}">${i} ${n}</button>`).join('')}</div>
+ ${tab==='ladder'?ladder():tab==='noticias'?noticias():torneios()}`;
+ main.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{tab=b.dataset.t;history.replaceState(null,'','#'+tab);H.render();});
+ main.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;draw();});}
+H.render();
+})();
+</script>
+</body>
+</html>
