@@ -74,13 +74,13 @@ try{[D,SS]=await Promise.all([H.json('times.json'),H.status()]);}catch(e){main.i
 const NOMES={tailwind:['Tailwind','Tailwind'],'trick-room':['Trick Room','Trick Room'],sun:['Sol','Sun'],rain:['Chuva','Rain'],sand:['Areia','Sand'],snow:['Neve','Snow'],'perish-trap':['Perish Trap','Perish Trap']};
 const nomeEstilo=k=>{const n=NOMES[k]||[k,k];return H.lang==='pt'?n[0]:n[1];};
 const load=src=>new Promise((ok,no)=>{const sc=document.createElement('script');sc.src=src;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc);});
-async function carregar(){if(motor)return motor;await load('../calculadora/calc.min.js?v=1');await load('../hub/vgc.js?v=3');await load('plano.js?v=1');
+async function carregar(){if(motor)return motor;await load('../calculadora/calc.min.js?v=1');await load('../hub/vgc.js?v=3');await load('plano.js?v=2');
  const [E,M]=await Promise.all([H.especies(),H.json('meta.json')]);VGC.init({calc:window.calc,E,M,T:D});return motor=VGC;}
 const PC={};
 function planHTML(t){if(!motor)return '';const V=motor;const p=PC[t.rank]||(PC[t.rank]=PLANO.plan(V,t));if(!p)return `<p>${H.t('Esse time não tem sets completos para montar um plano.','This team lacks full sets to build a plan.')}</p>`;
  const x=PLANO.texto(V,p,H.t);const N=s=>V.megaFor(s.name,s.item);const sp=arr=>arr.map(s=>`${H.sprite(N(s))}`).join('')+`<span>${arr.map(s=>H.esc(N(s))).join(' + ')}</span>`;
  const thr=p.threats.map(th=>`<li><b>${H.esc(V.megaFor(th.m.name,th.m.item))}</b> ${H.t(`(top ${th.m.rank} do meta) derruba ${th.ohko} do time com um golpe.`,`(meta top ${th.m.rank}) can OHKO ${th.ohko} of the team.`)}${th.ans?' '+H.t(`Quem responde melhor: ${H.esc(N(th.ans.s))}, com ${H.esc(th.ans.h.move)} (${Math.round(th.ans.h.pLo)}–${Math.round(th.ans.h.pHi)}%).`,`Best answer: ${H.esc(N(th.ans.s))} with ${H.esc(th.ans.h.move)} (${Math.round(th.ans.h.pLo)}–${Math.round(th.ans.h.pHi)}%).`):''}</li>`).join('');
- return `<h4>${H.t('O plano','The plan')}</h4><p>${H.esc(x.resumo)}${x.mega?' '+H.esc(H.t(`A Mega Evolução do time é ${x.mega}.`,`The team's Mega Evolution is ${x.mega}.`)):''}</p>
+ return `<h4>${H.t('O plano','The plan')}</h4><p>${H.esc(x.resumo)}${x.mega?' '+H.esc(x.mega):''}</p>
  <h4>${H.t('Quem levar (escolha 4)','Who to bring (pick 4)')}</h4><div class="pick"><div><b>${H.t('Começam em campo','Lead')}</b><div class="s">${sp(p.lead)}</div></div><div><b>${H.t('Ficam atrás','Back')}</b><div class="s">${sp(p.back)}</div></div></div>
  ${p.bench.length?`<p class="note">${H.t(`Troque por ${p.bench.map(s=>H.esc(N(s))).join(' ou ')} quando o time rival pedir.`,`Swap in ${p.bench.map(s=>H.esc(N(s))).join(' or ')} when the foe's team calls for it.`)}</p>`:''}
  <h4>${H.t('Turno 1','Turn 1')}</h4><ol>${x.t1.map(l=>`<li>${H.esc(l)}</li>`).join('')}</ol>

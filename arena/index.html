@@ -93,10 +93,10 @@ function dataTxt(e){if(!e.inicio)return H.t('A definir','TBD');const a=D(e.inici
  if(a.getMonth()===b.getMonth())return `${a.getDate()}–${b.getDate()} ${M[a.getMonth()]}`;
  return `${a.getDate()} ${M[a.getMonth()]}–${b.getDate()} ${M[b.getMonth()]}`;}
 const quando=e=>{if(!e.inicio||e.aprox)return '';const d0=days(e.inicio),d1=days(e.fim||e.inicio);if(d0<=0&&d1>=0)return H.t('acontecendo agora','happening now');if(d0===1)return H.t('amanhã','tomorrow');if(d0>1)return H.t(`em ${d0} dias`,`in ${d0} days`);return '';};
-const stTxt=s=>{if(!s)return '';let t=H.lang==='pt'?s.pt:s.en;if(H.lang==='pt')t=t.replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*/g,x=>MESES.pt[MESES.en.indexOf(x.slice(0,3))]);return t;};
+const stTxt=s=>{if(!s||/^[!.\s]*$/.test(s.en||''))return '';{const m=(s.en||'').match(/open (\d{1,2}) (\w{3})/i);if(m){const mi=MESES.en.indexOf(m[2].slice(0,3));if(mi>=0){let d=new Date(today.getFullYear(),mi,+m[1]);if(d-today>200*864e5)d.setFullYear(d.getFullYear()-1);if(d<=today)return H.t('Inscrições abertas','Sign-ups open');}}}let t=H.lang==='pt'?s.pt:s.en;if(H.lang==='pt')t=t.replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*/g,x=>MESES.pt[MESES.en.indexOf(x.slice(0,3))]);return t;};
 const isMajor=e=>/World|International|Regional|Official online|National/.test(e.grupo||'');
 function evHTML(e){const now=quando(e)===H.t('acontecendo agora','happening now');const br=LATAM.has(e.pais)||e.subgrupo==='Latin America';
- const st=e.vencedor?`<span class="win">🏆 ${flag(e.vencedor.pais)}${H.esc(e.vencedor.nome)}</span>`:e.status?`<span class="chip${/abert|open/i.test(e.status.en)?' ok':''}${now?' now':''}">${H.esc(stTxt(e.status))}</span>`:'';
+ const st=e.vencedor?`<span class="win">🏆 ${flag(e.vencedor.pais)}${H.esc(e.vencedor.nome)}</span>`:stTxt(e.status)?`<span class="chip${/abert|open/i.test(e.status.en)?' ok':''}${now?' now':''}">${H.esc(stTxt(e.status))}</span>`:'';
  const meta=[grp(e)+(sub(e)?' · '+sub(e):''),e.reg?'Reg '+e.reg:'',e.ots?H.t('lista aberta','open team sheets'):'',e.bo1?'Bo1':''].filter(Boolean).join(' · ');
  const tag=e.link?'a':'div';
  return `<${tag} class="ev${br?' br':''}"${e.link?` href="${H.esc(e.link)}" target="_blank" rel="noopener"`:''}><span class="d">${dataTxt(e)}<i>${H.esc(quando(e))}</i></span><span><b>${flag(e.pais)}${H.esc(nomePT(e.nome))}</b><small>${e.cidade?H.esc(e.cidade)+' · ':''}${H.esc(meta)}</small></span><span class="st">${st}</span></${tag}>`;}
@@ -105,13 +105,14 @@ function torneios(){if(!TO)return `<div class="card err">${H.t('O calendário ai
  const fut=ev.filter(e=>e.inicio&&days(e.fim||e.inicio)>=0).sort((a,b)=>a.inicio.localeCompare(b.inicio));
  const nx=fut.find(e=>!e.aprox&&isMajor(e));
  const nb=fut.find(e=>!e.aprox&&(LATAM.has(e.pais)));
+ const nbr=fut.find(e=>!e.aprox&&e.pais==='BRA');
  const F={proximos:e=>true,presencial:e=>/World|International|Regional|National/.test(e.grupo),online:e=>/online/i.test(e.grupo),latam:e=>LATAM.has(e.pais)||e.subgrupo==='Latin America'};
  const list=fut.filter(F[filtro]);
  let lastM='',rows='';for(const e of list){const d=D(e.inicio);const k=d.getFullYear()+'-'+d.getMonth();if(k!==lastM){rows+=`<div class="mes">${MESL[H.lang][d.getMonth()]} ${d.getFullYear()}</div>`;lastM=k;}rows+=evHTML(e);}
  const tbd=ev.filter(e=>!e.inicio&&F[filtro](e));
  const past=ev.filter(e=>e.vencedor&&e.fim&&days(e.fim)<0&&F[filtro](e)).sort((a,b)=>b.fim.localeCompare(a.fim)).slice(0,8);
- const big=e=>`<div class="next"><div><small>${e===nb&&e!==nx?H.t('Próximo na América Latina','Next in Latin America'):H.t('Próximo grande evento','Next big event')}</small><h3>${flag(e.pais)}${H.esc(nomePT(e.nome))}</h3><span class="muted">${dataTxt(e)}${e.cidade?' · '+H.esc(e.cidade):''}${e.reg?' · Reg '+e.reg:''}</span>${e.status?`<div style="margin-top:8px"><span class="chip">${H.esc(stTxt(e.status))}</span></div>`:''}</div><div class="cd">${days(e.inicio)<=0?'🔴':days(e.inicio)}<i>${days(e.inicio)<=0?H.t('acontecendo agora','happening now'):days(e.inicio)===1?H.t('dia','day'):H.t('dias','days')}</i></div></div>`;
- return `${nx?big(nx):''}${nb&&nb!==nx?big(nb):''}
+ const big=(e,br)=>`<div class="next"><div><small>${br?H.t('Próximo no Brasil','Next in Brazil'):e===nb&&e!==nx?H.t('Próximo na América Latina','Next in Latin America'):H.t('Próximo grande evento','Next big event')}</small><h3>${flag(e.pais)}${H.esc(nomePT(e.nome))}</h3><span class="muted">${dataTxt(e)}${e.cidade?' · '+H.esc(e.cidade):''}${e.reg?' · Reg '+e.reg:''}</span>${stTxt(e.status)?`<div style="margin-top:8px"><span class="chip">${H.esc(stTxt(e.status))}</span></div>`:''}</div><div class="cd">${days(e.inicio)<=0?'🔴':days(e.inicio)}<i>${days(e.inicio)<=0?H.t('acontecendo agora','happening now'):days(e.inicio)===1?H.t('dia','day'):H.t('dias','days')}</i></div></div>`;
+ return `${nx?big(nx):''}${nb&&nb!==nx?big(nb):''}${nbr&&nbr!==nb&&nbr!==nx?big(nbr,1):''}
  <div class="filters">${[['proximos',H.t('Todos','All')],['presencial',H.t('Presenciais','In person')],['online',H.t('Online','Online')],['latam',H.t('América Latina','Latin America')]].map(([k,n])=>`<button class="fbtn${filtro===k?' on':''}" data-f="${k}">${n}</button>`).join('')}</div>
  ${rows||`<p class="muted">${H.t('Nenhum evento com esse filtro por enquanto.','No events with this filter yet.')}</p>`}
  ${tbd.length?`<div class="mes">${H.t('Sem data ainda','No date yet')}</div>${tbd.map(evHTML).join('')}`:''}

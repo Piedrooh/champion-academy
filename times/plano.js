@@ -36,7 +36,9 @@ function backScore(V,s,st,lead){const r=V.roles(s);let x=dmgCount(V,s);
 function plan(V,t){const sets=teamSets(V,t);if(sets.length<4)return null;const st=estilo(V,t,sets);
  let best=null;for(let i=0;i<sets.length;i++)for(let j=i+1;j<sets.length;j++){const sc=leadScore(V,sets[i],sets[j],st);if(!best||sc>best.sc)best={sc,lead:[sets[i],sets[j]]};}
  const rest=sets.filter(s=>!best.lead.includes(s)).map(s=>({s,sc:backScore(V,s,st,best.lead)})).sort((a,b)=>b.sc-a.sc);
- const back=rest.slice(0,2).map(x=>x.s),bench=rest.slice(2).map(x=>x.s);
+ let back=rest.slice(0,2).map(x=>x.s),bench=rest.slice(2).map(x=>x.s);
+ const megas=()=>[...best.lead,...back].filter(s=>V.isMega(s.item)).length;
+ while(megas()>1){const i=back.findIndex(s=>V.isMega(s.item)&&!best.lead.includes(s));const j=bench.findIndex(s=>!V.isMega(s.item));if(i<0||j<0)break;const out=back[i];back[i]=bench[j];bench.splice(j,1,out);}
  const an=V.analyze(sets,{top:20});
  const threats=an.threats.filter(x=>x.ohko>=2).slice(0,3).map(x=>{const a=an.answers.find(y=>y.m.name===x.m.name);return{m:x.m,ohko:x.ohko,ans:a&&a.best?{s:sets[a.best.i],h:a.best.h}:null};});
  return{sets,st,lead:best.lead,back,bench,threats,alerts:an.alerts.filter(a=>a.lvl>=2).slice(0,2),an};}
@@ -73,7 +75,8 @@ function texto(V,p,L){const N=s=>V.megaFor(s.name,s.item),r=s=>V.roles(s);
  late.forEach(s=>mid.push(L(`Guarde ${N(s)} para o final: ele fica mais forte a cada aliado derrotado.`,`Save ${N(s)} for the end: it gets stronger for each fallen ally.`)));
  const pri=p.sets.filter(s=>r(s).priority&&!late.includes(s));
  pri.slice(0,1).forEach(s=>{const m=(s.moves||[]).find(x=>V.ROLES.priority.includes(x));mid.push(L(`Use ${m} do ${N(s)} para finalizar rivais com pouca vida.`,`Use ${N(s)}'s ${m} to pick off weakened foes.`));});
- const mega=p.sets.find(s=>V.isMega(s.item));
- return{resumo:ST,t1,mid,mega:mega?N(mega):null};}
+ const leva=[...p.lead,...p.back],mg=leva.find(s=>V.isMega(s.item)),nMeg=p.sets.filter(s=>V.isMega(s.item)).length;
+ const mega=mg?(nMeg>1?L(`O time tem ${nMeg} Megas, mas só um evolui por batalha: com essa escolha, é ${N(mg)}.`,`The team has ${nMeg} Megas, but only one can evolve per battle: with this pick, it is ${N(mg)}.`):L(`A Mega Evolução do time é ${N(mg)}.`,`The team's Mega Evolution is ${N(mg)}.`)):null;
+ return{resumo:ST,t1,mid,mega};}
 window.PLANO={plan,texto};
 })();
