@@ -4,6 +4,7 @@
 // Se uma fonte falhar, o arquivo antigo fica como está (o site nunca fica vazio).
 import fs from 'node:fs/promises';
 import { parseTier, parseCounters } from './pika-parse.mjs';
+import { parseCalendar, parseFeed, ladder } from './arena-parse.mjs';
 
 const PIKA = 'https://www.pikalytics.com';
 const UA = { 'User-Agent': 'ChampionAcademyBot/1.0 (site de estudo de VGC)' };
@@ -204,6 +205,30 @@ function historico(ant, t) {
   return h;
 }
 
+// ---------- ARENA: calendário, notícias e ladder ----------
+const VR = 'https://victoryroad.pro';
+async function calendario() {
+  let url = null;
+  try { const home = await get(VR + '/', 2); url = (home.match(/href=["'](https:\/\/victoryroad\.pro\/\d{4}-season-calendar\/?)["']/) || [])[1]; } catch {}
+  url = url || `${VR}/${new Date().getUTCFullYear() + (new Date().getUTCMonth() >= 8 ? 1 : 0)}-season-calendar/`;
+  const eventos = parseCalendar(await get(url));
+  if (eventos.length < 10) throw new Error('calendário curto demais');
+  return { fonte: url, eventos };
+}
+async function noticias() {
+  const itens = [];
+  for (const pg of ['', '?paged=2', '?paged=3']) { try { itens.push(...parseFeed(await get(`${VR}/feed/${pg}`, 2))); } catch (e) { if (!pg) throw e; } }
+  const vistos = new Set();
+  const lista = itens.filter(i => i.titulo && !vistos.has(i.link) && vistos.add(i.link)).sort((a, b) => b.data.localeCompare(a.data)).slice(0, 20);
+  if (!lista.length) throw new Error('sem notícias');
+  return { fonte: VR, noticias: lista };
+}
+async function ladderShowdown(slug) {
+  const js = JSON.parse(await get(`https://pokemonshowdown.com/ladder/${slug}.json`));
+  const top = ladder(js); if (top.length < 10) throw new Error('ladder curta');
+  return { formato: slug, fonte: `https://pokemonshowdown.com/ladder/${slug}`, top };
+}
+
 // ---------- main ----------
 async function readJson(name) { try { return JSON.parse(await fs.readFile(new URL(name, OUT), 'utf8')); } catch { return null; } }
 async function writeIfChanged(name, obj) {
@@ -226,5 +251,8 @@ try {
   await writeIfChanged('tier-historico.json', historico(await readJson('tier-historico.json'), t));
   try { await writeIfChanged('guias.json', await guias(t, await readJson('meta.json'))); } catch (e) { falhas.push('guias'); console.error('GUIAS', e.message); }
 } catch (e) { falhas.push('tier'); console.error('TIER', e.message); }
+try { await writeIfChanged('torneios.json', await calendario()); } catch (e) { falhas.push('torneios'); console.error('TORNEIOS', e.message); }
+try { await writeIfChanged('noticias.json', await noticias()); } catch (e) { falhas.push('noticias'); console.error('NOTICIAS', e.message); }
+try { const sl = slug || (await readJson('meta.json'))?.formato; if (sl) await writeIfChanged('ladder.json', await ladderShowdown(sl)); } catch (e) { falhas.push('ladder'); console.error('LADDER', e.message); }
 await fs.writeFile(new URL('status.json', OUT), JSON.stringify({ conferidoEm: new Date().toISOString(), falhas }) + '\n');
 if (erros === 3) process.exit(1);
