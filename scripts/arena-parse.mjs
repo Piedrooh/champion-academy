@@ -75,7 +75,7 @@ export function parseCalendar(html) {
 }
 
 const TIT = [
-  [/^Teams, results and all info from (?:the )?(.+?)!?$/i, ['Times e resultados: $1', 'Teams and results: $1']],
+  [/^Teams?, results and all info from (?:the )?(.+?)!?$/i, ['Times e resultados: $1', 'Teams and results: $1']],
   [/^Sign-ups for (?:the )?(.+?) are open again!?$/i, ['Inscrições reabertas: $1', 'Sign-ups reopened: $1']],
   [/^Sign-ups for (?:the )?(.+?) are open!?$/i, ['Inscrições abertas: $1', 'Sign-ups open: $1']],
   [/^The (.+?) has been announced, and sign-ups are open!?$/i, ['Anunciado, com inscrições abertas: $1', 'Announced, sign-ups open: $1']],
@@ -84,11 +84,29 @@ const TIT = [
   [/^(.+?) has been announced!?$/i, ['Anunciado: $1', 'Announced: $1']],
 ];
 export function tituloPt(t) { for (const [re, [pt]] of TIT) { const m = t.match(re); if (m) return pt.replace('$1', m[1]); } return null; }
+const MESPT = { January: 'janeiro', February: 'fevereiro', March: 'março', April: 'abril', May: 'maio', June: 'junho', July: 'julho', August: 'agosto', September: 'setembro', October: 'outubro', November: 'novembro', December: 'dezembro' };
+const datePt = s => s.replace(/\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/g, m => 'de ' + MESPT[m]).replace(/(\d) de (\w+) (\d{4})/g, '$1 de $2 de $3');
+const REG = { 'North America': 'América do Norte', Europe: 'Europa', 'Latin America': 'América Latina', Oceania: 'Oceania', 'Asia-Pacific': 'Ásia-Pacífico', Africa: 'África', 'South Africa': 'África do Sul' };
+function nameBefore(txt, marker) {
+  const i = txt.indexOf(marker); if (i < 0) return null;
+  const words = txt.slice(0, i).trim().split(/\s+/); const out = [];
+  for (let k = words.length - 1; k >= 0 && out.length < 3; k--) {
+    const w = words[k];
+    if (!/^[A-ZÀ-Ý][\w.'’À-ÿ-]*$/.test(w) || /^(Champion|Finalist|Quarterfinalist|Semifinalist|Player|MBL|PBL|Regional|National|International)$/i.test(w)) break;
+    out.unshift(w);
+  }
+  return out.length ? out.join(' ') : null;
+}
 export function resumoPt(d) {
+  let m;
   const team = (d.match(/using an? (.+?) team/i) || [])[1];
-  const win = (d.match(/^(?:[\d-]+[- ]time |\d{4} )?(?:[A-Z][\w.'’-]* )*?([A-Z][\w.'’-]+(?: [A-Z][\w.'’-]+)?) has won/) || [])[1];
-  const vs = (d.match(/defeate?a?d (?:[\w\d-]+ )*?([A-Z][\w.'’-]+(?: [A-Z][\w.'’-]+)?) in the finals?/) || [])[1];
+  const win = nameBefore(d, ' has won');
+  const vs = nameBefore(d, ' in the final');
   if (win && team) return `${win} foi campeão${vs ? `, vencendo ${vs} na final,` : ''} com um time de ${team}.`;
+  if ((m = d.match(/All you need to know about (?:the )?(?:\d{4} (?:season's )?)?(.+?), one of the major VGC events in (.+?), held on (.+?)!?$/i))) return `Tudo sobre o ${m[1]}, um dos principais eventos de VGC da ${REG[m[2]] || m[2]}, nos dias ${datePt(m[3])}.`;
+  if ((m = d.match(/All you need to know about (?:the )?(?:\d{4} season['’]s )?(.+?), held in (.+?), on (.+?)!?$/i))) return `Tudo sobre o ${m[1]}, em ${m[2]}, nos dias ${datePt(m[3])}.`;
+  if ((m = d.match(/You can now sign up to (?:the )?(.+?), our next .*?tournament, held online on (.+?)(?: as part| !|!|$)/i))) return `As inscrições para o ${m[1]} estão abertas. É online, nos dias ${datePt(m[2])}.`;
+  if ((m = d.match(/^This online competition, held on (.+?), grants Championship Points/i))) return `Competição online nos dias ${datePt(m[1])}, que vale Championship Points (pontos para o Mundial).`;
   return null;
 }
 export function parseFeed(xml) {
