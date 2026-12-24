@@ -169,7 +169,7 @@ function pr(name,sub,val,cls='',to){to=to||name;const ok=G.pokemon[to]||V.metaOf
 function guide(name){const S=study(name),g=G.pokemon[name],t=tierOf[name],mv=moveOf[name],mp=S.mp;
  const nf=x=>x.toLocaleString(H.lang==='pt'?'pt-BR':'en-US');
  const tierB=t?`<span class="tl ${t.tier}" title="Tier">${t.tier}</span>`:'';
- const mvB=mv?`<span class="mv ${mv.passo>0?'up':'dn'}">${mv.passo>0?'▲':'▼'} ${Math.abs(mv.passo)} ${H.t('posições','spots')}${mv.de?` · ${mv.de} → ${mv.tier}`:''}</span>`:'';
+ const mvB=mv?`<span class="mv ${mv.passo>0?'up':'dn'}">${mv.passo>0?'▲':'▼'} ${Math.abs(mv.passo)} ${Math.abs(mv.passo)===1?H.t('posição','spot'):H.t('posições','spots')}${mv.de?` · ${mv.de} → ${mv.tier}`:''}</span>`:'';
  const st=[];
  if(mp)st.push([pct(mp.usage),H.t('dos times','of teams')]);else if(t)st.push([pct(t.usage),H.t('dos times','of teams')]);
  if(g&&g.bring!=null)st.push([pct(g.bring),H.t('levado pra batalha','brought to battle')]);
@@ -210,7 +210,7 @@ function guide(name){const S=study(name),g=G.pokemon[name],t=tierOf[name],mv=mov
  // tendência
  let trend='';const wk2=(HI&&HI.semanas||[]).filter(s=>s.formato===TL.formato&&s.r[name]);
  if(wk2.length>=2){const mx=Math.max(...wk2.map(s=>s.r[name][2]));trend=`<div class="sec"><h3>${H.t('Uso semana a semana','Usage week by week')}</h3><div class="card"><div class="trend">${wk2.map(s=>`<i style="height:${Math.max(6,s.r[name][2]/mx*100)}%" title="${H.esc(s.semana)}"><span>${pct(s.r[name][2])}</span></i>`).join('')}</div></div></div>`;}
- else if(mv){trend=`<p class="note">${mv.passo>0?H.t(`Subiu ${mv.passo} posições`,`Up ${mv.passo} spots`):H.t(`Caiu ${-mv.passo} posições`,`Down ${-mv.passo} spots`)} ${H.t('em relação à semana passada','since last week')}${mv.de?H.t(`, e passou da tier ${mv.de} para a ${mv.tier}`,`, moving from tier ${mv.de} to ${mv.tier}`):''}.</p>`;}
+ else if(mv){trend=`<p class="note">${mv.passo>0?H.t(`Subiu ${mv.passo} ${mv.passo===1?'posição':'posições'}`,`Up ${mv.passo} spot${mv.passo===1?'':'s'}`):H.t(`Caiu ${-mv.passo} ${mv.passo===-1?'posição':'posições'}`,`Down ${-mv.passo} spot${mv.passo===-1?'':'s'}`)} ${H.t('em relação à semana passada','since last week')}${mv.de?H.t(`, e passou da tier ${mv.de} para a ${mv.tier}`,`, moving from tier ${mv.de} to ${mv.tier}`):''}.</p>`;}
  main.innerHTML=`${H.metaTabs('guia')}<a class="back2" href="./">← ${H.t('Todos os guias','All guides')}</a>
  <div class="gh">${H.sprite(S.mega||name)}<div><h2>${H.esc(name)} ${tierB} ${mvB}</h2><div class="ty">${(S.types||[]).map(H.type).join('')}</div><div class="stats">${st.map(([v,l])=>`<div><b>${v}</b>${l}</div>`).join('')}</div></div></div>
  ${trend}
