@@ -3,6 +3,7 @@
 // Saída: data/meta.json, data/times.json, data/regras.json
 // Se uma fonte falhar, o arquivo antigo fica como está (o site nunca fica vazio).
 import fs from 'node:fs/promises';
+import { parseTier, parseCounters } from './pika-parse.mjs';
 
 const PIKA = 'https://www.pikalytics.com';
 const UA = { 'User-Agent': 'ChampionAcademyBot/1.0 (site de estudo de VGC)' };
@@ -175,6 +176,34 @@ async function regras(anterior, slug) {
   return out;
 }
 
+// ---------- TIER LIST + GUIAS ----------
+async function tierList() {
+  const t = parseTier(await get(`${PIKA}/ai/tier-list`));
+  if (t.lista.length < 20) throw new Error('tier list curta demais');
+  return t;
+}
+async function guias(t, metaJson) {
+  const alvo = new Map(t.lista.map(p => [p.name, p.slug]));
+  for (const p of (metaJson?.pokemon || [])) if (!alvo.has(p.name)) alvo.set(p.name, slugify(p.name));
+  const out = {};
+  await pool([...alvo], 4, async ([name, slug]) => {
+    const c = parseCounters(await get(`${PIKA}/ai/counters/${slug}`, 2));
+    if (c.contras.length || c.parceiros.length) out[name] = c;
+  });
+  if (Object.keys(out).length < 15) throw new Error('poucos guias');
+  return { formato: t.formato, atualizadoFonte: t.atualizadoFonte, fonte: `${PIKA}/counters`, pokemon: Object.fromEntries(Object.entries(out).sort()) };
+}
+function historico(ant, t) {
+  const h = ant || { semanas: [] };
+  const chave = (t.janela || '').replace(/,?\s*live$/i, '').trim() || t.atualizadoFonte;
+  const snap = { semana: chave, data: t.atualizadoFonte, r: Object.fromEntries(t.lista.map(p => [p.name, [p.rank, p.tier, p.usage, p.win]])) };
+  const i = h.semanas.findIndex(s => s.semana === chave && s.formato === t.formato);
+  snap.formato = t.formato;
+  if (i >= 0) h.semanas[i] = snap; else h.semanas.push(snap);
+  h.semanas = h.semanas.slice(-12);
+  return h;
+}
+
 // ---------- main ----------
 async function readJson(name) { try { return JSON.parse(await fs.readFile(new URL(name, OUT), 'utf8')); } catch { return null; } }
 async function writeIfChanged(name, obj) {
@@ -190,5 +219,12 @@ let slug = null; let erros = 0; const falhas = [];
 try { const m = await meta(); slug = m.formato; await writeIfChanged('meta.json', m); } catch (e) { erros++; falhas.push('meta'); console.error('META', e.message); }
 try { const t = await times(slug || (await readJson('meta.json'))?.formato); await writeIfChanged('times.json', t); } catch (e) { erros++; falhas.push('times'); console.error('TIMES', e.message); }
 try { const ant = await readJson('regras.json'); if (ant) await writeIfChanged('regras.json', await regras(ant, slug)); } catch (e) { erros++; falhas.push('regras'); console.error('REGRAS', e.message); }
+try {
+  const t = await tierList();
+  const { lista, ...tj } = t;
+  await writeIfChanged('tier.json', { ...tj, fonte: `${PIKA}/tier-list` });
+  await writeIfChanged('tier-historico.json', historico(await readJson('tier-historico.json'), t));
+  try { await writeIfChanged('guias.json', await guias(t, await readJson('meta.json'))); } catch (e) { falhas.push('guias'); console.error('GUIAS', e.message); }
+} catch (e) { falhas.push('tier'); console.error('TIER', e.message); }
 await fs.writeFile(new URL('status.json', OUT), JSON.stringify({ conferidoEm: new Date().toISOString(), falhas }) + '\n');
 if (erros === 3) process.exit(1);
