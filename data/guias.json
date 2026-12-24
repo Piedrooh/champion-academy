@@ -1,0 +1,9463 @@
+{
+ "formato": "Reg M-D",
+ "atualizadoFonte": "2026-12-18",
+ "fonte": "https://www.pikalytics.com/counters",
+ "pokemon": {
+  "Annihilape": {
+   "tier": "D",
+   "usage": 2.2,
+   "bring": 58.7,
+   "lead": 64.7,
+   "winLevado": 44.8,
+   "winBanco": 54.3,
+   "winLead": 43.5,
+   "winAtras": 47.1,
+   "contras": [
+    {
+     "name": "Froslass",
+     "jogos": 252,
+     "win": 42.7,
+     "dif": -2
+    }
+   ],
+   "vence": [
+    {
+     "name": "Heatran",
+     "jogos": 379,
+     "win": 47.7,
+     "dif": 2.9
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 390,
+     "win": 46.7,
+     "dif": 2
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 280,
+     "win": 46.3,
+     "dif": 1.5
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 616,
+     "win": 45.3,
+     "dif": 0.5
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Ninetales-Alola",
+     "times": 925,
+     "share": 34.9,
+     "razao": 5.8,
+     "win": 50
+    },
+    {
+     "name": "Latias",
+     "times": 714,
+     "share": 26.9,
+     "razao": 4.5,
+     "win": 30.5
+    },
+    {
+     "name": "Latios",
+     "times": 305,
+     "share": 11.5,
+     "razao": 3.7,
+     "win": 43
+    },
+    {
+     "name": "Raichu",
+     "times": 1006,
+     "share": 37.9,
+     "razao": 2.3,
+     "win": 41.5
+    },
+    {
+     "name": "Heatran",
+     "times": 1199,
+     "share": 45.2,
+     "razao": 1.5,
+     "win": 40.6
+    },
+    {
+     "name": "Rillaboom",
+     "times": 1500,
+     "share": 56.5,
+     "razao": 1.1,
+     "win": 39.7
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 253,
+     "share": 9.5,
+     "razao": 0.9,
+     "win": 51.9
+    },
+    {
+     "name": "Farigiraf",
+     "times": 289,
+     "share": 10.9,
+     "razao": 0.9,
+     "win": 47.7
+    },
+    {
+     "name": "Incineroar",
+     "times": 449,
+     "share": 16.9,
+     "razao": 0.7,
+     "win": 38.6
+    },
+    {
+     "name": "Regieleki",
+     "times": 291,
+     "share": 11,
+     "razao": 0.7,
+     "win": 33.3
+    }
+   ],
+   "leads": []
+  },
+  "Arcanine-Hisui": {
+   "tier": "D",
+   "usage": 2.2,
+   "bring": 70.5,
+   "lead": 29.7,
+   "winLevado": 46.6,
+   "winBanco": 50.2,
+   "winLead": 43,
+   "winAtras": 48.1,
+   "contras": [
+    {
+     "name": "Heatran",
+     "jogos": 338,
+     "win": 41.6,
+     "dif": -5
+    },
+    {
+     "name": "Froslass",
+     "jogos": 250,
+     "win": 41.5,
+     "dif": -5.1
+    },
+    {
+     "name": "Salamence",
+     "jogos": 320,
+     "win": 46,
+     "dif": -0.6
+    }
+   ],
+   "vence": [
+    {
+     "name": "Incineroar",
+     "jogos": 381,
+     "win": 53.1,
+     "dif": 6.6
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 331,
+     "win": 52.4,
+     "dif": 5.9
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 356,
+     "win": 51.8,
+     "dif": 5.2
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 621,
+     "win": 50.9,
+     "dif": 4.3
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 263,
+     "win": 51.6,
+     "dif": 5
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 740,
+     "win": 47.8,
+     "dif": 1.2
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 598,
+     "win": 47.4,
+     "dif": 0.8
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Sylveon",
+     "times": 916,
+     "share": 34.5,
+     "razao": 6.8,
+     "win": 41.8
+    },
+    {
+     "name": "Staraptor",
+     "times": 1440,
+     "share": 54.2,
+     "razao": 5.5,
+     "win": 43.2
+    },
+    {
+     "name": "Raichu",
+     "times": 1807,
+     "share": 68,
+     "razao": 4.1,
+     "win": 41.5
+    },
+    {
+     "name": "Kingambit",
+     "times": 1364,
+     "share": 51.3,
+     "razao": 3.2,
+     "win": 41.7
+    },
+    {
+     "name": "Milotic",
+     "times": 246,
+     "share": 9.3,
+     "razao": 2.9,
+     "win": 49.3
+    },
+    {
+     "name": "Farigiraf",
+     "times": 889,
+     "share": 33.4,
+     "razao": 2.7,
+     "win": 47.7
+    },
+    {
+     "name": "Gholdengo",
+     "times": 668,
+     "share": 25.1,
+     "razao": 1.8,
+     "win": 41.2
+    },
+    {
+     "name": "Rillaboom",
+     "times": 1117,
+     "share": 42,
+     "razao": 0.8,
+     "win": 42.5
+    },
+    {
+     "name": "Primarina",
+     "times": 348,
+     "share": 13.1,
+     "razao": 0.8,
+     "win": 33.6
+    },
+    {
+     "name": "Salamence",
+     "times": 346,
+     "share": 13,
+     "razao": 0.8,
+     "win": 42.2
+    }
+   ],
+   "leads": []
+  },
+  "Archaludon": {
+   "tier": "B",
+   "usage": 9.8,
+   "bring": 84.6,
+   "lead": 23,
+   "winLevado": 50.3,
+   "winBanco": 46.4,
+   "winLead": 45,
+   "winAtras": 51.9,
+   "contras": [
+    {
+     "name": "Regidrago",
+     "jogos": 1943,
+     "win": 40,
+     "dif": -10.3
+    },
+    {
+     "name": "Raichu",
+     "jogos": 789,
+     "win": 41.2,
+     "dif": -9.1
+    },
+    {
+     "name": "Latios",
+     "jogos": 240,
+     "win": 38.5,
+     "dif": -11.8
+    },
+    {
+     "name": "Charizard",
+     "jogos": 713,
+     "win": 42.3,
+     "dif": -8
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 1464,
+     "win": 44.8,
+     "dif": -5.5
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 744,
+     "win": 44.4,
+     "dif": -5.9
+    },
+    {
+     "name": "Ninetales-Alola",
+     "jogos": 284,
+     "win": 42.9,
+     "dif": -7.4
+    },
+    {
+     "name": "Dondozo",
+     "jogos": 295,
+     "win": 44.6,
+     "dif": -5.7
+    }
+   ],
+   "vence": [
+    {
+     "name": "Salamence",
+     "jogos": 951,
+     "win": 67.5,
+     "dif": 17.2
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 327,
+     "win": 63.2,
+     "dif": 12.9
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 3261,
+     "win": 58.3,
+     "dif": 8
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 2906,
+     "win": 57.8,
+     "dif": 7.5
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 2580,
+     "win": 57.4,
+     "dif": 7.1
+    },
+    {
+     "name": "Latias",
+     "jogos": 285,
+     "win": 59.7,
+     "dif": 9.4
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 1891,
+     "win": 54.9,
+     "dif": 4.6
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 418,
+     "win": 56,
+     "dif": 5.7
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Pelipper",
+     "times": 9251,
+     "share": 79.1,
+     "razao": 8.6,
+     "win": 49.4
+    },
+    {
+     "name": "Grimmsnarl",
+     "times": 5169,
+     "share": 44.2,
+     "razao": 7.9,
+     "win": 48.4
+    },
+    {
+     "name": "Politoed",
+     "times": 1643,
+     "share": 14,
+     "razao": 7.4,
+     "win": 49.5
+    },
+    {
+     "name": "Swampert",
+     "times": 1592,
+     "share": 13.6,
+     "razao": 6.6,
+     "win": 44
+    },
+    {
+     "name": "Basculegion-F",
+     "times": 1094,
+     "share": 9.3,
+     "razao": 5.5,
+     "win": 60.6
+    },
+    {
+     "name": "Golisopod",
+     "times": 2364,
+     "share": 20.2,
+     "razao": 5.4,
+     "win": 60.9
+    },
+    {
+     "name": "Meganium",
+     "times": 483,
+     "share": 4.1,
+     "razao": 2.9,
+     "win": 56.5
+    },
+    {
+     "name": "Charizard",
+     "times": 4722,
+     "share": 40.4,
+     "razao": 2.8,
+     "win": 47.5
+    },
+    {
+     "name": "Venusaur",
+     "times": 684,
+     "share": 5.8,
+     "razao": 2.7,
+     "win": 51.4
+    },
+    {
+     "name": "Garchomp",
+     "times": 5671,
+     "share": 48.5,
+     "razao": 2.5,
+     "win": 48
+    }
+   ],
+   "leads": [
+    {
+     "name": "Grimmsnarl",
+     "jogos": 858,
+     "win": 38.6
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 470,
+     "win": 44.9
+    }
+   ]
+  },
+  "Armarouge": {
+   "tier": "C",
+   "usage": 3.1,
+   "bring": 69.9,
+   "lead": 62,
+   "winLevado": 51.2,
+   "winBanco": 51.2,
+   "winLead": 50.5,
+   "winAtras": 52.3,
+   "contras": [
+    {
+     "name": "Incineroar",
+     "jogos": 415,
+     "win": 48.5,
+     "dif": -2.7
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 432,
+     "win": 49.9,
+     "dif": -1.3
+    },
+    {
+     "name": "Froslass",
+     "jogos": 278,
+     "win": 50,
+     "dif": -1.2
+    }
+   ],
+   "vence": [
+    {
+     "name": "Charizard",
+     "jogos": 283,
+     "win": 67.1,
+     "dif": 15.9
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 423,
+     "win": 60.2,
+     "dif": 9
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 355,
+     "win": 57.9,
+     "dif": 6.7
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 248,
+     "win": 56.2,
+     "dif": 5
+    },
+    {
+     "name": "Primarina",
+     "jogos": 268,
+     "win": 53.1,
+     "dif": 1.9
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 890,
+     "win": 52.5,
+     "dif": 1.4
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 456,
+     "win": 52.5,
+     "dif": 1.3
+    },
+    {
+     "name": "Heatran",
+     "jogos": 438,
+     "win": 51.6,
+     "dif": 0.4
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Indeedee-F",
+     "times": 3233,
+     "share": 88,
+     "razao": 8.8,
+     "win": 50.6
+    },
+    {
+     "name": "Gardevoir",
+     "times": 848,
+     "share": 23.1,
+     "razao": 7.7,
+     "win": 48.5
+    },
+    {
+     "name": "Latios",
+     "times": 346,
+     "share": 9.4,
+     "razao": 3,
+     "win": 46.6
+    },
+    {
+     "name": "Tatsugiri",
+     "times": 393,
+     "share": 10.7,
+     "razao": 2,
+     "win": 39.4
+    },
+    {
+     "name": "Primarina",
+     "times": 1204,
+     "share": 32.8,
+     "razao": 2,
+     "win": 54.7
+    },
+    {
+     "name": "Dondozo",
+     "times": 390,
+     "share": 10.6,
+     "razao": 1.8,
+     "win": 39.9
+    },
+    {
+     "name": "Metagross",
+     "times": 264,
+     "share": 7.2,
+     "razao": 1.6,
+     "win": 34.4
+    },
+    {
+     "name": "Staraptor",
+     "times": 491,
+     "share": 13.4,
+     "razao": 1.4,
+     "win": 38.6
+    },
+    {
+     "name": "Sneasler",
+     "times": 1870,
+     "share": 50.9,
+     "razao": 1.2,
+     "win": 52.4
+    },
+    {
+     "name": "Regidrago",
+     "times": 832,
+     "share": 22.7,
+     "razao": 1,
+     "win": 56.7
+    }
+   ],
+   "leads": [
+    {
+     "name": "Indeedee-F",
+     "jogos": 358,
+     "win": 46.9
+    }
+   ]
+  },
+  "Basculegion": {
+   "tier": "A",
+   "usage": 28,
+   "bring": 74.9,
+   "lead": 20,
+   "winLevado": 51.7,
+   "winBanco": 48.3,
+   "winLead": 50.6,
+   "winAtras": 52,
+   "contras": [
+    {
+     "name": "Basculegion-F",
+     "jogos": 277,
+     "win": 39.2,
+     "dif": -12.5
+    },
+    {
+     "name": "Golisopod",
+     "jogos": 601,
+     "win": 42.5,
+     "dif": -9.2
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 3223,
+     "win": 45.3,
+     "dif": -6.3
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 3053,
+     "win": 45.6,
+     "dif": -6.1
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 2980,
+     "win": 45.7,
+     "dif": -6
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 3969,
+     "win": 46.2,
+     "dif": -5.5
+    },
+    {
+     "name": "Grimmsnarl",
+     "jogos": 2189,
+     "win": 46.2,
+     "dif": -5.5
+    },
+    {
+     "name": "Gengar",
+     "jogos": 812,
+     "win": 46.6,
+     "dif": -5.1
+    }
+   ],
+   "vence": [
+    {
+     "name": "Primarina",
+     "jogos": 2290,
+     "win": 61.1,
+     "dif": 9.4
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 3622,
+     "win": 59.4,
+     "dif": 7.7
+    },
+    {
+     "name": "Latios",
+     "jogos": 330,
+     "win": 62.4,
+     "dif": 10.7
+    },
+    {
+     "name": "Regirock",
+     "jogos": 295,
+     "win": 61,
+     "dif": 9.3
+    },
+    {
+     "name": "Heatran",
+     "jogos": 4741,
+     "win": 57.9,
+     "dif": 6.2
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 1464,
+     "win": 58.2,
+     "dif": 6.5
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 1894,
+     "win": 57.2,
+     "dif": 5.5
+    },
+    {
+     "name": "Sinistcha",
+     "jogos": 366,
+     "win": 58.4,
+     "dif": 6.7
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Floette-Eternal",
+     "times": 14929,
+     "share": 44.8,
+     "razao": 2.9,
+     "win": 44.9
+    },
+    {
+     "name": "Regirock",
+     "times": 1423,
+     "share": 4.3,
+     "razao": 2.6,
+     "win": 45.3
+    },
+    {
+     "name": "Salamence",
+     "times": 13207,
+     "share": 39.6,
+     "razao": 2.4,
+     "win": 48.5
+    },
+    {
+     "name": "Incineroar",
+     "times": 15134,
+     "share": 45.4,
+     "razao": 1.9,
+     "win": 47.3
+    },
+    {
+     "name": "Sneasler",
+     "times": 18573,
+     "share": 55.7,
+     "razao": 1.4,
+     "win": 47.2
+    },
+    {
+     "name": "Gardevoir",
+     "times": 1211,
+     "share": 3.6,
+     "razao": 1.2,
+     "win": 47.8
+    },
+    {
+     "name": "Rillaboom",
+     "times": 20886,
+     "share": 62.6,
+     "razao": 1.2,
+     "win": 46.5
+    },
+    {
+     "name": "Ninetales-Alola",
+     "times": 2347,
+     "share": 7,
+     "razao": 1.2,
+     "win": 47
+    },
+    {
+     "name": "Kingambit",
+     "times": 6092,
+     "share": 18.3,
+     "razao": 1.1,
+     "win": 50
+    },
+    {
+     "name": "Golisopod",
+     "times": 1259,
+     "share": 3.8,
+     "razao": 1,
+     "win": 59.9
+    }
+   ],
+   "leads": [
+    {
+     "name": "Rillaboom",
+     "jogos": 684,
+     "win": 51.3
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 535,
+     "win": 59.4
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 386,
+     "win": 64
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 349,
+     "win": 32.4
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 309,
+     "win": 49.5
+    },
+    {
+     "name": "Froslass",
+     "jogos": 290,
+     "win": 57.6
+    }
+   ]
+  },
+  "Basculegion-F": {
+   "tier": "D",
+   "usage": 1.7,
+   "bring": 70.2,
+   "lead": 50.9,
+   "winLevado": 57.5,
+   "winBanco": 55.5,
+   "winLead": 58.3,
+   "winAtras": 56.6,
+   "contras": [
+    {
+     "name": "Regidrago",
+     "jogos": 268,
+     "win": 53.9,
+     "dif": -3.5
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 278,
+     "win": 54,
+     "dif": -3.5
+    }
+   ],
+   "vence": [
+    {
+     "name": "Sneasler",
+     "jogos": 324,
+     "win": 66.9,
+     "dif": 9.5
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 269,
+     "win": 66.6,
+     "dif": 9.1
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 257,
+     "win": 64.8,
+     "dif": 7.3
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 493,
+     "win": 60.5,
+     "dif": 3
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Golisopod",
+     "times": 875,
+     "share": 43.6,
+     "razao": 11.7,
+     "win": 67
+    },
+    {
+     "name": "Pelipper",
+     "times": 1166,
+     "share": 58.1,
+     "razao": 6.3,
+     "win": 58.4
+    },
+    {
+     "name": "Metagross",
+     "times": 559,
+     "share": 27.8,
+     "razao": 6.1,
+     "win": 51.6
+    },
+    {
+     "name": "Archaludon",
+     "times": 1094,
+     "share": 54.5,
+     "razao": 5.5,
+     "win": 60.6
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 630,
+     "share": 31.4,
+     "razao": 3.1,
+     "win": 56.7
+    },
+    {
+     "name": "Whimsicott",
+     "times": 631,
+     "share": 31.4,
+     "razao": 1.6,
+     "win": 47.6
+    },
+    {
+     "name": "Raichu",
+     "times": 479,
+     "share": 23.9,
+     "razao": 1.4,
+     "win": 51
+    },
+    {
+     "name": "Regidrago",
+     "times": 617,
+     "share": 30.7,
+     "razao": 1.4,
+     "win": 50.2
+    },
+    {
+     "name": "Sneasler",
+     "times": 953,
+     "share": 47.5,
+     "razao": 1.1,
+     "win": 49
+    },
+    {
+     "name": "Charizard",
+     "times": 264,
+     "share": 13.1,
+     "razao": 0.9,
+     "win": 50
+    }
+   ],
+   "leads": []
+  },
+  "Camerupt": {
+   "tier": "C",
+   "usage": 2.5,
+   "bring": 66.3,
+   "lead": 19.1,
+   "winLevado": 52.8,
+   "winBanco": 56.7,
+   "winLead": 47.9,
+   "winAtras": 53.9,
+   "contras": [
+    {
+     "name": "Primarina",
+     "jogos": 264,
+     "win": 40.7,
+     "dif": -12
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 312,
+     "win": 48.9,
+     "dif": -3.8
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 294,
+     "win": 49.8,
+     "dif": -3
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 255,
+     "win": 51.8,
+     "dif": -1
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 344,
+     "win": 52,
+     "dif": -0.8
+    }
+   ],
+   "vence": [
+    {
+     "name": "Sneasler",
+     "jogos": 420,
+     "win": 59.9,
+     "dif": 7.2
+    },
+    {
+     "name": "Heatran",
+     "jogos": 458,
+     "win": 55.5,
+     "dif": 2.8
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 702,
+     "win": 52.9,
+     "dif": 0.1
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Farigiraf",
+     "times": 2370,
+     "share": 79.9,
+     "razao": 6.5,
+     "win": 51.2
+    },
+    {
+     "name": "Primarina",
+     "times": 1481,
+     "share": 49.9,
+     "razao": 3.1,
+     "win": 47.8
+    },
+    {
+     "name": "Raichu",
+     "times": 1299,
+     "share": 43.8,
+     "razao": 2.6,
+     "win": 31.7
+    },
+    {
+     "name": "Sylveon",
+     "times": 318,
+     "share": 10.7,
+     "razao": 2.1,
+     "win": 44
+    },
+    {
+     "name": "Incineroar",
+     "times": 1309,
+     "share": 44.1,
+     "razao": 1.8,
+     "win": 51.4
+    },
+    {
+     "name": "Rillaboom",
+     "times": 1888,
+     "share": 63.7,
+     "razao": 1.2,
+     "win": 46
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 358,
+     "share": 12.1,
+     "razao": 1.2,
+     "win": 52.7
+    },
+    {
+     "name": "Kingambit",
+     "times": 489,
+     "share": 16.5,
+     "razao": 1,
+     "win": 43.8
+    },
+    {
+     "name": "Regidrago",
+     "times": 324,
+     "share": 10.9,
+     "razao": 0.5,
+     "win": 48.5
+    },
+    {
+     "name": "Sneasler",
+     "times": 278,
+     "share": 9.4,
+     "razao": 0.2,
+     "win": 48.4
+    }
+   ],
+   "leads": []
+  },
+  "Charizard": {
+   "tier": "B",
+   "usage": 14.5,
+   "bring": 73.4,
+   "lead": 58.2,
+   "winLevado": 49.7,
+   "winBanco": 51.8,
+   "winLead": 50.4,
+   "winAtras": 48.8,
+   "contras": [
+    {
+     "name": "Armarouge",
+     "jogos": 300,
+     "win": 37.4,
+     "dif": -12.3
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 1184,
+     "win": 43.1,
+     "dif": -6.6
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 1119,
+     "win": 45.1,
+     "dif": -4.6
+    },
+    {
+     "name": "Dondozo",
+     "jogos": 326,
+     "win": 43.9,
+     "dif": -5.9
+    },
+    {
+     "name": "Indeedee-F",
+     "jogos": 801,
+     "win": 45,
+     "dif": -4.8
+    },
+    {
+     "name": "Gardevoir",
+     "jogos": 282,
+     "win": 43.7,
+     "dif": -6.1
+    },
+    {
+     "name": "Raichu",
+     "jogos": 894,
+     "win": 45.2,
+     "dif": -4.5
+    },
+    {
+     "name": "Primarina",
+     "jogos": 1159,
+     "win": 45.5,
+     "dif": -4.3
+    }
+   ],
+   "vence": [
+    {
+     "name": "Archaludon",
+     "jogos": 713,
+     "win": 60.6,
+     "dif": 10.8
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 783,
+     "win": 59.3,
+     "dif": 9.6
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 3396,
+     "win": 54.8,
+     "dif": 5.1
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 3808,
+     "win": 54.8,
+     "dif": 5
+    },
+    {
+     "name": "Ninetales-Alola",
+     "jogos": 346,
+     "win": 56.3,
+     "dif": 6.6
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 2118,
+     "win": 54.5,
+     "dif": 4.8
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 3231,
+     "win": 53.9,
+     "dif": 4.1
+    },
+    {
+     "name": "Gengar",
+     "jogos": 298,
+     "win": 55.3,
+     "dif": 5.6
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Grimmsnarl",
+     "times": 4395,
+     "share": 25.5,
+     "razao": 4.5,
+     "win": 47.9
+    },
+    {
+     "name": "Venusaur",
+     "times": 1525,
+     "share": 8.8,
+     "razao": 4.1,
+     "win": 51.1
+    },
+    {
+     "name": "Pelipper",
+     "times": 4608,
+     "share": 26.7,
+     "razao": 2.9,
+     "win": 47.5
+    },
+    {
+     "name": "Gholdengo",
+     "times": 6676,
+     "share": 38.7,
+     "razao": 2.8,
+     "win": 49.3
+    },
+    {
+     "name": "Archaludon",
+     "times": 4722,
+     "share": 27.4,
+     "razao": 2.8,
+     "win": 47.5
+    },
+    {
+     "name": "Whimsicott",
+     "times": 8870,
+     "share": 51.4,
+     "razao": 2.6,
+     "win": 49.7
+    },
+    {
+     "name": "Metagross",
+     "times": 1915,
+     "share": 11.1,
+     "razao": 2.4,
+     "win": 36.2
+    },
+    {
+     "name": "Garchomp",
+     "times": 6704,
+     "share": 38.8,
+     "razao": 2,
+     "win": 49.7
+    },
+    {
+     "name": "Regidrago",
+     "times": 7649,
+     "share": 44.3,
+     "razao": 2,
+     "win": 50.3
+    },
+    {
+     "name": "Terrakion",
+     "times": 781,
+     "share": 4.5,
+     "razao": 1.9,
+     "win": 41.5
+    }
+   ],
+   "leads": [
+    {
+     "name": "Grimmsnarl",
+     "jogos": 3042,
+     "win": 51.3
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 1191,
+     "win": 54.3
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 706,
+     "win": 50.1
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 438,
+     "win": 47.9
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 315,
+     "win": 50.8
+    },
+    {
+     "name": "Venusaur",
+     "jogos": 276,
+     "win": 56.2
+    }
+   ]
+  },
+  "Delphox": {
+   "tier": "C",
+   "usage": 2.1,
+   "bring": 56,
+   "lead": 60.1,
+   "winLevado": 51.3,
+   "winBanco": 53.8,
+   "winLead": 51,
+   "winAtras": 51.8,
+   "contras": [],
+   "vence": [
+    {
+     "name": "Sneasler",
+     "jogos": 373,
+     "win": 60.9,
+     "dif": 9.6
+    },
+    {
+     "name": "Heatran",
+     "jogos": 255,
+     "win": 57.5,
+     "dif": 6.2
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 465,
+     "win": 51.8,
+     "dif": 0.5
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Kingambit",
+     "times": 1257,
+     "share": 50.8,
+     "razao": 3.1,
+     "win": 50.8
+    },
+    {
+     "name": "Sinistcha",
+     "times": 291,
+     "share": 11.8,
+     "razao": 2.5,
+     "win": 48
+    },
+    {
+     "name": "Staraptor",
+     "times": 353,
+     "share": 14.3,
+     "razao": 1.4,
+     "win": 26.1
+    },
+    {
+     "name": "Farigiraf",
+     "times": 390,
+     "share": 15.8,
+     "razao": 1.3,
+     "win": 53
+    },
+    {
+     "name": "Sneasler",
+     "times": 1197,
+     "share": 48.3,
+     "razao": 1.2,
+     "win": 50.7
+    },
+    {
+     "name": "Garchomp",
+     "times": 527,
+     "share": 21.3,
+     "razao": 1.1,
+     "win": 53
+    },
+    {
+     "name": "Whimsicott",
+     "times": 530,
+     "share": 21.4,
+     "razao": 1.1,
+     "win": 48.2
+    },
+    {
+     "name": "Salamence",
+     "times": 315,
+     "share": 12.7,
+     "razao": 0.8,
+     "win": 42.9
+    },
+    {
+     "name": "Gholdengo",
+     "times": 245,
+     "share": 9.9,
+     "razao": 0.7,
+     "win": 41.2
+    },
+    {
+     "name": "Basculegion",
+     "times": 443,
+     "share": 17.9,
+     "razao": 0.6,
+     "win": 48.5
+    }
+   ],
+   "leads": []
+  },
+  "Dondozo": {
+   "tier": "C",
+   "usage": 5.8,
+   "bring": 75.6,
+   "lead": 25.6,
+   "winLevado": 49.2,
+   "winBanco": 48,
+   "winLead": 44.4,
+   "winAtras": 50.8,
+   "contras": [
+    {
+     "name": "Primarina",
+     "jogos": 482,
+     "win": 43.2,
+     "dif": -6
+    },
+    {
+     "name": "Raichu",
+     "jogos": 467,
+     "win": 43.6,
+     "dif": -5.6
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 521,
+     "win": 43.9,
+     "dif": -5.2
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 2035,
+     "win": 47.1,
+     "dif": -2.1
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 269,
+     "win": 46.7,
+     "dif": -2.5
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 777,
+     "win": 47.3,
+     "dif": -1.9
+    },
+    {
+     "name": "Salamence",
+     "jogos": 564,
+     "win": 48.1,
+     "dif": -1.1
+    },
+    {
+     "name": "Froslass",
+     "jogos": 471,
+     "win": 48.5,
+     "dif": -0.7
+    }
+   ],
+   "vence": [
+    {
+     "name": "Charizard",
+     "jogos": 333,
+     "win": 60.8,
+     "dif": 11.6
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 306,
+     "win": 59,
+     "dif": 9.8
+    },
+    {
+     "name": "Heatran",
+     "jogos": 621,
+     "win": 56.9,
+     "dif": 7.7
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 316,
+     "win": 57.8,
+     "dif": 8.6
+    },
+    {
+     "name": "Tatsugiri",
+     "jogos": 258,
+     "win": 57.7,
+     "dif": 8.5
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 611,
+     "win": 55,
+     "dif": 5.8
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 938,
+     "win": 53.2,
+     "dif": 4
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 377,
+     "win": 53.9,
+     "dif": 4.7
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Tatsugiri",
+     "times": 5002,
+     "share": 72.8,
+     "razao": 13.8,
+     "win": 47.1
+    },
+    {
+     "name": "Tatsugiri-Stretchy",
+     "times": 571,
+     "share": 8.3,
+     "razao": 13.1,
+     "win": 40.3
+    },
+    {
+     "name": "Tatsugiri-Droopy",
+     "times": 1217,
+     "share": 17.7,
+     "razao": 13.1,
+     "win": 52.4
+    },
+    {
+     "name": "Flamigo",
+     "times": 824,
+     "share": 12,
+     "razao": 7.7,
+     "win": 54.6
+    },
+    {
+     "name": "Glimmora",
+     "times": 1480,
+     "share": 21.5,
+     "razao": 6.9,
+     "win": 51.4
+    },
+    {
+     "name": "Talonflame",
+     "times": 464,
+     "share": 6.8,
+     "razao": 2.9,
+     "win": 52.7
+    },
+    {
+     "name": "Gengar",
+     "times": 788,
+     "share": 11.5,
+     "razao": 2.3,
+     "win": 51.5
+    },
+    {
+     "name": "Latios",
+     "times": 449,
+     "share": 6.5,
+     "razao": 2.1,
+     "win": 42.1
+    },
+    {
+     "name": "Armarouge",
+     "times": 390,
+     "share": 5.7,
+     "razao": 1.8,
+     "win": 39.9
+    },
+    {
+     "name": "Zangoose",
+     "times": 244,
+     "share": 3.6,
+     "razao": 1.5,
+     "win": 42.7
+    }
+   ],
+   "leads": [
+    {
+     "name": "Tatsugiri",
+     "jogos": 252,
+     "win": 37.3
+    }
+   ]
+  },
+  "Dragapult": {
+   "tier": "C",
+   "usage": 1.8,
+   "bring": 69.8,
+   "lead": 66.4,
+   "winLevado": 49.7,
+   "winBanco": 48.7,
+   "winLead": 51.5,
+   "winAtras": 46.1,
+   "contras": [],
+   "vence": [
+    {
+     "name": "Rillaboom",
+     "jogos": 444,
+     "win": 53.9,
+     "dif": 4.2
+    },
+    {
+     "name": "Heatran",
+     "jogos": 297,
+     "win": 53.7,
+     "dif": 4
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 379,
+     "win": 53.2,
+     "dif": 3.4
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Staraptor",
+     "times": 265,
+     "share": 12.7,
+     "razao": 1.3,
+     "win": 44.8
+    },
+    {
+     "name": "Primarina",
+     "times": 401,
+     "share": 19.2,
+     "razao": 1.2,
+     "win": 45.4
+    },
+    {
+     "name": "Farigiraf",
+     "times": 294,
+     "share": 14.1,
+     "razao": 1.1,
+     "win": 53.2
+    },
+    {
+     "name": "Raichu",
+     "times": 369,
+     "share": 17.6,
+     "razao": 1.1,
+     "win": 46.9
+    },
+    {
+     "name": "Rillaboom",
+     "times": 1045,
+     "share": 50,
+     "razao": 0.9,
+     "win": 48.4
+    },
+    {
+     "name": "Floette-Eternal",
+     "times": 293,
+     "share": 14,
+     "razao": 0.9,
+     "win": 55
+    },
+    {
+     "name": "Heatran",
+     "times": 569,
+     "share": 27.2,
+     "razao": 0.9,
+     "win": 46.4
+    },
+    {
+     "name": "Kingambit",
+     "times": 304,
+     "share": 14.5,
+     "razao": 0.9,
+     "win": 46.9
+    },
+    {
+     "name": "Sneasler",
+     "times": 729,
+     "share": 34.9,
+     "razao": 0.8,
+     "win": 49.1
+    },
+    {
+     "name": "Whimsicott",
+     "times": 266,
+     "share": 12.7,
+     "razao": 0.6,
+     "win": 46.2
+    }
+   ],
+   "leads": []
+  },
+  "Dragonite": {
+   "tier": "D",
+   "usage": 2.1,
+   "bring": 54.2,
+   "lead": 56.4,
+   "winLevado": 46.6,
+   "winBanco": 55.1,
+   "winLead": 47,
+   "winAtras": 46.1,
+   "contras": [
+    {
+     "name": "Regidrago",
+     "jogos": 260,
+     "win": 42.5,
+     "dif": -4.2
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 279,
+     "win": 43.9,
+     "dif": -2.7
+    }
+   ],
+   "vence": [
+    {
+     "name": "Rillaboom",
+     "jogos": 387,
+     "win": 50.1,
+     "dif": 3.5
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 320,
+     "win": 47.4,
+     "dif": 0.7
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Kingambit",
+     "times": 897,
+     "share": 36.1,
+     "razao": 2.2,
+     "win": 49.4
+    },
+    {
+     "name": "Ninetales-Alola",
+     "times": 241,
+     "share": 9.7,
+     "razao": 1.6,
+     "win": 61.7
+    },
+    {
+     "name": "Pelipper",
+     "times": 308,
+     "share": 12.4,
+     "razao": 1.4,
+     "win": 37
+    },
+    {
+     "name": "Basculegion",
+     "times": 909,
+     "share": 36.6,
+     "razao": 1.3,
+     "win": 43.5
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 280,
+     "share": 11.3,
+     "razao": 1.1,
+     "win": 55.2
+    },
+    {
+     "name": "Garchomp",
+     "times": 519,
+     "share": 20.9,
+     "razao": 1.1,
+     "win": 48.3
+    },
+    {
+     "name": "Archaludon",
+     "times": 261,
+     "share": 10.5,
+     "razao": 1.1,
+     "win": 37.4
+    },
+    {
+     "name": "Floette-Eternal",
+     "times": 391,
+     "share": 15.7,
+     "razao": 1,
+     "win": 45.5
+    },
+    {
+     "name": "Sneasler",
+     "times": 980,
+     "share": 39.4,
+     "razao": 1,
+     "win": 43.9
+    },
+    {
+     "name": "Incineroar",
+     "times": 412,
+     "share": 16.6,
+     "razao": 0.7,
+     "win": 37
+    }
+   ],
+   "leads": []
+  },
+  "Excadrill": {
+   "tier": "C",
+   "usage": 2.4,
+   "bring": 70,
+   "lead": 51.4,
+   "winLevado": 48.1,
+   "winBanco": 47.7,
+   "winLead": 48.5,
+   "winAtras": 47.6,
+   "contras": [
+    {
+     "name": "Rillaboom",
+     "jogos": 774,
+     "win": 45.6,
+     "dif": -2.5
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 277,
+     "win": 47.5,
+     "dif": -0.6
+    }
+   ],
+   "vence": [
+    {
+     "name": "Heatran",
+     "jogos": 261,
+     "win": 55.8,
+     "dif": 7.7
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 297,
+     "win": 54.1,
+     "dif": 6
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 546,
+     "win": 48.9,
+     "dif": 0.8
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 320,
+     "win": 49,
+     "dif": 0.9
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Tyranitar",
+     "times": 2477,
+     "share": 86.8,
+     "razao": 27.8,
+     "win": 46.8
+    },
+    {
+     "name": "Milotic",
+     "times": 750,
+     "share": 26.3,
+     "razao": 8.2,
+     "win": 42
+    },
+    {
+     "name": "Sinistcha",
+     "times": 720,
+     "share": 25.2,
+     "razao": 5.5,
+     "win": 41.8
+    },
+    {
+     "name": "Staraptor",
+     "times": 669,
+     "share": 23.4,
+     "razao": 2.4,
+     "win": 46.6
+    },
+    {
+     "name": "Salamence",
+     "times": 765,
+     "share": 26.8,
+     "razao": 1.6,
+     "win": 46.7
+    },
+    {
+     "name": "Latias",
+     "times": 263,
+     "share": 9.2,
+     "razao": 1.6,
+     "win": 50
+    },
+    {
+     "name": "Gholdengo",
+     "times": 599,
+     "share": 21,
+     "razao": 1.5,
+     "win": 46.4
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 318,
+     "share": 11.1,
+     "razao": 1.1,
+     "win": 46.2
+    },
+    {
+     "name": "Primarina",
+     "times": 448,
+     "share": 15.7,
+     "razao": 1,
+     "win": 48.1
+    },
+    {
+     "name": "Whimsicott",
+     "times": 346,
+     "share": 12.1,
+     "razao": 0.6,
+     "win": 48
+    }
+   ],
+   "leads": [
+    {
+     "name": "Tyranitar",
+     "jogos": 520,
+     "win": 51.9
+    }
+   ]
+  },
+  "Farigiraf": {
+   "tier": "B",
+   "usage": 12.2,
+   "bring": 62.4,
+   "lead": 65.1,
+   "winLevado": 52,
+   "winBanco": 54.9,
+   "winLead": 52.1,
+   "winAtras": 51.9,
+   "contras": [
+    {
+     "name": "Primarina",
+     "jogos": 1059,
+     "win": 44.7,
+     "dif": -7.3
+    },
+    {
+     "name": "Sylveon",
+     "jogos": 261,
+     "win": 42.4,
+     "dif": -9.6
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 479,
+     "win": 45.9,
+     "dif": -6.1
+    },
+    {
+     "name": "Froslass",
+     "jogos": 1170,
+     "win": 48.7,
+     "dif": -3.3
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 410,
+     "win": 49.4,
+     "dif": -2.6
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 683,
+     "win": 50.2,
+     "dif": -1.8
+    },
+    {
+     "name": "Dondozo",
+     "jogos": 401,
+     "win": 50.5,
+     "dif": -1.5
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 1527,
+     "win": 51.4,
+     "dif": -0.6
+    }
+   ],
+   "vence": [
+    {
+     "name": "Regieleki",
+     "jogos": 707,
+     "win": 60.5,
+     "dif": 8.5
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 1006,
+     "win": 59.3,
+     "dif": 7.2
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 2335,
+     "win": 58.4,
+     "dif": 6.3
+    },
+    {
+     "name": "Gengar",
+     "jogos": 321,
+     "win": 58.5,
+     "dif": 6.5
+    },
+    {
+     "name": "Ninetales-Alola",
+     "jogos": 363,
+     "win": 57.7,
+     "dif": 5.6
+    },
+    {
+     "name": "Metagross",
+     "jogos": 275,
+     "win": 58,
+     "dif": 6
+    },
+    {
+     "name": "Latias",
+     "jogos": 278,
+     "win": 57.4,
+     "dif": 5.4
+    },
+    {
+     "name": "Sinistcha",
+     "jogos": 247,
+     "win": 57.3,
+     "dif": 5.3
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Camerupt",
+     "times": 2370,
+     "share": 16.3,
+     "razao": 6.5,
+     "win": 51.2
+    },
+    {
+     "name": "Sylveon",
+     "times": 3051,
+     "share": 20.9,
+     "razao": 4.2,
+     "win": 47.1
+    },
+    {
+     "name": "Torkoal",
+     "times": 824,
+     "share": 5.7,
+     "razao": 4,
+     "win": 46.9
+    },
+    {
+     "name": "Staraptor",
+     "times": 4331,
+     "share": 29.7,
+     "razao": 3,
+     "win": 47.2
+    },
+    {
+     "name": "Arcanine-Hisui",
+     "times": 889,
+     "share": 6.1,
+     "razao": 2.7,
+     "win": 47.7
+    },
+    {
+     "name": "Meganium",
+     "times": 500,
+     "share": 3.4,
+     "razao": 2.4,
+     "win": 55.1
+    },
+    {
+     "name": "Zangoose",
+     "times": 648,
+     "share": 4.4,
+     "razao": 1.9,
+     "win": 65.2
+    },
+    {
+     "name": "Raichu",
+     "times": 4321,
+     "share": 29.7,
+     "razao": 1.8,
+     "win": 45
+    },
+    {
+     "name": "Venusaur",
+     "times": 535,
+     "share": 3.7,
+     "razao": 1.7,
+     "win": 46.9
+    },
+    {
+     "name": "Ninetales-Alola",
+     "times": 1390,
+     "share": 9.5,
+     "razao": 1.6,
+     "win": 42.6
+    }
+   ],
+   "leads": [
+    {
+     "name": "Rillaboom",
+     "jogos": 799,
+     "win": 50.8
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 773,
+     "win": 57.4
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 580,
+     "win": 52.8
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 388,
+     "win": 62.1
+    },
+    {
+     "name": "Heatran",
+     "jogos": 313,
+     "win": 53
+    }
+   ]
+  },
+  "Flamigo": {
+   "tier": "D",
+   "usage": 1.6,
+   "bring": 69.8,
+   "lead": 28.7,
+   "winLevado": 49.1,
+   "winBanco": 47.8,
+   "winLead": 43.6,
+   "winAtras": 51.3,
+   "contras": [],
+   "vence": [
+    {
+     "name": "Rillaboom",
+     "jogos": 387,
+     "win": 50.3,
+     "dif": 1.3
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Dondozo",
+     "times": 824,
+     "share": 44.2,
+     "razao": 7.7,
+     "win": 54.6
+    },
+    {
+     "name": "Tatsugiri",
+     "times": 686,
+     "share": 36.8,
+     "razao": 7,
+     "win": 54.8
+    },
+    {
+     "name": "Latios",
+     "times": 250,
+     "share": 13.4,
+     "razao": 4.3,
+     "win": 44.8
+    },
+    {
+     "name": "Raichu",
+     "times": 274,
+     "share": 14.7,
+     "razao": 0.9,
+     "win": 51.4
+    },
+    {
+     "name": "Regieleki",
+     "times": 265,
+     "share": 14.2,
+     "razao": 0.8,
+     "win": 48
+    },
+    {
+     "name": "Heatran",
+     "times": 396,
+     "share": 21.3,
+     "razao": 0.7,
+     "win": 45.3
+    },
+    {
+     "name": "Incineroar",
+     "times": 305,
+     "share": 16.4,
+     "razao": 0.7,
+     "win": 47.1
+    },
+    {
+     "name": "Rillaboom",
+     "times": 544,
+     "share": 29.2,
+     "razao": 0.6,
+     "win": 37.3
+    }
+   ],
+   "leads": []
+  },
+  "Floette-Eternal": {
+   "tier": "B",
+   "usage": 15.3,
+   "bring": 45.4,
+   "lead": 59.8,
+   "winLevado": 48.3,
+   "winBanco": 50.1,
+   "winLead": 49.4,
+   "winAtras": 46.6,
+   "contras": [
+    {
+     "name": "Salamence",
+     "jogos": 929,
+     "win": 40.7,
+     "dif": -7.6
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 2045,
+     "win": 42.5,
+     "dif": -5.8
+    },
+    {
+     "name": "Metagross",
+     "jogos": 268,
+     "win": 40.4,
+     "dif": -7.8
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 785,
+     "win": 43.8,
+     "dif": -4.5
+    },
+    {
+     "name": "Ninetales-Alola",
+     "jogos": 385,
+     "win": 44.9,
+     "dif": -3.4
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 1380,
+     "win": 45.6,
+     "dif": -2.7
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 1882,
+     "win": 45.7,
+     "dif": -2.6
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 2308,
+     "win": 45.8,
+     "dif": -2.5
+    }
+   ],
+   "vence": [
+    {
+     "name": "Primarina",
+     "jogos": 579,
+     "win": 62.6,
+     "dif": 14.3
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 859,
+     "win": 61.6,
+     "dif": 13.3
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 559,
+     "win": 55.3,
+     "dif": 7.1
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 413,
+     "win": 55.9,
+     "dif": 7.6
+    },
+    {
+     "name": "Raichu",
+     "jogos": 645,
+     "win": 53.9,
+     "dif": 5.6
+    },
+    {
+     "name": "Tatsugiri",
+     "jogos": 259,
+     "win": 55.4,
+     "dif": 7.1
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 1169,
+     "win": 53.2,
+     "dif": 4.9
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 603,
+     "win": 53,
+     "dif": 4.7
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Regirock",
+     "times": 1404,
+     "share": 7.7,
+     "razao": 4.8,
+     "win": 37.6
+    },
+    {
+     "name": "Salamence",
+     "times": 10671,
+     "share": 58.6,
+     "razao": 3.6,
+     "win": 35.6
+    },
+    {
+     "name": "Incineroar",
+     "times": 14395,
+     "share": 79.1,
+     "razao": 3.3,
+     "win": 46.9
+    },
+    {
+     "name": "Basculegion",
+     "times": 14929,
+     "share": 82,
+     "razao": 2.9,
+     "win": 44.9
+    },
+    {
+     "name": "Sneasler",
+     "times": 13203,
+     "share": 72.6,
+     "razao": 1.8,
+     "win": 46.4
+    },
+    {
+     "name": "Rillaboom",
+     "times": 15375,
+     "share": 84.5,
+     "razao": 1.6,
+     "win": 46
+    },
+    {
+     "name": "Raichu",
+     "times": 2101,
+     "share": 11.5,
+     "razao": 0.7,
+     "win": 36.9
+    },
+    {
+     "name": "Kingambit",
+     "times": 1765,
+     "share": 9.7,
+     "razao": 0.6,
+     "win": 51.1
+    },
+    {
+     "name": "Charizard",
+     "times": 1318,
+     "share": 7.2,
+     "razao": 0.5,
+     "win": 19.1
+    },
+    {
+     "name": "Whimsicott",
+     "times": 1677,
+     "share": 9.2,
+     "razao": 0.5,
+     "win": 44.6
+    }
+   ],
+   "leads": [
+    {
+     "name": "Incineroar",
+     "jogos": 2133,
+     "win": 49.4
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 855,
+     "win": 54.9
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 439,
+     "win": 51.5
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 349,
+     "win": 32.4
+    }
+   ]
+  },
+  "Froslass": {
+   "tier": "A",
+   "usage": 17.7,
+   "bring": 74.6,
+   "lead": 78.3,
+   "winLevado": 50.4,
+   "winBanco": 49.6,
+   "winLead": 51.3,
+   "winAtras": 47.1,
+   "contras": [
+    {
+     "name": "Gengar",
+     "jogos": 690,
+     "win": 38.7,
+     "dif": -11.8
+    },
+    {
+     "name": "Politoed",
+     "jogos": 382,
+     "win": 39,
+     "dif": -11.4
+    },
+    {
+     "name": "Golisopod",
+     "jogos": 406,
+     "win": 42.8,
+     "dif": -7.6
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 3587,
+     "win": 46.9,
+     "dif": -3.5
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 3341,
+     "win": 47.1,
+     "dif": -3.3
+    },
+    {
+     "name": "Salamence",
+     "jogos": 1656,
+     "win": 48.7,
+     "dif": -1.7
+    },
+    {
+     "name": "Metagross",
+     "jogos": 531,
+     "win": 48.4,
+     "dif": -2
+    },
+    {
+     "name": "Glimmora",
+     "jogos": 244,
+     "win": 47.9,
+     "dif": -2.5
+    }
+   ],
+   "vence": [
+    {
+     "name": "Latias",
+     "jogos": 379,
+     "win": 61.2,
+     "dif": 10.8
+    },
+    {
+     "name": "Arcanine-Hisui",
+     "jogos": 239,
+     "win": 62,
+     "dif": 11.6
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 1775,
+     "win": 58,
+     "dif": 7.6
+    },
+    {
+     "name": "Sylveon",
+     "jogos": 649,
+     "win": 58,
+     "dif": 7.6
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 1381,
+     "win": 57.2,
+     "dif": 6.8
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 1095,
+     "win": 57,
+     "dif": 6.5
+    },
+    {
+     "name": "Grimmsnarl",
+     "jogos": 627,
+     "win": 57.3,
+     "dif": 6.9
+    },
+    {
+     "name": "Annihilape",
+     "jogos": 253,
+     "win": 58.7,
+     "dif": 8.3
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Regieleki",
+     "times": 12627,
+     "share": 59.9,
+     "razao": 3.6,
+     "win": 47.6
+    },
+    {
+     "name": "Regice",
+     "times": 940,
+     "share": 4.5,
+     "razao": 3.2,
+     "win": 58
+    },
+    {
+     "name": "Primarina",
+     "times": 7832,
+     "share": 37.1,
+     "razao": 2.3,
+     "win": 45.7
+    },
+    {
+     "name": "Heatran",
+     "times": 14286,
+     "share": 67.7,
+     "razao": 2.3,
+     "win": 47
+    },
+    {
+     "name": "Garchomp",
+     "times": 7533,
+     "share": 35.7,
+     "razao": 1.9,
+     "win": 45.1
+    },
+    {
+     "name": "Latias",
+     "times": 2123,
+     "share": 10.1,
+     "razao": 1.7,
+     "win": 41.7
+    },
+    {
+     "name": "Rillaboom",
+     "times": 14926,
+     "share": 70.8,
+     "razao": 1.4,
+     "win": 47.3
+    },
+    {
+     "name": "Sneasler",
+     "times": 10131,
+     "share": 48,
+     "razao": 1.2,
+     "win": 49.2
+    },
+    {
+     "name": "Kingambit",
+     "times": 3620,
+     "share": 17.2,
+     "razao": 1.1,
+     "win": 55.3
+    },
+    {
+     "name": "Whimsicott",
+     "times": 3674,
+     "share": 17.4,
+     "razao": 0.9,
+     "win": 46.4
+    }
+   ],
+   "leads": [
+    {
+     "name": "Heatran",
+     "jogos": 1773,
+     "win": 49.6
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 1593,
+     "win": 57.8
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 1537,
+     "win": 52.4
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 1514,
+     "win": 51.8
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 1426,
+     "win": 48.2
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 962,
+     "win": 41.1
+    }
+   ]
+  },
+  "Garchomp": {
+   "tier": "B",
+   "usage": 19,
+   "bring": 56,
+   "lead": 39.2,
+   "winLevado": 48.2,
+   "winBanco": 52.2,
+   "winLead": 47.7,
+   "winAtras": 48.6,
+   "contras": [
+    {
+     "name": "Politoed",
+     "jogos": 338,
+     "win": 33.2,
+     "dif": -15
+    },
+    {
+     "name": "Gengar",
+     "jogos": 605,
+     "win": 36.3,
+     "dif": -11.9
+    },
+    {
+     "name": "Salamence",
+     "jogos": 1537,
+     "win": 42.1,
+     "dif": -6.1
+    },
+    {
+     "name": "Froslass",
+     "jogos": 1832,
+     "win": 44.3,
+     "dif": -4
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 2633,
+     "win": 44.7,
+     "dif": -3.5
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 809,
+     "win": 44.8,
+     "dif": -3.5
+    },
+    {
+     "name": "Primarina",
+     "jogos": 1173,
+     "win": 46.6,
+     "dif": -1.7
+    },
+    {
+     "name": "Ninetales-Alola",
+     "jogos": 443,
+     "win": 46.6,
+     "dif": -1.7
+    }
+   ],
+   "vence": [
+    {
+     "name": "Charizard",
+     "jogos": 1164,
+     "win": 59.9,
+     "dif": 11.6
+    },
+    {
+     "name": "Grimmsnarl",
+     "jogos": 504,
+     "win": 61.2,
+     "dif": 12.9
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 867,
+     "win": 59.9,
+     "dif": 11.6
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 856,
+     "win": 56.4,
+     "dif": 8.1
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 987,
+     "win": 55.5,
+     "dif": 7.3
+    },
+    {
+     "name": "Raichu",
+     "jogos": 1075,
+     "win": 54.9,
+     "dif": 6.7
+    },
+    {
+     "name": "Tyranitar",
+     "jogos": 265,
+     "win": 56.8,
+     "dif": 8.5
+    },
+    {
+     "name": "Tatsugiri",
+     "jogos": 370,
+     "win": 54.4,
+     "dif": 6.2
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Grimmsnarl",
+     "times": 4320,
+     "share": 19.1,
+     "razao": 3.4,
+     "win": 43.1
+    },
+    {
+     "name": "Archaludon",
+     "times": 5671,
+     "share": 25.1,
+     "razao": 2.5,
+     "win": 48
+    },
+    {
+     "name": "Gholdengo",
+     "times": 7466,
+     "share": 33,
+     "razao": 2.4,
+     "win": 45.9
+    },
+    {
+     "name": "Pelipper",
+     "times": 4902,
+     "share": 21.7,
+     "razao": 2.4,
+     "win": 46.4
+    },
+    {
+     "name": "Politoed",
+     "times": 877,
+     "share": 3.9,
+     "razao": 2,
+     "win": 25
+    },
+    {
+     "name": "Charizard",
+     "times": 6704,
+     "share": 29.6,
+     "razao": 2,
+     "win": 49.7
+    },
+    {
+     "name": "Regieleki",
+     "times": 7630,
+     "share": 33.7,
+     "razao": 2,
+     "win": 43.9
+    },
+    {
+     "name": "Froslass",
+     "times": 7533,
+     "share": 33.3,
+     "razao": 1.9,
+     "win": 45.1
+    },
+    {
+     "name": "Talonflame",
+     "times": 915,
+     "share": 4,
+     "razao": 1.8,
+     "win": 55.5
+    },
+    {
+     "name": "Venusaur",
+     "times": 719,
+     "share": 3.2,
+     "razao": 1.5,
+     "win": 50.2
+    }
+   ],
+   "leads": [
+    {
+     "name": "Froslass",
+     "jogos": 962,
+     "win": 41.1
+    },
+    {
+     "name": "Charizard",
+     "jogos": 315,
+     "win": 50.8
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 306,
+     "win": 46.4
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 298,
+     "win": 46
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 286,
+     "win": 51
+    },
+    {
+     "name": "Heatran",
+     "jogos": 258,
+     "win": 46.1
+    }
+   ]
+  },
+  "Gardevoir": {
+   "tier": "C",
+   "usage": 3,
+   "bring": 64.9,
+   "lead": 55.8,
+   "winLevado": 49.7,
+   "winBanco": 53.8,
+   "winLead": 50.6,
+   "winAtras": 48.4,
+   "contras": [
+    {
+     "name": "Heatran",
+     "jogos": 375,
+     "win": 46.2,
+     "dif": -3.5
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 845,
+     "win": 48.6,
+     "dif": -1.1
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 415,
+     "win": 48.8,
+     "dif": -0.9
+    }
+   ],
+   "vence": [
+    {
+     "name": "Regidrago",
+     "jogos": 358,
+     "win": 59.8,
+     "dif": 10.2
+    },
+    {
+     "name": "Charizard",
+     "jogos": 280,
+     "win": 59.8,
+     "dif": 10.2
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 420,
+     "win": 54.4,
+     "dif": 4.8
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 431,
+     "win": 54.2,
+     "dif": 4.5
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 238,
+     "win": 53.4,
+     "dif": 3.8
+    },
+    {
+     "name": "Primarina",
+     "jogos": 263,
+     "win": 52.6,
+     "dif": 2.9
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 312,
+     "win": 51.3,
+     "dif": 1.7
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 340,
+     "win": 50.1,
+     "dif": 0.5
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Talonflame",
+     "times": 852,
+     "share": 23.9,
+     "razao": 10.4,
+     "win": 52.6
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 3110,
+     "share": 87.1,
+     "razao": 8.7,
+     "win": 48.4
+    },
+    {
+     "name": "Armarouge",
+     "times": 848,
+     "share": 23.7,
+     "razao": 7.7,
+     "win": 48.5
+    },
+    {
+     "name": "Terrakion",
+     "times": 243,
+     "share": 6.8,
+     "razao": 2.9,
+     "win": 44.2
+    },
+    {
+     "name": "Regidrago",
+     "times": 1574,
+     "share": 44.1,
+     "razao": 2,
+     "win": 49.9
+    },
+    {
+     "name": "Basculegion",
+     "times": 1211,
+     "share": 33.9,
+     "razao": 1.2,
+     "win": 47.8
+    },
+    {
+     "name": "Whimsicott",
+     "times": 736,
+     "share": 20.6,
+     "razao": 1,
+     "win": 44.4
+    },
+    {
+     "name": "Sneasler",
+     "times": 1400,
+     "share": 39.2,
+     "razao": 0.9,
+     "win": 48
+    },
+    {
+     "name": "Garchomp",
+     "times": 570,
+     "share": 16,
+     "razao": 0.8,
+     "win": 47.4
+    },
+    {
+     "name": "Pelipper",
+     "times": 269,
+     "share": 7.5,
+     "razao": 0.8,
+     "win": 39.5
+    }
+   ],
+   "leads": [
+    {
+     "name": "Indeedee-F",
+     "jogos": 506,
+     "win": 52.4
+    }
+   ]
+  },
+  "Gengar": {
+   "tier": "B",
+   "usage": 5,
+   "bring": 69.7,
+   "lead": 79.7,
+   "winLevado": 52.1,
+   "winBanco": 48.3,
+   "winLead": 51.9,
+   "winAtras": 52.7,
+   "contras": [
+    {
+     "name": "Regidrago",
+     "jogos": 738,
+     "win": 39.1,
+     "dif": -13
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 315,
+     "win": 43.8,
+     "dif": -8.3
+    },
+    {
+     "name": "Raichu",
+     "jogos": 308,
+     "win": 44.5,
+     "dif": -7.6
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 374,
+     "win": 45.4,
+     "dif": -6.7
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 460,
+     "win": 46.4,
+     "dif": -5.7
+    },
+    {
+     "name": "Charizard",
+     "jogos": 284,
+     "win": 48.3,
+     "dif": -3.8
+    },
+    {
+     "name": "Indeedee-F",
+     "jogos": 249,
+     "win": 48.6,
+     "dif": -3.5
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 586,
+     "win": 50.1,
+     "dif": -2
+    }
+   ],
+   "vence": [
+    {
+     "name": "Garchomp",
+     "jogos": 597,
+     "win": 65.5,
+     "dif": 13.4
+    },
+    {
+     "name": "Froslass",
+     "jogos": 687,
+     "win": 62.5,
+     "dif": 10.4
+    },
+    {
+     "name": "Primarina",
+     "jogos": 476,
+     "win": 62,
+     "dif": 9.9
+    },
+    {
+     "name": "Salamence",
+     "jogos": 525,
+     "win": 61.6,
+     "dif": 9.5
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 779,
+     "win": 59.6,
+     "dif": 7.5
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 1444,
+     "win": 58.5,
+     "dif": 6.4
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 762,
+     "win": 58.5,
+     "dif": 6.4
+    },
+    {
+     "name": "Heatran",
+     "jogos": 869,
+     "win": 57.6,
+     "dif": 5.5
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Politoed",
+     "times": 1257,
+     "share": 21.2,
+     "razao": 11.2,
+     "win": 49.5
+    },
+    {
+     "name": "Dondozo",
+     "times": 788,
+     "share": 13.3,
+     "razao": 2.3,
+     "win": 51.5
+    },
+    {
+     "name": "Archaludon",
+     "times": 1242,
+     "share": 21,
+     "razao": 2.1,
+     "win": 53.3
+    },
+    {
+     "name": "Tatsugiri",
+     "times": 611,
+     "share": 10.3,
+     "razao": 2,
+     "win": 44
+    },
+    {
+     "name": "Kingambit",
+     "times": 1840,
+     "share": 31.1,
+     "razao": 1.9,
+     "win": 54.8
+    },
+    {
+     "name": "Regidrago",
+     "times": 2443,
+     "share": 41.3,
+     "razao": 1.9,
+     "win": 55.2
+    },
+    {
+     "name": "Ninetales-Alola",
+     "times": 661,
+     "share": 11.2,
+     "razao": 1.9,
+     "win": 52.2
+    },
+    {
+     "name": "Incineroar",
+     "times": 2637,
+     "share": 44.6,
+     "razao": 1.9,
+     "win": 50.3
+    },
+    {
+     "name": "Rillaboom",
+     "times": 4174,
+     "share": 70.5,
+     "razao": 1.3,
+     "win": 47.1
+    },
+    {
+     "name": "Charizard",
+     "times": 899,
+     "share": 15.2,
+     "razao": 1.1,
+     "win": 48.3
+    }
+   ],
+   "leads": [
+    {
+     "name": "Incineroar",
+     "jogos": 1284,
+     "win": 51.9
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 476,
+     "win": 56.9
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 286,
+     "win": 52.1
+    }
+   ]
+  },
+  "Gholdengo": {
+   "tier": "B",
+   "usage": 13.6,
+   "bring": 56,
+   "lead": 43.8,
+   "winLevado": 49.2,
+   "winBanco": 52,
+   "winLead": 49.2,
+   "winAtras": 49.2,
+   "contras": [
+    {
+     "name": "Politoed",
+     "jogos": 311,
+     "win": 40.8,
+     "dif": -8.4
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 899,
+     "win": 44.4,
+     "dif": -4.8
+    },
+    {
+     "name": "Gengar",
+     "jogos": 497,
+     "win": 44,
+     "dif": -5.2
+    },
+    {
+     "name": "Froslass",
+     "jogos": 1394,
+     "win": 44.9,
+     "dif": -4.2
+    },
+    {
+     "name": "Heatran",
+     "jogos": 2214,
+     "win": 45.3,
+     "dif": -3.9
+    },
+    {
+     "name": "Primarina",
+     "jogos": 917,
+     "win": 46.5,
+     "dif": -2.7
+    },
+    {
+     "name": "Salamence",
+     "jogos": 719,
+     "win": 46.8,
+     "dif": -2.4
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 1647,
+     "win": 47.8,
+     "dif": -1.4
+    }
+   ],
+   "vence": [
+    {
+     "name": "Grimmsnarl",
+     "jogos": 619,
+     "win": 65.1,
+     "dif": 15.9
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 909,
+     "win": 60,
+     "dif": 10.8
+    },
+    {
+     "name": "Charizard",
+     "jogos": 1127,
+     "win": 56.9,
+     "dif": 7.7
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 1123,
+     "win": 55,
+     "dif": 5.8
+    },
+    {
+     "name": "Metagross",
+     "jogos": 287,
+     "win": 55.3,
+     "dif": 6.1
+    },
+    {
+     "name": "Sylveon",
+     "jogos": 457,
+     "win": 52.9,
+     "dif": 3.7
+    },
+    {
+     "name": "Ninetales-Alola",
+     "jogos": 334,
+     "win": 53.2,
+     "dif": 4.1
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 2051,
+     "win": 51.7,
+     "dif": 2.6
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Grimmsnarl",
+     "times": 3832,
+     "share": 23.6,
+     "razao": 4.2,
+     "win": 40.4
+    },
+    {
+     "name": "Clefable",
+     "times": 756,
+     "share": 4.7,
+     "razao": 3.4,
+     "win": 42.9
+    },
+    {
+     "name": "Charizard",
+     "times": 6676,
+     "share": 41.1,
+     "razao": 2.8,
+     "win": 49.3
+    },
+    {
+     "name": "Registeel",
+     "times": 698,
+     "share": 4.3,
+     "razao": 2.7,
+     "win": 46.1
+    },
+    {
+     "name": "Pelipper",
+     "times": 3871,
+     "share": 23.8,
+     "razao": 2.6,
+     "win": 35.4
+    },
+    {
+     "name": "Garchomp",
+     "times": 7466,
+     "share": 46,
+     "razao": 2.4,
+     "win": 45.9
+    },
+    {
+     "name": "Archaludon",
+     "times": 3814,
+     "share": 23.5,
+     "razao": 2.4,
+     "win": 41.1
+    },
+    {
+     "name": "Whimsicott",
+     "times": 7398,
+     "share": 45.6,
+     "razao": 2.3,
+     "win": 46.7
+    },
+    {
+     "name": "Milotic",
+     "times": 991,
+     "share": 6.1,
+     "razao": 1.9,
+     "win": 42.1
+    },
+    {
+     "name": "Volcarona",
+     "times": 566,
+     "share": 3.5,
+     "razao": 1.9,
+     "win": 47.2
+    }
+   ],
+   "leads": [
+    {
+     "name": "Froslass",
+     "jogos": 659,
+     "win": 48.9
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 652,
+     "win": 55.4
+    },
+    {
+     "name": "Raichu",
+     "jogos": 525,
+     "win": 47
+    }
+   ]
+  },
+  "Glimmora": {
+   "tier": "C",
+   "usage": 3.1,
+   "bring": 69.6,
+   "lead": 66.1,
+   "winLevado": 51.3,
+   "winBanco": 52.4,
+   "winLead": 52.1,
+   "winAtras": 49.7,
+   "contras": [
+    {
+     "name": "Sneasler",
+     "jogos": 890,
+     "win": 49.9,
+     "dif": -1.4
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 337,
+     "win": 49.6,
+     "dif": -1.7
+    }
+   ],
+   "vence": [
+    {
+     "name": "Incineroar",
+     "jogos": 305,
+     "win": 59.6,
+     "dif": 8.3
+    },
+    {
+     "name": "Heatran",
+     "jogos": 462,
+     "win": 55.1,
+     "dif": 3.9
+    },
+    {
+     "name": "Froslass",
+     "jogos": 244,
+     "win": 55,
+     "dif": 3.7
+    },
+    {
+     "name": "Primarina",
+     "jogos": 334,
+     "win": 53.7,
+     "dif": 2.4
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 1066,
+     "win": 53.1,
+     "dif": 1.9
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 656,
+     "win": 53,
+     "dif": 1.8
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 244,
+     "win": 53,
+     "dif": 1.7
+    },
+    {
+     "name": "Raichu",
+     "jogos": 248,
+     "win": 52.9,
+     "dif": 1.6
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Dondozo",
+     "times": 1480,
+     "share": 39.7,
+     "razao": 6.9,
+     "win": 51.4
+    },
+    {
+     "name": "Tatsugiri",
+     "times": 1234,
+     "share": 33.1,
+     "razao": 6.3,
+     "win": 52.8
+    },
+    {
+     "name": "Tatsugiri-Droopy",
+     "times": 263,
+     "share": 7,
+     "razao": 5.2,
+     "win": 46.3
+    },
+    {
+     "name": "Talonflame",
+     "times": 401,
+     "share": 10.7,
+     "razao": 4.7,
+     "win": 56.3
+    },
+    {
+     "name": "Staraptor",
+     "times": 1033,
+     "share": 27.7,
+     "razao": 2.8,
+     "win": 42
+    },
+    {
+     "name": "Whimsicott",
+     "times": 1295,
+     "share": 34.7,
+     "razao": 1.7,
+     "win": 52.7
+    },
+    {
+     "name": "Kingambit",
+     "times": 1047,
+     "share": 28.1,
+     "razao": 1.7,
+     "win": 49.6
+    },
+    {
+     "name": "Charizard",
+     "times": 584,
+     "share": 15.7,
+     "razao": 1.1,
+     "win": 50
+    },
+    {
+     "name": "Raichu",
+     "times": 667,
+     "share": 17.9,
+     "razao": 1.1,
+     "win": 46.2
+    },
+    {
+     "name": "Regidrago",
+     "times": 835,
+     "share": 22.4,
+     "razao": 1,
+     "win": 53
+    }
+   ],
+   "leads": [
+    {
+     "name": "Raichu",
+     "jogos": 376,
+     "win": 48.1
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 286,
+     "win": 58
+    }
+   ]
+  },
+  "Golisopod": {
+   "tier": "B",
+   "usage": 3.7,
+   "bring": 66.2,
+   "lead": 53.2,
+   "winLevado": 57.6,
+   "winBanco": 49.9,
+   "winLead": 59.8,
+   "winAtras": 55,
+   "contras": [
+    {
+     "name": "Heatran",
+     "jogos": 637,
+     "win": 54.6,
+     "dif": -2.9
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 249,
+     "win": 54.5,
+     "dif": -3.1
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 390,
+     "win": 56.1,
+     "dif": -1.5
+    }
+   ],
+   "vence": [
+    {
+     "name": "Salamence",
+     "jogos": 268,
+     "win": 67.6,
+     "dif": 10
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 1122,
+     "win": 63.7,
+     "dif": 6.2
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 743,
+     "win": 61.9,
+     "dif": 4.4
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 578,
+     "win": 61.1,
+     "dif": 3.5
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 270,
+     "win": 61.6,
+     "dif": 4
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 298,
+     "win": 60.8,
+     "dif": 3.2
+    },
+    {
+     "name": "Raichu",
+     "jogos": 245,
+     "win": 60.8,
+     "dif": 3.2
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 405,
+     "win": 59.5,
+     "dif": 2
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Basculegion-F",
+     "times": 875,
+     "share": 19.7,
+     "razao": 11.7,
+     "win": 67
+    },
+    {
+     "name": "Pelipper",
+     "times": 2435,
+     "share": 54.9,
+     "razao": 6,
+     "win": 61.3
+    },
+    {
+     "name": "Archaludon",
+     "times": 2364,
+     "share": 53.3,
+     "razao": 5.4,
+     "win": 60.9
+    },
+    {
+     "name": "Politoed",
+     "times": 316,
+     "share": 7.1,
+     "razao": 3.8,
+     "win": 40.3
+    },
+    {
+     "name": "Sinistcha",
+     "times": 351,
+     "share": 7.9,
+     "razao": 1.7,
+     "win": 56
+    },
+    {
+     "name": "Raichu",
+     "times": 1217,
+     "share": 27.4,
+     "razao": 1.6,
+     "win": 43.9
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 715,
+     "share": 16.1,
+     "razao": 1.6,
+     "win": 50.2
+    },
+    {
+     "name": "Grimmsnarl",
+     "times": 371,
+     "share": 8.4,
+     "razao": 1.5,
+     "win": 57.5
+    },
+    {
+     "name": "Farigiraf",
+     "times": 735,
+     "share": 16.6,
+     "razao": 1.4,
+     "win": 48.4
+    },
+    {
+     "name": "Basculegion",
+     "times": 1259,
+     "share": 28.4,
+     "razao": 1,
+     "win": 59.9
+    }
+   ],
+   "leads": [
+    {
+     "name": "Pelipper",
+     "jogos": 292,
+     "win": 66.1
+    }
+   ]
+  },
+  "Grimmsnarl": {
+   "tier": "C",
+   "usage": 5.6,
+   "bring": 82.2,
+   "lead": 93.5,
+   "winLevado": 47.8,
+   "winBanco": 49.8,
+   "winLead": 48,
+   "winAtras": 44.9,
+   "contras": [
+    {
+     "name": "Raichu",
+     "jogos": 417,
+     "win": 33.1,
+     "dif": -14.7
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 612,
+     "win": 35.5,
+     "dif": -12.3
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 308,
+     "win": 37.7,
+     "dif": -10.1
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 497,
+     "win": 39.8,
+     "dif": -8
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 1026,
+     "win": 41.2,
+     "dif": -6.6
+    },
+    {
+     "name": "Primarina",
+     "jogos": 494,
+     "win": 40.9,
+     "dif": -6.9
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 269,
+     "win": 40.8,
+     "dif": -7
+    },
+    {
+     "name": "Froslass",
+     "jogos": 616,
+     "win": 43.5,
+     "dif": -4.3
+    }
+   ],
+   "vence": [
+    {
+     "name": "Salamence",
+     "jogos": 461,
+     "win": 67.8,
+     "dif": 19.9
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 1566,
+     "win": 58.1,
+     "dif": 10.3
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 2104,
+     "win": 56,
+     "dif": 8.2
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 1868,
+     "win": 55.1,
+     "dif": 7.3
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 1595,
+     "win": 53.5,
+     "dif": 5.7
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 2374,
+     "win": 51.7,
+     "dif": 3.8
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 352,
+     "win": 49.4,
+     "dif": 1.6
+    },
+    {
+     "name": "Charizard",
+     "jogos": 325,
+     "win": 48.5,
+     "dif": 0.7
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Pelipper",
+     "times": 5057,
+     "share": 76,
+     "razao": 8.3,
+     "win": 48.5
+    },
+    {
+     "name": "Archaludon",
+     "times": 5169,
+     "share": 77.6,
+     "razao": 7.9,
+     "win": 48.4
+    },
+    {
+     "name": "Charizard",
+     "times": 4395,
+     "share": 66,
+     "razao": 4.5,
+     "win": 47.9
+    },
+    {
+     "name": "Venusaur",
+     "times": 614,
+     "share": 9.2,
+     "razao": 4.3,
+     "win": 48.5
+    },
+    {
+     "name": "Gholdengo",
+     "times": 3832,
+     "share": 57.6,
+     "razao": 4.2,
+     "win": 40.4
+    },
+    {
+     "name": "Swampert",
+     "times": 517,
+     "share": 7.8,
+     "razao": 3.8,
+     "win": 41.8
+    },
+    {
+     "name": "Meganium",
+     "times": 339,
+     "share": 5.1,
+     "razao": 3.6,
+     "win": 54.4
+    },
+    {
+     "name": "Garchomp",
+     "times": 4320,
+     "share": 64.9,
+     "razao": 3.4,
+     "win": 43.1
+    },
+    {
+     "name": "Golisopod",
+     "times": 371,
+     "share": 5.6,
+     "razao": 1.5,
+     "win": 57.5
+    },
+    {
+     "name": "Sinistcha",
+     "times": 279,
+     "share": 4.2,
+     "razao": 0.9,
+     "win": 28.8
+    }
+   ],
+   "leads": [
+    {
+     "name": "Charizard",
+     "jogos": 3042,
+     "win": 51.3
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 858,
+     "win": 38.6
+    }
+   ]
+  },
+  "Heatran": {
+   "tier": "S",
+   "usage": 29.9,
+   "bring": 69.1,
+   "lead": 37.7,
+   "winLevado": 49.9,
+   "winBanco": 50.6,
+   "winLead": 49,
+   "winAtras": 50.4,
+   "contras": [
+    {
+     "name": "Regidrago",
+     "jogos": 4310,
+     "win": 46.9,
+     "dif": -3
+    },
+    {
+     "name": "Gengar",
+     "jogos": 912,
+     "win": 46.7,
+     "dif": -3.2
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 4638,
+     "win": 47.1,
+     "dif": -2.8
+    },
+    {
+     "name": "Venusaur",
+     "jogos": 286,
+     "win": 46.3,
+     "dif": -3.5
+    },
+    {
+     "name": "Golisopod",
+     "jogos": 641,
+     "win": 47.1,
+     "dif": -2.8
+    },
+    {
+     "name": "Delphox",
+     "jogos": 260,
+     "win": 46.9,
+     "dif": -3
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 6897,
+     "win": 48.2,
+     "dif": -1.6
+    },
+    {
+     "name": "Camerupt",
+     "jogos": 453,
+     "win": 48.3,
+     "dif": -1.5
+    }
+   ],
+   "vence": [
+    {
+     "name": "Arcanine-Hisui",
+     "jogos": 322,
+     "win": 64.4,
+     "dif": 14.6
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 2189,
+     "win": 57.3,
+     "dif": 7.5
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 1736,
+     "win": 57.4,
+     "dif": 7.5
+    },
+    {
+     "name": "Latios",
+     "jogos": 402,
+     "win": 57.9,
+     "dif": 8.1
+    },
+    {
+     "name": "Gardevoir",
+     "jogos": 374,
+     "win": 57.6,
+     "dif": 7.8
+    },
+    {
+     "name": "Registeel",
+     "jogos": 368,
+     "win": 57.6,
+     "dif": 7.8
+    },
+    {
+     "name": "Sylveon",
+     "jogos": 968,
+     "win": 55.3,
+     "dif": 5.4
+    },
+    {
+     "name": "Sinistcha",
+     "jogos": 511,
+     "win": 55.5,
+     "dif": 5.6
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Latias",
+     "times": 4917,
+     "share": 13.8,
+     "razao": 2.3,
+     "win": 44
+    },
+    {
+     "name": "Froslass",
+     "times": 14286,
+     "share": 40.1,
+     "razao": 2.3,
+     "win": 47
+    },
+    {
+     "name": "Ninetales-Alola",
+     "times": 4262,
+     "share": 12,
+     "razao": 2,
+     "win": 47.4
+    },
+    {
+     "name": "Regieleki",
+     "times": 11094,
+     "share": 31.2,
+     "razao": 1.9,
+     "win": 41.8
+    },
+    {
+     "name": "Staraptor",
+     "times": 5911,
+     "share": 16.6,
+     "razao": 1.7,
+     "win": 49.3
+    },
+    {
+     "name": "Primarina",
+     "times": 9008,
+     "share": 25.3,
+     "razao": 1.6,
+     "win": 43.7
+    },
+    {
+     "name": "Annihilape",
+     "times": 1199,
+     "share": 3.4,
+     "razao": 1.5,
+     "win": 40.6
+    },
+    {
+     "name": "Rillaboom",
+     "times": 27901,
+     "share": 78.4,
+     "razao": 1.5,
+     "win": 46.5
+    },
+    {
+     "name": "Farigiraf",
+     "times": 5576,
+     "share": 15.7,
+     "razao": 1.3,
+     "win": 49.6
+    },
+    {
+     "name": "Latios",
+     "times": 1393,
+     "share": 3.9,
+     "razao": 1.3,
+     "win": 42.1
+    }
+   ],
+   "leads": [
+    {
+     "name": "Froslass",
+     "jogos": 1773,
+     "win": 49.6
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 1039,
+     "win": 47.8
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 525,
+     "win": 48.2
+    },
+    {
+     "name": "Raichu",
+     "jogos": 512,
+     "win": 54.3
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 463,
+     "win": 42.8
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 420,
+     "win": 54.5
+    }
+   ]
+  },
+  "Incineroar": {
+   "tier": "A",
+   "usage": 24.2,
+   "bring": 75.1,
+   "lead": 58.4,
+   "winLevado": 48.8,
+   "winBanco": 46.4,
+   "winLead": 48.6,
+   "winAtras": 49.1,
+   "contras": [
+    {
+     "name": "Basculegion-F",
+     "jogos": 258,
+     "win": 38,
+     "dif": -10.8
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 3399,
+     "win": 42.8,
+     "dif": -6
+    },
+    {
+     "name": "Gengar",
+     "jogos": 786,
+     "win": 42.1,
+     "dif": -6.7
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 896,
+     "win": 42.5,
+     "dif": -6.3
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 2633,
+     "win": 43.3,
+     "dif": -5.5
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 2227,
+     "win": 43.3,
+     "dif": -5.5
+    },
+    {
+     "name": "Salamence",
+     "jogos": 2083,
+     "win": 43.5,
+     "dif": -5.3
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 2587,
+     "win": 43.7,
+     "dif": -5.1
+    }
+   ],
+   "vence": [
+    {
+     "name": "Garchomp",
+     "jogos": 2637,
+     "win": 57,
+     "dif": 8.2
+    },
+    {
+     "name": "Primarina",
+     "jogos": 2246,
+     "win": 56.9,
+     "dif": 8.1
+    },
+    {
+     "name": "Terrakion",
+     "jogos": 244,
+     "win": 60.2,
+     "dif": 11.4
+    },
+    {
+     "name": "Swampert",
+     "jogos": 250,
+     "win": 58.9,
+     "dif": 10.1
+    },
+    {
+     "name": "Metagross",
+     "jogos": 922,
+     "win": 55.4,
+     "dif": 6.6
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 1632,
+     "win": 54.9,
+     "dif": 6.1
+    },
+    {
+     "name": "Froslass",
+     "jogos": 3370,
+     "win": 53.9,
+     "dif": 5.1
+    },
+    {
+     "name": "Zangoose",
+     "jogos": 274,
+     "win": 56.3,
+     "dif": 7.5
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Floette-Eternal",
+     "times": 14395,
+     "share": 50.1,
+     "razao": 3.3,
+     "win": 46.9
+    },
+    {
+     "name": "Regirock",
+     "times": 1463,
+     "share": 5.1,
+     "razao": 3.1,
+     "win": 47.6
+    },
+    {
+     "name": "Salamence",
+     "times": 11173,
+     "share": 38.9,
+     "razao": 2.4,
+     "win": 46.2
+    },
+    {
+     "name": "Politoed",
+     "times": 1253,
+     "share": 4.4,
+     "razao": 2.3,
+     "win": 49.4
+    },
+    {
+     "name": "Basculegion",
+     "times": 15134,
+     "share": 52.6,
+     "razao": 1.9,
+     "win": 47.3
+    },
+    {
+     "name": "Gengar",
+     "times": 2637,
+     "share": 9.2,
+     "razao": 1.9,
+     "win": 50.3
+    },
+    {
+     "name": "Camerupt",
+     "times": 1309,
+     "share": 4.6,
+     "razao": 1.8,
+     "win": 51.4
+    },
+    {
+     "name": "Rillaboom",
+     "times": 21883,
+     "share": 76.1,
+     "razao": 1.4,
+     "win": 45.6
+    },
+    {
+     "name": "Sneasler",
+     "times": 14749,
+     "share": 51.3,
+     "razao": 1.3,
+     "win": 45.3
+    },
+    {
+     "name": "Sinistcha",
+     "times": 1412,
+     "share": 4.9,
+     "razao": 1.1,
+     "win": 51.2
+    }
+   ],
+   "leads": [
+    {
+     "name": "Floette-Eternal",
+     "jogos": 2133,
+     "win": 49.4
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 1616,
+     "win": 43.9
+    },
+    {
+     "name": "Gengar",
+     "jogos": 1284,
+     "win": 51.9
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 948,
+     "win": 55.3
+    },
+    {
+     "name": "Salamence",
+     "jogos": 824,
+     "win": 44.1
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 773,
+     "win": 57.4
+    }
+   ]
+  },
+  "Indeedee-F": {
+   "tier": "B",
+   "usage": 10,
+   "bring": 73.4,
+   "lead": 47.9,
+   "winLevado": 51.3,
+   "winBanco": 47.7,
+   "winLead": 50.4,
+   "winAtras": 52.2,
+   "contras": [
+    {
+     "name": "Farigiraf",
+     "jogos": 750,
+     "win": 46,
+     "dif": -5.3
+    },
+    {
+     "name": "Sylveon",
+     "jogos": 341,
+     "win": 46.4,
+     "dif": -5
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 561,
+     "win": 49,
+     "dif": -2.3
+    },
+    {
+     "name": "Froslass",
+     "jogos": 980,
+     "win": 50.3,
+     "dif": -1
+    },
+    {
+     "name": "Primarina",
+     "jogos": 954,
+     "win": 50.6,
+     "dif": -0.7
+    },
+    {
+     "name": "Dondozo",
+     "jogos": 377,
+     "win": 50.8,
+     "dif": -0.5
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 505,
+     "win": 51,
+     "dif": -0.4
+    },
+    {
+     "name": "Tatsugiri",
+     "jogos": 355,
+     "win": 51.2,
+     "dif": -0.1
+    }
+   ],
+   "vence": [
+    {
+     "name": "Charizard",
+     "jogos": 799,
+     "win": 59.1,
+     "dif": 7.8
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 1547,
+     "win": 57.9,
+     "dif": 6.6
+    },
+    {
+     "name": "Sinistcha",
+     "jogos": 259,
+     "win": 59.6,
+     "dif": 8.3
+    },
+    {
+     "name": "Metagross",
+     "jogos": 254,
+     "win": 57.8,
+     "dif": 6.5
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 504,
+     "win": 55.6,
+     "dif": 4.3
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 1282,
+     "win": 54.8,
+     "dif": 3.5
+    },
+    {
+     "name": "Ninetales-Alola",
+     "jogos": 342,
+     "win": 55.7,
+     "dif": 4.3
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 1632,
+     "win": 54.6,
+     "dif": 3.2
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Armarouge",
+     "times": 3233,
+     "share": 27.1,
+     "razao": 8.8,
+     "win": 50.6
+    },
+    {
+     "name": "Gardevoir",
+     "times": 3110,
+     "share": 26,
+     "razao": 8.7,
+     "win": 48.4
+    },
+    {
+     "name": "Hatterene",
+     "times": 587,
+     "share": 4.9,
+     "razao": 6.9,
+     "win": 50.8
+    },
+    {
+     "name": "Metagross",
+     "times": 2968,
+     "share": 24.8,
+     "razao": 5.4,
+     "win": 52.7
+    },
+    {
+     "name": "Talonflame",
+     "times": 889,
+     "share": 7.4,
+     "razao": 3.2,
+     "win": 48.1
+    },
+    {
+     "name": "Basculegion-F",
+     "times": 630,
+     "share": 5.3,
+     "razao": 3.1,
+     "win": 56.7
+    },
+    {
+     "name": "Torkoal",
+     "times": 504,
+     "share": 4.2,
+     "razao": 3,
+     "win": 50.5
+    },
+    {
+     "name": "Regidrago",
+     "times": 5181,
+     "share": 43.4,
+     "razao": 2,
+     "win": 51.1
+    },
+    {
+     "name": "Whimsicott",
+     "times": 4129,
+     "share": 34.5,
+     "razao": 1.7,
+     "win": 48.4
+    },
+    {
+     "name": "Golisopod",
+     "times": 715,
+     "share": 6,
+     "razao": 1.6,
+     "win": 50.2
+    }
+   ],
+   "leads": [
+    {
+     "name": "Sneasler",
+     "jogos": 745,
+     "win": 52.5
+    },
+    {
+     "name": "Gardevoir",
+     "jogos": 506,
+     "win": 52.4
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 375,
+     "win": 54.7
+    },
+    {
+     "name": "Armarouge",
+     "jogos": 358,
+     "win": 46.9
+    }
+   ]
+  },
+  "Kingambit": {
+   "tier": "A",
+   "usage": 16.2,
+   "bring": 70.6,
+   "lead": 42.3,
+   "winLevado": 53.6,
+   "winBanco": 52,
+   "winLead": 53.9,
+   "winAtras": 53.4,
+   "contras": [
+    {
+     "name": "Golisopod",
+     "jogos": 401,
+     "win": 46.5,
+     "dif": -7.1
+    },
+    {
+     "name": "Indeedee-F",
+     "jogos": 1067,
+     "win": 49.4,
+     "dif": -4.2
+    },
+    {
+     "name": "Armarouge",
+     "jogos": 257,
+     "win": 47.9,
+     "dif": -5.7
+    },
+    {
+     "name": "Charizard",
+     "jogos": 1416,
+     "win": 50.4,
+     "dif": -3.2
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 1024,
+     "win": 50.5,
+     "dif": -3.1
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 988,
+     "win": 51,
+     "dif": -2.5
+    },
+    {
+     "name": "Dondozo",
+     "jogos": 395,
+     "win": 51.3,
+     "dif": -2.3
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 897,
+     "win": 51.9,
+     "dif": -1.7
+    }
+   ],
+   "vence": [
+    {
+     "name": "Salamence",
+     "jogos": 1558,
+     "win": 61.7,
+     "dif": 8.1
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 2248,
+     "win": 59.7,
+     "dif": 6.1
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 3138,
+     "win": 59.5,
+     "dif": 5.9
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 811,
+     "win": 59.5,
+     "dif": 5.9
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 903,
+     "win": 58.7,
+     "dif": 5.1
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 966,
+     "win": 58.5,
+     "dif": 4.9
+    },
+    {
+     "name": "Latias",
+     "jogos": 404,
+     "win": 58.8,
+     "dif": 5.2
+    },
+    {
+     "name": "Gengar",
+     "jogos": 473,
+     "win": 57.4,
+     "dif": 3.8
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Arcanine-Hisui",
+     "times": 1364,
+     "share": 7.1,
+     "razao": 3.2,
+     "win": 41.7
+    },
+    {
+     "name": "Delphox",
+     "times": 1257,
+     "share": 6.5,
+     "razao": 3.1,
+     "win": 50.8
+    },
+    {
+     "name": "Sylveon",
+     "times": 2233,
+     "share": 11.6,
+     "razao": 2.3,
+     "win": 44.6
+    },
+    {
+     "name": "Dragonite",
+     "times": 897,
+     "share": 4.6,
+     "razao": 2.2,
+     "win": 49.4
+    },
+    {
+     "name": "Gengar",
+     "times": 1840,
+     "share": 9.5,
+     "razao": 1.9,
+     "win": 54.8
+    },
+    {
+     "name": "Staraptor",
+     "times": 3593,
+     "share": 18.6,
+     "razao": 1.9,
+     "win": 47.9
+    },
+    {
+     "name": "Glimmora",
+     "times": 1047,
+     "share": 5.4,
+     "razao": 1.7,
+     "win": 49.6
+    },
+    {
+     "name": "Latias",
+     "times": 1676,
+     "share": 8.7,
+     "razao": 1.5,
+     "win": 45.3
+    },
+    {
+     "name": "Charizard",
+     "times": 4053,
+     "share": 21,
+     "razao": 1.4,
+     "win": 49.6
+    },
+    {
+     "name": "Regidrago",
+     "times": 5750,
+     "share": 29.8,
+     "razao": 1.4,
+     "win": 50.7
+    }
+   ],
+   "leads": [
+    {
+     "name": "Sneasler",
+     "jogos": 814,
+     "win": 53.4
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 638,
+     "win": 50.2
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 445,
+     "win": 54.8
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 366,
+     "win": 53
+    },
+    {
+     "name": "Froslass",
+     "jogos": 327,
+     "win": 64.5
+    },
+    {
+     "name": "Salamence",
+     "jogos": 316,
+     "win": 64.6
+    }
+   ]
+  },
+  "Latias": {
+   "tier": "C",
+   "usage": 5.9,
+   "bring": 52.1,
+   "lead": 48.3,
+   "winLevado": 46.3,
+   "winBanco": 51.2,
+   "winLead": 46.8,
+   "winAtras": 45.8,
+   "contras": [
+    {
+     "name": "Regidrago",
+     "jogos": 644,
+     "win": 39.5,
+     "dif": -6.8
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 476,
+     "win": 42.2,
+     "dif": -4.1
+    },
+    {
+     "name": "Froslass",
+     "jogos": 389,
+     "win": 42.4,
+     "dif": -3.9
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 289,
+     "win": 43.6,
+     "dif": -2.7
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 335,
+     "win": 43.9,
+     "dif": -2.3
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 277,
+     "win": 45.5,
+     "dif": -0.8
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 386,
+     "win": 46.2,
+     "dif": -0.1
+    }
+   ],
+   "vence": [
+    {
+     "name": "Rillaboom",
+     "jogos": 1146,
+     "win": 52.1,
+     "dif": 5.8
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 660,
+     "win": 52.2,
+     "dif": 5.9
+    },
+    {
+     "name": "Heatran",
+     "jogos": 684,
+     "win": 51.3,
+     "dif": 5
+    },
+    {
+     "name": "Salamence",
+     "jogos": 260,
+     "win": 51.9,
+     "dif": 5.6
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 382,
+     "win": 49.9,
+     "dif": 3.7
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 1139,
+     "win": 49.2,
+     "dif": 2.9
+    },
+    {
+     "name": "Indeedee-F",
+     "jogos": 246,
+     "win": 50.1,
+     "dif": 3.9
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 248,
+     "win": 49.5,
+     "dif": 3.2
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Annihilape",
+     "times": 714,
+     "share": 10.1,
+     "razao": 4.5,
+     "win": 30.5
+    },
+    {
+     "name": "Greninja",
+     "times": 243,
+     "share": 3.5,
+     "razao": 2.6,
+     "win": 47.1
+    },
+    {
+     "name": "Ninetales-Alola",
+     "times": 1059,
+     "share": 15,
+     "razao": 2.5,
+     "win": 56.1
+    },
+    {
+     "name": "Heatran",
+     "times": 4917,
+     "share": 69.9,
+     "razao": 2.3,
+     "win": 44
+    },
+    {
+     "name": "Regieleki",
+     "times": 2348,
+     "share": 33.4,
+     "razao": 2,
+     "win": 32.3
+    },
+    {
+     "name": "Froslass",
+     "times": 2123,
+     "share": 30.2,
+     "razao": 1.7,
+     "win": 41.7
+    },
+    {
+     "name": "Excadrill",
+     "times": 263,
+     "share": 3.7,
+     "razao": 1.6,
+     "win": 50
+    },
+    {
+     "name": "Sneasler",
+     "times": 4281,
+     "share": 60.8,
+     "razao": 1.5,
+     "win": 40.5
+    },
+    {
+     "name": "Kingambit",
+     "times": 1676,
+     "share": 23.8,
+     "razao": 1.5,
+     "win": 45.3
+    },
+    {
+     "name": "Rillaboom",
+     "times": 5318,
+     "share": 75.6,
+     "razao": 1.4,
+     "win": 45.1
+    }
+   ],
+   "leads": []
+  },
+  "Latios": {
+   "tier": "D",
+   "usage": 3.1,
+   "bring": 66.6,
+   "lead": 57.3,
+   "winLevado": 47.2,
+   "winBanco": 49.3,
+   "winLead": 46.8,
+   "winAtras": 47.8,
+   "contras": [
+    {
+     "name": "Regidrago",
+     "jogos": 365,
+     "win": 38.9,
+     "dif": -8.3
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 689,
+     "win": 42.9,
+     "dif": -4.3
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 387,
+     "win": 42.7,
+     "dif": -4.6
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 291,
+     "win": 44.4,
+     "dif": -2.8
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 535,
+     "win": 45.7,
+     "dif": -1.6
+    },
+    {
+     "name": "Heatran",
+     "jogos": 384,
+     "win": 47.2,
+     "dif": 0
+    }
+   ],
+   "vence": [
+    {
+     "name": "Incineroar",
+     "jogos": 358,
+     "win": 53.1,
+     "dif": 5.9
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Cobalion",
+     "times": 246,
+     "share": 6.6,
+     "razao": 10.1,
+     "win": 35.8
+    },
+    {
+     "name": "Flamigo",
+     "times": 250,
+     "share": 6.7,
+     "razao": 4.3,
+     "win": 44.8
+    },
+    {
+     "name": "Annihilape",
+     "times": 305,
+     "share": 8.2,
+     "razao": 3.7,
+     "win": 43
+    },
+    {
+     "name": "Armarouge",
+     "times": 346,
+     "share": 9.3,
+     "razao": 3,
+     "win": 46.6
+    },
+    {
+     "name": "Terrakion",
+     "times": 243,
+     "share": 6.5,
+     "razao": 2.7,
+     "win": 44.1
+    },
+    {
+     "name": "Dondozo",
+     "times": 449,
+     "share": 12,
+     "razao": 2.1,
+     "win": 42.1
+    },
+    {
+     "name": "Tatsugiri",
+     "times": 379,
+     "share": 10.2,
+     "razao": 1.9,
+     "win": 39.3
+    },
+    {
+     "name": "Ninetales-Alola",
+     "times": 419,
+     "share": 11.2,
+     "razao": 1.9,
+     "win": 44.4
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 471,
+     "share": 12.6,
+     "razao": 1.3,
+     "win": 44.4
+    },
+    {
+     "name": "Heatran",
+     "times": 1393,
+     "share": 37.3,
+     "razao": 1.3,
+     "win": 42.1
+    }
+   ],
+   "leads": []
+  },
+  "Metagross": {
+   "tier": "C",
+   "usage": 4.6,
+   "bring": 68.8,
+   "lead": 55.2,
+   "winLevado": 48.8,
+   "winBanco": 49.5,
+   "winLead": 48.3,
+   "winAtras": 49.6,
+   "contras": [
+    {
+     "name": "Salamence",
+     "jogos": 597,
+     "win": 40.2,
+     "dif": -8.7
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 278,
+     "win": 44.4,
+     "dif": -4.4
+    },
+    {
+     "name": "Indeedee-F",
+     "jogos": 252,
+     "win": 45,
+     "dif": -3.8
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 933,
+     "win": 46.1,
+     "dif": -2.7
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 955,
+     "win": 47.6,
+     "dif": -1.2
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 424,
+     "win": 47.6,
+     "dif": -1.2
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 295,
+     "win": 47.8,
+     "dif": -1.1
+    }
+   ],
+   "vence": [
+    {
+     "name": "Floette-Eternal",
+     "jogos": 264,
+     "win": 61.1,
+     "dif": 12.2
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 1321,
+     "win": 53.9,
+     "dif": 5
+    },
+    {
+     "name": "Heatran",
+     "jogos": 822,
+     "win": 53.5,
+     "dif": 4.7
+    },
+    {
+     "name": "Froslass",
+     "jogos": 538,
+     "win": 53.5,
+     "dif": 4.6
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 246,
+     "win": 54,
+     "dif": 5.2
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 352,
+     "win": 53.3,
+     "dif": 4.5
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 492,
+     "win": 50.8,
+     "dif": 1.9
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 368,
+     "win": 50.9,
+     "dif": 2
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Basculegion-F",
+     "times": 559,
+     "share": 10.3,
+     "razao": 6.1,
+     "win": 51.6
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 2968,
+     "share": 54.6,
+     "razao": 5.4,
+     "win": 52.7
+    },
+    {
+     "name": "Whimsicott",
+     "times": 3208,
+     "share": 59.1,
+     "razao": 2.9,
+     "win": 49.1
+    },
+    {
+     "name": "Regidrago",
+     "times": 3049,
+     "share": 56.1,
+     "razao": 2.6,
+     "win": 46
+    },
+    {
+     "name": "Charizard",
+     "times": 1915,
+     "share": 35.3,
+     "razao": 2.4,
+     "win": 36.2
+    },
+    {
+     "name": "Armarouge",
+     "times": 264,
+     "share": 4.9,
+     "razao": 1.6,
+     "win": 34.4
+    },
+    {
+     "name": "Sneasler",
+     "times": 3220,
+     "share": 59.3,
+     "razao": 1.4,
+     "win": 44.1
+    },
+    {
+     "name": "Primarina",
+     "times": 857,
+     "share": 15.8,
+     "razao": 1,
+     "win": 44.3
+    },
+    {
+     "name": "Incineroar",
+     "times": 1020,
+     "share": 18.8,
+     "razao": 0.8,
+     "win": 40.2
+    },
+    {
+     "name": "Staraptor",
+     "times": 335,
+     "share": 6.2,
+     "razao": 0.6,
+     "win": 36.4
+    }
+   ],
+   "leads": [
+    {
+     "name": "Incineroar",
+     "jogos": 435,
+     "win": 36.6
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 354,
+     "win": 51.4
+    }
+   ]
+  },
+  "Milotic": {
+   "tier": "D",
+   "usage": 3.2,
+   "bring": 52.3,
+   "lead": 55.4,
+   "winLevado": 47.3,
+   "winBanco": 45.9,
+   "winLead": 50.9,
+   "winAtras": 42.9,
+   "contras": [
+    {
+     "name": "Rillaboom",
+     "jogos": 716,
+     "win": 42.5,
+     "dif": -4.8
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 399,
+     "win": 44.3,
+     "dif": -3
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 268,
+     "win": 45.8,
+     "dif": -1.5
+    }
+   ],
+   "vence": [
+    {
+     "name": "Incineroar",
+     "jogos": 377,
+     "win": 54.1,
+     "dif": 6.8
+    },
+    {
+     "name": "Heatran",
+     "jogos": 307,
+     "win": 52,
+     "dif": 4.7
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 318,
+     "win": 47.3,
+     "dif": 0
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Excadrill",
+     "times": 750,
+     "share": 19.8,
+     "razao": 8.2,
+     "win": 42
+    },
+    {
+     "name": "Tyranitar",
+     "times": 861,
+     "share": 22.7,
+     "razao": 7.3,
+     "win": 39.5
+    },
+    {
+     "name": "Sinistcha",
+     "times": 632,
+     "share": 16.6,
+     "razao": 3.6,
+     "win": 49
+    },
+    {
+     "name": "Arcanine-Hisui",
+     "times": 246,
+     "share": 6.5,
+     "razao": 2.9,
+     "win": 49.3
+    },
+    {
+     "name": "Gholdengo",
+     "times": 991,
+     "share": 26.1,
+     "razao": 1.9,
+     "win": 42.1
+    },
+    {
+     "name": "Staraptor",
+     "times": 682,
+     "share": 18,
+     "razao": 1.8,
+     "win": 46.7
+    },
+    {
+     "name": "Salamence",
+     "times": 761,
+     "share": 20,
+     "razao": 1.2,
+     "win": 47.8
+    },
+    {
+     "name": "Raichu",
+     "times": 568,
+     "share": 15,
+     "razao": 0.9,
+     "win": 45.1
+    },
+    {
+     "name": "Rillaboom",
+     "times": 1750,
+     "share": 46.1,
+     "razao": 0.9,
+     "win": 48.1
+    },
+    {
+     "name": "Incineroar",
+     "times": 798,
+     "share": 21,
+     "razao": 0.9,
+     "win": 47.9
+    }
+   ],
+   "leads": []
+  },
+  "Ninetales-Alola": {
+   "tier": "B",
+   "usage": 6,
+   "bring": 64.1,
+   "lead": 59.3,
+   "winLevado": 50.6,
+   "winBanco": 46.7,
+   "winLead": 51,
+   "winAtras": 50,
+   "contras": [
+    {
+     "name": "Farigiraf",
+     "jogos": 363,
+     "win": 44.8,
+     "dif": -5.7
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 652,
+     "win": 45.6,
+     "dif": -4.9
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 577,
+     "win": 47.7,
+     "dif": -2.8
+    },
+    {
+     "name": "Primarina",
+     "jogos": 412,
+     "win": 47.7,
+     "dif": -2.9
+    },
+    {
+     "name": "Charizard",
+     "jogos": 351,
+     "win": 47.6,
+     "dif": -3
+    },
+    {
+     "name": "Indeedee-F",
+     "jogos": 351,
+     "win": 47.7,
+     "dif": -2.8
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 337,
+     "win": 49.1,
+     "dif": -1.5
+    },
+    {
+     "name": "Raichu",
+     "jogos": 419,
+     "win": 49.4,
+     "dif": -1.2
+    }
+   ],
+   "vence": [
+    {
+     "name": "Archaludon",
+     "jogos": 281,
+     "win": 61.8,
+     "dif": 11.2
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 432,
+     "win": 56.8,
+     "dif": 6.3
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 798,
+     "win": 55.8,
+     "dif": 5.3
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 1488,
+     "win": 55.4,
+     "dif": 4.8
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 385,
+     "win": 56.4,
+     "dif": 5.8
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 784,
+     "win": 55,
+     "dif": 4.4
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 345,
+     "win": 54.3,
+     "dif": 3.7
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 1114,
+     "win": 52.7,
+     "dif": 2.2
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Annihilape",
+     "times": 925,
+     "share": 13,
+     "razao": 5.8,
+     "win": 50
+    },
+    {
+     "name": "Greninja",
+     "times": 369,
+     "share": 5.2,
+     "razao": 3.9,
+     "win": 55.3
+    },
+    {
+     "name": "Regice",
+     "times": 383,
+     "share": 5.4,
+     "razao": 3.9,
+     "win": 47.6
+    },
+    {
+     "name": "Latias",
+     "times": 1059,
+     "share": 14.9,
+     "razao": 2.5,
+     "win": 56.1
+    },
+    {
+     "name": "Staraptor",
+     "times": 1593,
+     "share": 22.4,
+     "razao": 2.3,
+     "win": 52.2
+    },
+    {
+     "name": "Heatran",
+     "times": 4262,
+     "share": 60,
+     "razao": 2,
+     "win": 47.4
+    },
+    {
+     "name": "Latios",
+     "times": 419,
+     "share": 5.9,
+     "razao": 1.9,
+     "win": 44.4
+    },
+    {
+     "name": "Gengar",
+     "times": 661,
+     "share": 9.3,
+     "razao": 1.9,
+     "win": 52.2
+    },
+    {
+     "name": "Dragonite",
+     "times": 241,
+     "share": 3.4,
+     "razao": 1.6,
+     "win": 61.7
+    },
+    {
+     "name": "Farigiraf",
+     "times": 1390,
+     "share": 19.6,
+     "razao": 1.6,
+     "win": 42.6
+    }
+   ],
+   "leads": [
+    {
+     "name": "Heatran",
+     "jogos": 406,
+     "win": 47.8
+    },
+    {
+     "name": "Raichu",
+     "jogos": 377,
+     "win": 63.7
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 244,
+     "win": 52
+    }
+   ]
+  },
+  "Pelipper": {
+   "tier": "B",
+   "usage": 9.2,
+   "bring": 89.6,
+   "lead": 28.9,
+   "winLevado": 50.9,
+   "winBanco": 47.7,
+   "winLead": 52.8,
+   "winAtras": 50.1,
+   "contras": [
+    {
+     "name": "Gholdengo",
+     "jogos": 930,
+     "win": 42.7,
+     "dif": -8.2
+    },
+    {
+     "name": "Raichu",
+     "jogos": 806,
+     "win": 42.7,
+     "dif": -8.2
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 874,
+     "win": 42.9,
+     "dif": -8
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 1874,
+     "win": 43.8,
+     "dif": -7.1
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 1509,
+     "win": 44.1,
+     "dif": -6.8
+    },
+    {
+     "name": "Charizard",
+     "jogos": 793,
+     "win": 43.8,
+     "dif": -7.1
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 364,
+     "win": 43.9,
+     "dif": -7
+    },
+    {
+     "name": "Froslass",
+     "jogos": 1109,
+     "win": 46.5,
+     "dif": -4.4
+    }
+   ],
+   "vence": [
+    {
+     "name": "Salamence",
+     "jogos": 984,
+     "win": 68,
+     "dif": 17
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 3288,
+     "win": 58.3,
+     "dif": 7.4
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 2616,
+     "win": 58,
+     "dif": 7.1
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 2861,
+     "win": 57.5,
+     "dif": 6.6
+    },
+    {
+     "name": "Latias",
+     "jogos": 335,
+     "win": 58.5,
+     "dif": 7.6
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 474,
+     "win": 57.4,
+     "dif": 6.5
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 1865,
+     "win": 54.6,
+     "dif": 3.7
+    },
+    {
+     "name": "Heatran",
+     "jogos": 1676,
+     "win": 54.4,
+     "dif": 3.5
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Archaludon",
+     "times": 9251,
+     "share": 84.5,
+     "razao": 8.6,
+     "win": 49.4
+    },
+    {
+     "name": "Grimmsnarl",
+     "times": 5057,
+     "share": 46.2,
+     "razao": 8.3,
+     "win": 48.5
+    },
+    {
+     "name": "Swampert",
+     "times": 1720,
+     "share": 15.7,
+     "razao": 7.7,
+     "win": 46.3
+    },
+    {
+     "name": "Basculegion-F",
+     "times": 1166,
+     "share": 10.7,
+     "razao": 6.3,
+     "win": 58.4
+    },
+    {
+     "name": "Golisopod",
+     "times": 2435,
+     "share": 22.2,
+     "razao": 6,
+     "win": 61.3
+    },
+    {
+     "name": "Meganium",
+     "times": 550,
+     "share": 5,
+     "razao": 3.5,
+     "win": 55.8
+    },
+    {
+     "name": "Charizard",
+     "times": 4608,
+     "share": 42.1,
+     "razao": 2.9,
+     "win": 47.5
+    },
+    {
+     "name": "Gholdengo",
+     "times": 3871,
+     "share": 35.4,
+     "razao": 2.6,
+     "win": 35.4
+    },
+    {
+     "name": "Venusaur",
+     "times": 604,
+     "share": 5.5,
+     "razao": 2.6,
+     "win": 52.3
+    },
+    {
+     "name": "Garchomp",
+     "times": 4902,
+     "share": 44.8,
+     "razao": 2.4,
+     "win": 46.4
+    }
+   ],
+   "leads": [
+    {
+     "name": "Archaludon",
+     "jogos": 470,
+     "win": 44.9
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 386,
+     "win": 64
+    },
+    {
+     "name": "Swampert",
+     "jogos": 334,
+     "win": 47.6
+    },
+    {
+     "name": "Golisopod",
+     "jogos": 292,
+     "win": 66.1
+    }
+   ]
+  },
+  "Politoed": {
+   "tier": "D",
+   "usage": 1.9,
+   "bring": 78.3,
+   "lead": 15.5,
+   "winLevado": 45.5,
+   "winBanco": 47.9,
+   "winLead": 39.3,
+   "winAtras": 46.7,
+   "contras": [
+    {
+     "name": "Regidrago",
+     "jogos": 373,
+     "win": 25.5,
+     "dif": -20
+    }
+   ],
+   "vence": [
+    {
+     "name": "Garchomp",
+     "jogos": 340,
+     "win": 67.7,
+     "dif": 22.2
+    },
+    {
+     "name": "Froslass",
+     "jogos": 384,
+     "win": 62.1,
+     "dif": 16.5
+    },
+    {
+     "name": "Primarina",
+     "jogos": 255,
+     "win": 62.5,
+     "dif": 17
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 307,
+     "win": 60.2,
+     "dif": 14.7
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 243,
+     "win": 56,
+     "dif": 10.4
+    },
+    {
+     "name": "Heatran",
+     "jogos": 404,
+     "win": 51,
+     "dif": 5.4
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 396,
+     "win": 46.1,
+     "dif": 0.5
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 593,
+     "win": 46,
+     "dif": 0.4
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Gengar",
+     "times": 1257,
+     "share": 55.9,
+     "razao": 11.2,
+     "win": 49.5
+    },
+    {
+     "name": "Archaludon",
+     "times": 1643,
+     "share": 73.1,
+     "razao": 7.4,
+     "win": 49.5
+    },
+    {
+     "name": "Golisopod",
+     "times": 316,
+     "share": 14.1,
+     "razao": 3.8,
+     "win": 40.3
+    },
+    {
+     "name": "Incineroar",
+     "times": 1253,
+     "share": 55.7,
+     "razao": 2.3,
+     "win": 49.4
+    },
+    {
+     "name": "Garchomp",
+     "times": 877,
+     "share": 39,
+     "razao": 2,
+     "win": 25
+    },
+    {
+     "name": "Rillaboom",
+     "times": 1418,
+     "share": 63.1,
+     "razao": 1.2,
+     "win": 37.7
+    }
+   ],
+   "leads": []
+  },
+  "Primarina": {
+   "tier": "A",
+   "usage": 16.3,
+   "bring": 63.2,
+   "lead": 32.3,
+   "winLevado": 50.7,
+   "winBanco": 49.4,
+   "winLead": 49.7,
+   "winAtras": 51.1,
+   "contras": [
+    {
+     "name": "Politoed",
+     "jogos": 259,
+     "win": 39.1,
+     "dif": -11.6
+    },
+    {
+     "name": "Gengar",
+     "jogos": 501,
+     "win": 41.4,
+     "dif": -9.2
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 607,
+     "win": 42.7,
+     "dif": -8
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 2225,
+     "win": 44.2,
+     "dif": -6.5
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 3177,
+     "win": 45.1,
+     "dif": -5.5
+    },
+    {
+     "name": "Golisopod",
+     "jogos": 281,
+     "win": 43.1,
+     "dif": -7.6
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 2273,
+     "win": 46.1,
+     "dif": -4.6
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 4348,
+     "win": 46.6,
+     "dif": -4.1
+    }
+   ],
+   "vence": [
+    {
+     "name": "Dondozo",
+     "jogos": 481,
+     "win": 61.7,
+     "dif": 11
+    },
+    {
+     "name": "Grimmsnarl",
+     "jogos": 523,
+     "win": 61.2,
+     "dif": 10.6
+    },
+    {
+     "name": "Tatsugiri",
+     "jogos": 437,
+     "win": 61,
+     "dif": 10.4
+    },
+    {
+     "name": "Camerupt",
+     "jogos": 245,
+     "win": 63.1,
+     "dif": 12.4
+    },
+    {
+     "name": "Charizard",
+     "jogos": 1177,
+     "win": 58.6,
+     "dif": 7.9
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 1197,
+     "win": 57.9,
+     "dif": 7.3
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 1085,
+     "win": 57.7,
+     "dif": 7
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 956,
+     "win": 57.1,
+     "dif": 6.4
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Camerupt",
+     "times": 1481,
+     "share": 7.6,
+     "razao": 3.1,
+     "win": 47.8
+    },
+    {
+     "name": "Froslass",
+     "times": 7832,
+     "share": 40.4,
+     "razao": 2.3,
+     "win": 45.7
+    },
+    {
+     "name": "Armarouge",
+     "times": 1204,
+     "share": 6.2,
+     "razao": 2,
+     "win": 54.7
+    },
+    {
+     "name": "Regieleki",
+     "times": 6071,
+     "share": 31.3,
+     "razao": 1.9,
+     "win": 44.5
+    },
+    {
+     "name": "Heatran",
+     "times": 9008,
+     "share": 46.5,
+     "razao": 1.6,
+     "win": 43.7
+    },
+    {
+     "name": "Farigiraf",
+     "times": 3605,
+     "share": 18.6,
+     "razao": 1.5,
+     "win": 50.2
+    },
+    {
+     "name": "Garchomp",
+     "times": 5114,
+     "share": 26.4,
+     "razao": 1.4,
+     "win": 48.5
+    },
+    {
+     "name": "Raichu",
+     "times": 4472,
+     "share": 23.1,
+     "razao": 1.4,
+     "win": 51.6
+    },
+    {
+     "name": "Gholdengo",
+     "times": 3324,
+     "share": 17.1,
+     "razao": 1.3,
+     "win": 46.6
+    },
+    {
+     "name": "Rillaboom",
+     "times": 12665,
+     "share": 65.3,
+     "razao": 1.2,
+     "win": 45.1
+    }
+   ],
+   "leads": [
+    {
+     "name": "Froslass",
+     "jogos": 551,
+     "win": 45.4
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 485,
+     "win": 46.2
+    },
+    {
+     "name": "Raichu",
+     "jogos": 371,
+     "win": 61.5
+    },
+    {
+     "name": "Heatran",
+     "jogos": 304,
+     "win": 43.4
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 253,
+     "win": 48.2
+    }
+   ]
+  },
+  "Raichu": {
+   "tier": "A",
+   "usage": 16.7,
+   "bring": 49.9,
+   "lead": 73.5,
+   "winLevado": 50.7,
+   "winBanco": 51.8,
+   "winLead": 51.9,
+   "winAtras": 47.3,
+   "contras": [
+    {
+     "name": "Golisopod",
+     "jogos": 239,
+     "win": 40.7,
+     "dif": -10
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 1485,
+     "win": 44.3,
+     "dif": -6.4
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 1304,
+     "win": 44.6,
+     "dif": -6.1
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 1063,
+     "win": 47.2,
+     "dif": -3.5
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 640,
+     "win": 47.7,
+     "dif": -3
+    },
+    {
+     "name": "Sinistcha",
+     "jogos": 267,
+     "win": 47.8,
+     "dif": -2.9
+    },
+    {
+     "name": "Glimmora",
+     "jogos": 243,
+     "win": 48.3,
+     "dif": -2.4
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 1081,
+     "win": 49.1,
+     "dif": -1.6
+    }
+   ],
+   "vence": [
+    {
+     "name": "Grimmsnarl",
+     "jogos": 419,
+     "win": 67.4,
+     "dif": 16.7
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 761,
+     "win": 60.5,
+     "dif": 9.8
+    },
+    {
+     "name": "Dondozo",
+     "jogos": 429,
+     "win": 60.3,
+     "dif": 9.6
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 776,
+     "win": 58.7,
+     "dif": 8
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 676,
+     "win": 58.4,
+     "dif": 7.7
+    },
+    {
+     "name": "Charizard",
+     "jogos": 866,
+     "win": 57.6,
+     "dif": 6.9
+    },
+    {
+     "name": "Tatsugiri",
+     "jogos": 392,
+     "win": 58.3,
+     "dif": 7.6
+    },
+    {
+     "name": "Primarina",
+     "jogos": 940,
+     "win": 55.9,
+     "dif": 5.2
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Regirock",
+     "times": 1436,
+     "share": 7.2,
+     "razao": 4.4,
+     "win": 55.8
+    },
+    {
+     "name": "Arcanine-Hisui",
+     "times": 1807,
+     "share": 9.1,
+     "razao": 4.1,
+     "win": 41.5
+    },
+    {
+     "name": "Sylveon",
+     "times": 3473,
+     "share": 17.5,
+     "razao": 3.5,
+     "win": 45.7
+    },
+    {
+     "name": "Clefable",
+     "times": 822,
+     "share": 4.1,
+     "razao": 3,
+     "win": 50
+    },
+    {
+     "name": "Camerupt",
+     "times": 1299,
+     "share": 6.5,
+     "razao": 2.6,
+     "win": 31.7
+    },
+    {
+     "name": "Staraptor",
+     "times": 4900,
+     "share": 24.6,
+     "razao": 2.5,
+     "win": 43.6
+    },
+    {
+     "name": "Registeel",
+     "times": 768,
+     "share": 3.9,
+     "razao": 2.5,
+     "win": 45.3
+    },
+    {
+     "name": "Annihilape",
+     "times": 1006,
+     "share": 5.1,
+     "razao": 2.3,
+     "win": 41.5
+    },
+    {
+     "name": "Volcarona",
+     "times": 823,
+     "share": 4.1,
+     "razao": 2.3,
+     "win": 54.6
+    },
+    {
+     "name": "Farigiraf",
+     "times": 4321,
+     "share": 21.7,
+     "razao": 1.8,
+     "win": 45
+    }
+   ],
+   "leads": [
+    {
+     "name": "Regidrago",
+     "jogos": 692,
+     "win": 59.4
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 534,
+     "win": 48.3
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 525,
+     "win": 47
+    },
+    {
+     "name": "Heatran",
+     "jogos": 512,
+     "win": 54.3
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 409,
+     "win": 52.8
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 386,
+     "win": 49.5
+    }
+   ]
+  },
+  "Regidrago": {
+   "tier": "A",
+   "usage": 21.9,
+   "bring": 75.7,
+   "lead": 56.7,
+   "winLevado": 54.1,
+   "winBanco": 53.9,
+   "winLead": 55.5,
+   "winAtras": 52.3,
+   "contras": [
+    {
+     "name": "Golisopod",
+     "jogos": 542,
+     "win": 44.1,
+     "dif": -10
+    },
+    {
+     "name": "Gardevoir",
+     "jogos": 380,
+     "win": 44.1,
+     "dif": -10
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 2531,
+     "win": 47.3,
+     "dif": -6.9
+    },
+    {
+     "name": "Sylveon",
+     "jogos": 884,
+     "win": 48,
+     "dif": -6.1
+    },
+    {
+     "name": "Tyranitar",
+     "jogos": 322,
+     "win": 46.9,
+     "dif": -7.2
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 2619,
+     "win": 50.1,
+     "dif": -4
+    },
+    {
+     "name": "Basculegion-F",
+     "jogos": 265,
+     "win": 48.3,
+     "dif": -5.8
+    },
+    {
+     "name": "Armarouge",
+     "jogos": 465,
+     "win": 49.3,
+     "dif": -4.8
+    }
+   ],
+   "vence": [
+    {
+     "name": "Politoed",
+     "jogos": 359,
+     "win": 76,
+     "dif": 21.9
+    },
+    {
+     "name": "Latias",
+     "jogos": 646,
+     "win": 63.2,
+     "dif": 9
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 1899,
+     "win": 61.7,
+     "dif": 7.6
+    },
+    {
+     "name": "Gengar",
+     "jogos": 741,
+     "win": 62.5,
+     "dif": 8.4
+    },
+    {
+     "name": "Latios",
+     "jogos": 374,
+     "win": 63,
+     "dif": 8.9
+    },
+    {
+     "name": "Sinistcha",
+     "jogos": 341,
+     "win": 63.2,
+     "dif": 9.1
+    },
+    {
+     "name": "Swampert",
+     "jogos": 331,
+     "win": 63.2,
+     "dif": 9.1
+    },
+    {
+     "name": "Salamence",
+     "jogos": 1958,
+     "win": 60.1,
+     "dif": 6
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Registeel",
+     "times": 1185,
+     "share": 4.5,
+     "razao": 2.9,
+     "win": 46.3
+    },
+    {
+     "name": "Metagross",
+     "times": 3049,
+     "share": 11.7,
+     "razao": 2.6,
+     "win": 46
+    },
+    {
+     "name": "Whimsicott",
+     "times": 13265,
+     "share": 50.9,
+     "razao": 2.5,
+     "win": 50.4
+    },
+    {
+     "name": "Charizard",
+     "times": 7649,
+     "share": 29.4,
+     "razao": 2,
+     "win": 50.3
+    },
+    {
+     "name": "Gardevoir",
+     "times": 1574,
+     "share": 6,
+     "razao": 2,
+     "win": 49.9
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 5181,
+     "share": 19.9,
+     "razao": 2,
+     "win": 51.1
+    },
+    {
+     "name": "Terrakion",
+     "times": 1211,
+     "share": 4.6,
+     "razao": 1.9,
+     "win": 46.1
+    },
+    {
+     "name": "Talonflame",
+     "times": 1166,
+     "share": 4.5,
+     "razao": 1.9,
+     "win": 52.6
+    },
+    {
+     "name": "Gengar",
+     "times": 2443,
+     "share": 9.4,
+     "razao": 1.9,
+     "win": 55.2
+    },
+    {
+     "name": "Gholdengo",
+     "times": 5390,
+     "share": 20.7,
+     "razao": 1.5,
+     "win": 49.8
+    }
+   ],
+   "leads": [
+    {
+     "name": "Whimsicott",
+     "jogos": 3348,
+     "win": 53.6
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 1000,
+     "win": 62.1
+    },
+    {
+     "name": "Charizard",
+     "jogos": 706,
+     "win": 50.1
+    },
+    {
+     "name": "Raichu",
+     "jogos": 692,
+     "win": 59.4
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 502,
+     "win": 53
+    },
+    {
+     "name": "Gengar",
+     "jogos": 476,
+     "win": 56.9
+    }
+   ]
+  },
+  "Regieleki": {
+   "tier": "B",
+   "usage": 16.8,
+   "bring": 45.8,
+   "lead": 65.2,
+   "winLevado": 47,
+   "winBanco": 48.6,
+   "winLead": 47.4,
+   "winAtras": 46.2,
+   "contras": [
+    {
+     "name": "Farigiraf",
+     "jogos": 713,
+     "win": 41.7,
+     "dif": -5.3
+    },
+    {
+     "name": "Golisopod",
+     "jogos": 292,
+     "win": 40.5,
+     "dif": -6.5
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 1445,
+     "win": 43.6,
+     "dif": -3.4
+    },
+    {
+     "name": "Salamence",
+     "jogos": 731,
+     "win": 43.6,
+     "dif": -3.4
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 1459,
+     "win": 44.2,
+     "dif": -2.8
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 2291,
+     "win": 44.3,
+     "dif": -2.7
+    },
+    {
+     "name": "Raichu",
+     "jogos": 691,
+     "win": 44,
+     "dif": -3
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 933,
+     "win": 44.6,
+     "dif": -2.4
+    }
+   ],
+   "vence": [
+    {
+     "name": "Grimmsnarl",
+     "jogos": 313,
+     "win": 63.4,
+     "dif": 16.4
+    },
+    {
+     "name": "Dondozo",
+     "jogos": 481,
+     "win": 59.2,
+     "dif": 12.2
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 726,
+     "win": 57.5,
+     "dif": 10.5
+    },
+    {
+     "name": "Tatsugiri",
+     "jogos": 448,
+     "win": 57.4,
+     "dif": 10.4
+    },
+    {
+     "name": "Charizard",
+     "jogos": 787,
+     "win": 54.7,
+     "dif": 7.7
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 693,
+     "win": 54.8,
+     "dif": 7.8
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 614,
+     "win": 51.7,
+     "dif": 4.7
+    },
+    {
+     "name": "Gengar",
+     "jogos": 384,
+     "win": 51.6,
+     "dif": 4.6
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Froslass",
+     "times": 12627,
+     "share": 63,
+     "razao": 3.6,
+     "win": 47.6
+    },
+    {
+     "name": "Regice",
+     "times": 822,
+     "share": 4.1,
+     "razao": 2.9,
+     "win": 44.8
+    },
+    {
+     "name": "Garchomp",
+     "times": 7630,
+     "share": 38.1,
+     "razao": 2,
+     "win": 43.9
+    },
+    {
+     "name": "Latias",
+     "times": 2348,
+     "share": 11.7,
+     "razao": 2,
+     "win": 32.3
+    },
+    {
+     "name": "Primarina",
+     "times": 6071,
+     "share": 30.3,
+     "razao": 1.9,
+     "win": 44.5
+    },
+    {
+     "name": "Heatran",
+     "times": 11094,
+     "share": 55.4,
+     "razao": 1.9,
+     "win": 41.8
+    },
+    {
+     "name": "Rillaboom",
+     "times": 11984,
+     "share": 59.8,
+     "razao": 1.1,
+     "win": 45
+    },
+    {
+     "name": "Gholdengo",
+     "times": 2789,
+     "share": 13.9,
+     "razao": 1,
+     "win": 38.6
+    },
+    {
+     "name": "Sneasler",
+     "times": 8231,
+     "share": 41.1,
+     "razao": 1,
+     "win": 44.4
+    },
+    {
+     "name": "Ninetales-Alola",
+     "times": 1198,
+     "share": 6,
+     "razao": 1,
+     "win": 38
+    }
+   ],
+   "leads": [
+    {
+     "name": "Froslass",
+     "jogos": 1514,
+     "win": 51.8
+    },
+    {
+     "name": "Heatran",
+     "jogos": 463,
+     "win": 42.8
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 317,
+     "win": 43.5
+    },
+    {
+     "name": "Raichu",
+     "jogos": 307,
+     "win": 48.9
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 276,
+     "win": 45.7
+    }
+   ]
+  },
+  "Regigigas": {
+   "tier": "D",
+   "usage": 1.6,
+   "bring": 75,
+   "lead": 54.6,
+   "winLevado": 40,
+   "winBanco": 43.7,
+   "winLead": 39.2,
+   "winAtras": 40.9,
+   "contras": [
+    {
+     "name": "Sneasler",
+     "jogos": 242,
+     "win": 34.1,
+     "dif": -5.9
+    }
+   ],
+   "vence": [
+    {
+     "name": "Heatran",
+     "jogos": 239,
+     "win": 53.3,
+     "dif": 13.4
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 347,
+     "win": 42,
+     "dif": 2.1
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Starmie",
+     "times": 547,
+     "share": 29,
+     "razao": 38.8,
+     "win": 44.2
+    },
+    {
+     "name": "Grafaiai",
+     "times": 402,
+     "share": 21.3,
+     "razao": 33.6,
+     "win": 39.1
+    },
+    {
+     "name": "Sinistcha",
+     "times": 303,
+     "share": 16.1,
+     "razao": 3.5,
+     "win": 36.4
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 303,
+     "share": 16.1,
+     "razao": 1.6,
+     "win": 41.8
+    },
+    {
+     "name": "Whimsicott",
+     "times": 489,
+     "share": 25.9,
+     "razao": 1.3,
+     "win": 34.2
+    },
+    {
+     "name": "Regieleki",
+     "times": 368,
+     "share": 19.5,
+     "razao": 1.2,
+     "win": 37.1
+    },
+    {
+     "name": "Regidrago",
+     "times": 365,
+     "share": 19.4,
+     "razao": 0.9,
+     "win": 39.4
+    },
+    {
+     "name": "Incineroar",
+     "times": 302,
+     "share": 16,
+     "razao": 0.7,
+     "win": 41.1
+    },
+    {
+     "name": "Heatran",
+     "times": 298,
+     "share": 15.8,
+     "razao": 0.5,
+     "win": 30.8
+    },
+    {
+     "name": "Rillaboom",
+     "times": 430,
+     "share": 22.8,
+     "razao": 0.4,
+     "win": 43.8
+    }
+   ],
+   "leads": []
+  },
+  "Rillaboom": {
+   "tier": "S",
+   "usage": 52.5,
+   "bring": 65.6,
+   "lead": 40.6,
+   "winLevado": 50,
+   "winBanco": 50.2,
+   "winLead": 48.6,
+   "winAtras": 51,
+   "contras": [
+    {
+     "name": "Golisopod",
+     "jogos": 1135,
+     "win": 38,
+     "dif": -12
+    },
+    {
+     "name": "Basculegion-F",
+     "jogos": 474,
+     "win": 42.8,
+     "dif": -7.1
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 3305,
+     "win": 44.4,
+     "dif": -5.6
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 3329,
+     "win": 44.4,
+     "dif": -5.6
+    },
+    {
+     "name": "Gengar",
+     "jogos": 1498,
+     "win": 44.2,
+     "dif": -5.7
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 6137,
+     "win": 44.9,
+     "dif": -5
+    },
+    {
+     "name": "Salamence",
+     "jogos": 3723,
+     "win": 45,
+     "dif": -5
+    },
+    {
+     "name": "Grimmsnarl",
+     "jogos": 1660,
+     "win": 45.3,
+     "dif": -4.7
+    }
+   ],
+   "vence": [
+    {
+     "name": "Swampert",
+     "jogos": 564,
+     "win": 63.6,
+     "dif": 13.6
+    },
+    {
+     "name": "Greninja",
+     "jogos": 284,
+     "win": 63.7,
+     "dif": 13.7
+    },
+    {
+     "name": "Regigigas",
+     "jogos": 379,
+     "win": 61.8,
+     "dif": 11.8
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 2804,
+     "win": 58.5,
+     "dif": 8.5
+    },
+    {
+     "name": "Blaziken",
+     "jogos": 271,
+     "win": 62.6,
+     "dif": 12.6
+    },
+    {
+     "name": "Latios",
+     "jogos": 715,
+     "win": 59.6,
+     "dif": 9.6
+    },
+    {
+     "name": "Milotic",
+     "jogos": 713,
+     "win": 59.5,
+     "dif": 9.5
+    },
+    {
+     "name": "Primarina",
+     "jogos": 4144,
+     "win": 58,
+     "dif": 8
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Floette-Eternal",
+     "times": 15375,
+     "share": 24.6,
+     "razao": 1.6,
+     "win": 46
+    },
+    {
+     "name": "Salamence",
+     "times": 16351,
+     "share": 26.2,
+     "razao": 1.6,
+     "win": 47.4
+    },
+    {
+     "name": "Heatran",
+     "times": 27901,
+     "share": 44.6,
+     "razao": 1.5,
+     "win": 46.5
+    },
+    {
+     "name": "Incineroar",
+     "times": 21883,
+     "share": 35,
+     "razao": 1.4,
+     "win": 45.6
+    },
+    {
+     "name": "Latias",
+     "times": 5318,
+     "share": 8.5,
+     "razao": 1.4,
+     "win": 45.1
+    },
+    {
+     "name": "Froslass",
+     "times": 14926,
+     "share": 23.9,
+     "razao": 1.4,
+     "win": 47.3
+    },
+    {
+     "name": "Gengar",
+     "times": 4174,
+     "share": 6.7,
+     "razao": 1.3,
+     "win": 47.1
+    },
+    {
+     "name": "Sneasler",
+     "times": 32641,
+     "share": 52.2,
+     "razao": 1.3,
+     "win": 47.1
+    },
+    {
+     "name": "Primarina",
+     "times": 12665,
+     "share": 20.3,
+     "razao": 1.2,
+     "win": 45.1
+    },
+    {
+     "name": "Camerupt",
+     "times": 1888,
+     "share": 3,
+     "razao": 1.2,
+     "win": 46
+    }
+   ],
+   "leads": [
+    {
+     "name": "Sneasler",
+     "jogos": 2160,
+     "win": 48.2
+    },
+    {
+     "name": "Salamence",
+     "jogos": 1881,
+     "win": 48
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 1616,
+     "win": 43.9
+    },
+    {
+     "name": "Froslass",
+     "jogos": 1537,
+     "win": 52.4
+    },
+    {
+     "name": "Heatran",
+     "jogos": 1039,
+     "win": 47.8
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 855,
+     "win": 54.9
+    }
+   ]
+  },
+  "Salamence": {
+   "tier": "B",
+   "usage": 16.5,
+   "bring": 57.9,
+   "lead": 67,
+   "winLevado": 50.5,
+   "winBanco": 49.8,
+   "winLead": 49.5,
+   "winAtras": 52.8,
+   "contras": [
+    {
+     "name": "Pelipper",
+     "jogos": 983,
+     "win": 34.2,
+     "dif": -16.3
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 960,
+     "win": 34.2,
+     "dif": -16.3
+    },
+    {
+     "name": "Grimmsnarl",
+     "jogos": 482,
+     "win": 35.3,
+     "dif": -15.2
+    },
+    {
+     "name": "Golisopod",
+     "jogos": 265,
+     "win": 33.4,
+     "dif": -17.1
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 1942,
+     "win": 40.9,
+     "dif": -9.6
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 1467,
+     "win": 41.8,
+     "dif": -8.7
+    },
+    {
+     "name": "Gengar",
+     "jogos": 514,
+     "win": 40.4,
+     "dif": -10.1
+    },
+    {
+     "name": "Sylveon",
+     "jogos": 435,
+     "win": 43.3,
+     "dif": -7.3
+    }
+   ],
+   "vence": [
+    {
+     "name": "Metagross",
+     "jogos": 588,
+     "win": 61.3,
+     "dif": 10.8
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 932,
+     "win": 60,
+     "dif": 9.4
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 1523,
+     "win": 59.2,
+     "dif": 8.7
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 3563,
+     "win": 58.4,
+     "dif": 7.8
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 2062,
+     "win": 58,
+     "dif": 7.4
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 737,
+     "win": 58.9,
+     "dif": 8.3
+    },
+    {
+     "name": "Primarina",
+     "jogos": 838,
+     "win": 58.1,
+     "dif": 7.6
+    },
+    {
+     "name": "Arcanine-Hisui",
+     "jogos": 300,
+     "win": 58,
+     "dif": 7.5
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Floette-Eternal",
+     "times": 10671,
+     "share": 54.4,
+     "razao": 3.6,
+     "win": 35.6
+    },
+    {
+     "name": "Basculegion",
+     "times": 13207,
+     "share": 67.3,
+     "razao": 2.4,
+     "win": 48.5
+    },
+    {
+     "name": "Incineroar",
+     "times": 11173,
+     "share": 57,
+     "razao": 2.4,
+     "win": 46.2
+    },
+    {
+     "name": "Sneasler",
+     "times": 16911,
+     "share": 86.2,
+     "razao": 2.1,
+     "win": 48.1
+    },
+    {
+     "name": "Excadrill",
+     "times": 765,
+     "share": 3.9,
+     "razao": 1.6,
+     "win": 46.7
+    },
+    {
+     "name": "Rillaboom",
+     "times": 16351,
+     "share": 83.4,
+     "razao": 1.6,
+     "win": 47.4
+    },
+    {
+     "name": "Tyranitar",
+     "times": 873,
+     "share": 4.5,
+     "razao": 1.4,
+     "win": 51.7
+    },
+    {
+     "name": "Milotic",
+     "times": 761,
+     "share": 3.9,
+     "razao": 1.2,
+     "win": 47.8
+    },
+    {
+     "name": "Primarina",
+     "times": 3284,
+     "share": 16.7,
+     "razao": 1,
+     "win": 50.4
+    },
+    {
+     "name": "Kingambit",
+     "times": 2741,
+     "share": 14,
+     "razao": 0.9,
+     "win": 54.4
+    }
+   ],
+   "leads": [
+    {
+     "name": "Sneasler",
+     "jogos": 2749,
+     "win": 50.5
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 1881,
+     "win": 48
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 824,
+     "win": 44.1
+    },
+    {
+     "name": "Heatran",
+     "jogos": 405,
+     "win": 49.4
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 316,
+     "win": 64.6
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 257,
+     "win": 43.6
+    }
+   ]
+  },
+  "Sinistcha": {
+   "tier": "C",
+   "usage": 4.6,
+   "bring": 58.5,
+   "lead": 21.3,
+   "winLevado": 48.5,
+   "winBanco": 46.3,
+   "winLead": 48.8,
+   "winAtras": 48.4,
+   "contras": [
+    {
+     "name": "Regidrago",
+     "jogos": 355,
+     "win": 40.1,
+     "dif": -8.5
+    },
+    {
+     "name": "Indeedee-F",
+     "jogos": 273,
+     "win": 44.3,
+     "dif": -4.2
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 249,
+     "win": 46,
+     "dif": -2.6
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 480,
+     "win": 46.5,
+     "dif": -2
+    },
+    {
+     "name": "Froslass",
+     "jogos": 246,
+     "win": 48.4,
+     "dif": -0.1
+    }
+   ],
+   "vence": [
+    {
+     "name": "Sneasler",
+     "jogos": 629,
+     "win": 56.1,
+     "dif": 7.6
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 316,
+     "win": 54.1,
+     "dif": 5.6
+    },
+    {
+     "name": "Raichu",
+     "jogos": 282,
+     "win": 53.9,
+     "dif": 5.3
+    },
+    {
+     "name": "Primarina",
+     "jogos": 313,
+     "win": 50.7,
+     "dif": 2.2
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 456,
+     "win": 50.1,
+     "dif": 1.6
+    },
+    {
+     "name": "Heatran",
+     "jogos": 521,
+     "win": 49,
+     "dif": 0.5
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 894,
+     "win": 48.9,
+     "dif": 0.4
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 349,
+     "win": 48.9,
+     "dif": 0.4
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Tyranitar",
+     "times": 967,
+     "share": 17.7,
+     "razao": 5.7,
+     "win": 49.3
+    },
+    {
+     "name": "Excadrill",
+     "times": 720,
+     "share": 13.1,
+     "razao": 5.5,
+     "win": 41.8
+    },
+    {
+     "name": "Swampert",
+     "times": 423,
+     "share": 7.7,
+     "razao": 3.8,
+     "win": 45.3
+    },
+    {
+     "name": "Milotic",
+     "times": 632,
+     "share": 11.5,
+     "razao": 3.6,
+     "win": 49
+    },
+    {
+     "name": "Regigigas",
+     "times": 303,
+     "share": 5.5,
+     "razao": 3.5,
+     "win": 36.4
+    },
+    {
+     "name": "Delphox",
+     "times": 291,
+     "share": 5.3,
+     "razao": 2.5,
+     "win": 48
+    },
+    {
+     "name": "Zangoose",
+     "times": 290,
+     "share": 5.3,
+     "razao": 2.3,
+     "win": 34.4
+    },
+    {
+     "name": "Tatsugiri",
+     "times": 514,
+     "share": 9.4,
+     "razao": 1.8,
+     "win": 43.5
+    },
+    {
+     "name": "Golisopod",
+     "times": 351,
+     "share": 6.4,
+     "razao": 1.7,
+     "win": 56
+    },
+    {
+     "name": "Dondozo",
+     "times": 477,
+     "share": 8.7,
+     "razao": 1.5,
+     "win": 42
+    }
+   ],
+   "leads": []
+  },
+  "Sneasler": {
+   "tier": "S",
+   "usage": 41.2,
+   "bring": 70.1,
+   "lead": 49.3,
+   "winLevado": 50.6,
+   "winBanco": 51.6,
+   "winLead": 51.9,
+   "winAtras": 49.4,
+   "contras": [
+    {
+     "name": "Basculegion-F",
+     "jogos": 322,
+     "win": 37.9,
+     "dif": -12.7
+    },
+    {
+     "name": "Golisopod",
+     "jogos": 757,
+     "win": 40.7,
+     "dif": -9.9
+    },
+    {
+     "name": "Delphox",
+     "jogos": 383,
+     "win": 43,
+     "dif": -7.6
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 2467,
+     "win": 45.1,
+     "dif": -5.5
+    },
+    {
+     "name": "Gengar",
+     "jogos": 1239,
+     "win": 46.1,
+     "dif": -4.5
+    },
+    {
+     "name": "Salamence",
+     "jogos": 4351,
+     "win": 46.7,
+     "dif": -3.9
+    },
+    {
+     "name": "Camerupt",
+     "jogos": 422,
+     "win": 46,
+     "dif": -4.6
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 5730,
+     "win": 47.6,
+     "dif": -3
+    }
+   ],
+   "vence": [
+    {
+     "name": "Regigigas",
+     "jogos": 255,
+     "win": 69.5,
+     "dif": 18.9
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 2055,
+     "win": 59.9,
+     "dif": 9.3
+    },
+    {
+     "name": "Primarina",
+     "jogos": 3069,
+     "win": 59.6,
+     "dif": 8.9
+    },
+    {
+     "name": "Terrakion",
+     "jogos": 413,
+     "win": 61.4,
+     "dif": 10.8
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 2352,
+     "win": 58.3,
+     "dif": 7.7
+    },
+    {
+     "name": "Swampert",
+     "jogos": 511,
+     "win": 59.3,
+     "dif": 8.7
+    },
+    {
+     "name": "Milotic",
+     "jogos": 407,
+     "win": 58.8,
+     "dif": 8.2
+    },
+    {
+     "name": "Latios",
+     "jogos": 562,
+     "win": 58,
+     "dif": 7.3
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Salamence",
+     "times": 16911,
+     "share": 34.5,
+     "razao": 2.1,
+     "win": 48.1
+    },
+    {
+     "name": "Floette-Eternal",
+     "times": 13203,
+     "share": 26.9,
+     "razao": 1.8,
+     "win": 46.4
+    },
+    {
+     "name": "Latias",
+     "times": 4281,
+     "share": 8.7,
+     "razao": 1.5,
+     "win": 40.5
+    },
+    {
+     "name": "Metagross",
+     "times": 3220,
+     "share": 6.6,
+     "razao": 1.4,
+     "win": 44.1
+    },
+    {
+     "name": "Basculegion",
+     "times": 18573,
+     "share": 37.9,
+     "razao": 1.4,
+     "win": 47.2
+    },
+    {
+     "name": "Kingambit",
+     "times": 10399,
+     "share": 21.2,
+     "razao": 1.3,
+     "win": 50.5
+    },
+    {
+     "name": "Rillaboom",
+     "times": 32641,
+     "share": 66.6,
+     "razao": 1.3,
+     "win": 47.1
+    },
+    {
+     "name": "Incineroar",
+     "times": 14749,
+     "share": 30.1,
+     "razao": 1.3,
+     "win": 45.3
+    },
+    {
+     "name": "Armarouge",
+     "times": 1870,
+     "share": 3.8,
+     "razao": 1.2,
+     "win": 52.4
+    },
+    {
+     "name": "Regidrago",
+     "times": 12979,
+     "share": 26.5,
+     "razao": 1.2,
+     "win": 49.6
+    }
+   ],
+   "leads": [
+    {
+     "name": "Salamence",
+     "jogos": 2749,
+     "win": 50.5
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 2160,
+     "win": 48.2
+    },
+    {
+     "name": "Froslass",
+     "jogos": 1593,
+     "win": 57.8
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 1000,
+     "win": 62.1
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 948,
+     "win": 55.3
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 814,
+     "win": 53.4
+    }
+   ]
+  },
+  "Staraptor": {
+   "tier": "B",
+   "usage": 9.8,
+   "bring": 68.9,
+   "lead": 66,
+   "winLevado": 51,
+   "winBanco": 52.8,
+   "winLead": 50.8,
+   "winAtras": 51.3,
+   "contras": [
+    {
+     "name": "Golisopod",
+     "jogos": 264,
+     "win": 39,
+     "dif": -12
+    },
+    {
+     "name": "Froslass",
+     "jogos": 1122,
+     "win": 44.9,
+     "dif": -6.1
+    },
+    {
+     "name": "Primarina",
+     "jogos": 834,
+     "win": 46.3,
+     "dif": -4.6
+    },
+    {
+     "name": "Indeedee-F",
+     "jogos": 506,
+     "win": 47.4,
+     "dif": -3.6
+    },
+    {
+     "name": "Floette-Eternal",
+     "jogos": 606,
+     "win": 48.2,
+     "dif": -2.8
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 1439,
+     "win": 48.6,
+     "dif": -2.4
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 483,
+     "win": 48.8,
+     "dif": -2.1
+    },
+    {
+     "name": "Metagross",
+     "jogos": 251,
+     "win": 48.3,
+     "dif": -2.6
+    }
+   ],
+   "vence": [
+    {
+     "name": "Grimmsnarl",
+     "jogos": 281,
+     "win": 61,
+     "dif": 10.1
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 805,
+     "win": 58.1,
+     "dif": 7.2
+    },
+    {
+     "name": "Dondozo",
+     "jogos": 266,
+     "win": 56.4,
+     "dif": 5.4
+    },
+    {
+     "name": "Gengar",
+     "jogos": 374,
+     "win": 55.7,
+     "dif": 4.8
+    },
+    {
+     "name": "Heatran",
+     "jogos": 1779,
+     "win": 54.2,
+     "dif": 3.3
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 1467,
+     "win": 54.2,
+     "dif": 3.3
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 2869,
+     "win": 53.3,
+     "dif": 2.4
+    },
+    {
+     "name": "Salamence",
+     "jogos": 723,
+     "win": 52.8,
+     "dif": 1.9
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Arcanine-Hisui",
+     "times": 1440,
+     "share": 12.3,
+     "razao": 5.5,
+     "win": 43.2
+    },
+    {
+     "name": "Sylveon",
+     "times": 2504,
+     "share": 21.5,
+     "razao": 4.3,
+     "win": 48.3
+    },
+    {
+     "name": "Farigiraf",
+     "times": 4331,
+     "share": 37.1,
+     "razao": 3,
+     "win": 47.2
+    },
+    {
+     "name": "Glimmora",
+     "times": 1033,
+     "share": 8.9,
+     "razao": 2.8,
+     "win": 42
+    },
+    {
+     "name": "Raichu",
+     "times": 4900,
+     "share": 42,
+     "razao": 2.5,
+     "win": 43.6
+    },
+    {
+     "name": "Excadrill",
+     "times": 669,
+     "share": 5.7,
+     "razao": 2.4,
+     "win": 46.6
+    },
+    {
+     "name": "Ninetales-Alola",
+     "times": 1593,
+     "share": 13.7,
+     "razao": 2.3,
+     "win": 52.2
+    },
+    {
+     "name": "Tyranitar",
+     "times": 747,
+     "share": 6.4,
+     "razao": 2,
+     "win": 46.3
+    },
+    {
+     "name": "Kingambit",
+     "times": 3593,
+     "share": 30.8,
+     "razao": 1.9,
+     "win": 47.9
+    },
+    {
+     "name": "Milotic",
+     "times": 682,
+     "share": 5.8,
+     "razao": 1.8,
+     "win": 46.7
+    }
+   ],
+   "leads": [
+    {
+     "name": "Sylveon",
+     "jogos": 758,
+     "win": 52.5
+    },
+    {
+     "name": "Kingambit",
+     "jogos": 638,
+     "win": 50.2
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 580,
+     "win": 52.8
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 463,
+     "win": 57.2
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 392,
+     "win": 52.3
+    },
+    {
+     "name": "Heatran",
+     "jogos": 390,
+     "win": 51
+    }
+   ]
+  },
+  "Swampert": {
+   "tier": "D",
+   "usage": 2,
+   "bring": 67.2,
+   "lead": 46,
+   "winLevado": 42.8,
+   "winBanco": 45.6,
+   "winLead": 45.3,
+   "winAtras": 40.7,
+   "contras": [
+    {
+     "name": "Rillaboom",
+     "jogos": 576,
+     "win": 38.7,
+     "dif": -4.1
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 335,
+     "win": 38.2,
+     "dif": -4.6
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 291,
+     "win": 39.7,
+     "dif": -3.1
+    }
+   ],
+   "vence": [
+    {
+     "name": "Incineroar",
+     "jogos": 243,
+     "win": 44.8,
+     "dif": 2
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 497,
+     "win": 43.6,
+     "dif": 0.8
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Venusaur",
+     "times": 420,
+     "share": 17.2,
+     "razao": 8.1,
+     "win": 47.1
+    },
+    {
+     "name": "Pelipper",
+     "times": 1720,
+     "share": 70.5,
+     "razao": 7.7,
+     "win": 46.3
+    },
+    {
+     "name": "Archaludon",
+     "times": 1592,
+     "share": 65.2,
+     "razao": 6.6,
+     "win": 44
+    },
+    {
+     "name": "Grimmsnarl",
+     "times": 517,
+     "share": 21.2,
+     "razao": 3.8,
+     "win": 41.8
+    },
+    {
+     "name": "Sinistcha",
+     "times": 423,
+     "share": 17.3,
+     "razao": 3.8,
+     "win": 45.3
+    },
+    {
+     "name": "Charizard",
+     "times": 497,
+     "share": 20.4,
+     "razao": 1.4,
+     "win": 30.4
+    },
+    {
+     "name": "Regieleki",
+     "times": 335,
+     "share": 13.7,
+     "razao": 0.8,
+     "win": 41.8
+    },
+    {
+     "name": "Incineroar",
+     "times": 464,
+     "share": 19,
+     "razao": 0.8,
+     "win": 25.4
+    },
+    {
+     "name": "Sneasler",
+     "times": 481,
+     "share": 19.7,
+     "razao": 0.5,
+     "win": 36.4
+    },
+    {
+     "name": "Rillaboom",
+     "times": 430,
+     "share": 17.6,
+     "razao": 0.3,
+     "win": 41
+    }
+   ],
+   "leads": [
+    {
+     "name": "Pelipper",
+     "jogos": 334,
+     "win": 47.6
+    }
+   ]
+  },
+  "Sylveon": {
+   "tier": "C",
+   "usage": 5.1,
+   "bring": 76.5,
+   "lead": 44.6,
+   "winLevado": 51.1,
+   "winBanco": 51,
+   "winLead": 52.8,
+   "winAtras": 49.7,
+   "contras": [
+    {
+     "name": "Froslass",
+     "jogos": 678,
+     "win": 44.7,
+     "dif": -6.4
+    },
+    {
+     "name": "Raichu",
+     "jogos": 365,
+     "win": 45.8,
+     "dif": -5.3
+    },
+    {
+     "name": "Heatran",
+     "jogos": 1022,
+     "win": 48.1,
+     "dif": -3
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 390,
+     "win": 47.8,
+     "dif": -3.3
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 471,
+     "win": 49.3,
+     "dif": -1.7
+    },
+    {
+     "name": "Primarina",
+     "jogos": 472,
+     "win": 49.7,
+     "dif": -1.3
+    },
+    {
+     "name": "Staraptor",
+     "jogos": 280,
+     "win": 49.7,
+     "dif": -1.4
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 1092,
+     "win": 50.4,
+     "dif": -0.7
+    }
+   ],
+   "vence": [
+    {
+     "name": "Regieleki",
+     "jogos": 245,
+     "win": 61.1,
+     "dif": 10
+    },
+    {
+     "name": "Farigiraf",
+     "jogos": 275,
+     "win": 60.6,
+     "dif": 9.5
+    },
+    {
+     "name": "Salamence",
+     "jogos": 444,
+     "win": 58.3,
+     "dif": 7.2
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 560,
+     "win": 57,
+     "dif": 6
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 576,
+     "win": 55.8,
+     "dif": 4.7
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 869,
+     "win": 54.7,
+     "dif": 3.6
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 1443,
+     "win": 54.3,
+     "dif": 3.3
+    },
+    {
+     "name": "Indeedee-F",
+     "jogos": 353,
+     "win": 55.2,
+     "dif": 4.1
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Arcanine-Hisui",
+     "times": 916,
+     "share": 15.2,
+     "razao": 6.8,
+     "win": 41.8
+    },
+    {
+     "name": "Staraptor",
+     "times": 2504,
+     "share": 41.6,
+     "razao": 4.3,
+     "win": 48.3
+    },
+    {
+     "name": "Farigiraf",
+     "times": 3051,
+     "share": 50.7,
+     "razao": 4.2,
+     "win": 47.1
+    },
+    {
+     "name": "Raichu",
+     "times": 3473,
+     "share": 57.8,
+     "razao": 3.5,
+     "win": 45.7
+    },
+    {
+     "name": "Kingambit",
+     "times": 2233,
+     "share": 37.1,
+     "razao": 2.3,
+     "win": 44.6
+    },
+    {
+     "name": "Camerupt",
+     "times": 318,
+     "share": 5.3,
+     "razao": 2.1,
+     "win": 44
+    },
+    {
+     "name": "Heatran",
+     "times": 2036,
+     "share": 33.9,
+     "razao": 1.1,
+     "win": 49.8
+    },
+    {
+     "name": "Charizard",
+     "times": 791,
+     "share": 13.2,
+     "razao": 0.9,
+     "win": 47.7
+    },
+    {
+     "name": "Rillaboom",
+     "times": 2491,
+     "share": 41.4,
+     "razao": 0.8,
+     "win": 48.4
+    },
+    {
+     "name": "Salamence",
+     "times": 748,
+     "share": 12.4,
+     "razao": 0.8,
+     "win": 46.5
+    }
+   ],
+   "leads": [
+    {
+     "name": "Staraptor",
+     "jogos": 758,
+     "win": 52.5
+    }
+   ]
+  },
+  "Talonflame": {
+   "tier": "C",
+   "usage": 2.3,
+   "bring": 73.1,
+   "lead": 79.7,
+   "winLevado": 51.9,
+   "winBanco": 56.8,
+   "winLead": 52.6,
+   "winAtras": 49.2,
+   "contras": [
+    {
+     "name": "Kingambit",
+     "jogos": 284,
+     "win": 46.8,
+     "dif": -5.1
+    },
+    {
+     "name": "Froslass",
+     "jogos": 247,
+     "win": 48.8,
+     "dif": -3.1
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 354,
+     "win": 51.7,
+     "dif": -0.2
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 248,
+     "win": 51.8,
+     "dif": 0
+    }
+   ],
+   "vence": [
+    {
+     "name": "Heatran",
+     "jogos": 321,
+     "win": 54.7,
+     "dif": 2.9
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 681,
+     "win": 53.5,
+     "dif": 1.6
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 245,
+     "win": 53.2,
+     "dif": 1.3
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 309,
+     "win": 52.4,
+     "dif": 0.5
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 427,
+     "win": 52.3,
+     "dif": 0.5
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 370,
+     "win": 52,
+     "dif": 0.1
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Gardevoir",
+     "times": 852,
+     "share": 31.2,
+     "razao": 10.4,
+     "win": 52.6
+    },
+    {
+     "name": "Glimmora",
+     "times": 401,
+     "share": 14.7,
+     "razao": 4.7,
+     "win": 56.3
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 889,
+     "share": 32.5,
+     "razao": 3.2,
+     "win": 48.1
+    },
+    {
+     "name": "Tatsugiri",
+     "times": 426,
+     "share": 15.6,
+     "razao": 3,
+     "win": 56.7
+    },
+    {
+     "name": "Dondozo",
+     "times": 464,
+     "share": 17,
+     "razao": 2.9,
+     "win": 52.7
+    },
+    {
+     "name": "Regidrago",
+     "times": 1166,
+     "share": 42.7,
+     "razao": 1.9,
+     "win": 52.6
+    },
+    {
+     "name": "Garchomp",
+     "times": 915,
+     "share": 33.5,
+     "razao": 1.8,
+     "win": 55.5
+    },
+    {
+     "name": "Basculegion",
+     "times": 768,
+     "share": 28.1,
+     "razao": 1,
+     "win": 53.9
+    },
+    {
+     "name": "Gholdengo",
+     "times": 349,
+     "share": 12.8,
+     "razao": 0.9,
+     "win": 65.1
+    },
+    {
+     "name": "Froslass",
+     "times": 291,
+     "share": 10.7,
+     "razao": 0.6,
+     "win": 36.7
+    }
+   ],
+   "leads": [
+    {
+     "name": "Regidrago",
+     "jogos": 269,
+     "win": 57.6
+    }
+   ]
+  },
+  "Tatsugiri": {
+   "tier": "C",
+   "usage": 5.3,
+   "bring": 75.2,
+   "lead": 29.3,
+   "winLevado": 48.9,
+   "winBanco": 47.5,
+   "winLead": 45.2,
+   "winAtras": 50.5,
+   "contras": [
+    {
+     "name": "Primarina",
+     "jogos": 437,
+     "win": 43.8,
+     "dif": -5.1
+    },
+    {
+     "name": "Raichu",
+     "jogos": 421,
+     "win": 45.2,
+     "dif": -3.7
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 689,
+     "win": 46.2,
+     "dif": -2.7
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 1758,
+     "win": 46.7,
+     "dif": -2.2
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 484,
+     "win": 46.8,
+     "dif": -2.1
+    },
+    {
+     "name": "Dondozo",
+     "jogos": 261,
+     "win": 48.4,
+     "dif": -0.6
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 642,
+     "win": 48.5,
+     "dif": -0.4
+    },
+    {
+     "name": "Salamence",
+     "jogos": 505,
+     "win": 48.8,
+     "dif": -0.1
+    }
+   ],
+   "vence": [
+    {
+     "name": "Heatran",
+     "jogos": 629,
+     "win": 57.4,
+     "dif": 8.4
+    },
+    {
+     "name": "Charizard",
+     "jogos": 297,
+     "win": 58.9,
+     "dif": 9.9
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 292,
+     "win": 58.4,
+     "dif": 9.5
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 830,
+     "win": 55.1,
+     "dif": 6.2
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 298,
+     "win": 55.8,
+     "dif": 6.8
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 595,
+     "win": 54.1,
+     "dif": 5.1
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 245,
+     "win": 54.1,
+     "dif": 5.2
+    },
+    {
+     "name": "Indeedee-F",
+     "jogos": 355,
+     "win": 52.8,
+     "dif": 3.9
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Dondozo",
+     "times": 5002,
+     "share": 79.8,
+     "razao": 13.8,
+     "win": 47.1
+    },
+    {
+     "name": "Flamigo",
+     "times": 686,
+     "share": 10.9,
+     "razao": 7,
+     "win": 54.8
+    },
+    {
+     "name": "Glimmora",
+     "times": 1234,
+     "share": 19.7,
+     "razao": 6.3,
+     "win": 52.8
+    },
+    {
+     "name": "Indeedee",
+     "times": 253,
+     "share": 4,
+     "razao": 3.4,
+     "win": 64.3
+    },
+    {
+     "name": "Talonflame",
+     "times": 426,
+     "share": 6.8,
+     "razao": 3,
+     "win": 56.7
+    },
+    {
+     "name": "Zangoose",
+     "times": 312,
+     "share": 5,
+     "razao": 2.2,
+     "win": 49.6
+    },
+    {
+     "name": "Armarouge",
+     "times": 393,
+     "share": 6.3,
+     "razao": 2,
+     "win": 39.4
+    },
+    {
+     "name": "Gengar",
+     "times": 611,
+     "share": 9.7,
+     "razao": 2,
+     "win": 44
+    },
+    {
+     "name": "Latios",
+     "times": 379,
+     "share": 6,
+     "razao": 1.9,
+     "win": 39.3
+    },
+    {
+     "name": "Sinistcha",
+     "times": 514,
+     "share": 8.2,
+     "razao": 1.8,
+     "win": 43.5
+    }
+   ],
+   "leads": [
+    {
+     "name": "Dondozo",
+     "jogos": 252,
+     "win": 37.3
+    }
+   ]
+  },
+  "Tatsugiri-Droopy": {
+   "tier": "D",
+   "usage": 1.4,
+   "bring": 75.4,
+   "lead": 30.1,
+   "winLevado": 54.2,
+   "winBanco": 51.4,
+   "winLead": 54.4,
+   "winAtras": 54.1,
+   "contras": [
+    {
+     "name": "Rillaboom",
+     "jogos": 391,
+     "win": 51.7,
+     "dif": -2.4
+    }
+   ],
+   "vence": [],
+   "parceiros": [
+    {
+     "name": "Dondozo",
+     "times": 1217,
+     "share": 75.4,
+     "razao": 13.1,
+     "win": 52.4
+    },
+    {
+     "name": "Glimmora",
+     "times": 263,
+     "share": 16.3,
+     "razao": 5.2,
+     "win": 46.3
+    },
+    {
+     "name": "Kingambit",
+     "times": 335,
+     "share": 20.7,
+     "razao": 1.3,
+     "win": 59.1
+    },
+    {
+     "name": "Whimsicott",
+     "times": 318,
+     "share": 19.7,
+     "razao": 1,
+     "win": 59.7
+    },
+    {
+     "name": "Rillaboom",
+     "times": 734,
+     "share": 45.4,
+     "razao": 0.9,
+     "win": 56.9
+    },
+    {
+     "name": "Heatran",
+     "times": 379,
+     "share": 23.5,
+     "razao": 0.8,
+     "win": 55.7
+    },
+    {
+     "name": "Sneasler",
+     "times": 322,
+     "share": 19.9,
+     "razao": 0.5,
+     "win": 52.8
+    }
+   ],
+   "leads": []
+  },
+  "Terrakion": {
+   "tier": "D",
+   "usage": 2.4,
+   "bring": 61.2,
+   "lead": 48.4,
+   "winLevado": 48,
+   "winBanco": 48.1,
+   "winLead": 49.8,
+   "winAtras": 46.3,
+   "contras": [
+    {
+     "name": "Sneasler",
+     "jogos": 410,
+     "win": 42.8,
+     "dif": -5.2
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 481,
+     "win": 44.6,
+     "dif": -3.4
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 240,
+     "win": 43.9,
+     "dif": -4.1
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 279,
+     "win": 46.8,
+     "dif": -1.2
+    }
+   ],
+   "vence": [
+    {
+     "name": "Heatran",
+     "jogos": 313,
+     "win": 50.3,
+     "dif": 2.3
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Whimsicott",
+     "times": 1941,
+     "share": 68.5,
+     "razao": 3.4,
+     "win": 46.6
+    },
+    {
+     "name": "Gardevoir",
+     "times": 243,
+     "share": 8.6,
+     "razao": 2.9,
+     "win": 44.2
+    },
+    {
+     "name": "Latios",
+     "times": 243,
+     "share": 8.6,
+     "razao": 2.7,
+     "win": 44.1
+    },
+    {
+     "name": "Regidrago",
+     "times": 1211,
+     "share": 42.8,
+     "razao": 1.9,
+     "win": 46.1
+    },
+    {
+     "name": "Charizard",
+     "times": 781,
+     "share": 27.6,
+     "razao": 1.9,
+     "win": 41.5
+    },
+    {
+     "name": "Gholdengo",
+     "times": 567,
+     "share": 20,
+     "razao": 1.5,
+     "win": 45.2
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 398,
+     "share": 14.1,
+     "razao": 1.4,
+     "win": 40.8
+    },
+    {
+     "name": "Farigiraf",
+     "times": 251,
+     "share": 8.9,
+     "razao": 0.7,
+     "win": 53.5
+    },
+    {
+     "name": "Basculegion",
+     "times": 517,
+     "share": 18.3,
+     "razao": 0.7,
+     "win": 35.9
+    },
+    {
+     "name": "Regieleki",
+     "times": 309,
+     "share": 10.9,
+     "razao": 0.7,
+     "win": 51.5
+    }
+   ],
+   "leads": [
+    {
+     "name": "Whimsicott",
+     "jogos": 460,
+     "win": 49.3
+    }
+   ]
+  },
+  "Tyranitar": {
+   "tier": "C",
+   "usage": 3.1,
+   "bring": 72.3,
+   "lead": 44.6,
+   "winLevado": 49.8,
+   "winBanco": 46.5,
+   "winLead": 49.7,
+   "winAtras": 49.9,
+   "contras": [
+    {
+     "name": "Rillaboom",
+     "jogos": 944,
+     "win": 46.7,
+     "dif": -3.1
+    },
+    {
+     "name": "Garchomp",
+     "jogos": 268,
+     "win": 46.2,
+     "dif": -3.6
+    },
+    {
+     "name": "Froslass",
+     "jogos": 248,
+     "win": 49,
+     "dif": -0.8
+    }
+   ],
+   "vence": [
+    {
+     "name": "Regidrago",
+     "jogos": 327,
+     "win": 55.4,
+     "dif": 5.5
+    },
+    {
+     "name": "Heatran",
+     "jogos": 345,
+     "win": 55.3,
+     "dif": 5.4
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 385,
+     "win": 54.8,
+     "dif": 5
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 418,
+     "win": 52.1,
+     "dif": 2.3
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 390,
+     "win": 51.1,
+     "dif": 1.3
+    },
+    {
+     "name": "Primarina",
+     "jogos": 290,
+     "win": 50.5,
+     "dif": 0.7
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 672,
+     "win": 50,
+     "dif": 0.2
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Excadrill",
+     "times": 2477,
+     "share": 66.7,
+     "razao": 27.8,
+     "win": 46.8
+    },
+    {
+     "name": "Milotic",
+     "times": 861,
+     "share": 23.2,
+     "razao": 7.3,
+     "win": 39.5
+    },
+    {
+     "name": "Sinistcha",
+     "times": 967,
+     "share": 26,
+     "razao": 5.7,
+     "win": 49.3
+    },
+    {
+     "name": "Staraptor",
+     "times": 747,
+     "share": 20.1,
+     "razao": 2,
+     "win": 46.3
+    },
+    {
+     "name": "Salamence",
+     "times": 873,
+     "share": 23.5,
+     "razao": 1.4,
+     "win": 51.7
+    },
+    {
+     "name": "Gholdengo",
+     "times": 679,
+     "share": 18.3,
+     "razao": 1.3,
+     "win": 46.1
+    },
+    {
+     "name": "Latias",
+     "times": 295,
+     "share": 7.9,
+     "razao": 1.3,
+     "win": 45.7
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 391,
+     "share": 10.5,
+     "razao": 1.1,
+     "win": 48.7
+    },
+    {
+     "name": "Primarina",
+     "times": 541,
+     "share": 14.6,
+     "razao": 0.9,
+     "win": 49.1
+    },
+    {
+     "name": "Rillaboom",
+     "times": 1249,
+     "share": 33.6,
+     "razao": 0.6,
+     "win": 50.1
+    }
+   ],
+   "leads": [
+    {
+     "name": "Excadrill",
+     "jogos": 520,
+     "win": 51.9
+    }
+   ]
+  },
+  "Venusaur": {
+   "tier": "C",
+   "usage": 2.1,
+   "bring": 57,
+   "lead": 51.5,
+   "winLevado": 53.7,
+   "winBanco": 48.5,
+   "winLead": 56,
+   "winAtras": 51.3,
+   "contras": [
+    {
+     "name": "Sneasler",
+     "jogos": 367,
+     "win": 52.1,
+     "dif": -1.6
+    }
+   ],
+   "vence": [
+    {
+     "name": "Rillaboom",
+     "jogos": 442,
+     "win": 56.7,
+     "dif": 3
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 267,
+     "win": 55.7,
+     "dif": 2
+    },
+    {
+     "name": "Heatran",
+     "jogos": 284,
+     "win": 55.6,
+     "dif": 1.9
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 301,
+     "win": 54.4,
+     "dif": 0.7
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Torkoal",
+     "times": 303,
+     "share": 11.9,
+     "razao": 8.4,
+     "win": 46.2
+    },
+    {
+     "name": "Swampert",
+     "times": 420,
+     "share": 16.5,
+     "razao": 8.1,
+     "win": 47.1
+    },
+    {
+     "name": "Grimmsnarl",
+     "times": 614,
+     "share": 24.1,
+     "razao": 4.3,
+     "win": 48.5
+    },
+    {
+     "name": "Charizard",
+     "times": 1525,
+     "share": 59.9,
+     "razao": 4.1,
+     "win": 51.1
+    },
+    {
+     "name": "Archaludon",
+     "times": 684,
+     "share": 26.9,
+     "razao": 2.7,
+     "win": 51.4
+    },
+    {
+     "name": "Pelipper",
+     "times": 604,
+     "share": 23.7,
+     "razao": 2.6,
+     "win": 52.3
+    },
+    {
+     "name": "Farigiraf",
+     "times": 535,
+     "share": 21,
+     "razao": 1.7,
+     "win": 46.9
+    },
+    {
+     "name": "Garchomp",
+     "times": 719,
+     "share": 28.3,
+     "razao": 1.5,
+     "win": 50.2
+    },
+    {
+     "name": "Kingambit",
+     "times": 502,
+     "share": 19.7,
+     "razao": 1.2,
+     "win": 55.5
+    },
+    {
+     "name": "Whimsicott",
+     "times": 440,
+     "share": 17.3,
+     "razao": 0.9,
+     "win": 26.8
+    }
+   ],
+   "leads": [
+    {
+     "name": "Charizard",
+     "jogos": 276,
+     "win": 56.2
+    }
+   ]
+  },
+  "Volcarona": {
+   "tier": "D",
+   "usage": 1.8,
+   "bring": 66.3,
+   "lead": 63.5,
+   "winLevado": 51.2,
+   "winBanco": 51.1,
+   "winLead": 49.9,
+   "winAtras": 53.4,
+   "contras": [
+    {
+     "name": "Whimsicott",
+     "jogos": 243,
+     "win": 45.4,
+     "dif": -5.8
+    },
+    {
+     "name": "Basculegion",
+     "jogos": 305,
+     "win": 46.6,
+     "dif": -4.6
+    }
+   ],
+   "vence": [
+    {
+     "name": "Rillaboom",
+     "jogos": 479,
+     "win": 55.2,
+     "dif": 4
+    },
+    {
+     "name": "Heatran",
+     "jogos": 258,
+     "win": 54.2,
+     "dif": 3.1
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 327,
+     "win": 51.7,
+     "dif": 0.5
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 290,
+     "win": 51.2,
+     "dif": 0.1
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Raichu",
+     "times": 823,
+     "share": 37.9,
+     "razao": 2.3,
+     "win": 54.6
+    },
+    {
+     "name": "Gholdengo",
+     "times": 566,
+     "share": 26.1,
+     "razao": 1.9,
+     "win": 47.2
+    },
+    {
+     "name": "Garchomp",
+     "times": 646,
+     "share": 29.8,
+     "razao": 1.6,
+     "win": 43.9
+    },
+    {
+     "name": "Incineroar",
+     "times": 722,
+     "share": 33.3,
+     "razao": 1.4,
+     "win": 43.7
+    },
+    {
+     "name": "Rillaboom",
+     "times": 1322,
+     "share": 60.9,
+     "razao": 1.2,
+     "win": 50.5
+    },
+    {
+     "name": "Kingambit",
+     "times": 305,
+     "share": 14,
+     "razao": 0.9,
+     "win": 61.9
+    },
+    {
+     "name": "Floette-Eternal",
+     "times": 253,
+     "share": 11.7,
+     "razao": 0.8,
+     "win": 32.7
+    },
+    {
+     "name": "Sneasler",
+     "times": 527,
+     "share": 24.3,
+     "razao": 0.6,
+     "win": 47.2
+    },
+    {
+     "name": "Basculegion",
+     "times": 357,
+     "share": 16.4,
+     "razao": 0.6,
+     "win": 47
+    }
+   ],
+   "leads": []
+  },
+  "Whimsicott": {
+   "tier": "A",
+   "usage": 20.1,
+   "bring": 70.8,
+   "lead": 75.3,
+   "winLevado": 50.7,
+   "winBanco": 49.7,
+   "winLead": 51.4,
+   "winAtras": 48.8,
+   "contras": [
+    {
+     "name": "Farigiraf",
+     "jogos": 1027,
+     "win": 43.5,
+     "dif": -7.2
+    },
+    {
+     "name": "Golisopod",
+     "jogos": 395,
+     "win": 42.9,
+     "dif": -7.9
+    },
+    {
+     "name": "Armarouge",
+     "jogos": 359,
+     "win": 44,
+     "dif": -6.7
+    },
+    {
+     "name": "Sylveon",
+     "jogos": 551,
+     "win": 45.8,
+     "dif": -4.9
+    },
+    {
+     "name": "Indeedee-F",
+     "jogos": 1260,
+     "win": 47,
+     "dif": -3.7
+    },
+    {
+     "name": "Primarina",
+     "jogos": 1550,
+     "win": 47.4,
+     "dif": -3.3
+    },
+    {
+     "name": "Gardevoir",
+     "jogos": 418,
+     "win": 46.7,
+     "dif": -4.1
+    },
+    {
+     "name": "Salamence",
+     "jogos": 1186,
+     "win": 47.7,
+     "dif": -3
+    }
+   ],
+   "vence": [
+    {
+     "name": "Latias",
+     "jogos": 466,
+     "win": 60.4,
+     "dif": 9.7
+    },
+    {
+     "name": "Swampert",
+     "jogos": 290,
+     "win": 61.7,
+     "dif": 11
+    },
+    {
+     "name": "Pelipper",
+     "jogos": 1449,
+     "win": 58.4,
+     "dif": 7.6
+    },
+    {
+     "name": "Regieleki",
+     "jogos": 1424,
+     "win": 58.2,
+     "dif": 7.5
+    },
+    {
+     "name": "Latios",
+     "jogos": 377,
+     "win": 59,
+     "dif": 8.3
+    },
+    {
+     "name": "Archaludon",
+     "jogos": 1420,
+     "win": 57.2,
+     "dif": 6.5
+    },
+    {
+     "name": "Raichu",
+     "jogos": 1299,
+     "win": 57,
+     "dif": 6.3
+    },
+    {
+     "name": "Regidrago",
+     "jogos": 2363,
+     "win": 56.5,
+     "dif": 5.8
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Terrakion",
+     "times": 1941,
+     "share": 8.1,
+     "razao": 3.4,
+     "win": 46.6
+    },
+    {
+     "name": "Metagross",
+     "times": 3208,
+     "share": 13.4,
+     "razao": 2.9,
+     "win": 49.1
+    },
+    {
+     "name": "Charizard",
+     "times": 8870,
+     "share": 37,
+     "razao": 2.6,
+     "win": 49.7
+    },
+    {
+     "name": "Regidrago",
+     "times": 13265,
+     "share": 55.4,
+     "razao": 2.5,
+     "win": 50.4
+    },
+    {
+     "name": "Gholdengo",
+     "times": 7398,
+     "share": 30.9,
+     "razao": 2.3,
+     "win": 46.7
+    },
+    {
+     "name": "Glimmora",
+     "times": 1295,
+     "share": 5.4,
+     "razao": 1.7,
+     "win": 52.7
+    },
+    {
+     "name": "Indeedee-F",
+     "times": 4129,
+     "share": 17.2,
+     "razao": 1.7,
+     "win": 48.4
+    },
+    {
+     "name": "Zangoose",
+     "times": 745,
+     "share": 3.1,
+     "razao": 1.4,
+     "win": 41.7
+    },
+    {
+     "name": "Garchomp",
+     "times": 5419,
+     "share": 22.6,
+     "razao": 1.2,
+     "win": 46.5
+    },
+    {
+     "name": "Kingambit",
+     "times": 4204,
+     "share": 17.6,
+     "razao": 1.1,
+     "win": 48.3
+    }
+   ],
+   "leads": [
+    {
+     "name": "Regidrago",
+     "jogos": 3348,
+     "win": 53.6
+    },
+    {
+     "name": "Froslass",
+     "jogos": 1426,
+     "win": 48.2
+    },
+    {
+     "name": "Charizard",
+     "jogos": 1191,
+     "win": 54.3
+    },
+    {
+     "name": "Gholdengo",
+     "jogos": 652,
+     "win": 55.4
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 496,
+     "win": 48.4
+    },
+    {
+     "name": "Terrakion",
+     "jogos": 460,
+     "win": 49.3
+    }
+   ]
+  },
+  "Zangoose": {
+   "tier": "D",
+   "usage": 2.3,
+   "bring": 72.1,
+   "lead": 62.4,
+   "winLevado": 48.1,
+   "winBanco": 52.7,
+   "winLead": 50.4,
+   "winAtras": 44.3,
+   "contras": [
+    {
+     "name": "Regidrago",
+     "jogos": 260,
+     "win": 40.2,
+     "dif": -7.9
+    },
+    {
+     "name": "Whimsicott",
+     "jogos": 349,
+     "win": 44.8,
+     "dif": -3.3
+    },
+    {
+     "name": "Incineroar",
+     "jogos": 269,
+     "win": 46.3,
+     "dif": -1.8
+    },
+    {
+     "name": "Rillaboom",
+     "jogos": 509,
+     "win": 46.8,
+     "dif": -1.4
+    },
+    {
+     "name": "Sneasler",
+     "jogos": 341,
+     "win": 46.7,
+     "dif": -1.5
+    }
+   ],
+   "vence": [
+    {
+     "name": "Heatran",
+     "jogos": 353,
+     "win": 49.5,
+     "dif": 1.4
+    }
+   ],
+   "parceiros": [
+    {
+     "name": "Sinistcha",
+     "times": 290,
+     "share": 10.6,
+     "razao": 2.3,
+     "win": 34.4
+    },
+    {
+     "name": "Tatsugiri",
+     "times": 312,
+     "share": 11.4,
+     "razao": 2.2,
+     "win": 49.6
+    },
+    {
+     "name": "Farigiraf",
+     "times": 648,
+     "share": 23.6,
+     "razao": 1.9,
+     "win": 65.2
+    },
+    {
+     "name": "Dondozo",
+     "times": 244,
+     "share": 8.9,
+     "razao": 1.5,
+     "win": 42.7
+    },
+    {
+     "name": "Whimsicott",
+     "times": 745,
+     "share": 27.1,
+     "razao": 1.4,
+     "win": 41.7
+    },
+    {
+     "name": "Heatran",
+     "times": 909,
+     "share": 33.1,
+     "razao": 1.1,
+     "win": 49.8
+    },
+    {
+     "name": "Regieleki",
+     "times": 378,
+     "share": 13.8,
+     "razao": 0.8,
+     "win": 39
+    },
+    {
+     "name": "Raichu",
+     "times": 365,
+     "share": 13.3,
+     "razao": 0.8,
+     "win": 37.3
+    },
+    {
+     "name": "Regidrago",
+     "times": 476,
+     "share": 17.3,
+     "razao": 0.8,
+     "win": 65.4
+    },
+    {
+     "name": "Primarina",
+     "times": 355,
+     "share": 12.9,
+     "razao": 0.8,
+     "win": 45.1
+    }
+   ],
+   "leads": []
+  }
+ },
+ "geradoEm": "2026-12-24T11:40:32.448Z"
+}
