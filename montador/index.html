@@ -94,7 +94,7 @@ textarea{width:100%;min-height:160px;font:600 13px/1.4 ui-monospace,Consolas,mon
 <datalist id="dlS"></datalist>
 <script src="../calculadora/calc.min.js?v=1"></script>
 <script src="../hub/hub.js?v=4"></script>
-<script src="../hub/vgc.js?v=2"></script>
+<script src="../hub/vgc.js?v=3"></script>
 <script>
 (async()=>{
 const H=HUB,V=VGC,$=id=>document.getElementById(id),main=$('main');
@@ -157,7 +157,7 @@ function raioxHTML(){
  rows.sort((a,b)=>mode==='tr'?a.v-b.v:b.v-a.v);
  const ladder=`<div class="seg">${[['normal',H.t('Normal','Normal')],['tw',H.t('Com Tailwind no seu lado','With your Tailwind')],['tr',H.t('Trick Room','Trick Room')]].map(([k,l])=>`<button data-spd="${k}" class="${st.spd===k?'on':''}" type="button">${l}</button>`).join('')}</div>
   <p class="muted" style="margin:0 0 8px;font-size:13px">${mode==='tr'?H.t('No Trick Room quem é mais lento age primeiro: o topo da lista ataca antes.','In Trick Room the slowest moves first: the top of the list goes first.'):H.t('Os rivais aparecem com 32 SP em Velocidade e natureza neutra; o número pequeno é com natureza que aumenta a Velocidade.','Foes are shown with 32 Speed SP and a neutral nature; the small number is with a Speed-boosting nature.')}</p>
-  <div class="ladder">${rows.map(r=>`<div class="lr${r.mine?' me':''}"><span class="v">${r.v}</span>${H.sprite(r.mega)}<span class="n">${H.esc(r.mega)}<small>${r.mine?H.t('seu time','your team'):H.t('top ','top ')+r.rank}</small></span><span class="p">${r.mine?'':(mode==='normal'?'+'+r.plus:'')}</span></div>`).join('')}</div>`;
+  <div class="ladder">${rows.map(r=>`<div class="lr${r.mine?' me':''}"><span class="v">${r.v}</span>${H.sprite(r.mega)}<span class="n">${H.esc(r.mega)}<small>${r.mine?H.t('seu time','your team'):'top '+r.rank+(r.tr?' · '+H.t('lento de propósito, usa Trick Room','slow on purpose, runs Trick Room'):'')}</small></span><span class="p">${r.mine||!r.plus?'':(mode==='normal'?'+'+r.plus:'')}</span></div>`).join('')}</div>`;
  // ameaças
  const kl=h=>!h?'<span class="k0">—</span>':h.sash&&h.pHi>=100?`<span class="k2">${H.t('Sash segura','Sash holds')}</span>`:h.ko1>=1?`<span class="k1">${H.t('nocaute','KO')}</span>`:h.ko1>0?`<span class="k1">${pct(h.ko1)} KO</span>`:h.ko2>=.5?`<span class="k2">2 ${H.t('golpes','hits')}</span>`:`<span class="k0">${H.t('aguenta','holds')}</span>`;
  const threats=A.threats.slice(0,6).map(t=>`<div class="card th1"><div class="hd">${H.sprite(disp(t.m))}<div><b>${H.esc(disp(t.m))}</b><small>top ${t.m.rank} · ${H.esc(t.m.item)} · ${t.ohko} ${H.t('nocautes num golpe','one-hit KOs')}</small></div></div>

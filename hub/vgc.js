@@ -161,7 +161,7 @@ V.analyze=(team,o={})=>{team=team.filter(s=>s&&V.spOf(V.megaFor(s.name,s.item)))
  const defense=TYPES.map(ty=>{const per=team.map(s=>V.eff(ty,V.typesOf(s),V.abilityOf(s)));const w=per.filter(x=>x>1).length,r=per.filter(x=>x<1).length;return{type:ty,per,w,r};});
  // velocidade
  const mine=team.map(s=>({name:s.name,mega:V.megaFor(s.name,s.item),spe:V.speed(s),mine:true}));
- const metaSpe=meta.map(s=>{const neutral=V.speed({...s,nature:'Serious',sp:{...s.sp,spe:32}});const plus=V.speed({...s,nature:'Jolly',sp:{...s.sp,spe:32}});return{name:s.name,mega:V.megaFor(s.name,s.item),spe:neutral,plus,rank:s.rank};});
+ const metaSpe=meta.map(s=>{if((s.moves||[]).includes('Trick Room')){const t=V.setFrom(s.name,{item:s.item,ability:s.ability,moves:s.moves},'trickroom');return{name:s.name,mega:V.megaFor(s.name,s.item),spe:V.speed(t),plus:null,tr:true,rank:s.rank};}const neutral=V.speed({...s,nature:'Serious',sp:{...s.sp,spe:32}});const plus=V.speed({...s,nature:'Jolly',sp:{...s.sp,spe:32}});return{name:s.name,mega:V.megaFor(s.name,s.item),spe:neutral,plus,rank:s.rank};});
  // ameaças: o meta batendo em você
  const threats=meta.map(m=>{const hits=team.map(s=>V.best(m,s));const ohko=hits.filter(h=>h&&h.ko1>=.5).length,twohko=hits.filter(h=>h&&h.ko2>=.5).length;return{m,hits,ohko,twohko};}).sort((a,b)=>b.ohko-a.ohko||b.twohko-a.twohko);
  // você batendo no meta (meta com 32 PS)
