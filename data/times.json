@@ -1,37 +1,131 @@
 {
  "formato": "gen9championsvgc2026regmd",
- "atualizadoFonte": "2026-12-18",
+ "atualizadoFonte": "2026-12-24",
  "fonte": "https://www.pikalytics.com/topteams",
  "estilos": [
   {
    "nome": "Tailwind",
-   "share": "58.0%",
-   "times": 116
+   "share": "58.5%",
+   "times": 117
   },
   {
    "nome": "Trick Room",
-   "share": "23.0%",
-   "times": 46
+   "share": "19.5%",
+   "times": 39
   },
   {
    "nome": "Sun",
-   "share": "20.0%",
-   "times": 40
-  },
-  {
-   "nome": "Rain",
-   "share": "11.0%",
-   "times": 22
+   "share": "18.5%",
+   "times": 37
   },
   {
    "nome": "Sand",
-   "share": "6.0%",
-   "times": 12
+   "share": "10.0%",
+   "times": 20
+  },
+  {
+   "nome": "Rain",
+   "share": "8.0%",
+   "times": 16
   }
  ],
  "times": [
   {
    "rank": 1,
+   "autor": "Redsilver",
+   "record": "12-0",
+   "torneio": "GLORY OF CHAMPIONS #4 - REGULATION M-D",
+   "estilos": [
+    "sand",
+    "perish-trap"
+   ],
+   "pokemon": [
+    "Gengar-Mega",
+    "Incineroar",
+    "Rillaboom",
+    "Hippowdon",
+    "Sneasler",
+    "Kingambit"
+   ],
+   "sets": [
+    {
+     "species": "Gengar",
+     "item": "Gengarite",
+     "ability": "Cursed Body",
+     "nature": "Modest",
+     "moves": [
+      "Protect",
+      "Shadow Ball",
+      "Sludge Bomb",
+      "Perish Song"
+     ]
+    },
+    {
+     "species": "Incineroar",
+     "item": "Chople Berry",
+     "ability": "Intimidate",
+     "nature": "Sassy",
+     "moves": [
+      "Protect",
+      "Flare Blitz",
+      "Parting Shot",
+      "Fake Out"
+     ]
+    },
+    {
+     "species": "Rillaboom",
+     "item": "Occa Berry",
+     "ability": "Grassy Surge",
+     "nature": "Relaxed",
+     "moves": [
+      "Protect",
+      "Grassy Glide",
+      "U-turn",
+      "Fake Out"
+     ]
+    },
+    {
+     "species": "Hippowdon",
+     "item": "Leftovers",
+     "ability": "Sand Stream",
+     "nature": "Careful",
+     "moves": [
+      "Protect",
+      "High Horsepower",
+      "Stone Edge",
+      "Yawn"
+     ]
+    },
+    {
+     "species": "Sneasler",
+     "item": "Grassy Seed",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "moves": [
+      "Protect",
+      "Close Combat",
+      "Acrobatics",
+      "Rock Slide"
+     ]
+    },
+    {
+     "species": "Kingambit",
+     "item": "Life Orb",
+     "ability": "Defiant",
+     "nature": "Adamant",
+     "moves": [
+      "Protect",
+      "Kowtow Cleave",
+      "Sucker Punch",
+      "Swords Dance"
+     ]
+    }
+   ],
+   "paste": "Gengar @ Gengarite\nAbility: Cursed Body\nLevel: 50\nModest Nature\n- Protect\n- Shadow Ball\n- Sludge Bomb\n- Perish Song\n\nIncineroar @ Chople Berry\nAbility: Intimidate\nLevel: 50\nSassy Nature\n- Protect\n- Flare Blitz\n- Parting Shot\n- Fake Out\n\nRillaboom @ Occa Berry\nAbility: Grassy Surge\nLevel: 50\nRelaxed Nature\n- Protect\n- Grassy Glide\n- U-turn\n- Fake Out\n\nHippowdon @ Leftovers\nAbility: Sand Stream\nLevel: 50\nCareful Nature\n- Protect\n- High Horsepower\n- Stone Edge\n- Yawn\n\nSneasler @ Grassy Seed\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Protect\n- Close Combat\n- Acrobatics\n- Rock Slide\n\nKingambit @ Life Orb\nAbility: Defiant\nLevel: 50\nAdamant Nature\n- Protect\n- Kowtow Cleave\n- Sucker Punch\n- Swords Dance",
+   "link": "https://play.limitlesstcg.com/tournament/6b240ad7d3a8bbad6366be01/player/redsilver/teamlist"
+  },
+  {
+   "rank": 2,
    "autor": "AdityaKS",
    "record": "13-1",
    "torneio": "Maddo's Cup #14 | 100€ for the Winner | Reg M-D",
@@ -124,7 +218,7 @@
    "link": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/player/adityaks/teamlist"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "autor": "Gus_0Z",
    "record": "11-0",
    "torneio": "Mons at Noon - #2 - $20 Prize!",
@@ -218,30 +312,44 @@
    "link": "https://play.limitlesstcg.com/tournament/6b1eb65bd3a8bbad63668e30/player/gus_0z/teamlist"
   },
   {
-   "rank": 3,
-   "autor": "jnrsalvador",
-   "record": "8-0",
-   "torneio": "Tuesday Throwdowns #5",
-   "estilos": [],
+   "rank": 4,
+   "autor": "cyanVG",
+   "record": "12-2",
+   "torneio": "Shaymin's Xmas Showdown🎁$150 USD Prize!",
+   "estilos": [
+    "tailwind"
+   ],
    "pokemon": [
-    "Incineroar",
+    "Salamence-Mega",
+    "Heatran",
     "Rillaboom",
-    "Basculegion",
     "Sneasler",
-    "Floette-Eternal-Mega",
-    "Garchomp-Mega-Z"
+    "Basculegion",
+    "Kingambit"
    ],
    "sets": [
     {
-     "species": "Incineroar",
-     "item": "Sitrus Berry",
+     "species": "Salamence",
+     "item": "Salamencite",
      "ability": "Intimidate",
-     "nature": "Careful",
+     "nature": "Timid",
      "moves": [
-      "Fake Out",
-      "Flare Blitz",
-      "Throat Chop",
-      "Parting Shot"
+      "Draco Meteor",
+      "Hyper Voice",
+      "Tailwind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Heatran",
+     "item": "Shuca Berry",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "moves": [
+      "Magma Storm",
+      "Earth Power",
+      "Substitute",
+      "Protect"
      ]
     },
     {
@@ -251,9 +359,21 @@
      "nature": "Adamant",
      "moves": [
       "Fake Out",
-      "Wood Hammer",
       "Grassy Glide",
+      "Wood Hammer",
       "High Horsepower"
+     ]
+    },
+    {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "moves": [
+      "Dire Claw",
+      "Close Combat",
+      "Fake Out",
+      "Protect"
      ]
     },
     {
@@ -263,53 +383,29 @@
      "nature": "Jolly",
      "moves": [
       "Wave Crash",
+      "Aqua Jet",
       "Last Respects",
-      "Flip Turn",
-      "Aqua Jet"
+      "Flip Turn"
      ]
     },
     {
-     "species": "Sneasler",
-     "item": "White Herb",
-     "ability": "Unburden",
+     "species": "Kingambit",
+     "item": "Life Orb",
+     "ability": "Defiant",
      "nature": "Adamant",
      "moves": [
-      "Protect",
-      "Fake Out",
-      "Close Combat",
-      "Gunk Shot"
-     ]
-    },
-    {
-     "species": "Floette-Eternal",
-     "item": "Floettite",
-     "ability": "Flower Veil",
-     "nature": "Modest",
-     "moves": [
-      "Protect",
-      "Dazzling Gleam",
-      "Draining Kiss",
-      "Calm Mind"
-     ]
-    },
-    {
-     "species": "Garchomp",
-     "item": "Garchompite Z",
-     "ability": "Rough Skin",
-     "nature": "Modest",
-     "moves": [
-      "Protect",
-      "Dragon Pulse",
-      "Earth Power",
-      "Power Gem"
+      "Kowtow Cleave",
+      "Sucker Punch",
+      "Swords Dance",
+      "Protect"
      ]
     }
    ],
-   "paste": "Incineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Throat Chop\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Fake Out\n- Wood Hammer\n- Grassy Glide\n- High Horsepower\n\nBasculegion @ Choice Scarf\nAbility: Adaptability\nLevel: 50\nJolly Nature\n- Wave Crash\n- Last Respects\n- Flip Turn\n- Aqua Jet\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Protect\n- Fake Out\n- Close Combat\n- Gunk Shot\n\nFloette-Eternal @ Floettite\nAbility: Flower Veil\nLevel: 50\nModest Nature\n- Protect\n- Dazzling Gleam\n- Draining Kiss\n- Calm Mind\n\nGarchomp @ Garchompite Z\nAbility: Rough Skin\nLevel: 50\nModest Nature\n- Protect\n- Dragon Pulse\n- Earth Power\n- Power Gem",
-   "link": "https://play.limitlesstcg.com/tournament/6b18f54d13afd1a674547345/player/jnrsalvador/teamlist"
+   "paste": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nModest Nature\n- Magma Storm\n- Earth Power\n- Substitute\n- Protect\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Dire Claw\n- Close Combat\n- Fake Out\n- Protect\n\nBasculegion @ Choice Scarf\nAbility: Adaptability\nLevel: 50\nJolly Nature\n- Wave Crash\n- Aqua Jet\n- Last Respects\n- Flip Turn\n\nKingambit @ Life Orb\nAbility: Defiant\nLevel: 50\nAdamant Nature\n- Kowtow Cleave\n- Sucker Punch\n- Swords Dance\n- Protect",
+   "link": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/player/cyanvg/teamlist"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "autor": "lorcylovesyou",
    "record": "12-0",
    "torneio": "Covert Cloak Champions #1",
@@ -402,191 +498,98 @@
    "link": "https://play.limitlesstcg.com/tournament/6b0b8345e0b5cca158bbfe37/player/lorcylovesyou/teamlist"
   },
   {
-   "rank": 5,
-   "autor": "LpZ",
-   "record": "11-1",
-   "torneio": "🍋Sitrus-Series🍋x USPA 2027 | MD | #86 | Showdown",
+   "rank": 6,
+   "autor": "IdoLazer",
+   "record": "12-0",
+   "torneio": "Alpensee Tour (Reg M-D) #89",
    "estilos": [
     "sun",
     "tailwind"
    ],
    "pokemon": [
+    "Whimsicott",
     "Charizard-Mega-Y",
-    "Metagross-Mega",
-    "Regidrago",
-    "Sneasler",
-    "Indeedee",
-    "Whimsicott"
+    "Garchomp",
+    "Floette-Eternal-Mega",
+    "Basculegion",
+    "Kingambit"
    ],
    "sets": [
-    {
-     "species": "Charizard",
-     "item": "Charizardite Y",
-     "ability": "Blaze",
-     "nature": "Modest",
-     "moves": [
-      "Heat Wave",
-      "Weather Ball",
-      "Solar Beam",
-      "Protect"
-     ]
-    },
-    {
-     "species": "Metagross",
-     "item": "Metagrossite",
-     "ability": "Clear Body",
-     "nature": "Jolly",
-     "moves": [
-      "Iron Head",
-      "Stomping Tantrum",
-      "Psychic Fangs",
-      "Protect"
-     ]
-    },
-    {
-     "species": "Regidrago",
-     "item": "Life Orb",
-     "ability": "Dragon's Maw",
-     "nature": "Timid",
-     "moves": [
-      "Dragon Energy",
-      "Earth Power",
-      "Draco Meteor",
-      "Protect"
-     ]
-    },
-    {
-     "species": "Sneasler",
-     "item": "Psychic Seed",
-     "ability": "Unburden",
-     "nature": "Adamant",
-     "moves": [
-      "Close Combat",
-      "Rock Tomb",
-      "Dire Claw",
-      "Protect"
-     ]
-    },
-    {
-     "species": "Indeedee-F",
-     "item": "Rocky Helmet",
-     "ability": "Psychic Surge",
-     "nature": "Bold",
-     "moves": [
-      "Psychic",
-      "Helping Hand",
-      "Follow Me",
-      "Protect"
-     ]
-    },
     {
      "species": "Whimsicott",
      "item": "Focus Sash",
      "ability": "Prankster",
      "nature": "Timid",
      "moves": [
-      "Moonblast",
+      "Protect",
       "Tailwind",
-      "Encore",
-      "Protect"
+      "Moonblast",
+      "Encore"
      ]
-    }
-   ],
-   "paste": "Charizard @ Charizardite Y\nAbility: Blaze\nLevel: 50\nModest Nature\n- Heat Wave\n- Weather Ball\n- Solar Beam\n- Protect\n\nMetagross @ Metagrossite\nAbility: Clear Body\nLevel: 50\nJolly Nature\n- Iron Head\n- Stomping Tantrum\n- Psychic Fangs\n- Protect\n\nRegidrago @ Life Orb\nAbility: Dragon's Maw\nLevel: 50\nTimid Nature\n- Dragon Energy\n- Earth Power\n- Draco Meteor\n- Protect\n\nSneasler @ Psychic Seed\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Close Combat\n- Rock Tomb\n- Dire Claw\n- Protect\n\nIndeedee-F @ Rocky Helmet\nAbility: Psychic Surge\nLevel: 50\nBold Nature\n- Psychic\n- Helping Hand\n- Follow Me\n- Protect\n\nWhimsicott @ Focus Sash\nAbility: Prankster\nLevel: 50\nTimid Nature\n- Moonblast\n- Tailwind\n- Encore\n- Protect",
-   "link": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/player/lpz/teamlist"
-  },
-  {
-   "rank": 6,
-   "autor": "aerxdri",
-   "record": "10-1",
-   "torneio": "🏆 METAVGC ARENA #7 | REG M-D | $10 🏆",
-   "estilos": [
-    "tailwind"
-   ],
-   "pokemon": [
-    "Heatran",
-    "Floette-Eternal-Mega",
-    "Regieleki",
-    "Staraptor-Mega",
-    "Basculegion",
-    "Regidrago"
-   ],
-   "sets": [
+    },
     {
-     "species": "Heatran",
-     "item": "Life Orb",
-     "ability": "Flash Fire",
+     "species": "Charizard",
+     "item": "Charizardite Y",
+     "ability": "Blaze",
      "nature": "Modest",
      "moves": [
-      "Earth Power",
+      "Protect",
       "Heat Wave",
-      "Flash Cannon",
-      "Protect"
+      "Solar Beam",
+      "Weather Ball"
+     ]
+    },
+    {
+     "species": "Garchomp",
+     "item": "Life Orb",
+     "ability": "Rough Skin",
+     "nature": "Jolly",
+     "moves": [
+      "Protect",
+      "Rock Slide",
+      "Dragon Claw",
+      "Stomping Tantrum"
      ]
     },
     {
      "species": "Floette-Eternal",
      "item": "Floettite",
      "ability": "Flower Veil",
-     "nature": "Timid",
+     "nature": "Modest",
      "moves": [
+      "Protect",
+      "Moonblast",
       "Dazzling Gleam",
-      "Protect",
-      "Light of Ruin",
-      "Moonblast"
-     ]
-    },
-    {
-     "species": "Regieleki",
-     "item": "Magnet",
-     "ability": "Transistor",
-     "nature": "Timid",
-     "moves": [
-      "Electroweb",
-      "Protect",
-      "Thunder Cage",
-      "Light Screen"
-     ]
-    },
-    {
-     "species": "Staraptor",
-     "item": "Staraptite",
-     "ability": "Intimidate",
-     "nature": "Jolly",
-     "moves": [
-      "Protect",
-      "Tailwind",
-      "Brave Bird",
-      "Close Combat"
+      "Light of Ruin"
      ]
     },
     {
      "species": "Basculegion",
-     "item": "Focus Sash",
+     "item": "Choice Band",
      "ability": "Adaptability",
      "nature": "Jolly",
      "moves": [
-      "Liquidation",
+      "Last Respects",
+      "Wave Crash",
       "Aqua Jet",
-      "Protect",
-      "Last Respects"
+      "Flip Turn"
      ]
     },
     {
-     "species": "Regidrago",
-     "item": "Dragon Fang",
-     "ability": "Dragon's Maw",
-     "nature": "Modest",
+     "species": "Kingambit",
+     "item": "Assault Vest",
+     "ability": "Defiant",
+     "nature": "Adamant",
      "moves": [
-      "Dragon Energy",
-      "Earth Power",
-      "Protect",
-      "Draco Meteor"
+      "Kowtow Cleave",
+      "Sucker Punch",
+      "Iron Head",
+      "Low Kick"
      ]
     }
    ],
-   "paste": "Heatran @ Life Orb\nAbility: Flash Fire\nLevel: 50\nModest Nature\n- Earth Power\n- Heat Wave\n- Flash Cannon\n- Protect\n\nFloette-Eternal @ Floettite\nAbility: Flower Veil\nLevel: 50\nTimid Nature\n- Dazzling Gleam\n- Protect\n- Light of Ruin\n- Moonblast\n\nRegieleki @ Magnet\nAbility: Transistor\nLevel: 50\nTimid Nature\n- Electroweb\n- Protect\n- Thunder Cage\n- Light Screen\n\nStaraptor @ Staraptite\nAbility: Intimidate\nLevel: 50\nJolly Nature\n- Protect\n- Tailwind\n- Brave Bird\n- Close Combat\n\nBasculegion @ Focus Sash\nAbility: Adaptability\nLevel: 50\nJolly Nature\n- Liquidation\n- Aqua Jet\n- Protect\n- Last Respects\n\nRegidrago @ Dragon Fang\nAbility: Dragon's Maw\nLevel: 50\nModest Nature\n- Dragon Energy\n- Earth Power\n- Protect\n- Draco Meteor",
-   "link": "https://play.limitlesstcg.com/tournament/6b18276a13afd1a674546c27/player/aerxdri/teamlist"
+   "paste": "Whimsicott @ Focus Sash\nAbility: Prankster\nLevel: 50\nTimid Nature\n- Protect\n- Tailwind\n- Moonblast\n- Encore\n\nCharizard @ Charizardite Y\nAbility: Blaze\nLevel: 50\nModest Nature\n- Protect\n- Heat Wave\n- Solar Beam\n- Weather Ball\n\nGarchomp @ Life Orb\nAbility: Rough Skin\nLevel: 50\nJolly Nature\n- Protect\n- Rock Slide\n- Dragon Claw\n- Stomping Tantrum\n\nFloette-Eternal @ Floettite\nAbility: Flower Veil\nLevel: 50\nModest Nature\n- Protect\n- Moonblast\n- Dazzling Gleam\n- Light of Ruin\n\nBasculegion @ Choice Band\nAbility: Adaptability\nLevel: 50\nJolly Nature\n- Last Respects\n- Wave Crash\n- Aqua Jet\n- Flip Turn\n\nKingambit @ Assault Vest\nAbility: Defiant\nLevel: 50\nAdamant Nature\n- Kowtow Cleave\n- Sucker Punch\n- Iron Head\n- Low Kick",
+   "link": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/player/idolazer/teamlist"
   },
   {
    "rank": 7,
@@ -778,167 +781,67 @@
   },
   {
    "rank": 9,
-   "autor": "okaime",
-   "record": "9-1",
-   "torneio": "Intimidators Champions Challenge #59 REG M-D",
-   "estilos": [],
+   "autor": "mastermind212",
+   "record": "8-0",
+   "torneio": "Texas Throwdown #5 [USPA Tryout]",
+   "estilos": [
+    "snow",
+    "tailwind"
+   ],
    "pokemon": [
-    "Floette-Eternal-Mega",
-    "Incineroar",
+    "Annihilape",
     "Rillaboom",
-    "Garchomp-Mega-Z",
-    "Basculegion",
-    "Sneasler"
+    "Ninetales-Alola",
+    "Heatran",
+    "Raichu-Mega-Y",
+    "Staraptor-Mega"
    ],
    "sets": [
     {
-     "species": "Floette-Eternal",
-     "item": "Floettite",
-     "ability": "Flower Veil",
-     "nature": "Modest",
-     "moves": [
-      "Calm Mind",
-      "Protect",
-      "Moonblast",
-      "Dazzling Gleam"
-     ]
-    },
-    {
-     "species": "Incineroar",
-     "item": "Sitrus Berry",
-     "ability": "Intimidate",
+     "species": "Annihilape",
+     "item": "Leftovers",
+     "ability": "Defiant",
      "nature": "Careful",
      "moves": [
-      "Fake Out",
-      "Parting Shot",
-      "Throat Chop",
-      "Flare Blitz"
-     ]
-    },
-    {
-     "species": "Rillaboom",
-     "item": "Assault Vest",
-     "ability": "Grassy Surge",
-     "nature": "Adamant",
-     "moves": [
-      "Fake Out",
-      "Wood Hammer",
-      "Grassy Glide",
-      "High Horsepower"
-     ]
-    },
-    {
-     "species": "Garchomp",
-     "item": "Garchompite Z",
-     "ability": "Rough Skin",
-     "nature": "Modest",
-     "moves": [
-      "Protect",
-      "Earth Power",
-      "Power Gem",
-      "Dragon Pulse"
-     ]
-    },
-    {
-     "species": "Basculegion",
-     "item": "Choice Scarf",
-     "ability": "Adaptability",
-     "nature": "Jolly",
-     "moves": [
-      "Flip Turn",
-      "Wave Crash",
-      "Aqua Jet",
-      "Last Respects"
-     ]
-    },
-    {
-     "species": "Sneasler",
-     "item": "White Herb",
-     "ability": "Unburden",
-     "nature": "Adamant",
-     "moves": [
-      "Fake Out",
-      "Protect",
-      "Close Combat",
-      "Poison Jab"
-     ]
-    }
-   ],
-   "paste": "Floette-Eternal @ Floettite\nAbility: Flower Veil\nLevel: 50\nModest Nature\n- Calm Mind\n- Protect\n- Moonblast\n- Dazzling Gleam\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nCareful Nature\n- Fake Out\n- Parting Shot\n- Throat Chop\n- Flare Blitz\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Fake Out\n- Wood Hammer\n- Grassy Glide\n- High Horsepower\n\nGarchomp @ Garchompite Z\nAbility: Rough Skin\nLevel: 50\nModest Nature\n- Protect\n- Earth Power\n- Power Gem\n- Dragon Pulse\n\nBasculegion @ Choice Scarf\nAbility: Adaptability\nLevel: 50\nJolly Nature\n- Flip Turn\n- Wave Crash\n- Aqua Jet\n- Last Respects\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Fake Out\n- Protect\n- Close Combat\n- Poison Jab",
-   "link": "https://play.limitlesstcg.com/tournament/6b1fdab4d3a8bbad6366971b/player/okaime/teamlist"
-  },
-  {
-   "rank": 10,
-   "autor": "Comedier",
-   "record": "8-0",
-   "torneio": "Off Meta Fight Club #13 (No restrictions) M-D",
-   "estilos": [],
-   "pokemon": [
-    "Regirock",
-    "Rillaboom",
-    "Floette-Eternal-Mega",
-    "Incineroar",
-    "Basculegion",
-    "Raichu-Mega-Y"
-   ],
-   "sets": [
-    {
-     "species": "Regirock",
-     "item": "Grassy Seed",
-     "ability": "Clear Body",
-     "nature": "Impish",
-     "moves": [
-      "Rock Slide",
-      "Body Press",
-      "Protect",
-      "Iron Defense"
-     ]
-    },
-    {
-     "species": "Rillaboom",
-     "item": "Assault Vest",
-     "ability": "Grassy Surge",
-     "nature": "Adamant",
-     "moves": [
-      "Fake Out",
-      "U-turn",
-      "Grassy Glide",
-      "Wood Hammer"
-     ]
-    },
-    {
-     "species": "Floette-Eternal",
-     "item": "Floettite",
-     "ability": "Flower Veil",
-     "nature": "Modest",
-     "moves": [
-      "Moonblast",
-      "Draining Kiss",
-      "Calm Mind",
+      "Drain Punch",
+      "Rage Fist",
+      "Bulk Up",
       "Protect"
      ]
     },
     {
-     "species": "Incineroar",
-     "item": "Sitrus Berry",
-     "ability": "Intimidate",
-     "nature": "Careful",
+     "species": "Rillaboom",
+     "item": "Assault Vest",
+     "ability": "Grassy Surge",
+     "nature": "Adamant",
      "moves": [
-      "Fake Out",
-      "Flare Blitz",
-      "Parting Shot",
-      "Throat Chop"
+      "Wood Hammer",
+      "Grassy Glide",
+      "High Horsepower",
+      "Fake Out"
      ]
     },
     {
-     "species": "Basculegion",
-     "item": "Focus Sash",
-     "ability": "Adaptability",
-     "nature": "Adamant",
+     "species": "Ninetales-Alola",
+     "item": "Light Clay",
+     "ability": "Snow Warning",
+     "nature": "Timid",
      "moves": [
-      "Last Respects",
-      "Liquidation",
-      "Aqua Jet",
+      "Blizzard",
+      "Aurora Veil",
+      "Encore",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Heatran",
+     "item": "Shuca Berry",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "moves": [
+      "Heat Wave",
+      "Earth Power",
+      "Power Gem",
       "Protect"
      ]
     },
@@ -949,120 +852,209 @@
      "nature": "Timid",
      "moves": [
       "Zap Cannon",
-      "Fake Out",
       "Focus Blast",
+      "Fake Out",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Staraptor",
+     "item": "Staraptite",
+     "ability": "Intimidate",
+     "nature": "Jolly",
+     "moves": [
+      "Brave Bird",
+      "Close Combat",
+      "Tailwind",
       "Protect"
      ]
     }
    ],
-   "paste": "Regirock @ Grassy Seed\nAbility: Clear Body\nLevel: 50\nImpish Nature\n- Rock Slide\n- Body Press\n- Protect\n- Iron Defense\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Fake Out\n- U-turn\n- Grassy Glide\n- Wood Hammer\n\nFloette-Eternal @ Floettite\nAbility: Flower Veil\nLevel: 50\nModest Nature\n- Moonblast\n- Draining Kiss\n- Calm Mind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Parting Shot\n- Throat Chop\n\nBasculegion @ Focus Sash\nAbility: Adaptability\nLevel: 50\nAdamant Nature\n- Last Respects\n- Liquidation\n- Aqua Jet\n- Protect\n\nRaichu @ Raichunite Y\nAbility: Lightning Rod\nLevel: 50\nTimid Nature\n- Zap Cannon\n- Fake Out\n- Focus Blast\n- Protect",
-   "link": "https://play.limitlesstcg.com/tournament/6b0ccc55ada8eea1c94d5c33/player/comedier/teamlist"
+   "paste": "Annihilape @ Leftovers\nAbility: Defiant\nLevel: 50\nCareful Nature\n- Drain Punch\n- Rage Fist\n- Bulk Up\n- Protect\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nAdamant Nature\n- Wood Hammer\n- Grassy Glide\n- High Horsepower\n- Fake Out\n\nNinetales-Alola @ Light Clay\nAbility: Snow Warning\nLevel: 50\nTimid Nature\n- Blizzard\n- Aurora Veil\n- Encore\n- Protect\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nModest Nature\n- Heat Wave\n- Earth Power\n- Power Gem\n- Protect\n\nRaichu @ Raichunite Y\nAbility: Lightning Rod\nLevel: 50\nTimid Nature\n- Zap Cannon\n- Focus Blast\n- Fake Out\n- Protect\n\nStaraptor @ Staraptite\nAbility: Intimidate\nLevel: 50\nJolly Nature\n- Brave Bird\n- Close Combat\n- Tailwind\n- Protect",
+   "link": "https://play.limitlesstcg.com/tournament/6b258673d5f70d6bd1a1b6f5/player/mastermind212/teamlist"
   },
   {
-   "rank": 11,
-   "autor": "Zach K",
-   "record": "8-0",
-   "torneio": "Road to Area 229 #8 (Reg M-D)",
+   "rank": 10,
+   "autor": "LpZ",
+   "record": "11-1",
+   "torneio": "🍋Sitrus-Series🍋x USPA 2027 | MD | #86 | Showdown",
    "estilos": [
     "sun",
     "tailwind"
    ],
    "pokemon": [
     "Charizard-Mega-Y",
-    "Whimsicott",
-    "Gholdengo",
+    "Metagross-Mega",
+    "Regidrago",
     "Sneasler",
-    "Rillaboom",
+    "Indeedee",
+    "Whimsicott"
+   ],
+   "sets": [
+    {
+     "species": "Charizard",
+     "item": "Charizardite Y",
+     "ability": "Blaze",
+     "nature": "Modest",
+     "moves": [
+      "Heat Wave",
+      "Weather Ball",
+      "Solar Beam",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Metagross",
+     "item": "Metagrossite",
+     "ability": "Clear Body",
+     "nature": "Jolly",
+     "moves": [
+      "Iron Head",
+      "Stomping Tantrum",
+      "Psychic Fangs",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Regidrago",
+     "item": "Life Orb",
+     "ability": "Dragon's Maw",
+     "nature": "Timid",
+     "moves": [
+      "Dragon Energy",
+      "Earth Power",
+      "Draco Meteor",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Sneasler",
+     "item": "Psychic Seed",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "moves": [
+      "Close Combat",
+      "Rock Tomb",
+      "Dire Claw",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Indeedee-F",
+     "item": "Rocky Helmet",
+     "ability": "Psychic Surge",
+     "nature": "Bold",
+     "moves": [
+      "Psychic",
+      "Helping Hand",
+      "Follow Me",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Whimsicott",
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "nature": "Timid",
+     "moves": [
+      "Moonblast",
+      "Tailwind",
+      "Encore",
+      "Protect"
+     ]
+    }
+   ],
+   "paste": "Charizard @ Charizardite Y\nAbility: Blaze\nLevel: 50\nModest Nature\n- Heat Wave\n- Weather Ball\n- Solar Beam\n- Protect\n\nMetagross @ Metagrossite\nAbility: Clear Body\nLevel: 50\nJolly Nature\n- Iron Head\n- Stomping Tantrum\n- Psychic Fangs\n- Protect\n\nRegidrago @ Life Orb\nAbility: Dragon's Maw\nLevel: 50\nTimid Nature\n- Dragon Energy\n- Earth Power\n- Draco Meteor\n- Protect\n\nSneasler @ Psychic Seed\nAbility: Unburden\nLevel: 50\nAdamant Nature\n- Close Combat\n- Rock Tomb\n- Dire Claw\n- Protect\n\nIndeedee-F @ Rocky Helmet\nAbility: Psychic Surge\nLevel: 50\nBold Nature\n- Psychic\n- Helping Hand\n- Follow Me\n- Protect\n\nWhimsicott @ Focus Sash\nAbility: Prankster\nLevel: 50\nTimid Nature\n- Moonblast\n- Tailwind\n- Encore\n- Protect",
+   "link": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/player/lpz/teamlist"
+  },
+  {
+   "rank": 11,
+   "autor": "aerxdri",
+   "record": "10-1",
+   "torneio": "🏆 METAVGC ARENA #7 | REG M-D | $10 🏆",
+   "estilos": [
+    "tailwind"
+   ],
+   "pokemon": [
+    "Heatran",
+    "Floette-Eternal-Mega",
+    "Regieleki",
+    "Staraptor-Mega",
+    "Basculegion",
     "Regidrago"
    ]
   },
   {
    "rank": 12,
-   "autor": "SkullTTBone",
+   "autor": "jnrsalvador",
+   "record": "8-0",
+   "torneio": "Tuesday Throwdowns #5",
+   "estilos": [],
+   "pokemon": [
+    "Incineroar",
+    "Rillaboom",
+    "Basculegion",
+    "Sneasler",
+    "Floette-Eternal-Mega",
+    "Garchomp-Mega-Z"
+   ]
+  },
+  {
+   "rank": 13,
+   "autor": "BlankoLOGEL",
    "record": "9-1",
-   "torneio": "ApexVGC Tour M-D #2 (1st Place Shiny Dondozo)",
+   "torneio": "Champions Collective #22",
+   "estilos": [
+    "trick-room",
+    "tailwind"
+   ],
+   "pokemon": [
+    "Raichu-Mega-Y",
+    "Farigiraf",
+    "Staraptor-Mega",
+    "Heatran",
+    "Rillaboom",
+    "Primarina"
+   ]
+  },
+  {
+   "rank": 14,
+   "autor": "Leon000",
+   "record": "9-1",
+   "torneio": "REG. M-D | 👑CROWN FIGHT Bo3 TOUR #95👑",
    "estilos": [
     "sun",
     "tailwind"
    ],
    "pokemon": [
-    "Registeel",
-    "Rillaboom",
     "Whimsicott",
-    "Regidrago",
-    "Terrakion",
-    "Charizard-Mega-Y"
-   ]
-  },
-  {
-   "rank": 13,
-   "autor": "Mahir X",
-   "record": "7-0",
-   "torneio": "Sunday Showdown #8",
-   "estilos": [],
-   "pokemon": [
-    "Regieleki",
-    "Sylveon",
-    "Sneasler",
-    "Rillaboom",
-    "Garchomp-Mega-Z",
-    "Kingambit"
-   ]
-  },
-  {
-   "rank": 14,
-   "autor": "Twexxx",
-   "record": "10-2",
-   "torneio": "Beans VGC! #7 M-D 2x Shiny 2x Legendary Prizes",
-   "estilos": [
-    "rain",
-    "tailwind"
-   ],
-   "pokemon": [
+    "Charizard-Mega-Y",
+    "Garchomp",
+    "Floette-Eternal-Mega",
     "Basculegion",
-    "Pelipper",
-    "Archaludon",
-    "Golisopod-Mega",
-    "Raichu-Mega-X",
-    "Sneasler"
+    "Incineroar"
    ]
   },
   {
    "rank": 15,
-   "autor": "JoMcCloud23",
+   "autor": "Henves",
    "record": "7-1",
-   "torneio": "UNDERDOG CUP #4 - Banlist Tournament",
+   "torneio": "Off Meta Fight Club #16",
    "estilos": [
-    "sand"
+    "sand",
+    "tailwind"
    ],
    "pokemon": [
-    "Starmie-Mega",
+    "Lopunny-Mega",
+    "Hippowdon",
     "Arcanine",
-    "Hydrapple",
-    "Tinkaton",
-    "Houndstone",
-    "Hippowdon"
+    "Hydreigon",
+    "Toxapex",
+    "Azumarill"
    ]
   },
   {
    "rank": 16,
-   "autor": "Mlgreen",
-   "record": "10-0",
-   "torneio": "Amyverse VGC Champions Arena #22 ❤️ Cash Prize!",
-   "estilos": [
-    "snow"
-   ],
-   "pokemon": [
-    "Rillaboom",
-    "Heatran-Mega",
-    "Sneasler",
-    "Garchomp",
-    "Ninetales-Alola",
-    "Milotic"
-   ]
-  },
-  {
-   "rank": 17,
    "autor": "Kotori",
    "record": "9-0",
    "torneio": "Off Meta Fight Club #14 ($50+ USD prize pool)",
@@ -1080,210 +1072,176 @@
    ]
   },
   {
-   "rank": 18,
-   "autor": "trashstarqueen",
-   "record": "7-0",
-   "torneio": "Beans! #7 M-D Shiny Prizes PAIRINGS PAUSE FOR EUIC",
-   "estilos": [],
-   "pokemon": [
-    "Froslass-Mega",
-    "Sneasler",
-    "Kingambit",
-    "Heatran",
-    "Basculegion",
-    "Rillaboom"
-   ]
-  },
-  {
-   "rank": 19,
-   "autor": "Leon000",
-   "record": "9-1",
-   "torneio": "REG. M-D | 👑CROWN FIGHT Bo3 TOUR #94👑",
+   "rank": 17,
+   "autor": "cyanVG",
+   "record": "12-1",
+   "torneio": "VGC Trainer School; champions M/D #3 ($25 for 1st)",
    "estilos": [
-    "sun",
     "tailwind"
    ],
    "pokemon": [
-    "Whimsicott",
-    "Charizard-Mega-Y",
-    "Garchomp",
-    "Floette-Eternal-Mega",
+    "Salamence-Mega",
+    "Heatran",
+    "Rillaboom",
+    "Sneasler",
     "Basculegion",
     "Kingambit"
    ]
   },
   {
-   "rank": 20,
-   "autor": "Flaneurx",
-   "record": "7-1",
-   "torneio": "Off Meta Fight Club #15 (NEW RULES!)",
+   "rank": 18,
+   "autor": "Mlgreen",
+   "record": "10-0",
+   "torneio": "Amyverse VGC Champions Arena #22 ❤️ Cash Prize!",
    "estilos": [
-    "sun"
+    "snow"
    ],
    "pokemon": [
-    "Rotom-Wash",
+    "Rillaboom",
+    "Heatran-Mega",
+    "Sneasler",
     "Garchomp",
-    "Jolteon",
-    "Charizard-Mega-Y",
-    "Gliscor",
-    "Sceptile-Mega"
+    "Ninetales-Alola",
+    "Milotic"
+   ]
+  },
+  {
+   "rank": 19,
+   "autor": "RelentlessRogue",
+   "record": "11-1",
+   "torneio": "Talon's FIGHT CLUB #114 POKEMON CHAMPIONS REG M-D",
+   "estilos": [
+    "rain",
+    "trick-room",
+    "tailwind"
+   ],
+   "pokemon": [
+    "Swampert-Mega",
+    "Pelipper",
+    "Archaludon",
+    "Sinistcha",
+    "Staraptor-Mega",
+    "Gholdengo"
+   ]
+  },
+  {
+   "rank": 20,
+   "autor": "SkullTTBone",
+   "record": "9-1",
+   "torneio": "ApexVGC Tour M-D #2 (1st Place Shiny Dondozo)",
+   "estilos": [
+    "sun",
+    "tailwind"
+   ],
+   "pokemon": [
+    "Registeel",
+    "Rillaboom",
+    "Whimsicott",
+    "Regidrago",
+    "Terrakion",
+    "Charizard-Mega-Y"
    ]
   },
   {
    "rank": 21,
-   "autor": "OshawottMasterPaolo",
-   "record": "9-1",
-   "torneio": "Tartan Takedown 46 - [Champions - Reg M-D]",
+   "autor": "Zach K",
+   "record": "8-0",
+   "torneio": "Road to Area 229 #8 (Reg M-D)",
    "estilos": [
+    "sun",
     "tailwind"
    ],
    "pokemon": [
-    "Metagross-Mega",
+    "Charizard-Mega-Y",
     "Whimsicott",
+    "Gholdengo",
     "Sneasler",
-    "Meganium-Mega",
-    "Indeedee",
+    "Rillaboom",
     "Regidrago"
    ]
   },
   {
    "rank": 22,
-   "autor": "rikku",
-   "record": "6-0",
-   "torneio": "Circuito VGC #10 REG MD | Z2 Gaming",
-   "estilos": [
-    "trick-room"
-   ],
+   "autor": "okaime",
+   "record": "9-1",
+   "torneio": "Intimidators Champions Challenge #59 REG M-D",
+   "estilos": [],
    "pokemon": [
-    "Mawile-Mega",
+    "Floette-Eternal-Mega",
     "Incineroar",
-    "Garchomp-Mega-Z",
     "Rillaboom",
-    "Farigiraf",
-    "Basculegion"
+    "Garchomp-Mega-Z",
+    "Basculegion",
+    "Sneasler"
    ]
   },
   {
    "rank": 23,
-   "autor": "Kremling",
-   "record": "6-0",
-   "torneio": "Curry Champions VGC #4",
-   "estilos": [
-    "tailwind"
-   ],
+   "autor": "Comedier",
+   "record": "8-0",
+   "torneio": "Off Meta Fight Club #13 (No restrictions) M-D",
+   "estilos": [],
    "pokemon": [
-    "Staraptor-Mega",
-    "Regidrago",
-    "Arcanine-Hisui",
-    "Gholdengo",
-    "Kingambit",
-    "Whimsicott"
+    "Regirock",
+    "Rillaboom",
+    "Floette-Eternal-Mega",
+    "Incineroar",
+    "Basculegion",
+    "Raichu-Mega-Y"
    ]
   },
   {
    "rank": 24,
-   "autor": "Tantomisso",
-   "record": "8-1",
-   "torneio": "✨👑 King's Gambit #14 | Reg M-D | Shiny Prize 👑✨",
+   "autor": "Parker",
+   "record": "5-0",
+   "torneio": "Pokepal Smackdown #166 (Champions) (Reg M-D)",
    "estilos": [
-    "rain",
+    "snow",
     "tailwind"
    ],
    "pokemon": [
-    "Pelipper",
-    "Basculegion",
-    "Archaludon",
-    "Grimmsnarl",
-    "Metagross-Mega",
-    "Garchomp"
+    "Annihilape",
+    "Rillaboom",
+    "Ninetales-Alola",
+    "Arcanine-Hisui",
+    "Salamence-Mega",
+    "Raichu-Mega-Y"
    ]
   },
   {
    "rank": 25,
-   "autor": "Baras95",
-   "record": "6-0",
-   "torneio": "Thavorian Trials 16 M-D",
+   "autor": "Mahir X",
+   "record": "7-0",
+   "torneio": "Sunday Showdown #8",
    "estilos": [],
    "pokemon": [
-    "Floette-Eternal-Mega",
-    "Heatran",
-    "Rillaboom",
-    "Dragapult",
     "Regieleki",
-    "Sneasler"
+    "Sylveon",
+    "Sneasler",
+    "Rillaboom",
+    "Garchomp-Mega-Z",
+    "Kingambit"
    ]
   }
  ],
  "composicoes": [
   {
-   "usos": 216,
-   "win": "47.81%",
-   "record": "514 - 561 - 0",
+   "usos": 250,
+   "win": "47.41%",
+   "record": "585 - 649 - 0",
    "pokemon": [
-    "Whimsicott",
     "Gholdengo",
-    "Sneasler",
-    "Rillaboom",
     "Charizard-Mega-Y",
+    "Sneasler",
+    "Whimsicott",
+    "Rillaboom",
     "Regidrago"
    ]
   },
   {
-   "usos": 119,
-   "win": "46.92%",
-   "record": "259 - 293 - 0",
-   "pokemon": [
-    "Rillaboom",
-    "Froslass-Mega",
-    "Primarina",
-    "Sneasler",
-    "Heatran",
-    "Regieleki"
-   ]
-  },
-  {
-   "usos": 116,
-   "win": "48.17%",
-   "record": "276 - 297 - 0",
-   "pokemon": [
-    "Rillaboom",
-    "Heatran",
-    "Primarina",
-    "Salamence-Mega",
-    "Sneasler",
-    "Raichu-Mega-Y"
-   ]
-  },
-  {
-   "usos": 110,
-   "win": "46.72%",
-   "record": "256 - 292 - 0",
-   "pokemon": [
-    "Froslass-Mega",
-    "Heatran",
-    "Regieleki",
-    "Garchomp",
-    "Primarina",
-    "Rillaboom"
-   ]
-  },
-  {
-   "usos": 93,
-   "win": "51.15%",
-   "record": "267 - 255 - 0",
-   "pokemon": [
-    "Raichu-Mega-Y",
-    "Camerupt-Mega",
-    "Primarina",
-    "Incineroar",
-    "Rillaboom",
-    "Farigiraf"
-   ]
-  },
-  {
-   "usos": 74,
-   "win": "54.62%",
-   "record": "207 - 171 - 1",
+   "usos": 174,
+   "win": "53.84%",
+   "record": "477 - 408 - 1",
    "pokemon": [
     "Tyranitar-Mega",
     "Excadrill",
@@ -1294,22 +1252,126 @@
    ]
   },
   {
-   "usos": 62,
-   "win": "51.94%",
-   "record": "161 - 149 - 0",
+   "usos": 154,
+   "win": "47.12%",
+   "record": "343 - 384 - 1",
    "pokemon": [
     "Froslass-Mega",
-    "Sneasler",
-    "Regieleki",
     "Heatran",
     "Rillaboom",
-    "Latias-Mega"
+    "Regieleki",
+    "Primarina",
+    "Sneasler"
    ]
   },
   {
-   "usos": 49,
-   "win": "50.43%",
-   "record": "118 - 116 - 0",
+   "usos": 146,
+   "win": "47.29%",
+   "record": "340 - 378 - 1",
+   "pokemon": [
+    "Heatran",
+    "Salamence-Mega",
+    "Primarina",
+    "Sneasler",
+    "Raichu-Mega-Y",
+    "Rillaboom"
+   ]
+  },
+  {
+   "usos": 140,
+   "win": "51.25%",
+   "record": "391 - 372 - 0",
+   "pokemon": [
+    "Incineroar",
+    "Raichu-Mega-Y",
+    "Farigiraf",
+    "Rillaboom",
+    "Camerupt-Mega",
+    "Primarina"
+   ]
+  },
+  {
+   "usos": 127,
+   "win": "46.25%",
+   "record": "284 - 330 - 0",
+   "pokemon": [
+    "Froslass-Mega",
+    "Regieleki",
+    "Garchomp",
+    "Rillaboom",
+    "Primarina",
+    "Heatran"
+   ]
+  },
+  {
+   "usos": 119,
+   "win": "55.92%",
+   "record": "359 - 283 - 0",
+   "pokemon": [
+    "Whimsicott",
+    "Regidrago",
+    "Indeedee-F",
+    "Sneasler",
+    "Charizard-Mega-Y",
+    "Metagross-Mega"
+   ]
+  },
+  {
+   "usos": 106,
+   "win": "53.49%",
+   "record": "253 - 220 - 0",
+   "pokemon": [
+    "Incineroar",
+    "Rillaboom",
+    "Basculegion",
+    "Sneasler",
+    "Floette-Eternal",
+    "Garchomp-Mega-Z"
+   ]
+  },
+  {
+   "usos": 82,
+   "win": "57.75%",
+   "record": "246 - 179 - 1",
+   "pokemon": [
+    "Raichu-Mega-Y",
+    "Floette-Eternal",
+    "Incineroar",
+    "Rillaboom",
+    "Volcarona",
+    "Basculegion"
+   ]
+  },
+  {
+   "usos": 77,
+   "win": "54.79%",
+   "record": "223 - 184 - 0",
+   "pokemon": [
+    "Whimsicott",
+    "Charizard-Mega-Y",
+    "Regidrago",
+    "Metagross-Mega",
+    "Indeedee",
+    "Sneasler"
+   ]
+  },
+  {
+   "usos": 71,
+   "win": "50.73%",
+   "record": "173 - 168 - 0",
+   "pokemon": [
+    "Froslass-Mega",
+    "Latias-Mega",
+    "Regieleki",
+    "Sneasler",
+    "Heatran",
+    "Rillaboom"
+   ]
+  },
+  {
+   "usos": 55,
+   "win": "50.56%",
+   "record": "135 - 132 - 0",
    "pokemon": [
     "Regieleki",
     "Garchomp",
@@ -1318,59 +1380,7 @@
     "Rillaboom",
     "Heatran"
    ]
-  },
-  {
-   "usos": 46,
-   "win": "61.94%",
-   "record": "166 - 102 - 0",
-   "pokemon": [
-    "Regidrago",
-    "Whimsicott",
-    "Charizard-Mega-Y",
-    "Indeedee-F",
-    "Sneasler",
-    "Metagross-Mega"
-   ]
-  },
-  {
-   "usos": 43,
-   "win": "57.14%",
-   "record": "132 - 99 - 0",
-   "pokemon": [
-    "Whimsicott",
-    "Regidrago",
-    "Indeedee",
-    "Sneasler",
-    "Charizard-Mega-Y",
-    "Metagross-Mega"
-   ]
-  },
-  {
-   "usos": 39,
-   "win": "57.65%",
-   "record": "98 - 72 - 0",
-   "pokemon": [
-    "Incineroar",
-    "Garchomp-Mega-Z",
-    "Basculegion",
-    "Floette-Eternal",
-    "Sneasler",
-    "Rillaboom"
-   ]
-  },
-  {
-   "usos": 37,
-   "win": "60.82%",
-   "record": "118 - 76 - 0",
-   "pokemon": [
-    "Raichu-Mega-Y",
-    "Floette-Eternal",
-    "Regirock",
-    "Basculegion",
-    "Incineroar",
-    "Rillaboom"
-   ]
   }
  ],
- "geradoEm": "2026-12-23T16:13:32.116Z"
+ "geradoEm": "2026-12-24T22:50:58.884Z"
 }
