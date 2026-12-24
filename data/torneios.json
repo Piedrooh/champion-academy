@@ -1,0 +1,1632 @@
+{
+ "fonte": "https://victoryroad.pro/2027-season-calendar/",
+ "eventos": [
+  {
+   "inicio": "2027-08-13",
+   "fim": "2027-08-15",
+   "dataTxt": "13–15 Aug 2027",
+   "nome": "World Championships",
+   "cidade": "Tampines, Singapore",
+   "pais": "SGP",
+   "link": null,
+   "grupo": "2027 World Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-11-20",
+   "fim": "2026-11-22",
+   "dataTxt": "20–22 Nov 2026",
+   "nome": "Latin America International (LAIC)",
+   "cidade": "São Paulo",
+   "pais": "BRA",
+   "link": "https://victoryroad.pro/2027-laic/",
+   "grupo": "International Championships",
+   "subgrupo": null,
+   "vencedor": {
+    "nome": "Masahiro Taoka",
+    "pais": "JPN"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-02-19",
+   "fim": "2027-02-21",
+   "dataTxt": "19–21 Feb 2027",
+   "nome": "Europe International (EUIC)",
+   "cidade": "London",
+   "pais": "GBR",
+   "link": "https://victoryroad.pro/2027-euic/",
+   "grupo": "International Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abertas",
+    "en": "Sign-ups open"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-06-18",
+   "fim": "2027-06-20",
+   "dataTxt": "18–20 Jun 2027",
+   "nome": "North America International (NAIC)",
+   "cidade": "Chicago, IL",
+   "pais": "USA",
+   "link": null,
+   "grupo": "International Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "A definir",
+    "en": "TBD"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "dataTxt": "TBD",
+   "nome": "Japan Championships (PJCS)",
+   "cidade": "TBD",
+   "pais": "JPN",
+   "link": null,
+   "grupo": "National Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "dataTxt": "TBD",
+   "nome": "Taiwan Master Ball League",
+   "cidade": "TBD",
+   "pais": "TWN",
+   "link": null,
+   "grupo": "National Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "dataTxt": "TBD",
+   "nome": "Trainers Cup (PTC)",
+   "cidade": "TBD",
+   "pais": "KOR",
+   "link": null,
+   "grupo": "National Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "dataTxt": "TBD",
+   "nome": "Malaysia Master Ball League",
+   "cidade": "TBD",
+   "pais": "MYS",
+   "link": null,
+   "grupo": "National Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "dataTxt": "TBD",
+   "nome": "Philippines Master Ball League",
+   "cidade": "TBD",
+   "pais": "PHL",
+   "link": null,
+   "grupo": "National Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "dataTxt": "TBD",
+   "nome": "Singapore Master Ball League",
+   "cidade": "TBD",
+   "pais": "SGP",
+   "link": null,
+   "grupo": "National Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "dataTxt": "TBD",
+   "nome": "Hong Kong Master Ball League",
+   "cidade": "TBD",
+   "pais": "HKG",
+   "link": null,
+   "grupo": "National Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "dataTxt": "TBD",
+   "nome": "Thailand Master Ball League",
+   "cidade": "TBD",
+   "pais": "THA",
+   "link": null,
+   "grupo": "National Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "dataTxt": "TBD",
+   "nome": "Indonesia Master Ball League",
+   "cidade": "TBD",
+   "pais": "IDN",
+   "link": null,
+   "grupo": "National Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-06-01",
+   "fim": "2027-06-01",
+   "aprox": true,
+   "dataTxt": "June 2027 (TBD)",
+   "nome": "India Series Grand Finals",
+   "cidade": "TBD",
+   "pais": "IND",
+   "link": null,
+   "grupo": "National Championships",
+   "subgrupo": null,
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-09-19",
+   "fim": "2026-09-20",
+   "dataTxt": "19–20 Sep 2026",
+   "nome": "Baltimore Regional",
+   "cidade": null,
+   "pais": "USA",
+   "link": "https://victoryroad.pro/2027-baltimore/",
+   "grupo": "Regional-level events",
+   "subgrupo": "North America",
+   "vencedor": {
+    "nome": "Joseph Ugarte",
+    "pais": "USA"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-10-10",
+   "fim": "2026-10-11",
+   "dataTxt": "10–11 Oct 2026",
+   "nome": "Louisville Regional",
+   "cidade": null,
+   "pais": "USA",
+   "link": "https://victoryroad.pro/2027-louisville/",
+   "grupo": "Regional-level events",
+   "subgrupo": "North America",
+   "vencedor": {
+    "nome": "Joseph Ugarte",
+    "pais": "USA"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-12-05",
+   "fim": "2026-12-06",
+   "dataTxt": "5–6 Dec 2026",
+   "nome": "Las Vegas Regional",
+   "cidade": null,
+   "pais": "USA",
+   "link": "https://victoryroad.pro/2027-las-vegas/",
+   "grupo": "Regional-level events",
+   "subgrupo": "North America",
+   "vencedor": {
+    "nome": "Raghav Malaviya",
+    "pais": "IND"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-01-16",
+   "fim": "2027-01-17",
+   "dataTxt": "16–17 Jan 2027",
+   "nome": "Atlanta Regional",
+   "cidade": null,
+   "pais": "USA",
+   "link": "https://victoryroad.pro/2027-atlanta/",
+   "grupo": "Regional-level events",
+   "subgrupo": "North America",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abertas",
+    "en": "Sign-ups open"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-02-06",
+   "fim": "2027-02-07",
+   "dataTxt": "6–7 Feb 2027",
+   "nome": "Seattle Regional",
+   "cidade": null,
+   "pais": "USA",
+   "link": "https://victoryroad.pro/2027-seattle/",
+   "grupo": "Regional-level events",
+   "subgrupo": "North America",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abertas",
+    "en": "Sign-ups open"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-02-27",
+   "fim": "2027-02-28",
+   "dataTxt": "27–28 Feb 2027",
+   "nome": "San Antonio Regional",
+   "cidade": null,
+   "pais": "USA",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "North America",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abrem em 30 Dec",
+    "en": "Sign-ups open 30 Dec"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-04-03",
+   "fim": "2027-04-04",
+   "dataTxt": "3–4 Apr 2027",
+   "nome": "Toronto Regional",
+   "cidade": null,
+   "pais": "CAN",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "North America",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-04-17",
+   "fim": "2027-04-18",
+   "dataTxt": "17–18 Apr 2027",
+   "nome": "Milwaukee Regional",
+   "cidade": null,
+   "pais": "USA",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "North America",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-05-29",
+   "fim": "2027-05-30",
+   "dataTxt": "29–30 May 2027",
+   "nome": "San Diego Regional",
+   "cidade": null,
+   "pais": "USA",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "North America",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-09-26",
+   "fim": "2026-09-27",
+   "dataTxt": "26–27 Sep 2026",
+   "nome": "Frankfurt Regional",
+   "cidade": null,
+   "pais": "DEU",
+   "link": "https://victoryroad.pro/2027-frankfurt/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Europe",
+   "vencedor": {
+    "nome": "Eric Rios",
+    "pais": "ESP"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-10-17",
+   "fim": "2026-10-18",
+   "dataTxt": "17–18 Oct 2026",
+   "nome": "Nice Regional",
+   "cidade": null,
+   "pais": "FRA",
+   "link": "https://victoryroad.pro/2027-nice/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Europe",
+   "vencedor": {
+    "nome": "Louis Fontvieille",
+    "pais": "FRA"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-10-31",
+   "fim": "2026-11-01",
+   "dataTxt": "31 Oct–1 Nov 2026",
+   "nome": "Gdańsk Regional",
+   "cidade": null,
+   "pais": "POL",
+   "link": "https://victoryroad.pro/2027-gdansk/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Europe",
+   "vencedor": {
+    "nome": "Javier Varela",
+    "pais": "ESP"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-11-28",
+   "fim": "2026-11-29",
+   "dataTxt": "28–29 Nov 2026",
+   "nome": "Stuttgart Regional",
+   "cidade": null,
+   "pais": "DEU",
+   "link": "https://victoryroad.pro/2027-stuttgart/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Europe",
+   "vencedor": {
+    "nome": "Koen van Cann",
+    "pais": "NLD"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-01-30",
+   "fim": "2027-01-31",
+   "dataTxt": "30–31 Jan 2027",
+   "nome": "Birmingham Regional",
+   "cidade": null,
+   "pais": "GBR",
+   "link": "https://victoryroad.pro/2027-birmingham/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Europe",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abertas",
+    "en": "Sign-ups open"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-04-10",
+   "fim": "2027-04-11",
+   "dataTxt": "10–11 Apr 2027",
+   "nome": "Lisbon SC",
+   "cidade": null,
+   "pais": "PRT",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "Europe",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-05-08",
+   "fim": "2027-05-09",
+   "dataTxt": "8–9 May 2027",
+   "nome": "Prague Regional",
+   "cidade": null,
+   "pais": "CZE",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "Europe",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-05-22",
+   "fim": "2027-05-23",
+   "dataTxt": "22–23 May 2027",
+   "nome": "Utrecht Regional",
+   "cidade": null,
+   "pais": "NLD",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "Europe",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-06-05",
+   "fim": "2027-06-06",
+   "dataTxt": "5–6 Jun 2027",
+   "nome": "Bologna SC",
+   "cidade": null,
+   "pais": "ITA",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "Europe",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-10-03",
+   "fim": "2026-10-04",
+   "dataTxt": "3–4 Oct 2026",
+   "nome": "Recife Regional",
+   "cidade": null,
+   "pais": "BRA",
+   "link": "https://victoryroad.pro/2027-recife/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Latin America",
+   "vencedor": {
+    "nome": "Juan Salerno",
+    "pais": "ARG"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-10-24",
+   "fim": "2026-10-25",
+   "dataTxt": "24–25 Oct 2026",
+   "nome": "Puebla Regional",
+   "cidade": null,
+   "pais": "MEX",
+   "link": "https://victoryroad.pro/2027-puebla/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Latin America",
+   "vencedor": {
+    "nome": "Kyle Livinghouse",
+    "pais": "USA"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-11-14",
+   "fim": "2026-11-15",
+   "dataTxt": "14–15 Nov 2026",
+   "nome": "Buenos Aires SC",
+   "cidade": null,
+   "pais": "ARG",
+   "link": "https://victoryroad.pro/2027-buenos-aires/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Latin America",
+   "vencedor": {
+    "nome": "Ezequiel Bustamante",
+    "pais": "ARG"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-01-23",
+   "fim": "2027-01-24",
+   "dataTxt": "23–24 Jan 2027",
+   "nome": "Mérida Regional",
+   "cidade": null,
+   "pais": "MEX",
+   "link": "https://victoryroad.pro/2027-merida/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Latin America",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abertas",
+    "en": "Sign-ups open"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-02-27",
+   "fim": "2027-02-28",
+   "dataTxt": "27–28 Feb 2027",
+   "nome": "Santiago Regional",
+   "cidade": null,
+   "pais": "CHL",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "Latin America",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abrem em 30 Dec",
+    "en": "Sign-ups open 30 Dec"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-03-06",
+   "fim": "2027-03-07",
+   "dataTxt": "6–7 Mar 2027",
+   "nome": "Rio de Janeiro Regional",
+   "cidade": null,
+   "pais": "BRA",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "Latin America",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-04-10",
+   "fim": "2027-04-11",
+   "dataTxt": "10–11 Apr 2027",
+   "nome": "Monterrey Regional",
+   "cidade": null,
+   "pais": "MEX",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "Latin America",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-04-24",
+   "fim": "2027-04-25",
+   "dataTxt": "24–25 Apr 2027",
+   "nome": "Lima SC",
+   "cidade": null,
+   "pais": "PER",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "Latin America",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-05-08",
+   "fim": "2027-05-09",
+   "dataTxt": "8–9 May 2027",
+   "nome": "Porto Alegre Regional",
+   "cidade": null,
+   "pais": "BRA",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "Latin America",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-09-26",
+   "fim": "2026-09-27",
+   "dataTxt": "26–27 Sep 2026",
+   "nome": "Brisbane Regional",
+   "cidade": null,
+   "pais": "AUS",
+   "link": "https://victoryroad.pro/2027-brisbane/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Oceania",
+   "vencedor": {
+    "nome": "Kiran Singh",
+    "pais": "AUS"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-01-16",
+   "fim": "2027-01-17",
+   "dataTxt": "16–17 Jan 2027",
+   "nome": "Sydney Regional",
+   "cidade": null,
+   "pais": "AUS",
+   "link": "https://victoryroad.pro/2027-sydney/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Oceania",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abertas",
+    "en": "Sign-ups open"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-01-31",
+   "fim": "2027-01-31",
+   "dataTxt": "31 Jan 2027",
+   "nome": "Auckland SC",
+   "cidade": null,
+   "pais": "NZL",
+   "link": "https://victoryroad.pro/2027-auckland/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Oceania",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abrem em 9 Dec",
+    "en": "Sign-ups open 9 Dec"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-05-29",
+   "fim": "2027-05-30",
+   "dataTxt": "29–30 May 2027",
+   "nome": "Melbourne Regional",
+   "cidade": null,
+   "pais": "AUS",
+   "link": null,
+   "grupo": "Regional-level events",
+   "subgrupo": "Oceania",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-02-28",
+   "fim": "2027-02-28",
+   "dataTxt": "28 Feb 2027",
+   "nome": "Johannesburg SC",
+   "cidade": null,
+   "pais": "ZAF",
+   "link": "https://victoryroad.pro/2027-johannesburg/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Middle East and South Africa",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abertas",
+    "en": "Sign-ups open"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-09-19",
+   "fim": "2026-09-20",
+   "dataTxt": "19–20 Sep 2026",
+   "nome": "Indonesia Premier Ball League",
+   "cidade": "Tangerang Regency",
+   "pais": "IDN",
+   "link": "https://victoryroad.pro/2027-indonesia-pbl/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Asia-Pacific",
+   "vencedor": {
+    "nome": "Rizki Firdaus",
+    "pais": "IDN"
+   },
+   "status": null,
+   "reg": "M-B",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-10-24",
+   "fim": "2026-10-24",
+   "dataTxt": "24 Oct 2026",
+   "nome": "Thailand Premier Ball League",
+   "cidade": "Bangkok",
+   "pais": "THA",
+   "link": "https://victoryroad.pro/2027-thailand-pbl/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Asia-Pacific",
+   "vencedor": {
+    "nome": "Panyawut Noijan",
+    "pais": "THA"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-11-07",
+   "fim": "2026-11-08",
+   "dataTxt": "7–8 Nov 2026",
+   "nome": "Taiwan Premier Ball League",
+   "cidade": "Taipei",
+   "pais": "TWN",
+   "link": "https://victoryroad.pro/2027-taiwan-pbl/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Asia-Pacific",
+   "vencedor": {
+    "nome": "Chiu Chih-Hung",
+    "pais": "TWN"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-11-21",
+   "fim": "2026-11-21",
+   "dataTxt": "21 Nov 2026",
+   "nome": "Malaysia Premier Ball League",
+   "cidade": "Kuala Lumpur",
+   "pais": "MYS",
+   "link": "https://victoryroad.pro/2027-malaysia-pbl/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Asia-Pacific",
+   "vencedor": {
+    "nome": "Sow Wei Harng",
+    "pais": "MYS"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-12-05",
+   "fim": "2026-12-05",
+   "dataTxt": "5 Dec 2026",
+   "nome": "Hong Kong Premier Ball League",
+   "cidade": "Wan Chai",
+   "pais": "HKG",
+   "link": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Asia-Pacific",
+   "vencedor": {
+    "nome": "Ng Shiu Chung",
+    "pais": "HKG"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": true,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-12-12",
+   "fim": "2026-12-12",
+   "dataTxt": "12 Dec 2026",
+   "nome": "Singapore Premier Ball League",
+   "cidade": "Downtown Core",
+   "pais": "SGP",
+   "link": "https://victoryroad.pro/2027-singapore-pbl/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Asia-Pacific",
+   "vencedor": {
+    "nome": "Jude Lee",
+    "pais": "SGP"
+   },
+   "status": null,
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2027-01-16",
+   "fim": "2027-01-16",
+   "dataTxt": "16 Jan 2027",
+   "nome": "Philippines Premier Ball League",
+   "cidade": "Pasay",
+   "pais": "PHL",
+   "link": "https://victoryroad.pro/2027-philippines-pbl/",
+   "grupo": "Regional-level events",
+   "subgrupo": "Asia-Pacific",
+   "vencedor": null,
+   "status": {
+    "pt": "Precisa se classificar",
+    "en": "Qualification needed"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-09-25",
+   "fim": "2026-09-28",
+   "dataTxt": "25–28 Sep 2026",
+   "nome": "Global Challenge I",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/2027-global-challenge-i/",
+   "grupo": "Official online events",
+   "subgrupo": "Global ladder competitions",
+   "vencedor": {
+    "nome": "Joji Kaieda",
+    "pais": "JPN"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": false,
+   "cts": true,
+   "bo1": true
+  },
+  {
+   "inicio": "2026-10-30",
+   "fim": "2026-11-02",
+   "dataTxt": "30 Oct–2 Nov 2026",
+   "nome": "Global Challenge II",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/2027-global-challenge-ii/",
+   "grupo": "Official online events",
+   "subgrupo": "Global ladder competitions",
+   "vencedor": {
+    "nome": "Kian Campbell",
+    "pais": "USA"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": false,
+   "cts": true,
+   "bo1": true
+  },
+  {
+   "inicio": "2026-12-25",
+   "fim": "2026-12-28",
+   "dataTxt": "25–28 Dec 2026",
+   "nome": "Global Challenge III",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/2027-global-challenge-iii/",
+   "grupo": "Official online events",
+   "subgrupo": "Global ladder competitions",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abertas",
+    "en": "Sign-ups open"
+   },
+   "reg": "M-D",
+   "ots": false,
+   "cts": true,
+   "bo1": true
+  },
+  {
+   "inicio": "2027-01-29",
+   "fim": "2027-02-01",
+   "dataTxt": "29 Jan–1 Feb 2027",
+   "nome": "Global Challenge IV",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/2027-global-challenge-iv/",
+   "grupo": "Official online events",
+   "subgrupo": "Global ladder competitions",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abrem em 22 Jan",
+    "en": "Sign-ups open 22 Jan"
+   },
+   "reg": "M-D",
+   "ots": false,
+   "cts": true,
+   "bo1": true
+  },
+  {
+   "inicio": "2027-03-01",
+   "fim": "2027-03-01",
+   "aprox": true,
+   "dataTxt": "March 2027 (TBC)",
+   "nome": "Global Challenge V",
+   "cidade": null,
+   "pais": null,
+   "link": null,
+   "grupo": "Official online events",
+   "subgrupo": "Global ladder competitions",
+   "vencedor": null,
+   "status": {
+    "pt": "A definir",
+    "en": "TBD"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": true,
+   "bo1": true
+  },
+  {
+   "inicio": "2027-04-01",
+   "fim": "2027-04-01",
+   "aprox": true,
+   "dataTxt": "April 2027 (TBC)",
+   "nome": "Global Challenge VI",
+   "cidade": null,
+   "pais": null,
+   "link": null,
+   "grupo": "Official online events",
+   "subgrupo": "Global ladder competitions",
+   "vencedor": null,
+   "status": {
+    "pt": "A definir",
+    "en": "TBD"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": true,
+   "bo1": true
+  },
+  {
+   "inicio": "2027-05-01",
+   "fim": "2027-05-01",
+   "aprox": true,
+   "dataTxt": "May 2027 (TBC)",
+   "nome": "PJCS Qualifier",
+   "cidade": null,
+   "pais": "JPN",
+   "link": null,
+   "grupo": "Official online events",
+   "subgrupo": "Regional ladder competitions",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": true,
+   "bo1": true
+  },
+  {
+   "inicio": "2027-05-01",
+   "fim": "2027-05-01",
+   "aprox": true,
+   "dataTxt": "May 2027 (TBC)",
+   "nome": "PTC Qualifier",
+   "cidade": null,
+   "pais": "KOR",
+   "link": null,
+   "grupo": "Official online events",
+   "subgrupo": "Regional ladder competitions",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": true,
+   "bo1": true
+  },
+  {
+   "inicio": "2027-05-01",
+   "fim": "2027-05-01",
+   "aprox": true,
+   "dataTxt": "May 2027 (TBC)",
+   "nome": "India Series Online Qualifier",
+   "cidade": null,
+   "pais": "IND",
+   "link": null,
+   "grupo": "Official online events",
+   "subgrupo": "Regional ladder competitions",
+   "vencedor": null,
+   "status": {
+    "pt": "!",
+    "en": "!"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": true,
+   "bo1": true
+  },
+  {
+   "inicio": "2026-12-02",
+   "fim": "2027-02-14",
+   "dataTxt": "2 Dec 2026–14 Feb 2027",
+   "nome": "World Cup of Pokémon VGC",
+   "cidade": null,
+   "pais": null,
+   "link": "https://worldcupvgc.com/",
+   "grupo": "Victory Road online events",
+   "subgrupo": "World Cup of Pokémon VGC",
+   "vencedor": null,
+   "status": {
+    "pt": "Em andamento",
+    "en": "Ongoing"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-09-12",
+   "fim": "2026-09-13",
+   "dataTxt": "12–13 Sep 2026",
+   "nome": "VR September Challenge #1",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/vr-sep26/",
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": {
+    "nome": "Michael Kelsch",
+    "pais": "DEU"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-09-19",
+   "fim": "2026-09-20",
+   "dataTxt": "19–20 Sep 2026",
+   "nome": "VR September Challenge #2",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/vr-sep26-2/",
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": {
+    "nome": "Théotime Massaut",
+    "pais": "FRA"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-10-03",
+   "fim": "2026-10-04",
+   "dataTxt": "3–4 Oct 2026",
+   "nome": "VR October Challenge #1",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/vr-oct26/",
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": {
+    "nome": "Michael Kelsch",
+    "pais": "DEU"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-10-10",
+   "fim": "2026-10-11",
+   "dataTxt": "10–11 Oct 2026",
+   "nome": "VR October Challenge #2",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/vr-oct26-2/",
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": {
+    "nome": "Kiran Singh",
+    "pais": "AUS"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-10-17",
+   "fim": "2026-10-18",
+   "dataTxt": "17–18 Oct 2026",
+   "nome": "VR October Challenge #3",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/vr-oct26-3/",
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": {
+    "nome": "Nicholas Morales",
+    "pais": "USA"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-10-24",
+   "fim": "2026-10-25",
+   "dataTxt": "24–25 Oct 2026",
+   "nome": "VR October Challenge #4",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/vr-oct26-4/",
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": {
+    "nome": "Ko Tsukide",
+    "pais": "JPN"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-11-07",
+   "fim": "2026-11-08",
+   "dataTxt": "7–8 Nov 2026",
+   "nome": "VR November Challenge #1",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/vr-nov26/",
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": {
+    "nome": "Federico Camporesi",
+    "pais": "ITA"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-11-14",
+   "fim": "2026-11-15",
+   "dataTxt": "14–15 Nov 2026",
+   "nome": "VR November Challenge #2",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/vr-nov26-2/",
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": {
+    "nome": "Ko Tsukide",
+    "pais": "JPN"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-12-12",
+   "fim": "2026-12-13",
+   "dataTxt": "12–13 Dec 2026",
+   "nome": "VR December Challenge #1",
+   "cidade": null,
+   "pais": null,
+   "link": "https://circuit.victoryroad.pro/tournament/vr-dec26",
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": {
+    "nome": "Matthew Henry",
+    "pais": "AUS"
+   },
+   "status": null,
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-12-19",
+   "fim": "2026-12-20",
+   "dataTxt": "19–20 Dec 2026",
+   "nome": "VR December Challenge #2",
+   "cidade": null,
+   "pais": null,
+   "link": "https://circuit.victoryroad.pro/tournament/vr-dec26-2",
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": {
+    "nome": "James Katsaros",
+    "pais": "AUS"
+   },
+   "status": null,
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "dataTxt": "TBD",
+   "nome": "VICTORY ROAD TO SINGAPORE",
+   "cidade": null,
+   "pais": null,
+   "link": null,
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": null,
+   "status": {
+    "pt": "A definir",
+    "en": "TBD"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2022-07-04",
+   "fim": "2022-09-25",
+   "dataTxt": "4 Jul-25 Sep 2022",
+   "nome": "World Cup of Pokémon VGC",
+   "cidade": null,
+   "pais": null,
+   "link": "https://worldcupvgc.com/",
+   "grupo": "Victory Road online events",
+   "subgrupo": "World Cup of Pokémon VGC",
+   "vencedor": null,
+   "status": {
+    "pt": "Em andamento",
+    "en": "Ongoing"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-08-05",
+   "fim": "2026-09-09",
+   "dataTxt": "5 Aug–9 Sep 2026",
+   "nome": "Season M-5",
+   "cidade": null,
+   "pais": null,
+   "link": "https://champions-news.pokemon-home.com/en/page/803.html",
+   "grupo": "Other non-circuit events",
+   "subgrupo": "Ranked Battles in-game Pokémon Champions ladder (doubles)",
+   "vencedor": {
+    "nome": "Joji Kaieda",
+    "pais": "JPN"
+   },
+   "status": null,
+   "reg": "M-B",
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-09-09",
+   "fim": "2026-10-07",
+   "dataTxt": "9 Sep–7 Oct 2026",
+   "nome": "Season M-6",
+   "cidade": null,
+   "pais": null,
+   "link": "https://champions-news.pokemon-home.com/en/page/822.html",
+   "grupo": "Other non-circuit events",
+   "subgrupo": "Ranked Battles in-game Pokémon Champions ladder (doubles)",
+   "vencedor": {
+    "nome": "Yuya Hashiba",
+    "pais": "JPN"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-10-07",
+   "fim": "2026-11-04",
+   "dataTxt": "7 Oct–4 Nov 2026",
+   "nome": "Season M-7",
+   "cidade": null,
+   "pais": null,
+   "link": "https://champions-news.pokemon-home.com/en/page/845.html",
+   "grupo": "Other non-circuit events",
+   "subgrupo": "Ranked Battles in-game Pokémon Champions ladder (doubles)",
+   "vencedor": {
+    "nome": "Kaito Arii",
+    "pais": "JPN"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-11-04",
+   "fim": "2026-12-02",
+   "dataTxt": "4 Nov–2 Dec 2026",
+   "nome": "Season M-8",
+   "cidade": null,
+   "pais": null,
+   "link": "https://champions-news.pokemon-home.com/en/page/867.html",
+   "grupo": "Other non-circuit events",
+   "subgrupo": "Ranked Battles in-game Pokémon Champions ladder (doubles)",
+   "vencedor": {
+    "nome": "Paul Chua",
+    "pais": "PHL"
+   },
+   "status": null,
+   "reg": "M-C",
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-12-02",
+   "fim": "2027-01-06",
+   "dataTxt": "2 Dec 2026–6 Jan 2027",
+   "nome": "Season M-9",
+   "cidade": null,
+   "pais": null,
+   "link": "https://champions-news.pokemon-home.com/en/page/884.html",
+   "grupo": "Other non-circuit events",
+   "subgrupo": "Ranked Battles in-game Pokémon Champions ladder (doubles)",
+   "vencedor": null,
+   "status": {
+    "pt": "Em andamento",
+    "en": "Ongoing"
+   },
+   "reg": "M-C",
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2026-11-13",
+   "fim": "2026-11-16",
+   "dataTxt": "13–16 Nov 2026",
+   "nome": "Mega Evolution Battle",
+   "cidade": null,
+   "pais": null,
+   "link": "https://victoryroad.pro/mega-evolution-battle/",
+   "grupo": "Other non-circuit events",
+   "subgrupo": "Other ladder competitions",
+   "vencedor": {
+    "nome": "Tomoki Kinoshita",
+    "pais": "JPN"
+   },
+   "status": null,
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  },
+  {
+   "inicio": "2022-07-04",
+   "fim": "2022-09-25",
+   "dataTxt": "4 Jul-25 Sep 2022",
+   "nome": "World Cup of Pokémon VGC",
+   "cidade": null,
+   "pais": null,
+   "link": "https://worldcupvgc.com/",
+   "grupo": "Other non-circuit events",
+   "subgrupo": "World Cup of Pokémon VGC",
+   "vencedor": null,
+   "status": {
+    "pt": "Em andamento",
+    "en": "Ongoing"
+   },
+   "reg": null,
+   "ots": false,
+   "cts": false,
+   "bo1": false
+  }
+ ],
+ "geradoEm": "2026-12-24T11:58:20.150Z"
+}
