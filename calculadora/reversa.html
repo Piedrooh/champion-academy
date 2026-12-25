@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora reversa · Champion Academy</title>
+<meta name="description" content="Diga o que o seu Pokémon precisa aguentar, nocautear e passar em velocidade, e a calculadora acha o menor spread de stat points que faz tudo isso.">
+<meta name="theme-color" content="#0b1033">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../hub/hub.css?v=4">
+<style>
+main{max-width:980px}
+.lb{display:block;font:800 11px/1 Nunito,sans-serif;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
+.me{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start}
+.me .spr{width:96px;height:96px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+input,select{width:100%;height:40px;border-radius:10px;border:1px solid var(--line);background:rgba(8,10,36,.8);color:var(--ink);font:700 14px Nunito,sans-serif;padding:0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.mini{height:32px;padding:0 12px;border-radius:16px;border:1px solid var(--line);background:rgba(11,16,51,.7);font:800 12px/1 Nunito,sans-serif;cursor:pointer;color:var(--ink);display:inline-flex;align-items:center;gap:6px}
+.mini .spr{width:26px;height:26px}
+.mini:hover{border-color:var(--lime);color:var(--lime)}
+.chk{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;cursor:pointer;margin:10px 0 0}
+.chk input{width:18px;height:18px;accent-color:var(--lime)}
+.bm{position:relative;padding:12px 12px 12px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line);margin:0 0 10px;border-left:5px solid var(--cyan)}
+.bm.ko{border-left-color:var(--lime)}.bm.sv{border-left-color:#ff8b8b}
+.bm .row{display:grid;grid-template-columns:150px 1fr 1fr;gap:8px;align-items:end}
+.bm .opts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.bm .opts select{width:auto;height:34px;font-size:13px}
+.bm .opts .chk{margin:0;font-size:13px}
+.bm .x{position:absolute;top:6px;right:8px;background:none;border:0;color:var(--muted);font-size:20px;cursor:pointer;line-height:1}
+.add{display:flex;flex-wrap:wrap;gap:8px}
+.res .big{font:800 italic 26px/1.15 Saira,sans-serif;margin:0 0 4px}
+.res .nat{color:var(--lime);font-weight:800}
+.bars{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:12px 0}
+.bar{text-align:center;padding:8px 4px;border-radius:12px;background:rgba(255,255,255,.05)}
+.bar b{display:block;font:800 italic 24px/1 Saira,sans-serif}
+.bar small{display:block;font:800 11px/1 Nunito,sans-serif;color:var(--muted);text-transform:uppercase;margin-top:4px}
+.bar i{display:block;font-style:normal;font-size:11px;font-weight:800;color:var(--cyan);margin-top:3px;min-height:13px}
+.chk2{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.chk2 li{display:grid;grid-template-columns:24px 1fr;gap:6px;font-weight:700}
+.chk2 li.no i{color:#ff8b8b}
+.chk2 i{font-style:normal}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.acts .btn{height:42px;font-size:15px;padding:0 16px}
+.bad{border-left:5px solid #ff6b6b;padding:10px 14px;border-radius:12px;background:rgba(255,107,107,.08);font-weight:700}
+@media (max-width:700px){.bm .row{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}.bars{grid-template-columns:repeat(3,1fr)}.me{grid-template-columns:64px 1fr}.me .spr{width:64px;height:64px}}
+</style>
+</head>
+<body>
+<main id="main"><p class="muted">…</p></main>
+<datalist id="dlS"></datalist><datalist id="dlM"></datalist><datalist id="dlI"></datalist>
+<script src="calc.min.js?v=1"></script>
+<script src="../hub/hub.js?v=5"></script>
+<script src="../hub/vgc.js?v=3"></script>
+<script>
+(async()=>{
+const H=HUB,V=VGC,$=id=>document.getElementById(id),main=$('main');
+H.mount({art:'07-calculadora',titulo:{pt:'Calculadora reversa',en:'Reverse calculator'},selo:()=>H.t('Quanto de stat point você precisa','How many stat points you need'),render:()=>{if(M)draw();}});
+let E,M;
+try{[E,M]=await Promise.all([H.especies(),H.json('meta.json')]);}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os dados agora.','Could not load the data right now.')}</div>`;return;}
+V.init({calc:window.calc,E,M});
+const ST=['hp','atk','def','spa','spd','spe'];
+const STL={pt:{hp:'PS',atk:'Atq',def:'Def',spa:'At.E',spd:'Df.E',spe:'Vel'},en:{hp:'HP',atk:'Atk',def:'Def',spa:'SpA',spd:'SpD',spe:'Spe'}};
+const NATS=[...V.gen.natures].map(n=>({n:n.name,p:n.plus,m:n.minus})).sort((a,b)=>a.n.localeCompare(b.n));
+const META=M.pokemon.map(p=>p.name);
+$('dlS').innerHTML=[...META,...Object.values(E.especies).map(s=>s.n).filter(n=>!/-Mega/.test(n)&&!META.includes(n))].map(n=>`<option value="${H.esc(n)}">`).join('');
+$('dlM').innerHTML=E.golpes.map(n=>`<option value="${H.esc(n)}">`).join('');
+$('dlI').innerHTML=E.itens.map(n=>`<option value="${H.esc(n)}">`).join('');
+const WX={Drought:'Sun','Orichalcum Pulse':'Sun',Drizzle:'Rain','Sand Stream':'Sand','Snow Warning':'Snow'};
+const nameOk=n=>!!V.spOf(n);
+const disp=s=>V.megaFor(s.name,s.item);
+let MY=null;try{MY=JSON.parse(localStorage.getItem('ca-meu-time')||'null');}catch(e){}
+
+// ---------- estado ----------
+const U=new URLSearchParams(location.search);
+const S={me:null,nat:false,bms:[],res:null,busy:false};
+function setMe(set){S.me={name:set.name,item:set.item||'',ability:set.ability||'',nature:set.nature||'Serious',moves:[...(set.moves||[]),'','','',''].slice(0,4)};S.res=null;}
+function fromName(n){const sp=V.spOf(n);if(!sp)return null;return V.setFrom(V.baseName(sp.n));}
+function uses(){const ms=S.me.moves.map(V.move).filter(m=>m&&m.category&&m.category!=='Status'&&m.basePower>0);const ph=ms.filter(m=>m.category==='Physical').length,sp=ms.filter(m=>m.category==='Special').length;
+ const b=(V.spOf(disp(S.me))||{b:{atk:1,spa:0}}).b;return ph>sp||(ph===sp&&b.atk>=b.spa)?'atk':'spa';}
+function bestThreat(){const me={...S.me,sp:{hp:32,atk:0,def:0,spa:0,spd:0,spe:0}};let best=null;
+ for(const p of M.pokemon.slice(0,15)){if(V.baseName(p.name)===V.baseName(S.me.name))continue;const a=V.setFrom(p.name);const h=V.best(a,me);if(h&&h.pHi<130&&(!best||h.pHi>best.h.pHi))best={n:p.name,h};}
+ return best;}
+function defaults(){S.bms=[];const t=bestThreat();if(t)S.bms.push({k:'sv',p:t.n,mv:t.h.move,hits:1,rel:100,boost:0,hh:false,crit:false});
+ const top=M.pokemon.find(p=>V.baseName(p.name)!==V.baseName(S.me.name));const b=(V.spOf(disp(S.me))||{b:{spe:0}}).b;
+ if(b.spe>=70&&top)S.bms.push({k:'sp',p:top.name,how:'neutral',tw:false});}
+// início: URL, meu time ou o primeiro do meta
+{let first=null;const q=U.get('p');if(q&&nameOk(q))first=fromName(q);if(!first&&MY&&MY.length)first=MY[0];if(!first)first=fromName(META[0]);setMe(first);defaults();}
+
+// ---------- contas ----------
+const movesOf=n=>{const s=V.setFrom(n);return (s.moves||[]).filter(V.isDamaging);};
+function attSet(b){const s=V.setFrom(b.p);return s;}
+function fieldFor(att){const w=WX[V.abilityOf(att)];return w?{weather:w}:{};}
+function natsToTry(){const cur=S.me.nature;if(!S.nat)return[cur];const off=uses()==='atk'?'spa':'atk';
+ const out=new Set([cur]);NATS.filter(n=>n.m===off&&n.p!==off).forEach(n=>out.add(n.n));out.add('Serious');return[...out];}
+function mk(nature,sp){return{...S.me,nature,sp,moves:S.me.moves.filter(Boolean)};}
+// chance de aguentar (sv) ou de nocautear (ko)
+function svChance(b,nature,sp,A){const att=attSet(b);const r=V.calcMove(A,mk(nature,sp),b.mv,{crit:b.crit,field:{...fieldFor(att),hh:b.hh}});if(!r)return 1;return 1-(b.hits===2?r.ko2:r.ko1);}
+function koChance(b,nature,sp){const def=V.setFrom(b.p);const r=V.calcMove(mk(nature,sp),def,b.mv,{field:fieldFor(S.me)});if(!r)return 0;return b.hits===2?r.ko2:r.ko1;}
+function targetSpeed(b){const t=V.setFrom(b.p);const nat=b.how==='plus'?'Jolly':b.how==='min'?'Brave':'Serious';
+ const sp={hp:0,atk:0,def:0,spa:0,spd:0,spe:b.how==='min'?0:32};const p=V.mon({...t,nature:nat,sp});return p?p.stats.spe:0;}
+function mySpeed(nature,sp){const p=V.mon(mk(nature,sp));return p?p.stats.spe:0;}
+// menor valor 0–32 que cumpre f (f é monótona); null se nem 32 cumpre
+function minSP(f){if(!f(32))return null;let lo=0,hi=32;while(lo<hi){const m=(lo+hi)>>1;if(f(m))hi=m;else lo=m+1;}return lo;}
+function solve(){const sv=S.bms.filter(b=>b.k==='sv'&&nameOk(b.p)&&b.mv),ko=S.bms.filter(b=>b.k==='ko'&&nameOk(b.p)&&b.mv),spd=S.bms.filter(b=>b.k==='sp'&&nameOk(b.p));
+ if(!sv.length&&!ko.length&&!spd.length)return{err:H.t('Adicione pelo menos uma meta.','Add at least one goal.')};
+ const svA=sv.map(b=>({b,A:V.mon(attSet(b),{boosts:b.boost?{atk:b.boost,spa:b.boost}:undefined}),cat:(V.move(b.mv)||{}).category}));
+ const Z={hp:0,atk:0,def:0,spa:0,spd:0,spe:0};let best=null;const fails=[];
+ for(const nat of natsToTry()){const need={...Z};let ok=true;
+  for(const b of spd){const t=targetSpeed(b);const v=minSP(x=>mySpeed(nat,{...Z,spe:x})*(b.tw?2:1)>t);if(v==null){ok=false;fails.push({b,nat});break;}need.spe=Math.max(need.spe,v);}
+  if(!ok)continue;
+  for(const b of ko){const k=(V.move(b.mv)||{}).category==='Special'?'spa':'atk';const v=minSP(x=>koChance(b,nat,{...Z,[k]:x})>=b.rel/100-1e-9);if(v==null){ok=false;fails.push({b,nat});break;}need[k]=Math.max(need[k],v);}
+  if(!ok)continue;
+  // bulk: para cada PS, a menor Def e Df.E que aguentam tudo
+  let bk=null;
+  for(let hp=0;hp<=32;hp++){let d=0,s=0,feas=true;
+   for(const x of svA){const k=x.cat==='Special'?'spd':'def';const cur=k==='def'?d:s;
+    const v=minSP(y=>svChance(x.b,nat,{...Z,hp,[k]:Math.max(y,cur),[k==='def'?'spd':'def']:k==='def'?s:d},x.A)>=x.b.rel/100-1e-9);
+    if(v==null){feas=false;break;}if(k==='def')d=Math.max(d,v);else s=Math.max(s,v);}
+   if(!feas)continue;
+   // Def e Df.E juntas podem mudar uma o resultado da outra só via Psyshock; reconfere
+   if(svA.some(x=>svChance(x.b,nat,{...Z,hp,def:d,spd:s},x.A)<x.b.rel/100-1e-9))continue;
+   const tot=hp+d+s;if(!bk||tot<bk.tot||(tot===bk.tot&&hp>bk.hp))bk={hp,d,s,tot};}
+  if(svA.length&&!bk){fails.push({b:svA[0].b,nat,bulk:true});continue;}
+  if(bk){need.hp=bk.hp;need.def=bk.d;need.spd=bk.s;}
+  const tot=ST.reduce((a,k)=>a+need[k],0);
+  if(tot>66){fails.push({over:tot,nat});continue;}
+  if(!best||tot<best.tot||(tot===best.tot&&nat===S.me.nature))best={nat,need,tot};}
+ if(!best){const over=fails.find(f=>f.over);const f=fails.find(f=>f.b);return{fail:true,over:over&&over.over,b:f&&f.b,bulk:f&&f.bulk};}
+ // distribui o que sobra
+ const fin={...best.need};let left=66-best.tot;const main=uses();const base=(V.spOf(disp(S.me))||{b:{spe:80}}).b;
+ const slow=S.me.moves.includes('Trick Room')||base.spe<=50;
+ const order=[main,...(slow?[]:['spe']),'hp','def','spd'];
+ for(const k of order){const add=Math.min(32-fin[k],left);fin[k]+=add;left-=add;if(!left)break;}
+ return{nat:best.nat,need:best.need,fin,min:best.tot,slow,main};}
+function check(r){const out=[];const sp=r.fin,nat=r.nat;const N=n=>V.megaFor(n,(V.setFrom(n)||{}).item);
+ for(const b of S.bms){if(!nameOk(b.p))continue;
+  if(b.k==='sv'&&b.mv){const att=attSet(b);const A=V.mon(att,{boosts:b.boost?{atk:b.boost,spa:b.boost}:undefined});const x=V.calcMove(A,mk(nat,sp),b.mv,{crit:b.crit,field:{...fieldFor(att),hh:b.hh}});
+   if(!x)continue;const c=1-(b.hits===2?x.ko2:x.ko1);const lbl=(b.hits===2?H.t('Aguenta 2 golpes de ','Survives 2 hits of '):H.t('Aguenta ','Survives '))+`${N(b.p)} ${b.mv}${b.hh?' + Helping Hand':''}${b.boost>0?' (+1)':b.boost<0?H.t(' (com Intimidate)',' (Intimidated)'):''}${b.crit?H.t(' crítico',' crit'):''}`;
+   out.push({ok:c>=b.rel/100-1e-9,txt:`${lbl}: ${x.pLo.toFixed(0)}–${x.pHi.toFixed(0)}% · ${c>=1?H.t('sobrevive sempre','always survives'):H.t(`sobrevive ${(c*100).toFixed(0)}% das vezes`,`survives ${(c*100).toFixed(0)}% of the time`)}`});}
+  if(b.k==='ko'&&b.mv){const x=V.calcMove(mk(nat,sp),V.setFrom(b.p),b.mv,{field:fieldFor(S.me)});if(!x)continue;const c=b.hits===2?x.ko2:x.ko1;
+   out.push({ok:c>=b.rel/100-1e-9,txt:`${b.hits===2?H.t('Derruba em 2 golpes ','2HKOs '):H.t('Derruba ','KOs ')}${N(b.p)} ${H.t('com','with')} ${b.mv}: ${x.pLo.toFixed(0)}–${x.pHi.toFixed(0)}% · ${(c*100).toFixed(0)}% ${H.t('de chance','chance')}`});}
+  if(b.k==='sp'){const t=targetSpeed(b),me=mySpeed(nat,sp)*(b.tw?2:1);out.push({ok:me>t,txt:`${H.t('Velocidade','Speed')} ${me}${b.tw?' (Tailwind)':''} ${H.t('contra','vs')} ${t} ${H.t('do','of')} ${N(b.p)}${b.how==='plus'?H.t(' com natureza +Vel',' with +Spe nature'):b.how==='min'?H.t(' sem nada em Vel',' with no Speed'):''}`});}}
+ return out;}
+
+// ---------- tela ----------
+const L=()=>STL[H.lang];
+function meHTML(){const s=S.me,sp=V.spOf(disp(s));const abil=sp?sp.a:[];
+ return `<section class="card"><h2 style="margin-top:0">1. ${H.t('Seu Pokémon','Your Pokémon')}</h2><div class="me">${H.sprite(disp(s))}<div>
+  <div class="g2"><div><label class="lb" for="mn">${H.t('Pokémon','Pokémon')}</label><input id="mn" list="dlS" value="${H.esc(s.name)}"></div><div><label class="lb" for="mi">${H.t('Item','Item')}</label><input id="mi" list="dlI" value="${H.esc(s.item)}"></div></div>
+  <div class="g2" style="margin-top:8px"><div><label class="lb" for="ma">${H.t('Habilidade','Ability')}</label><select id="ma">${[...new Set([s.ability,...abil].filter(Boolean))].map(a=>`<option${a===s.ability?' selected':''}>${H.esc(a)}</option>`).join('')}</select></div>
+  <div><label class="lb" for="mt">${H.t('Natureza','Nature')}</label><select id="mt">${NATS.map(n=>`<option value="${n.n}"${n.n===s.nature?' selected':''}>${n.n}${n.p&&n.p!==n.m?` (+${L()[n.p]} −${L()[n.m]})`:''}</option>`).join('')}</select></div></div>
+  <label class="lb" style="margin-top:10px">${H.t('Golpes','Moves')}</label><div class="g4">${s.moves.map((m,i)=>`<input data-mv="${i}" list="dlM" value="${H.esc(m)}">`).join('')}</div>
+  <label class="chk"><input type="checkbox" id="nat"${S.nat?' checked':''}>${H.t('Pode trocar a natureza se ficar melhor','Allow a nature change if it helps')}</label>
+  ${MY&&MY.length?`<div class="chips"><span class="lb" style="align-self:center;margin:0">${H.t('Do meu time:','From my team:')}</span>${MY.map((m,i)=>`<button class="mini" data-my="${i}" type="button">${H.sprite(disp(m))}${H.esc(disp(m))}</button>`).join('')}</div>`:''}
+ </div></div></section>`;}
+function bmHTML(b,i){const mons=`<input data-f="p" list="dlP" value="${H.esc(b.p)}">`;
+ if(b.k==='sp')return `<div class="bm" data-i="${i}"><button class="x" data-del="${i}" type="button" aria-label="${H.t('Tirar','Remove')}">×</button><div class="row"><div><label class="lb">${H.t('Meta','Goal')}</label><b>⚡ ${H.t('Ser mais rápido que','Outspeed')}</b></div><div><label class="lb">${H.t('Pokémon','Pokémon')}</label>${mons}</div>
+  <div><label class="lb">${H.t('Velocidade dele','Its speed')}</label><select data-f="how"><option value="neutral"${b.how==='neutral'?' selected':''}>${H.t('32 SP, natureza neutra','32 SP, neutral nature')}</option><option value="plus"${b.how==='plus'?' selected':''}>${H.t('32 SP, natureza +Vel','32 SP, +Spe nature')}</option><option value="min"${b.how==='min'?' selected':''}>${H.t('0 SP (não investe)','0 SP (no investment)')}</option></select></div></div>
+  <div class="opts"><label class="chk"><input type="checkbox" data-f="tw"${b.tw?' checked':''}>${H.t('Com Tailwind do seu lado','With your Tailwind')}</label></div></div>`;
+ const mvs=b.k==='sv'?(nameOk(b.p)?movesOf(b.p):[]):S.me.moves.filter(V.isDamaging);if(b.mv&&!mvs.includes(b.mv))mvs.unshift(b.mv);
+ return `<div class="bm ${b.k}" data-i="${i}"><button class="x" data-del="${i}" type="button" aria-label="${H.t('Tirar','Remove')}">×</button><div class="row"><div><label class="lb">${H.t('Meta','Goal')}</label><b>${b.k==='sv'?'🛡️ '+H.t('Aguentar','Survive'):'💥 '+H.t('Nocautear','KO')}</b></div>
+  <div><label class="lb">${b.k==='sv'?H.t('Quem ataca','Attacker'):H.t('Quem apanha','Target')}</label>${mons}</div>
+  <div><label class="lb">${b.k==='sv'?H.t('Golpe dele','Its move'):H.t('Seu golpe','Your move')}</label><select data-f="mv">${mvs.map(m=>`<option${m===b.mv?' selected':''}>${H.esc(m)}</option>`).join('')||`<option value="">—</option>`}</select></div></div>
+  <div class="opts"><select data-f="hits"><option value="1"${b.hits===1?' selected':''}>${H.t('1 golpe','1 hit')}</option><option value="2"${b.hits===2?' selected':''}>${H.t('2 golpes','2 hits')}</option></select>
+  <select data-f="rel">${[100,90,75].map(v=>`<option value="${v}"${b.rel===v?' selected':''}>${v===100?H.t('Sempre','Always'):H.t(`${v}% das vezes`,`${v}% of the time`)}</option>`).join('')}</select>
+  ${b.k==='sv'?`<select data-f="boost"><option value="0"${!b.boost?' selected':''}>${H.t('Ataque normal','Normal attack')}</option><option value="-1"${b.boost<0?' selected':''}>${H.t('Com Intimidate (−1)','Intimidated (−1)')}</option><option value="1"${b.boost>0?' selected':''}>+1</option></select>
+  <label class="chk"><input type="checkbox" data-f="hh"${b.hh?' checked':''}>Helping Hand</label><label class="chk"><input type="checkbox" data-f="crit"${b.crit?' checked':''}>${H.t('Crítico','Crit')}</label>`:''}</div></div>`;}
+function resHTML(){const r=S.res;if(!r)return '';
+ if(r.err)return `<section class="card"><div class="bad">${H.esc(r.err)}</div></section>`;
+ const N=n=>V.megaFor(n,(V.setFrom(n)||{}).item);
+ if(r.fail)return `<section class="card res"><h2 style="margin-top:0">${H.t('Não dá pra cumprir tudo','Can\u2019t meet every goal')}</h2><div class="bad">${r.over?H.t(`Cada meta sozinha dá, mas juntas precisam de ${r.over} SP, e o limite é 66. Tire uma meta ou afrouxe a chance (90% em vez de sempre).`,`Each goal works alone, but together they need ${r.over} SP and the cap is 66. Drop a goal or loosen the chance (90% instead of always).`):r.b?(r.b.k==='sp'?H.t(`Nem com 32 SP em Velocidade dá pra passar ${N(r.b.p)}.`,`Even 32 Speed SP can\u2019t outspeed ${N(r.b.p)}.`):r.b.k==='ko'?H.t(`Nem com 32 SP no ataque dá pra derrubar ${N(r.b.p)} com ${r.b.mv} com essa chance.`,`Even 32 attack SP can\u2019t KO ${N(r.b.p)} with ${r.b.mv} at that chance.`):H.t(`Nem com 32 SP em PS e na defesa dá pra aguentar ${r.b.mv} de ${N(r.b.p)} com essa chance.`,`Even 32 HP and defense SP can\u2019t survive ${N(r.b.p)}\u2019s ${r.b.mv} at that chance.`)):H.t('Não achei um spread que cumpra tudo.','No spread meets every goal.')}${!S.nat?H.t(' Marcar "Pode trocar a natureza" às vezes resolve.',' Ticking "Allow a nature change" sometimes helps.'):''}</div></section>`;
+ const fin=r.fin,need=r.need;const p=V.mon(mk(r.nat,fin));
+ const bars=ST.map(k=>`<div class="bar"><b>${fin[k]}</b><small>${L()[k]}</small><i>${p?p.stats[k]:''}</i></div>`).join('');
+ const sobra=66-r.min;const minTxt=ST.filter(k=>need[k]).map(k=>`${need[k]} ${L()[k]}`).join(' · ')||'0';
+ const ch=check(r);
+ return `<section class="card res"><h2 style="margin-top:0">${H.t('Spread sugerido','Suggested spread')}</h2>
+  <p class="big">${ST.filter(k=>fin[k]).map(k=>`${fin[k]} ${L()[k]}`).join(' · ')}</p><p style="margin:0">${H.t('Natureza','Nature')} <span class="nat">${H.esc(r.nat)}</span>${r.nat!==S.me.nature?H.t(` (trocada de ${S.me.nature})`,` (changed from ${S.me.nature})`):''}</p>
+  <div class="bars">${bars}</div>
+  <p class="muted" style="margin:0 0 12px;font-size:14px">${H.t(`O mínimo pras metas é ${minTxt} (${r.min} SP). Os ${sobra} que sobram foram para ${r.main==='atk'?'Ataque':'Ataque Especial'}${r.slow?'':', Velocidade'} e PS, nessa ordem.`,`The minimum for your goals is ${minTxt} (${r.min} SP). The ${sobra} left over went to ${r.main==='atk'?'Attack':'Sp. Atk'}${r.slow?'':', Speed'} and HP, in that order.`)}${r.slow?H.t(' Velocidade ficou em 0 porque é um Pokémon lento ou de Trick Room.',' Speed stays at 0 because it is slow or a Trick Room Pokémon.'):''}</p>
+  <ul class="chk2">${ch.map(c=>`<li class="${c.ok?'':'no'}"><i>${c.ok?'✅':'❌'}</i><span>${H.esc(c.txt)}</span></li>`).join('')}</ul>
+  <div class="acts"><button class="btn" id="cp" type="button">${H.t('Copiar pro Showdown','Copy for Showdown')}</button><a class="btn ghost" href="${calcLink(r)}">${H.t('Abrir na calculadora','Open in the calculator')}</a>${MY?`<button class="btn ghost" id="sv" type="button">${H.t('Salvar no meu time','Save to my team')}</button>`:''}</div></section>`;}
+function calcLink(r){const s=S.me;const q=new URLSearchParams({a:disp(s),ai:s.item,aa:s.ability,am:s.moves.filter(Boolean).join('|'),as:ST.map(k=>r.fin[k]).join(','),an:r.nat});return './?'+q.toString();}
+function draw(){
+ main.innerHTML=`<p class="muted" style="margin:0 0 14px">${H.t('Diga o que o seu Pokémon precisa aguentar, nocautear e passar em velocidade. A calculadora acha o menor gasto de stat points (máximo 32 por status e 66 no total) que cumpre tudo, e põe o resto onde rende mais.','Tell it what your Pokémon must survive, KO and outspeed. It finds the smallest stat point spend (32 per stat, 66 total) that meets every goal and puts the rest where it helps most.')}</p>
+ ${meHTML()}
+ <section class="card"><h2 style="margin-top:0">2. ${H.t('Metas','Goals')}</h2><datalist id="dlP">${META.map(n=>`<option value="${H.esc(n)}">`).join('')}</datalist>
+ ${S.bms.map(bmHTML).join('')||`<p class="muted">${H.t('Nenhuma meta ainda.','No goals yet.')}</p>`}
+ <div class="add">${S.bms.length<6?`<button class="mini" data-add="sv" type="button">🛡️ ${H.t('Aguentar um golpe','Survive a hit')}</button><button class="mini" data-add="ko" type="button">💥 ${H.t('Nocautear alguém','KO something')}</button><button class="mini" data-add="sp" type="button">⚡ ${H.t('Ser mais rápido que','Outspeed')}</button>`:''}</div>
+ <div style="margin-top:14px"><button class="btn" id="go" type="button" style="height:48px;font-size:18px;padding:0 28px">🎯 ${H.t('Calcular','Calculate')}</button></div></section>
+ <div id="res">${resHTML()}</div>
+ <p class="foot">${H.t('Rivais com o set mais usado no meta (Pikalytics), ataque máximo. Cálculos da calculadora da Smogon, nível 50, duplas.','Foes use their most common meta set (Pikalytics) with max attack. Smogon calculator, level 50, doubles.')} <a href="./">${H.t('Voltar pra calculadora','Back to the calculator')}</a></p>`;
+ wire();}
+function wire(){
+ const re=()=>{S.res=null;draw();};
+ $('mn').onchange=e=>{const v=e.target.value.trim();if(!nameOk(v)){H.toast(H.t('Não achei esse Pokémon.','Pokémon not found.'));return;}setMe(fromName(v));defaults();draw();};
+ $('mi').onchange=e=>{S.me.item=e.target.value.trim();re();};
+ $('ma').onchange=e=>{S.me.ability=e.target.value;S.res=null;};
+ $('mt').onchange=e=>{S.me.nature=e.target.value;S.res=null;};
+ $('nat').onchange=e=>{S.nat=e.target.checked;S.res=null;};
+ main.querySelectorAll('[data-mv]').forEach(el=>el.onchange=()=>{S.me.moves[+el.dataset.mv]=el.value.trim();re();});
+ main.querySelectorAll('[data-my]').forEach(el=>el.onclick=()=>{setMe(MY[+el.dataset.my]);defaults();draw();});
+ main.querySelectorAll('[data-add]').forEach(el=>el.onclick=()=>{const k=el.dataset.add;const top=M.pokemon.find(p=>V.baseName(p.name)!==V.baseName(S.me.name)).name;
+  if(k==='sp')S.bms.push({k,p:top,how:'neutral',tw:false});else if(k==='sv')S.bms.push({k,p:top,mv:movesOf(top)[0]||'',hits:1,rel:100,boost:0,hh:false,crit:false});
+  else S.bms.push({k,p:top,mv:S.me.moves.filter(V.isDamaging)[0]||'',hits:1,rel:100});re();});
+ main.querySelectorAll('[data-del]').forEach(el=>el.onclick=()=>{S.bms.splice(+el.dataset.del,1);re();});
+ main.querySelectorAll('.bm').forEach(el=>{const b=S.bms[+el.dataset.i];el.querySelectorAll('[data-f]').forEach(f=>f.onchange=()=>{const k=f.dataset.f;
+  if(k==='p'){const v=f.value.trim();const sp=V.spOf(v);if(!sp){H.toast(H.t('Não achei esse Pokémon.','Pokémon not found.'));return;}b.p=sp.n;if(b.k==='sv')b.mv=movesOf(b.p)[0]||'';re();return;}
+  if(k==='tw'||k==='hh'||k==='crit')b[k]=f.checked;else if(k==='hits'||k==='rel'||k==='boost')b[k]=+f.value;else b[k]=f.value;S.res=null;});});
+ const go=$('go');go.onclick=()=>{go.textContent=H.t('Calculando…','Calculating…');go.disabled=true;setTimeout(()=>{try{S.res=solve();}catch(e){console.error(e);S.res={err:H.t('Algo deu errado nesse cálculo.','Something went wrong in this calculation.')};}draw();const r=$('res');if(r&&r.firstElementChild)r.scrollIntoView({behavior:'smooth',block:'start'});},30);};
+ const cp=$('cp');if(cp)cp.onclick=()=>{const r=S.res;H.copy(V.toPaste([{...mk(r.nat,r.fin)}]),H.t('Copiado! Cole no Teambuilder do Showdown.','Copied! Paste it into the Showdown Teambuilder.'));};
+ const sv=$('sv');if(sv)sv.onclick=()=>{const r=S.res;const set={...mk(r.nat,r.fin),nick:''};const i=MY.findIndex(m=>V.baseName(m.name)===V.baseName(set.name));
+  if(i>=0)MY[i]={...MY[i],...set};else if(MY.length<6)MY.push(set);else{H.toast(H.t('Seu time já tem 6. Troque na calculadora.','Your team already has 6. Swap in the calculator.'));return;}
+  try{localStorage.setItem('ca-meu-time',JSON.stringify(MY));}catch(e){}H.toast(H.t('Salvo no seu time.','Saved to your team.'));};}
+H.render();
+})();
+</script>
+</body>
+</html>

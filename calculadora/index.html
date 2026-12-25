@@ -138,10 +138,11 @@ function loadMeta(s,name){const mp=metaOf(name);s.name=name;const sp=spOf(name);
 // URL ou padrão: Incineroar contra Rillaboom
 const U=new URLSearchParams(location.search);
 function fromURL(k,s,def){const n=U.get(k);const name=n&&spOf(n)?spOf(n).n:def;loadMeta(s,name);
- if(U.get(k+'i'))s.item=U.get(k+'i');if(U.get(k+'a'))s.ability=U.get(k+'a');if(U.get(k+'m'))s.moves=[...U.get(k+'m').split('|'),'','','',''].slice(0,4);}
+ if(U.get(k+'i'))s.item=U.get(k+'i');if(U.get(k+'a'))s.ability=U.get(k+'a');if(U.get(k+'m'))s.moves=[...U.get(k+'m').split('|'),'','','',''].slice(0,4);
+ if(U.get(k+'s')){const v=U.get(k+'s').split(',').map(x=>Math.max(0,Math.min(32,+x||0)));if(v.length===6)s.sp={hp:v[0],atk:v[1],def:v[2],spa:v[3],spd:v[4],spe:v[5]};}if(U.get(k+'n'))s.nature=U.get(k+'n');}
 fromURL('a',S.a,U.get('a')?null:(M?M.pokemon.find(p=>p.name==='Incineroar')?'Incineroar':M.pokemon[0].name:'Incineroar'));
 fromURL('d',S.d,M?(M.pokemon[0].name==='Incineroar'?M.pokemon[1].name:M.pokemon[0].name):'Rillaboom');
-spread(S.d,'bulk');
+if(!U.get('ds'))spread(S.d,'bulk');
 const F={weather:'',terrain:'',hh:false,reflect:false,screen:false,veil:false,fg:false};
 function mon(s){const sp=spOf(s.name);if(!sp)return null;
  const opts={level:50,nature:s.nature,evs:s.sp,item:s.item||undefined,ability:s.ability||undefined,boosts:s.b,status:s.status||''};
@@ -244,7 +245,7 @@ function extraHTML(){const L=STL[H.lang];const list=vsMeta();const cm=curMove();
   <p class="note">${X.modo==='seu'?H.t(`${H.esc(S.a.name)} usando <b>${H.esc(myMv)}</b> (o golpe do atacante marcado nos resultados) contra os mais usados, com o set do meta de cada um.`,`${H.esc(S.a.name)} using <b>${H.esc(myMv)}</b> (the attacker move picked in the results) against the most used, each with its meta set.`):H.t(`O golpe mais forte de cada um dos mais usados contra o seu ${H.esc(S.a.name)} (ataque máximo, set do meta).`,`Each top Pokémon's strongest move against your ${H.esc(S.a.name)} (max attack, meta set).`)}</p>
   <div class="two"><select id="xn">${[10,20,30,50].map(n=>`<option value="${n}"${X.n===n?' selected':''}>Top ${n}</option>`).join('')}</select>${X.modo==='seu'?`<select id="xs">${[['zero',H.t('Defensores sem bulk','Defenders: no bulk')],['hp',H.t('Defensores com 32 PS','Defenders: 32 HP')],['bulk',H.t('Defensores com bulk máximo','Defenders: max bulk')]].map(([v,l])=>`<option value="${v}"${X.spread===v?' selected':''}>${l}</option>`).join('')}</select>`:'<span></span>'}</div>
   <div class="mlist">${list.map(rowM).join('')||`<p class="muted">${H.t('Escolha um golpe para o atacante.','Pick a move for the attacker.')}</p>`}</div></section>
- <section class="card extra"><h3>${H.t('Otimizador de stat points','Stat point optimizer')}</h3>
+ <section class="card extra"><h3>${H.t('Otimizador de stat points','Stat point optimizer')}</h3><p class="note" style="margin-top:0">🎯 ${H.t('Quer aguentar vários golpes, nocautear e passar alguém na velocidade de uma vez?','Want to survive several hits, KO and outspeed in one go?')} <a href="reversa.html?p=${encodeURIComponent(S.a.name)}">${H.t('Abra a calculadora reversa','Open the reverse calculator')}</a>.</p>
   <p class="note">${cm?H.t(`Usa o golpe marcado nos resultados: <b>${H.esc(S[cm.from].name)}</b> com <b>${H.esc(cm.mv)}</b> em <b>${H.esc(S[cm.to].name)}</b>.`,`Uses the move picked in the results: <b>${H.esc(S[cm.from].name)}</b>'s <b>${H.esc(cm.mv)}</b> on <b>${H.esc(S[cm.to].name)}</b>.`):H.t('Escolha um golpe que cause dano nos resultados.','Pick a damaging move in the results.')}</p>
   <div class="tabs t2"><button class="tab${X.goal==='ko'?' on':''}" data-xg="ko">${H.t('Quanto preciso pra nocautear','How much to KO')}</button><button class="tab${X.goal==='bulk'?' on':''}" data-xg="bulk">${H.t('Quanto preciso pra aguentar','How much to survive')}</button></div>
   <div class="two"><select id="xh"><option value="1"${X.hits===1?' selected':''}>${H.t('Em 1 golpe','In 1 hit')}</option><option value="2"${X.hits===2?' selected':''}>${H.t('Em 2 golpes','In 2 hits')}</option></select>
