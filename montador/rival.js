@@ -70,9 +70,10 @@ function texto(V,p,L){const N=s=>V.megaFor(s.name,s.item);const M=i=>N(p.mine[i]
  const fo=[a,b].find(i=>p.rM[i].fakeout);
  const perigo=j=>Math.max(...[a,b].map(i=>val(p.def[j][i])));
  let alvoFO=null;if(fo!=null){alvoFO=rl.find(j=>p.rR[j].trickroom||p.rR[j].tailwind);if(alvoFO==null)alvoFO=rl.slice().sort((x,y)=>perigo(y)-perigo(x))[0];
-  const ghost=V.typesOf(p.riv[alvoFO]).includes('Ghost');if(ghost){const o=rl.find(j=>j!==alvoFO&&!V.typesOf(p.riv[j]).includes('Ghost'));if(o!=null)alvoFO=o;}
-  const why=p.rR[alvoFO].trickroom?L(' para ele não armar o Trick Room',' so it cannot set Trick Room'):p.rR[alvoFO].tailwind?L(' para ele não armar o Tailwind',' so it cannot set Tailwind'):L(', que é o que mais ameaça vocês',', the biggest threat to you');
-  out.t1.push(L(`${M(fo)} usa Fake Out no ${R(alvoFO)}${why}.`,`${M(fo)} uses Fake Out on ${R(alvoFO)}${why}.`));}
+  const bloq=j=>V.typesOf(p.riv[j]).includes('Ghost')||['Armor Tail','Queenly Majesty','Dazzling','Inner Focus'].includes(V.abilityOf(p.riv[j]));
+  if(bloq(alvoFO)){const o=rl.find(j=>j!==alvoFO&&!bloq(j));if(o!=null){const ab=V.abilityOf(p.riv[alvoFO]);if(!V.typesOf(p.riv[alvoFO]).includes('Ghost'))out.t1.push(L(`Fake Out não pega no ${R(alvoFO)} por causa do ${ab}.`,`Fake Out does not work on ${R(alvoFO)} because of ${ab}.`));alvoFO=o;}else alvoFO=null;}
+  if(alvoFO!=null){const why=p.rR[alvoFO].trickroom?L(' para ele não armar o Trick Room',' so it cannot set Trick Room'):p.rR[alvoFO].tailwind?L(' para ele não armar o Tailwind',' so it cannot set Tailwind'):L(', que é o que mais ameaça vocês',', the biggest threat to you');
+  out.t1.push(L(`${M(fo)} usa Fake Out no ${R(alvoFO)}${why}.`,`${M(fo)} uses Fake Out on ${R(alvoFO)}${why}.`));}}
  let setterAlvo=false;
  for(const i of [a,b]){if(i===fo&&(p.mine[i].moves||[]).filter(n=>V.isDamaging(n)).length<=2&&!(p.rM[i].tailwind||p.rM[i].trickroom)){continue;}
   const r=p.rM[i];
@@ -80,6 +81,7 @@ function texto(V,p,L){const N=s=>V.megaFor(s.name,s.item);const M=i=>N(p.mine[i]
   if(r.trickroom&&i!==fo){out.t1.push(L(`${M(i)} arma o Trick Room.`,`${M(i)} sets Trick Room.`));continue;}
   if(i===fo)continue;
   const alvos=rl.filter(j=>j!==alvoFO||rl.length<2);let j=(alvos.length?alvos:rl).slice().sort((x,y)=>val(p.off[i][y])-val(p.off[i][x]))[0];
+  let foco=false;if(alvoFO!=null&&j!==alvoFO&&p.off[i][alvoFO]&&p.off[i][alvoFO].ko1>=.5&&(!p.off[i][j]||p.off[i][j].ko1<.5)){j=alvoFO;foco=true;}
   const set=alvos.find(k=>p.rR[k].trickroom||p.rR[k].tailwind);if(fo==null&&set!=null&&p.off[i][set]&&p.off[i][set].pHi>=50&&!setterAlvo){j=set;setterAlvo=true;}
   const h=p.off[i][j];
   if(r.redirect&&(!h||val(h)<.45)){const mv=(p.mine[i].moves||[]).find(m=>V.ROLES.redirect.includes(m));out.t1.push(L(`${M(i)} usa ${mv} para puxar os ataques e proteger o parceiro.`,`${M(i)} uses ${mv} to draw attacks away from its partner.`));continue;}
@@ -87,7 +89,8 @@ function texto(V,p,L){const N=s=>V.megaFor(s.name,s.item);const M=i=>N(p.mine[i]
   if(dis&&(!h||val(h)<.35)){const k=rl.slice().sort((x,y)=>perigo(y)-perigo(x))[0];out.t1.push(L(`${M(i)} usa ${dis} no ${R(k)}.`,`${M(i)} uses ${dis} on ${R(k)}.`));continue;}
   if(h&&j===set&&setterAlvo&&fo==null){out.t1.push(L(`${M(i)} usa ${h.move} no ${R(j)} (${pc(h)}) para tentar derrubar quem arma o ${p.rR[j].trickroom?'Trick Room':'Tailwind'}.`,`${M(i)} uses ${h.move} on ${R(j)} (${pc(h)}) to try to remove the ${p.rR[j].trickroom?'Trick Room':'Tailwind'} setter.`));continue;}
   if(h){const sp=V.move(h.move);const ambos=sp&&/allAdjacent/.test(sp.target||'');
-   out.t1.push(ambos?L(`${M(i)} usa ${h.move}, que acerta os dois rivais (no ${R(j)} tira ${pc(h)}).`,`${M(i)} uses ${h.move}, hitting both foes (${pc(h)} on ${R(j)}).`):L(`${M(i)} usa ${h.move} no ${R(j)}: tira ${pc(h)}${h.ko1>=1?', nocaute garantido':h.ko1>=.5?', com chance de nocaute':''}.`,`${M(i)} uses ${h.move} on ${R(j)}: ${pc(h)}${h.ko1>=1?', a guaranteed KO':h.ko1>=.5?', likely KO':''}.`));}}
+   if(foco){out.t1.push(L(`${M(i)} usa ${h.move} no mesmo ${R(j)}: tira ${pc(h)}. Com o Fake Out ele não age e já cai no turno 1.`,`${M(i)} uses ${h.move} on the same ${R(j)}: ${pc(h)}. Fake Out stops it and it goes down on turn 1.`));continue;}
+   out.t1.push(ambos?L(`${M(i)} usa ${h.move}, que acerta os dois rivais (no ${R(j)} tira ${pc(h)}).`,`${M(i)} uses ${h.move}, hitting both foes (${pc(h)} on ${R(j)}).`):L(`${M(i)} usa ${h.move} no ${R(j)}: tira ${pc(h)}${h.ko1>=1?', nocaute garantido':h.ko1>=.5?', com chance de nocaute':''}${h.ko1>=.5&&p.rR[j].trickroom?', antes de ele armar o Trick Room':''}.`,`${M(i)} uses ${h.move} on ${R(j)}: ${pc(h)}${h.ko1>=1?', a guaranteed KO':h.ko1>=.5?', likely KO':''}.`));}}
  // proteção
  for(const i of [a,b]){const am=rl.filter(j=>p.def[j][i]&&p.def[j][i].ko1>=.5&&(p.spR[j]>p.spM[i]||V.ROLES.priority.includes(p.def[j][i].move)));
   if(am.length&&(p.mine[i].moves||[]).some(n=>V.ROLES.protect.includes(n))){const j=am[0];out.t1.push(L(`Cuidado: ${R(j)} é mais rápido e derruba ${M(i)} com ${p.def[j][i].move}. Se o Fake Out não for nele, use Protect com ${M(i)}.`,`Careful: ${R(j)} is faster and can KO ${M(i)} with ${p.def[j][i].move}. If Fake Out is not on it, Protect with ${M(i)}.`));break;}}
