@@ -11,7 +11,7 @@ const send=m=>navigator.serviceWorker.ready.then(r=>(navigator.serviceWorker.con
 document.getElementById('on').onclick=()=>{send({tipo:'teste-offline',ms:240000});setTimeout(()=>send({tipo:'status'}),300);};
 document.getElementById('off').onclick=()=>{send({tipo:'teste-offline',ms:0});setTimeout(()=>send({tipo:'status'}),300);};
 document.getElementById('st').onclick=()=>send({tipo:'status'});
-document.getElementById('en').onclick=()=>{send({tipo:'encher'});o.textContent='enchendo…';};
+document.getElementById('en').onclick=()=>{send({tipo:'encher',forcar:true});o.textContent='enchendo…';};
 setTimeout(()=>send({tipo:'status'}),800);
 document.getElementById('cors').onclick=async()=>{const u='https://play.pokemonshowdown.com/sprites/home-centered/incineroar.png';let t='';try{const r=await fetch(u,{mode:'cors',cache:'no-store'});t='cors ok '+r.status+' '+r.type;}catch(e){t='cors falhou: '+e;}try{const r2=await fetch(u,{mode:'no-cors'});t+=' | no-cors '+r2.type;}catch(e){t+=' | no-cors falhou';}o.textContent=t;};
 </script></body></html>

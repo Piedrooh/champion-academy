@@ -4,7 +4,7 @@
 // sem internet, usa a cópia guardada. O Manual é guardado só quando a pessoa aperta o botão dele.
 const CORE = 'ca-core-v1', MAN = 'ca-manual-v1', INFO = 'ca-info-v1';
 const BASE = self.registration.scope;                 // raiz do site, termina com /
-const SEIS_HORAS = 6 * 36e5;
+const INTERVALO = 10 * 6e4; // confere a lista a cada 10 minutos de uso (é um arquivo pequeno)
 
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(encher().catch(() => {})); });
 self.addEventListener('activate', e => e.waitUntil((async () => {
@@ -14,7 +14,7 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
 })()));
 self.addEventListener('message', e => {
   const d = e.data || {};
-  if(d.tipo === 'encher') e.waitUntil(encherSePreciso().catch(() => {}));
+  if(d.tipo === 'encher') e.waitUntil((d.forcar ? encher() : encherSePreciso()).catch(() => {}));
   if(d.tipo === 'teste-offline') testeAte = Date.now() + (d.ms || 0); // TESTE TEMPORÁRIO
   if(d.tipo === 'status') e.waitUntil(status().then(x => e.source && e.source.postMessage(x)));
 });
@@ -23,7 +23,7 @@ self.addEventListener('message', e => {
 let enchendo = null;
 async function lerInfo(k){ const r = await (await caches.open(INFO)).match(BASE + '__' + k); return r ? r.json() : null; }
 async function gravarInfo(k, v){ await (await caches.open(INFO)).put(BASE + '__' + k, new Response(JSON.stringify(v), {headers: {'content-type': 'application/json'}})); }
-async function encherSePreciso(){ const t = await lerInfo('quando'); if(t && Date.now() - t < SEIS_HORAS) return; return encher(); }
+async function encherSePreciso(){ const t = await lerInfo('quando'); if(t && Date.now() - t < INTERVALO) return; return encher(); }
 function encher(){ return enchendo || (enchendo = (async () => {
   try{
     const r = await fetch(BASE + 'sw-arquivos.json', {cache: 'no-store'}); if(!r.ok) return;
