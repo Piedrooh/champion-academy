@@ -92,6 +92,8 @@ function defaults(){S.bms=[];const t=bestThreat();if(t)S.bms.push({k:'sv',p:t.n,
 
 // ---------- contas ----------
 const movesOf=n=>{const s=V.setFrom(n);return (s.moves||[]).filter(V.isDamaging);};
+const strongest=ms=>ms.filter(m=>!/Fake Out|First Impression/.test(m)).sort((a,b)=>((V.move(b)||{}).basePower||0)-((V.move(a)||{}).basePower||0))[0]||ms[0]||'';
+const vsMe=n=>{const h=V.best(V.setFrom(n),{...S.me,sp:{hp:32,atk:0,def:0,spa:0,spd:0,spe:0}});return h?h.move:(movesOf(n)[0]||'');};
 function attSet(b){const s=V.setFrom(b.p);return s;}
 function fieldFor(att){const w=WX[V.abilityOf(att)];return w?{weather:w}:{};}
 function natsToTry(){const cur=S.me.nature;if(!S.nat)return[cur];const off=uses()==='atk'?'spa':'atk';
@@ -134,8 +136,8 @@ function solve(){const sv=S.bms.filter(b=>b.k==='sv'&&nameOk(b.p)&&b.mv),ko=S.bm
  const fin={...best.need};let left=66-best.tot;const main=uses();const base=(V.spOf(disp(S.me))||{b:{spe:80}}).b;
  const slow=S.me.moves.includes('Trick Room')||base.spe<=50;
  const order=[main,...(slow?[]:['spe']),'hp','def','spd'];
- for(const k of order){const add=Math.min(32-fin[k],left);fin[k]+=add;left-=add;if(!left)break;}
- return{nat:best.nat,need:best.need,fin,min:best.tot,slow,main};}
+ const got=[];for(const k of order){const add=Math.min(32-fin[k],left);if(add>0)got.push([k,add]);fin[k]+=add;left-=add;if(!left)break;}
+ return{nat:best.nat,need:best.need,fin,min:best.tot,slow,main,got,left};}
 function check(r){const out=[];const sp=r.fin,nat=r.nat;const N=n=>V.megaFor(n,(V.setFrom(n)||{}).item);
  for(const b of S.bms){if(!nameOk(b.p))continue;
   if(b.k==='sv'&&b.mv){const att=attSet(b);const A=V.mon(att,{boosts:b.boost?{atk:b.boost,spa:b.boost}:undefined});const x=V.calcMove(A,mk(nat,sp),b.mv,{crit:b.crit,field:{...fieldFor(att),hh:b.hh}});
@@ -180,9 +182,11 @@ function resHTML(){const r=S.res;if(!r)return '';
  return `<section class="card res"><h2 style="margin-top:0">${H.t('Spread sugerido','Suggested spread')}</h2>
   <p class="big">${ST.filter(k=>fin[k]).map(k=>`${fin[k]} ${L()[k]}`).join(' · ')}</p><p style="margin:0">${H.t('Natureza','Nature')} <span class="nat">${H.esc(r.nat)}</span>${r.nat!==S.me.nature?H.t(` (trocada de ${S.me.nature})`,` (changed from ${S.me.nature})`):''}</p>
   <div class="bars">${bars}</div>
-  <p class="muted" style="margin:0 0 12px;font-size:14px">${H.t(`O mínimo pras metas é ${minTxt} (${r.min} SP). Os ${sobra} que sobram foram para ${r.main==='atk'?'Ataque':'Ataque Especial'}${r.slow?'':', Velocidade'} e PS, nessa ordem.`,`The minimum for your goals is ${minTxt} (${r.min} SP). The ${sobra} left over went to ${r.main==='atk'?'Attack':'Sp. Atk'}${r.slow?'':', Speed'} and HP, in that order.`)}${r.slow?H.t(' Velocidade ficou em 0 porque é um Pokémon lento ou de Trick Room.',' Speed stays at 0 because it is slow or a Trick Room Pokémon.'):''}</p>
+  <p class="muted" style="margin:0 0 12px;font-size:14px">${H.t(`O mínimo pras metas é ${minTxt} (${r.min} SP).`,`The minimum for your goals is ${minTxt} (${r.min} SP).`)} ${sobra?H.t(`Os ${sobra} que sobravam foram para ${got(r,'pt')}.`,`The ${sobra} left over went to ${got(r,'en')}.`):''}${r.slow&&sobra?H.t(' Velocidade ficou em 0 porque é um Pokémon lento ou de Trick Room.',' Speed stays at 0 because it is slow or a Trick Room Pokémon.'):''}</p>
   <ul class="chk2">${ch.map(c=>`<li class="${c.ok?'':'no'}"><i>${c.ok?'✅':'❌'}</i><span>${H.esc(c.txt)}</span></li>`).join('')}</ul>
   <div class="acts"><button class="btn" id="cp" type="button">${H.t('Copiar pro Showdown','Copy for Showdown')}</button><a class="btn ghost" href="${calcLink(r)}">${H.t('Abrir na calculadora','Open in the calculator')}</a>${MY?`<button class="btn ghost" id="sv" type="button">${H.t('Salvar no meu time','Save to my team')}</button>`:''}</div></section>`;}
+const NOMES={pt:{hp:'PS',atk:'Ataque',def:'Defesa',spa:'Ataque Especial',spd:'Defesa Especial',spe:'Velocidade'},en:{hp:'HP',atk:'Attack',def:'Defense',spa:'Sp. Atk',spd:'Sp. Def',spe:'Speed'}};
+function got(r,l){const a=r.got.map(([k,n])=>`${NOMES[l][k]} (+${n})`);return a.length>1?a.slice(0,-1).join(', ')+(l==='pt'?' e ':' and ')+a[a.length-1]:a[0]||'';}
 function calcLink(r){const s=S.me;const q=new URLSearchParams({a:disp(s),ai:s.item,aa:s.ability,am:s.moves.filter(Boolean).join('|'),as:ST.map(k=>r.fin[k]).join(','),an:r.nat});return './?'+q.toString();}
 function draw(){
  main.innerHTML=`<p class="muted" style="margin:0 0 14px">${H.t('Diga o que o seu Pokémon precisa aguentar, nocautear e passar em velocidade. A calculadora acha o menor gasto de stat points (máximo 32 por status e 66 no total) que cumpre tudo, e põe o resto onde rende mais.','Tell it what your Pokémon must survive, KO and outspeed. It finds the smallest stat point spend (32 per stat, 66 total) that meets every goal and puts the rest where it helps most.')}</p>
@@ -204,11 +208,11 @@ function wire(){
  main.querySelectorAll('[data-mv]').forEach(el=>el.onchange=()=>{S.me.moves[+el.dataset.mv]=el.value.trim();re();});
  main.querySelectorAll('[data-my]').forEach(el=>el.onclick=()=>{setMe(MY[+el.dataset.my]);defaults();draw();});
  main.querySelectorAll('[data-add]').forEach(el=>el.onclick=()=>{const k=el.dataset.add;const top=M.pokemon.find(p=>V.baseName(p.name)!==V.baseName(S.me.name)).name;
-  if(k==='sp')S.bms.push({k,p:top,how:'neutral',tw:false});else if(k==='sv')S.bms.push({k,p:top,mv:movesOf(top)[0]||'',hits:1,rel:100,boost:0,hh:false,crit:false});
-  else S.bms.push({k,p:top,mv:S.me.moves.filter(V.isDamaging)[0]||'',hits:1,rel:100});re();});
+  if(k==='sp')S.bms.push({k,p:top,how:'neutral',tw:false});else if(k==='sv')S.bms.push({k,p:top,mv:vsMe(top),hits:1,rel:100,boost:0,hh:false,crit:false});
+  else S.bms.push({k,p:top,mv:strongest(S.me.moves.filter(V.isDamaging)),hits:1,rel:100});re();});
  main.querySelectorAll('[data-del]').forEach(el=>el.onclick=()=>{S.bms.splice(+el.dataset.del,1);re();});
  main.querySelectorAll('.bm').forEach(el=>{const b=S.bms[+el.dataset.i];el.querySelectorAll('[data-f]').forEach(f=>f.onchange=()=>{const k=f.dataset.f;
-  if(k==='p'){const v=f.value.trim();const sp=V.spOf(v);if(!sp){H.toast(H.t('Não achei esse Pokémon.','Pokémon not found.'));return;}b.p=sp.n;if(b.k==='sv')b.mv=movesOf(b.p)[0]||'';re();return;}
+  if(k==='p'){const v=f.value.trim();const sp=V.spOf(v);if(!sp){H.toast(H.t('Não achei esse Pokémon.','Pokémon not found.'));return;}b.p=sp.n;if(b.k==='sv')b.mv=vsMe(b.p);re();return;}
   if(k==='tw'||k==='hh'||k==='crit')b[k]=f.checked;else if(k==='hits'||k==='rel'||k==='boost')b[k]=+f.value;else b[k]=f.value;S.res=null;});});
  const go=$('go');go.onclick=()=>{go.textContent=H.t('Calculando…','Calculating…');go.disabled=true;setTimeout(()=>{try{S.res=solve();}catch(e){console.error(e);S.res={err:H.t('Algo deu errado nesse cálculo.','Something went wrong in this calculation.')};}draw();const r=$('res');if(r&&r.firstElementChild)r.scrollIntoView({behavior:'smooth',block:'start'});},30);};
  const cp=$('cp');if(cp)cp.onclick=()=>{const r=S.res;H.copy(V.toPaste([{...mk(r.nat,r.fin)}]),H.t('Copiado! Cole no Teambuilder do Showdown.','Copied! Paste it into the Showdown Teambuilder.'));};
