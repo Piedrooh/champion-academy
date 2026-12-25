@@ -1,7 +1,7 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>teste offline</title></head>
 <body style="font:16px sans-serif;background:#111;color:#eee;padding:20px">
 <button id="on">Simular offline 4 min</button> <button id="off">Parar</button> <button id="st">Status</button> <button id="en">Encher agora</button>
-<button id="cors">Testar CORS sprite</button>
+<button id="q">Espaço</button> <button id="pdf">Testar PDF</button> <button id="cors">Testar CORS sprite</button>
 <pre id="o">…</pre>
 <script>
 const o=document.getElementById('o');
@@ -13,5 +13,7 @@ document.getElementById('off').onclick=()=>{send({tipo:'teste-offline',ms:0});se
 document.getElementById('st').onclick=()=>send({tipo:'status'});
 document.getElementById('en').onclick=()=>{send({tipo:'encher',forcar:true});o.textContent='enchendo…';};
 setTimeout(()=>send({tipo:'status'}),800);
+document.getElementById('q').onclick=async()=>{const e=await navigator.storage.estimate();o.textContent=JSON.stringify({usado:Math.round(e.usage/1e6)+'MB',cota:Math.round(e.quota/1e6)+'MB',persist:await navigator.storage.persisted()});};
+document.getElementById('pdf').onclick=async()=>{try{const u=new URL('manual/champions-academy-vgc.pdf',location.href).href;const r=await fetch(u,{cache:'no-cache'});o.textContent='fetch '+r.status+' '+r.type+' '+r.headers.get('content-length');const c=await caches.open('ca-manual-v1');await c.put(u,r);o.textContent+=' | put ok';}catch(e){o.textContent+=' | erro: '+e.name+' '+e.message;}};
 document.getElementById('cors').onclick=async()=>{const u='https://play.pokemonshowdown.com/sprites/home-centered/incineroar.png';let t='';try{const r=await fetch(u,{mode:'cors',cache:'no-store'});t='cors ok '+r.status+' '+r.type;}catch(e){t='cors falhou: '+e;}try{const r2=await fetch(u,{mode:'no-cors'});t+=' | no-cors '+r2.type;}catch(e){t+=' | no-cors falhou';}o.textContent=t;};
 </script></body></html>
