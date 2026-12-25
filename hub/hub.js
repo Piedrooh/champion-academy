@@ -12,8 +12,11 @@ H.spriteId=name=>{const n=String(name).toLowerCase().replace(/[’']/g,'').repla
  const i=n.indexOf('-');return i<0?H.toID(n):H.toID(n.slice(0,i))+'-'+H.toID(n.slice(i+1));};
 const SPR='https://play.pokemonshowdown.com/sprites/';
 const SPR_FIX={'floette-eternal':'floette'};
+// Sprites copiados para o site (sprites/home/) funcionam sem internet; os outros vêm do Showdown.
+let LOCAL=null;try{const x=new XMLHttpRequest();x.open('GET',BASE+'data/sprites.json?h='+Math.floor(Date.now()/36e5),false);x.send();if(x.status===200)LOCAL=new Set(JSON.parse(x.responseText));}catch(e){}
 H.sprite=(name,cls='spr',alt)=>{let id=H.spriteId(name);id=SPR_FIX[id]||id;const base=id.split('-')[0];
  const chain=[SPR+'home-centered/'+id+'.png',SPR+'gen5/'+id+'.png',SPR+'home-centered/'+base+'.png'];
+ if(LOCAL&&LOCAL.has(id))chain.unshift(BASE+'sprites/home/'+id+'.png');else if(LOCAL&&LOCAL.has(base))chain.splice(2,0,BASE+'sprites/home/'+base+'.png');
  return `<img class="${cls}" src="${chain[0]}" data-f="${chain.slice(1).join('|')}" alt="${H.esc(alt??name)}" loading="lazy" onerror="HUB.fb(this)">`;};
 H.fb=img=>{const f=(img.dataset.f||'').split('|').filter(Boolean);if(!f.length){img.onerror=null;img.style.visibility='hidden';return;}img.src=f.shift();img.dataset.f=f.join('|');};
 const TYPES_PT={Normal:'Normal',Fire:'Fogo',Water:'Água',Electric:'Elétrico',Grass:'Planta',Ice:'Gelo',Fighting:'Lutador',Poison:'Veneno',Ground:'Terra',Flying:'Voador',Psychic:'Psíquico',Bug:'Inseto',Rock:'Pedra',Ghost:'Fantasma',Dragon:'Dragão',Dark:'Sombrio',Steel:'Aço',Fairy:'Fada'};
