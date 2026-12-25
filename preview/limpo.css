@@ -1,0 +1,17 @@
+/* Prévia do pente-fino visual. Vai virar parte do hub.css se aprovado. */
+:root{--card:rgba(20,22,70,.78);--surface:rgba(20,22,70,.78);--line:rgba(140,120,255,.22)}
+.pbg{opacity:.14}
+.pveil{background:rgba(11,16,51,.82)}
+.top h1 small{display:none}
+.lead{display:none}
+h2{font-size:21px;margin:28px 0 10px}
+h2::before{display:none}
+h2 .sub{display:none}
+.card{background:var(--surface);border-radius:14px;padding:14px;box-shadow:none}
+.btn{background:var(--lime);border-color:var(--lime);height:40px;font-size:14px}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--lime);color:var(--lime);filter:none}
+.mtabs{gap:4px;border-bottom:1px solid var(--line);margin:0 0 18px}
+.mtab{height:40px;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;font:800 15px/1 Nunito,sans-serif;color:var(--muted);padding:0 14px}
+.mtab.on{background:none;color:var(--ink);border-bottom-color:var(--lime)}
+.foot{margin-top:28px}
