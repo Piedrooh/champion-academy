@@ -35,7 +35,7 @@ function encher(){ return enchendo || (enchendo = (async () => {
     const feito = {...antes};
     for(const p of Object.keys(feito)) if(!(p in lista)) { delete feito[p]; await cache.delete(BASE + p); }
     await emLotes(falta, 6, async p => {
-      try{ const res = await fetch(BASE + p, {cache: 'no-cache'}); if(res.ok){ await cache.put(BASE + p, res); feito[p] = lista[p]; } }catch(e){}
+      try{ const res = await fetch(BASE + p, {cache: 'no-cache'}); if(res.ok){ const b = await res.blob(); await cache.put(BASE + p, new Response(b, {headers: {'content-type': res.headers.get('content-type') || b.type}})); feito[p] = lista[p]; } }catch(e){}
     });
     await gravarInfo('mapa', feito);
     await gravarInfo('quando', Date.now());

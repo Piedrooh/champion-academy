@@ -52,7 +52,7 @@ document.getElementById('pages').insertAdjacentHTML('beforeend',Array.from({leng
   const marca=()=>{b.textContent=T.ok;b.disabled=true;b.hidden=false;};
   caches.open(C).then(c=>c.match(abs(D.pdf))).then(r=>{if(r)marca();else{b.textContent=T.dl;b.hidden=false;if(!navigator.onLine)document.getElementById('note').textContent=T.sem;}}).catch(()=>{});
   b.onclick=async()=>{b.disabled=true;const L=lista();let n=0;b.textContent=`${T.ing} 0%`;
-   try{const c=await caches.open(C);for(let i=0;i<L.length;i+=6){await Promise.all(L.slice(i,i+6).map(async u=>{if(!(await c.match(u))){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(u);await c.put(u,r);}n++;b.textContent=`${T.ing} ${Math.round(n/L.length*100)}%`;}));}marca();}
+   try{const c=await caches.open(C);for(let i=0;i<L.length;i+=6){await Promise.all(L.slice(i,i+6).map(async u=>{if(!(await c.match(u))){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(u);const b=await r.blob();await c.put(u,new Response(b,{headers:{'content-type':r.headers.get('content-type')||b.type}}));}n++;b.textContent=`${T.ing} ${Math.round(n/L.length*100)}%`;}));}marca();}
    catch(e){b.disabled=false;b.textContent=T.dl;document.getElementById('note').textContent=T.err;}};
   navigator.serviceWorker.register('../sw.js').then(r=>{const w=navigator.serviceWorker.controller||r.active;if(w)w.postMessage({tipo:'encher'});}).catch(()=>{});
  }}
