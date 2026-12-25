@@ -7,26 +7,25 @@
 <meta name="description" content="Calculadora de dano do Pokémon Champions VGC (nível 50, duplas, stat points), com os sets do meta prontos para carregar.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="../hub/hub.css?v=3">
+<link rel="stylesheet" href="../hub/hub.css?v=5">
 <style>
 main{max-width:1380px}
 .wrap{display:grid;grid-template-columns:minmax(300px,1fr) minmax(340px,1.15fr) minmax(300px,1fr);gap:14px;align-items:start}
 .side{padding:14px}
 .side h3{margin:0 0 10px;font:800 italic 20px/1 Saira,sans-serif;display:flex;align-items:center;gap:8px}
-.side h3 .tag{font:800 11px/1 Nunito,sans-serif;font-style:normal;letter-spacing:1px;text-transform:uppercase;padding:4px 8px;border-radius:8px;background:var(--violet)}
-.side.def h3 .tag{background:#9b3f6a}
+.side h3 .tag{font:800 13px/1 Nunito,sans-serif;font-style:normal;color:var(--muted)}
 .who{display:grid;grid-template-columns:84px 1fr;gap:8px 12px;align-items:center}
 .who .spr{width:84px;height:84px;grid-row:span 2}
 .who .ty{display:flex;gap:4px;flex-wrap:wrap;min-height:22px}
 .f{display:grid;gap:4px;margin-top:10px}
-.f label,.lb{font:800 11px/1 Nunito,sans-serif;letter-spacing:.8px;text-transform:uppercase;color:var(--muted)}
+.f label,.lb{font:800 13px/1 Nunito,sans-serif;color:var(--muted)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .preset{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .mini{height:30px;padding:0 10px;border-radius:15px;border:1px solid var(--line);background:rgba(11,16,51,.7);font:800 12px/1 Nunito,sans-serif;cursor:pointer;color:var(--ink)}
 .mini:hover{border-color:var(--lime);color:var(--lime)}
 .mini.hl{border-color:var(--lime);color:var(--navy);background:var(--lime)}
 table.st{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
-.st th{font:800 11px/1 Nunito,sans-serif;color:var(--muted);text-align:left;padding:4px 2px;text-transform:uppercase;letter-spacing:.6px}
+.st th{font:800 12px/1 Nunito,sans-serif;color:var(--muted);text-align:left;padding:4px 2px}
 .st td{padding:3px 2px;vertical-align:middle}
 .st td:first-child{font-weight:800;width:44px}
 .st input{height:32px;padding:0 6px;text-align:center}
@@ -41,7 +40,7 @@ table.st{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
 .res{padding:14px;position:sticky;top:76px}
 .tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:12px}
 .tab{height:40px;border-radius:12px;border:1px solid var(--line);background:rgba(11,16,51,.7);font:800 14px/1 Nunito,sans-serif;cursor:pointer}
-.tab.on{background:linear-gradient(#ecf88f,var(--lime));color:var(--navy);border-color:#fff}
+.tab.on{background:var(--lime);color:var(--navy);border-color:var(--lime)}
 .r{padding:12px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.04);margin-bottom:8px;cursor:pointer}
 .r.sel{border-color:var(--lime);background:rgba(212,232,58,.08)}
 .r .top1{display:flex;align-items:center;gap:8px;justify-content:space-between}
@@ -107,13 +106,13 @@ table.st{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
 <datalist id="dlS"></datalist><datalist id="dlM"></datalist><datalist id="dlI"></datalist><datalist id="dlA"></datalist>
 <script src="calc.min.js?v=1"></script>
 <script src="importar.js?v=1"></script>
-<script src="../hub/hub.js?v=4"></script>
+<script src="../hub/hub.js?v=6"></script>
 <script>
 (async()=>{
 const H=HUB,$=id=>document.getElementById(id),main=$('main');
 const {Generations,Pokemon,Move,Field,Side,calculate}=window.calc; const gen=Generations.get(0);
 let E=null,M=null,dir='a';const sel={a:0,d:0};
-H.mount({art:'07-calculadora',titulo:{pt:'Calculadora de dano',en:'Damage calculator'},selo:'Nível 50 · Duplas',render:()=>{if(E){build();}}});
+H.mount({art:'07-calculadora',titulo:{pt:'Calculadora de dano',en:'Damage calculator'},render:()=>{if(E){build();}}});
 try{[E,M]=await Promise.all([H.especies(),H.json('meta.json').catch(()=>null)]);}catch(e){$('ld').textContent=H.t('Não consegui carregar os dados.','Could not load the data.');return;}
 const ST=['hp','atk','def','spa','spd','spe'];
 const STL={pt:{hp:'PS',atk:'Atq',def:'Def',spa:'At.E',spd:'Df.E',spe:'Vel'},en:{hp:'HP',atk:'Atk',def:'Def',spa:'SpA',spd:'SpD',spe:'Spe'}};
@@ -168,7 +167,7 @@ function sideHTML(k){const s=S[k],sp=spOf(s.name),mp=metaOf(s.name),st=finalStat
  <div class="f"><label>${H.t('Status','Status')}</label><select data-k="${k}" data-f="status">${[['',H.t('Saudável','Healthy')],['brn',H.t('Queimado','Burned')],['par',H.t('Paralisado','Paralyzed')],['psn',H.t('Envenenado','Poisoned')],['tox',H.t('Muito envenenado','Badly poisoned')],['slp',H.t('Dormindo','Asleep')],['frz',H.t('Congelado','Frozen')]].map(([v,l])=>`<option value="${v}"${v===s.status?' selected':''}>${l}</option>`).join('')}</select></div></div>
  <table class="st"><tr><th></th><th>${H.t('Base','Base')}</th><th>SP</th><th>${H.t('Boost','Boost')}</th><th style="text-align:right">${H.t('Final','Final')}</th></tr>
  ${ST.map(x=>`<tr><td>${L[x]}${nat.p===x&&nat.p!==nat.m?' <span style="color:var(--green)">+</span>':nat.m===x&&nat.p!==nat.m?' <span style="color:var(--red)">−</span>':''}</td><td class="muted">${sp?sp.b[x]:''}</td><td><input type="number" min="0" max="32" data-k="${k}" data-sp="${x}" value="${s.sp[x]}"></td><td>${x==='hp'?`<input type="number" min="1" max="100" data-k="${k}" data-f="hp" value="${s.hp}" title="${H.t('PS atual em %','Current HP %')}">`:`<select data-k="${k}" data-b="${x}">${[6,5,4,3,2,1,0,-1,-2,-3,-4,-5,-6].map(v=>`<option value="${v}"${v===s.b[x]?' selected':''}>${v>0?'+':''}${v}</option>`).join('')}</select>`}</td><td class="fin ${st&&raw&&x!=='hp'?(st[x]>raw.stats[x]?'up':st[x]<raw.stats[x]?'dn':''):''}">${st?st[x]:''}</td></tr>`).join('')}</table>
- <div class="sp${tot>66?' over':''}">${H.t('Stat points','Stat points')}: ${tot} / 66 · ${H.t('máx. 32 por status','max 32 per stat')} · ${H.t('PS atual','Current HP')} ${s.hp}%</div>
+ <div class="sp${tot>66?' over':''}">${H.t('Stat points','Stat points')}: ${tot} / 66, ${H.t('máx. 32 por status','max 32 per stat')}, ${H.t('PS atual','Current HP')} ${s.hp}%</div>
  <div class="f"><label>${H.t('Golpes','Moves')}</label><div class="moves">${s.moves.map((m,i)=>`<input list="dlM" data-k="${k}" data-mv="${i}" value="${H.esc(m)}" placeholder="${H.t('Golpe','Move')} ${i+1}">`).join('')}</div></div>
  <label class="chk"><input type="checkbox" data-k="${k}" data-f="crit"${s.crit?' checked':''}>${H.t('Golpe crítico','Critical hit')}</label></section>`;}
 function resHTML(){const from=dir,to=dir==='a'?'d':'a',list=results(from,to),cur=list.find(r=>r.i===sel[from])||list[0];
@@ -186,8 +185,8 @@ function resHTML(){const from=dir,to=dir==='a'?'d':'a',list=results(from,to),cur
  <div class="chks"><label class="chk"><input type="checkbox" data-fl="hh"${F.hh?' checked':''}>Helping Hand</label><label class="chk"><input type="checkbox" data-fl="fg"${F.fg?' checked':''}>Friend Guard</label><label class="chk"><input type="checkbox" data-fl="reflect"${F.reflect?' checked':''}>Reflect</label><label class="chk"><input type="checkbox" data-fl="screen"${F.screen?' checked':''}>Light Screen</label><label class="chk"><input type="checkbox" data-fl="veil"${F.veil?' checked':''}>Aurora Veil</label></div>
  <p class="note">${H.t('Helping Hand vale para quem ataca; telas e Friend Guard, para quem recebe. Golpes em área já contam a redução das duplas. Intimidate: coloque −1 no Ataque de quem recebeu.','Helping Hand applies to the attacker; screens and Friend Guard to the target. Spread moves already include the doubles reduction. Intimidate: set −1 Attack on the Pokémon that got hit by it.')}</p></div>
  <p class="note">${H.t('Motor: calculadora da Smogon (a mesma do Showdown), atualizada toda semana.','Engine: the Smogon calculator (same as Showdown), updated weekly.')}</p></section>`;}
-// ---------- Contra o meta e otimizador de SP ----------
-const X={n:10,modo:'seu',spread:'hp',goal:'ko',hits:1,rel:100,nat:true,res:null};
+// ---------- Contra o meta e atalho pra calculadora reversa ----------
+const X={n:10,modo:'seu',spread:'hp'};
 function megaFor(name,item){const base=spOf(name);if(!base)return name;if(!item||!/ite( [XYZ])?$/.test(item)||/Eviolite/.test(item))return base.n;
  const suf=(item.match(/ ([XYZ])$/)||[])[1];const stem=H.toID(item).slice(0,4);
  const megas=Object.values(E.especies).filter(s=>/-Mega/.test(s.n)&&(s.base===base.n||H.toID(s.n).startsWith(stem)));if(!megas.length)return base.n;
@@ -212,56 +211,25 @@ function vsMeta(){if(!M)return [];const me=S.a,meMon=mon(me);if(!meMon)return []
     const c={mp,ms,mv,pl:rs[0]/hp*100,ph:rs[rs.length-1]/hp*100,c1:koChance(rs,hp,1),c2:koChance(rs,hp,2)};try{c.ko=r.kochance().text}catch(e){c.ko=''}if(!best||c.ph>best.ph)best=c;}catch(e){}}
    if(best)out.push(best);}}
  return out.sort((a,b)=>b.ph-a.ph);}
-function optimize(){const cm=curMove();if(!cm){X.res={err:H.t('Escolha um golpe que cause dano.','Pick a damaging move.')};return;}
- const A0=S[cm.from],D0=S[cm.to];const mvObj=new Move(gen,cm.mv,{isCrit:A0.crit});const cat=gen.moves.get(H.toID(cm.mv)).category;
- const atkStat=cat==='Special'?'spa':'atk',defStat=cat==='Special'?'spd':'def';const need=X.rel/100;
- const chance=(A,D)=>{try{const r=calculate(gen,A,D,mvObj,field(cm.from));return koChance(rolls(r),D.curHP(),X.hits);}catch(e){return 0;}};
- const build1=(s,o)=>mon(Object.assign({},s,o));
- if(X.goal==='ko'){const other=ST.filter(x=>x!==atkStat).reduce((a,x)=>a+(+A0.sp[x]||0),0);const max=Math.min(32,66-other);
-  const nats=[A0.nature];if(X.nat){const up=NATS.filter(n=>n.p===atkStat&&n.m===(atkStat==='atk'?'spa':'atk')).map(n=>n.n);nats.push(...up);}
-  const D=mon(D0);let best=null,bestC=0;
-  for(const nat of [...new Set(nats)])for(let v=0;v<=max;v++){const A=build1(A0,{nature:nat,sp:Object.assign({},A0.sp,{[atkStat]:v})});if(!A||!D)break;const c=chance(A,D);bestC=Math.max(bestC,c);
-   if(c>=need-1e-9){const cand={nat,v,c,changeNat:nat!==A0.nature};if(!best||v<best.v||(v===best.v&&!cand.changeNat&&best.changeNat))best=cand;break;}}
-  X.res=best?{goal:'ko',side:cm.from,stat:atkStat,mv:cm.mv,...best}:{goal:'ko',fail:true,mv:cm.mv,side:cm.from,bestC};}
- else{const other=ST.filter(x=>x!=='hp'&&x!==defStat).reduce((a,x)=>a+(+D0.sp[x]||0),0);const budget=66-other;const A=mon(A0);
-  const nats=[D0.nature];if(X.nat){const sb=(spOf(D0.name)||{b:{atk:0,spa:0}}).b;const up=NATS.filter(n=>n.p===defStat&&n.m===(sb.atk>=sb.spa?'spa':'atk')).map(n=>n.n);nats.push(...up);}
-  let best=null;
-  for(const nat of [...new Set(nats)])for(let hp=0;hp<=32;hp++)for(let d=0;d<=32;d++){if(hp+d>budget)break;if(best&&hp+d>best.tot)break;
-   const D=build1(D0,{nature:nat,sp:Object.assign({},D0.sp,{hp,[defStat]:d}),hp:100});if(!D||!A)continue;const surv=1-chance(A,D);
-   if(surv>=need-1e-9){const cand={nat,hp,d,tot:hp+d,surv,changeNat:nat!==D0.nature};if(!best||cand.tot<best.tot||(cand.tot===best.tot&&(best.changeNat&&!cand.changeNat||cand.hp>best.hp)))best=cand;break;}}
-  X.res=best?{goal:'bulk',side:cm.to,stat:defStat,mv:cm.mv,attacker:A0.name,...best}:{goal:'bulk',fail:true,mv:cm.mv,attacker:A0.name,side:cm.to};}}
 function pctS(v){return (v*100).toFixed(v===1||v===0?0:1)+'%';}
 function extraHTML(){const L=STL[H.lang];const list=vsMeta();const cm=curMove();
- const rowM=r=>`<div class="mr" data-p="${H.esc(r.mp.name)}">${H.sprite(r.ms.name)}<div class="mi"><b>${H.esc(r.mp.name)}</b><small>${X.modo==='seu'?H.esc(r.ms.item||''):H.esc(r.mv)}</small></div><div class="mb"><div class="hp"><span class="mx" style="width:${Math.min(100,r.ph)}%"></span><span class="mn2" style="width:${Math.min(100,r.pl)}%"></span></div><span class="ko ${r.c1>=1?'k1':r.c1>0||r.c2>=1?'k2':''}">${r.sash&&r.ph>=100?H.t('Focus Sash segura com 1 PS · ','Focus Sash holds at 1 HP · '):''}${r.c1>=1?H.t('nocaute garantido','guaranteed KO'):r.c1>0?H.t(`${pctS(r.c1)} de nocaute em 1`,`${pctS(r.c1)} to OHKO`):r.c2>=1?H.t('nocaute em 2 golpes','2HKO'):r.c2>0?H.t(`${pctS(r.c2)} de nocaute em 2`,`${pctS(r.c2)} to 2HKO`):H.t('aguenta 2 golpes','survives 2 hits')}</span></div><span class="mp">${r.pl.toFixed(0)}–${r.ph.toFixed(0)}%</span></div>`;
+ const rowM=r=>`<div class="mr" data-p="${H.esc(r.mp.name)}">${H.sprite(r.ms.name)}<div class="mi"><b>${H.esc(r.mp.name)}</b><small>${X.modo==='seu'?H.esc(r.ms.item||''):H.esc(r.mv)}</small></div><div class="mb"><div class="hp"><span class="mx" style="width:${Math.min(100,r.ph)}%"></span><span class="mn2" style="width:${Math.min(100,r.pl)}%"></span></div><span class="ko ${r.c1>=1?'k1':r.c1>0||r.c2>=1?'k2':''}">${r.sash&&r.ph>=100?H.t('Focus Sash segura com 1 PS, ','Focus Sash holds at 1 HP, '):''}${r.c1>=1?H.t('nocaute garantido','guaranteed KO'):r.c1>0?H.t(`${pctS(r.c1)} de nocaute em 1`,`${pctS(r.c1)} to OHKO`):r.c2>=1?H.t('nocaute em 2 golpes','2HKO'):r.c2>0?H.t(`${pctS(r.c2)} de nocaute em 2`,`${pctS(r.c2)} to 2HKO`):H.t('aguenta 2 golpes','survives 2 hits')}</span></div><span class="mp">${r.pl.toFixed(0)}–${r.ph.toFixed(0)}%</span></div>`;
  const myMv=S.a.moves[sel.a]||S.a.moves.find(Boolean)||'';
- let res='';const R=X.res;
- if(R&&R.err)res=`<p class="muted">${H.esc(R.err)}</p>`;
- else if(R&&R.fail)res=`<div class="opt-r bad">${R.goal==='ko'?H.t(`Nem com 32 SP dá pra chegar nessa chance de nocaute com ${R.mv}. O máximo é ${pctS(R.bestC)}.`,`Even 32 SP can't reach that KO chance with ${R.mv}. The best is ${pctS(R.bestC)}.`):H.t(`Nem com 32 SP em PS e defesa dá pra aguentar ${R.mv} de ${R.attacker} com essa chance.`,`Even 32 SP in HP and defense can't survive ${R.attacker}'s ${R.mv} with that chance.`)}</div>`;
- else if(R)res=`<div class="opt-r">${R.goal==='ko'?
-  `<b>${R.v} SP ${H.t('em','in')} ${L[R.stat]}</b>${R.changeNat?` + ${H.t('natureza','nature')} <b>${H.esc(R.nat)}</b>`:''}<span>${H.t('Chance de nocaute','KO chance')}: ${pctS(R.c)}</span>`:
-  `<b>${R.hp} SP ${H.t('em','in')} ${L.hp} + ${R.d} SP ${H.t('em','in')} ${L[R.stat]}</b>${R.changeNat?` + ${H.t('natureza','nature')} <b>${H.esc(R.nat)}</b>`:''}<span>${H.t('Chance de aguentar','Survival chance')}: ${pctS(R.surv)} · ${H.t('total','total')} ${R.tot} SP</span>`}
-  <button class="btn" id="apl">${H.t('Aplicar no','Apply to')} ${H.esc(S[R.side].name)}</button></div>`;
  return `<section class="card extra"><div class="xh"><h3>${H.t('Contra o meta','Against the meta')}</h3><div class="tabs t2"><button class="tab${X.modo==='seu'?' on':''}" data-xm="seu">${H.t('Seu golpe no meta','Your move vs meta')}</button><button class="tab${X.modo==='meta'?' on':''}" data-xm="meta">${H.t('O meta em você','The meta vs you')}</button></div></div>
   <p class="note">${X.modo==='seu'?H.t(`${H.esc(S.a.name)} usando <b>${H.esc(myMv)}</b> (o golpe do atacante marcado nos resultados) contra os mais usados, com o set do meta de cada um.`,`${H.esc(S.a.name)} using <b>${H.esc(myMv)}</b> (the attacker move picked in the results) against the most used, each with its meta set.`):H.t(`O golpe mais forte de cada um dos mais usados contra o seu ${H.esc(S.a.name)} (ataque máximo, set do meta).`,`Each top Pokémon's strongest move against your ${H.esc(S.a.name)} (max attack, meta set).`)}</p>
   <div class="two"><select id="xn">${[10,20,30,50].map(n=>`<option value="${n}"${X.n===n?' selected':''}>Top ${n}</option>`).join('')}</select>${X.modo==='seu'?`<select id="xs">${[['zero',H.t('Defensores sem bulk','Defenders: no bulk')],['hp',H.t('Defensores com 32 PS','Defenders: 32 HP')],['bulk',H.t('Defensores com bulk máximo','Defenders: max bulk')]].map(([v,l])=>`<option value="${v}"${X.spread===v?' selected':''}>${l}</option>`).join('')}</select>`:'<span></span>'}</div>
   <div class="mlist">${list.map(rowM).join('')||`<p class="muted">${H.t('Escolha um golpe para o atacante.','Pick a move for the attacker.')}</p>`}</div></section>
- <section class="card extra"><h3>${H.t('Otimizador de stat points','Stat point optimizer')}</h3><p class="note" style="margin-top:0">🎯 ${H.t('Quer aguentar vários golpes, nocautear e passar alguém na velocidade de uma vez?','Want to survive several hits, KO and outspeed in one go?')} <a href="reversa.html?p=${encodeURIComponent(S.a.name)}">${H.t('Abra a calculadora reversa','Open the reverse calculator')}</a>.</p>
-  <p class="note">${cm?H.t(`Usa o golpe marcado nos resultados: <b>${H.esc(S[cm.from].name)}</b> com <b>${H.esc(cm.mv)}</b> em <b>${H.esc(S[cm.to].name)}</b>.`,`Uses the move picked in the results: <b>${H.esc(S[cm.from].name)}</b>'s <b>${H.esc(cm.mv)}</b> on <b>${H.esc(S[cm.to].name)}</b>.`):H.t('Escolha um golpe que cause dano nos resultados.','Pick a damaging move in the results.')}</p>
-  <div class="tabs t2"><button class="tab${X.goal==='ko'?' on':''}" data-xg="ko">${H.t('Quanto preciso pra nocautear','How much to KO')}</button><button class="tab${X.goal==='bulk'?' on':''}" data-xg="bulk">${H.t('Quanto preciso pra aguentar','How much to survive')}</button></div>
-  <div class="two"><select id="xh"><option value="1"${X.hits===1?' selected':''}>${H.t('Em 1 golpe','In 1 hit')}</option><option value="2"${X.hits===2?' selected':''}>${H.t('Em 2 golpes','In 2 hits')}</option></select>
-  <select id="xr">${[100,90,75,50].map(v=>`<option value="${v}"${X.rel===v?' selected':''}>${v===100?H.t('Sempre (100%)','Always (100%)'):H.t(`Pelo menos ${v}% das vezes`,`At least ${v}% of the time`)}</option>`).join('')}</select></div>
-  <label class="chk"><input type="checkbox" id="xnat"${X.nat?' checked':''}>${H.t('Pode trocar a natureza se precisar','Allow a nature change if needed')}</label>
-  <p class="note">${X.goal==='ko'?H.t('Mexe só no Ataque ou no At. Esp. de quem ataca, respeitando o limite de 66 SP.','Only changes the attacker\u2019s Atk or SpA, within the 66 SP limit.'):H.t('Procura a menor soma de PS + defesa que aguenta o golpe, respeitando o limite de 66 SP.','Finds the smallest HP + defense total that survives the hit, within the 66 SP limit.')}</p>
-  <button class="btn ghost" id="xgo">${H.t('Calcular','Calculate')}</button>${res}</section>`;}
+ <section class="card extra"><h3>${H.t('Stat points certos','The right stat points')}</h3>
+  ${cm?`<p class="note" style="margin-top:0">${H.t(`Com o golpe marcado nos resultados: ${H.esc(S[cm.from].name)} usando ${H.esc(cm.mv)} em ${H.esc(S[cm.to].name)}.`,`With the move picked in the results: ${H.esc(S[cm.from].name)} using ${H.esc(cm.mv)} on ${H.esc(S[cm.to].name)}.`)}</p>
+  <div class="preset"><a class="btn ghost" href="${revLink(cm,'ko')}">${H.t('Quanto preciso pra nocautear','How much to KO')}</a><a class="btn ghost" href="${revLink(cm,'sv')}">${H.t('Quanto preciso pra aguentar','How much to survive')}</a></div>`:`<p class="note" style="margin-top:0">${H.t('Escolha um golpe que cause dano nos resultados.','Pick a damaging move in the results.')}</p>`}
+  <p class="note">${H.t('Abre a calculadora reversa, onde dá pra juntar vários objetivos: aguentar, nocautear e passar na velocidade.','Opens the reverse calculator, where you can combine several goals: survive, KO and outspeed.')}</p></section>`;}
+function revLink(cm,k){const me=k==='ko'?S[cm.from]:S[cm.to],other=k==='ko'?S[cm.to]:S[cm.from];
+ const q=new URLSearchParams({p:me.name,pi:me.item||'',pa:me.ability||'',pm:(me.moves||[]).filter(Boolean).join('|'),pn:me.nature||''});q.set(k,other.name+'|'+cm.mv);return 'reversa.html?'+q.toString();}
 function refreshExtra(){const box=main.querySelector('.extras');if(!box)return;box.innerHTML=extraHTML();wireExtra();}
 function wireExtra(){const box=main.querySelector('.extras');
  box.querySelectorAll('[data-xm]').forEach(b=>b.onclick=()=>{X.modo=b.dataset.xm;refreshExtra();});
- box.querySelectorAll('[data-xg]').forEach(b=>b.onclick=()=>{X.goal=b.dataset.xg;X.res=null;refreshExtra();});
  const on=(id,f)=>{const el=box.querySelector('#'+id);if(el)el.onchange=f;};
  on('xn',e=>{X.n=+e.target.value;refreshExtra();});on('xs',e=>{X.spread=e.target.value;refreshExtra();});
- on('xh',e=>{X.hits=+e.target.value;X.res=null;});on('xr',e=>{X.rel=+e.target.value;X.res=null;});on('xnat',e=>{X.nat=e.target.checked;X.res=null;});
- const go=box.querySelector('#xgo');if(go)go.onclick=()=>{go.textContent=H.t('Calculando…','Calculating…');setTimeout(()=>{optimize();refreshExtra();},20);};
- const ap=box.querySelector('#apl');if(ap)ap.onclick=()=>{const R=X.res,s=S[R.side];if(R.goal==='ko'){s.sp[R.stat]=R.v;s.nature=R.nat;}else{s.sp.hp=R.hp;s.sp[R.stat]=R.d;s.nature=R.nat;}X.res=null;build();H.toast(H.t('Stat points aplicados.','Stat points applied.'));};
  box.querySelectorAll('.mr').forEach(r=>r.onclick=()=>{const mp=M.pokemon.find(p=>p.name===r.dataset.p);if(!mp)return;loadMeta(S.d,mp.name);const ms=metaSet(mp);S.d.name=ms.name;spread(S.d,X.modo==='seu'?(X.spread==='bulk'?'bulk':X.spread==='hp'?'zero':'zero'):'atk');if(X.modo==='seu'&&X.spread==='hp'){S.d.sp={hp:32,atk:0,def:0,spa:0,spd:0,spe:0};}build();scrollTo({top:0,behavior:'smooth'});});}
 
 // ---------- Seu time (importado por print) ----------
@@ -307,13 +275,13 @@ function teamPaste(){return (MY||[]).map(e=>{const ev=ST.filter(k=>e.sp[k]).map(
 function useMine(i,side){const e=MY[i];const s=S[side];s.name=megaFor(e.name,e.item);s.item=e.item;s.ability=e.ability;s.moves=[...e.moves];s.nature=e.nature||'Serious';s.sp={...e.sp};s.b={atk:0,def:0,spa:0,spd:0,spe:0};s.status='';s.hp=100;build();scrollTo({top:0,behavior:'smooth'});H.toast(H.t(`${e.nick||e.name} carregado.`,`${e.nick||e.name} loaded.`));}
 function teamHTML(){const L=STL[H.lang];
  const cards=(MY||[]).map((e,i)=>`<div class="tm"><div class="tmh">${H.sprite(e.name)}<div><b>${H.esc(e.nick||e.name)}</b><input list="dlS" data-ti="${i}" data-tf="name" value="${H.esc(e.name)}"></div></div>
-  <div class="tmi">${H.esc(e.item||'—')} · ${H.esc(e.ability||'—')}${e.hasStats?` · ${H.esc(e.nature)}`:''}</div>
-  ${e.hasStats?`<div class="tmi">${ST.filter(k=>e.sp[k]).map(k=>`${e.sp[k]} ${L[k]}`).join(' · ')||'—'}</div>`:''}
+  <div class="tmi">${H.esc(e.item||'—')}, ${H.esc(e.ability||'—')}${e.hasStats?`, ${H.esc(e.nature)}`:''}</div>
+  ${e.hasStats?`<div class="tmi">${ST.filter(k=>e.sp[k]).map(k=>`${e.sp[k]} ${L[k]}`).join(', ')||'—'}</div>`:''}
   <div class="tmm">${e.moves.filter(Boolean).map(m=>`<span>${H.esc(m)}</span>`).join('')}</div>
   <div class="preset"><button class="mini" data-use="${i}" data-side="a">${H.t('Atacante','Attacker')}</button><button class="mini" data-use="${i}" data-side="d">${H.t('Defensor','Defender')}</button></div></div>`).join('');
  return `<section class="card myteam"><div class="xh"><h3>${H.t('Seu time','Your team')}</h3><div class="preset">
-  <label class="btn${MY?' ghost':''}" for="impf">📷 ${MY?H.t('Importar outro print','Import another screenshot'):H.t('Importar time por print','Import team from screenshot')}</label><input type="file" id="impf" accept="image/*" multiple hidden>
-  ${MY?`<button class="mini" id="tcp">${H.t('Copiar pro Showdown','Copy for Showdown')}</button><a class="mini" href="../montador/#raiox" style="text-decoration:none;display:inline-flex;align-items:center">🩻 ${H.t('Raio-X do time','Team X-ray')}</a><button class="mini" id="tclr">${H.t('Apagar time','Clear team')}</button>`:''}</div></div>
+  <label class="btn${MY?' ghost':''}" for="impf">${MY?H.t('Importar outro print','Import another screenshot'):H.t('Importar time por print','Import team from screenshot')}</label><input type="file" id="impf" accept="image/*" multiple hidden>
+  ${MY?`<button class="mini" id="tcp">${H.t('Copiar pro Showdown','Copy for Showdown')}</button><a class="mini" href="../montador/#raiox" style="text-decoration:none;display:inline-flex;align-items:center">${H.t('Raio-X do time','Team X-ray')}</a><button class="mini" id="tclr">${H.t('Apagar time','Clear team')}</button>`:''}</div></div>
   ${!MY&&!IMP.msg?`<p class="note">${H.t('Tire print da tela de time do Pokémon Champions, nas abas <b>Moves & More</b> e <b>Stats</b>, e escolha as duas imagens aqui (ou cole com Ctrl+V). A calculadora descobre cada Pokémon, mesmo com apelido, e já preenche item, habilidade, golpes, natureza e stat points.','Screenshot the Pokémon Champions team screen on the <b>Moves & More</b> and <b>Stats</b> tabs, then pick both images here (or paste with Ctrl+V). The calculator works out each Pokémon, even with nicknames, and fills item, ability, moves, nature and stat points.')}</p>`:''}
   ${IMP.msg?`<p class="note imsg${IMP.busy?' busy':''}">${H.esc(IMP.msg)}</p>`:''}
   ${MY?`<div class="tgrid">${cards}</div>`:''}</section>`;}

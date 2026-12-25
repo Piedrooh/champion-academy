@@ -7,22 +7,20 @@
 <meta name="description" content="Puzzle de turno do dia e treino de team preview para Pokémon Champions VGC.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest">
-<link rel="stylesheet" href="../hub/hub.css?v=3">
+<link rel="stylesheet" href="../hub/hub.css?v=5">
 <style>
-.tabs{display:flex;gap:8px;margin:0 0 18px;flex-wrap:wrap}
-.tab{height:46px;padding:0 20px;border-radius:23px;border:2px solid var(--violet);background:rgba(36,26,99,.55);font:800 italic 18px/1 Saira,sans-serif;cursor:pointer;color:var(--ink)}
-.tab.on{background:linear-gradient(#ecf88f,var(--lime));color:var(--navy);border-color:#fff}
+.mtab{background:none;border-top:0;border-left:0;border-right:0;cursor:pointer}
 .pzh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px}
 .pzh b{font:800 italic 22px/1 Saira,sans-serif}
-.pzh .chip{background:var(--violet)}
+.pzh .chip{background:none;padding:0;color:var(--muted);font-size:14px}
 .pzh .sp{flex:1}
 .pzh .btn{height:38px;font-size:14px;padding:0 14px}
-.board{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(ellipse at 70% 25%,rgba(56,225,255,.14),transparent 55%),radial-gradient(ellipse at 30% 80%,rgba(212,232,58,.12),transparent 55%),linear-gradient(170deg,#1b1650,#0d1238);padding:14px}
-.fld{text-align:center;font:800 13px/1 Nunito,sans-serif;color:var(--cyan);letter-spacing:.4px;text-transform:uppercase;margin:0 0 6px}
+.board{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#141a4a;padding:14px}
+.fld{text-align:center;font:800 13px/1 Nunito,sans-serif;color:var(--cyan);margin:0 0 6px}
 .side{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .side.foe{margin:0 0 6px}
 .mn{display:grid;grid-template-columns:84px 1fr;gap:4px 10px;align-items:center;padding:8px 10px;border-radius:14px;background:rgba(8,10,36,.55);border:1px solid rgba(255,255,255,.08)}
-.mn.act{border-color:var(--lime);box-shadow:0 0 0 2px rgba(212,232,58,.25)}
+.mn.act{border-color:var(--lime)}
 .mn .spr{width:84px;height:84px;grid-row:span 3}
 .side.me .spr{transform:scaleX(-1)}
 .mn b{font:800 15px/1.1 Nunito,sans-serif}
@@ -69,15 +67,16 @@
 .src{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
 .src .btn{height:36px;font-size:13px;padding:0 12px}
 @media (max-width:760px){.tp6{grid-template-columns:repeat(3,1fr)}.cmp{grid-template-columns:1fr}}
-@media (max-width:560px){.side{grid-template-columns:1fr 1fr;gap:6px}.mn{grid-template-columns:1fr;text-align:center;padding:6px}.mn .spr{width:64px;height:64px;margin:0 auto;grid-row:auto}.ops{grid-template-columns:1fr}.tab{flex:1;font-size:16px;padding:0 10px}.exp{grid-template-columns:52px 1fr}.exp img{width:52px;height:52px}.pzh .sp{display:none}}
+@media (max-width:560px){.side{grid-template-columns:1fr 1fr;gap:6px}.mn{grid-template-columns:1fr;text-align:center;padding:6px}.mn .spr{width:64px;height:64px;margin:0 auto;grid-row:auto}.ops{grid-template-columns:1fr}.mtab{flex:1;justify-content:center;padding:0 6px;font-size:14px}.exp{grid-template-columns:52px 1fr}.exp img{width:52px;height:52px}.pzh .sp{display:none}}
 </style>
 </head>
 <body>
 <main id="main"><p class="muted">…</p></main>
 <script src="../calculadora/calc.min.js?v=1"></script>
-<script src="../hub/hub.js?v=4"></script>
+<script src="../hub/hub.js?v=6"></script>
 <script src="../hub/vgc.js?v=3"></script>
 <script src="puzzles.js?v=1"></script>
+<script src="../montador/rival.js?v=2"></script>
 <script>
 (async()=>{
 const H=HUB,V=VGC,P=window.PUZZLES,$=id=>document.getElementById(id),main=$('main');
@@ -86,24 +85,24 @@ const store={get:k=>{try{return JSON.parse(localStorage.getItem(k)||'null');}cat
 const L=(a)=>H.lang==='pt'?a[0]:a[1];
 const dayIdx=()=>{const d=new Date();return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/864e5)%P.length;};
 const st={pi:dayIdx(),pick:null,tp:{team:null,src:'',rival:null,sel:[],done:false}};
-let E,M,T;
+let E,M,T,G;
 const hpColor=h=>h>50?'#5ee38a':h>20?'#f6c35a':'#ff6b6b';
 let ready=false;
-H.mount({art:'10-treino',titulo:{pt:'Treino',en:'Training'},selo:()=>tab==='puzzle'?H.t('Puzzle de turno','Turn puzzle'):H.t('Team preview','Team preview'),render:()=>{if(ready)draw();}});
+H.mount({art:'10-treino',titulo:{pt:'Treino',en:'Training'},render:()=>{if(ready)draw();}});
 
 // ---------- puzzles ----------
-function monHTML(m,foe){return `<div class="mn${m.me?' act':''}">${H.sprite(m.n)}<b>${H.esc(m.n)}</b><small>${H.esc(m.i||'')} · ${m.hp}%</small><div class="hpb"><i style="width:${m.hp}%;background:${hpColor(m.hp)}"></i></div>${m.note?`<span class="note" style="grid-column:1/-1">${H.esc(L(m.note))}</span>`:''}</div>`;}
+function monHTML(m,foe){return `<div class="mn${m.me?' act':''}">${H.sprite(m.n)}<b>${H.esc(m.n)}</b><small>${H.esc(m.i||'')}, ${m.hp}%</small><div class="hpb"><i style="width:${m.hp}%;background:${hpColor(m.hp)}"></i></div>${m.note?`<span class="note" style="grid-column:1/-1">${H.esc(L(m.note))}</span>`:''}</div>`;}
 function puzzleHTML(){const p=P[st.pi];const res=store.get('ca-puzzles')||{};const today=dayIdx();const answered=st.pick!==null;
  const right=Object.values(res).filter(v=>v===1).length,done=Object.keys(res).length;
  return `<div class="pzh"><b>${st.pi===today?H.t('Puzzle de hoje','Today\u2019s puzzle'):H.t('Puzzle','Puzzle')} ${st.pi+1}/${P.length}</b><span class="chip">${H.esc(L(p.tag))}</span><span class="sp"></span>
   <button class="btn ghost" id="prev" type="button">← ${H.t('Anterior','Previous')}</button><button class="btn ghost" id="next" type="button">${H.t('Próximo','Next')} →</button></div>
  <div class="board"><div class="fld">${H.esc(L(p.field))}</div>
-  <div class="side foe">${p.foe.map(m=>monHTML(m,1)).join('')}</div><div class="vs">${H.t('RIVAL ↑ · VOCÊ ↓','FOE ↑ · YOU ↓')}</div>
+  <div class="side foe">${p.foe.map(m=>monHTML(m,1)).join('')}</div><div class="vs">${H.t('Rival em cima, você embaixo','Foe on top, you below')}</div>
   <div class="side me">${p.me.map(m=>monHTML(m,0)).join('')}</div></div>
  <p class="q">${H.esc(L(p.q))}</p>
  <div class="ops">${p.opts.map((o,i)=>`<button class="op${answered?(i===p.ok?' right':i===st.pick?' wrong':''):''}" data-i="${i}" type="button"${answered?' disabled':''}>${String.fromCharCode(65+i)}. ${H.esc(L(o))}</button>`).join('')}</div>
  ${answered?`<div class="exp"><img src="../rosto/${st.pick===p.ok?'comemora':'explica'}.webp" alt=""><div><b>${st.pick===p.ok?H.t('Isso aí!','That\u2019s it!'):H.t('Quase. A certa é a '+String.fromCharCode(65+p.ok)+'.','Close. The answer is '+String.fromCharCode(65+p.ok)+'.')}</b><p>${H.esc(L(p.exp))}</p></div></div>`:''}
- <div class="card" style="margin-top:16px"><b>${H.t('Seu histórico','Your record')}</b> <span class="muted">· ${right} ${H.t('de','of')} ${done} ${H.t('certos na primeira tentativa','right on the first try')} · ${H.t('um puzzle novo por dia','a new puzzle every day')}</span>
+ <div class="card" style="margin-top:16px"><b>${H.t('Seu histórico','Your record')}</b> <span class="muted">${right} ${H.t('de','of')} ${done} ${H.t('certos na primeira tentativa','right on the first try')}</span>
  <div class="prog">${P.map((q,i)=>`<span data-j="${i}" class="${res[q.id]===1?'ok':res[q.id]===0?'bad':''}${i===st.pi?' cur':''}" title="${H.esc(L(q.tag))}">${i+1}</span>`).join('')}</div></div>`;}
 function wirePuzzle(){const p=P[st.pi];
  main.querySelectorAll('.op').forEach(b=>b.onclick=()=>{st.pick=+b.dataset.i;const res=store.get('ca-puzzles')||{};if(!(p.id in res)){res[p.id]=st.pick===p.ok?1:0;store.set('ca-puzzles',res);}draw();const e=main.querySelector('.exp');if(e)e.scrollIntoView({behavior:'smooth',block:'nearest'});});
@@ -112,25 +111,19 @@ function wirePuzzle(){const p=P[st.pi];
  main.querySelectorAll('.prog span').forEach(s=>s.onclick=()=>{st.pi=+s.dataset.j;st.pick=null;draw();scrollTo({top:0,behavior:'smooth'});});}
 
 // ---------- team preview ----------
-async function data(){if(E)return;[E,M,T]=await Promise.all([H.especies(),H.json('meta.json'),H.json('times.json').catch(()=>null)]);V.init({calc:window.calc,E,M,T});}
-function rivalPool(){const out=[];if(T){for(const t of T.times||[])out.push({label:t.autor?`${t.autor} · ${t.record}`:'',sub:t.torneio||'',sets:t.sets?t.sets.map(s=>({name:V.baseName(s.species),item:s.item,ability:s.ability,nature:s.nature||'Serious',moves:s.moves})):t.pokemon.map(n=>V.setFrom(V.baseName(n)))});
+async function data(){if(E)return;[E,M,T,G]=await Promise.all([H.especies(),H.json('meta.json'),H.json('times.json').catch(()=>null),H.json('guias.json').catch(()=>({}))]);V.init({calc:window.calc,E,M,T});}
+function rivalPool(){const out=[];if(T){for(const t of T.times||[])out.push({label:t.autor?`${t.autor} ${t.record}`:'',sub:t.torneio||'',sets:t.sets?t.sets.map(s=>({name:V.baseName(s.species),item:s.item,ability:s.ability,nature:s.nature||'Serious',moves:s.moves})):t.pokemon.map(n=>V.setFrom(V.baseName(n)))});
  for(const t of T.composicoes||[])out.push({label:`${t.usos} ${H.t('times no Showdown','Showdown teams')}`,sub:`${H.t('vitórias','win rate')} ${t.win}`,sets:t.pokemon.map(n=>V.setFrom(V.baseName(n)))});}
  return out.filter(t=>t.sets.length===6&&t.sets.every(s=>V.spOf(V.megaFor(s.name,s.item))));}
 function fillSp(s){if(s.sp&&Object.values(s.sp).some(Boolean))return s;const sp=V.spreadFor(V.megaFor(s.name,s.item),s.moves,'auto');return {...s,sp:sp.sp,nature:s.nature&&s.nature!=='Serious'?s.nature:sp.nature};}
 function myTeam(){const my=store.get('ca-meu-time');if(st.tp.src!=='top'&&my&&my.length===6){st.tp.src='mine';return my;}st.tp.src='top';const pool=rivalPool();return pool.length?pool[0].sets:[];}
+// Mesmo motor do "Contra um rival" no Montador, para as duas telas darem a mesma resposta.
 function analyzePreview(mine,rival){mine=mine.map(fillSp);rival=rival.map(fillSp);
- const off=mine.map(a=>rival.map(d=>V.best(a,d))),def=mine.map(a=>rival.map(d=>V.best(d,a)));
- const sv=h=>!h?0:h.ko1>=.5?1:h.ko2>=.5?.55:Math.min(.5,h.pHi/200);
- const spM=mine.map(V.speed),spR=rival.map(V.speed);
- const score=mine.map((a,i)=>{let s=0;rival.forEach((d,j)=>{s+=sv(off[i][j])-0.8*sv(def[i][j])+(spM[i]>spR[j]?.08:0);});return s;});
- const roles=mine.map(V.roles);
- let order=mine.map((_,i)=>i).sort((x,y)=>score[y]-score[x]);let four=order.slice(0,4);
- const hasCtl=four.some(i=>roles[i].tailwind||roles[i].trickroom),ctl=order.find(i=>roles[i].tailwind||roles[i].trickroom);
- if(!hasCtl&&ctl!==undefined)four[3]=ctl;
- let bestPair=null;for(let a=0;a<4;a++)for(let b=a+1;b<4;b++){const i=four[a],j=four[b];let s=score[i]+score[j];if((roles[i].fakeout&&(roles[j].tailwind||roles[j].trickroom))||(roles[j].fakeout&&(roles[i].tailwind||roles[i].trickroom)))s+=.8;if(roles[i].intimidate||roles[j].intimidate)s+=.2;if(roles[i].fakeout&&roles[j].fakeout)s-=.3;if(!bestPair||s>bestPair.s)bestPair={s,i,j};}
- const leads=bestPair?[bestPair.i,bestPair.j]:four.slice(0,2);const back=four.filter(i=>!leads.includes(i));
- const lines=mine.map((a,i)=>{const kos=off[i].filter(h=>h&&h.ko1>=.5).length,two=off[i].filter(h=>h&&h.ko2>=.5).length,taken=def[i].filter(h=>h&&h.ko1>=.5).length;return{kos,two,taken};});
- return{mine,rival,off,def,score,leads,back,lines,spM,spR};}
+ const p=RIVAL.analisar(V,mine,rival,G||{});if(!p)return null;
+ const off=p.off,def=p.mine.map((_,i)=>p.riv.map((_,j)=>p.def[j][i]));
+ const lines=p.mine.map((a,i)=>({kos:off[i].filter(h=>h&&h.ko1>=.5).length,two:off[i].filter(h=>h&&h.ko2>=.5).length,taken:def[i].filter(h=>h&&h.ko1>=.5).length}));
+ let t1=[];try{t1=RIVAL.texto(V,p,(a,b)=>H.lang==='pt'?a:b).t1||[];}catch(e){}
+ return{mine:p.mine,rival:p.riv,off,def,leads:p.lead,back:p.atras,lines,t1};}
 function previewHTML(){
  if(!E)return `<p class="muted">${H.t('Carregando…','Loading…')}</p>`;
  const pool=rivalPool();if(!st.tp.rival)st.tp.rival=pool[Math.floor(Math.random()*pool.length)];
@@ -139,23 +132,23 @@ function previewHTML(){
  const src=`<div class="src"><span class="muted" style="font-weight:800">${H.t('Seu time:','Your team:')}</span><button class="btn${st.tp.src==='mine'?'':' ghost'}" data-s="mine" type="button"${my&&my.length===6?'':' disabled style="opacity:.45"'}>${H.t('Meu time da calculadora','My calculator team')}</button><button class="btn${st.tp.src==='top'?'':' ghost'}" data-s="top" type="button">${H.t('Time campeão da semana','This week\u2019s winning team')}</button><a class="btn ghost" href="../montador/">${H.t('Montar outro','Build another')}</a></div>`;
  const sel=st.tp.sel;
  const tile=(s,i,mine)=>{const k=sel.indexOf(i);return `<button class="tpm${mine&&k>=0?' sel':''}" ${mine?`data-i="${i}"`:''} type="button">${mine&&k>=0?`<span class="bd${k>=2?' b2':''}">${k<2?H.t('Lead ','Lead ')+(k+1):H.t('Banco','Back')}</span>`:''}${H.sprite(V.megaFor(s.name,s.item))}<b>${H.esc(V.megaFor(s.name,s.item))}</b><small>${H.esc(s.item||'')}</small></button>`;};
- let html=src+`<div class="card"><div class="pzh" style="margin:0 0 8px"><b>${H.t('Rival','Opponent')}</b><span class="muted" style="font-weight:700">${H.esc(rv.label)}${rv.sub?' · '+H.esc(rv.sub):''}</span><span class="sp"></span><button class="btn ghost" id="newr" type="button">🔄 ${H.t('Outro rival','Another opponent')}</button></div><div class="tp6 foe6">${rv.sets.map((s,i)=>tile(s,i,false)).join('')}</div></div>
+ let html=src+`<div class="card"><div class="pzh" style="margin:0 0 8px"><b>${H.t('Rival','Opponent')}</b><span class="muted" style="font-weight:700">${H.esc(rv.label)}${rv.sub?', '+H.esc(rv.sub):''}</span><span class="sp"></span><button class="btn ghost" id="newr" type="button">${H.t('Outro rival','Another opponent')}</button></div><div class="tp6 foe6">${rv.sets.map((s,i)=>tile(s,i,false)).join('')}</div></div>
  <div class="card" style="margin-top:12px"><div class="pzh" style="margin:0 0 8px"><b>${H.t('Escolha 4','Pick 4')}</b><span class="muted" style="font-weight:700">${H.t('Os dois primeiros que você tocar começam em campo.','The first two you tap start on the field.')}</span></div><div class="tp6">${team.map((s,i)=>tile(s,i,true)).join('')}</div>
  <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button class="btn" id="ana" type="button"${sel.length===4?'':' disabled style="opacity:.5"'}>${H.t('Ver análise','See analysis')} (${sel.length}/4)</button>${sel.length?`<button class="btn ghost" id="clr" type="button">${H.t('Limpar','Clear')}</button>`:''}</div></div>`;
- if(st.tp.done&&sel.length===4){const A=analyzePreview(team,rv.sets);const rec=[...A.leads,...A.back];const same=sel.filter(i=>rec.includes(i)).length;const sameLeads=sel.slice(0,2).filter(i=>A.leads.includes(i)).length;
+ if(st.tp.done&&sel.length===4){const A=analyzePreview(team,rv.sets);if(!A)return html+`<p class="muted">${H.t('Não consegui analisar esse confronto.','Could not analyze this matchup.')}</p>`;const rec=[...A.leads,...A.back];const same=sel.filter(i=>rec.includes(i)).length;const sameLeads=sel.slice(0,2).filter(i=>A.leads.includes(i)).length;
   const strip=(idx,leadN)=>`<div class="strip">${idx.map((i,k)=>`<span class="${k<leadN?'ld':''}">${H.sprite(V.megaFor(team[i].name,team[i].item))}</span>`).join('')}</div>`;
   const nm=i=>V.megaFor(team[i].name,team[i].item);
   const why=i=>{const l=A.lines[i];return `<p class="why1"><b>${H.esc(nm(i))}</b>: ${H.t(`derruba ${l.kos} ${l.kos===1?'rival':'rivais'} em um golpe e ${l.two} em dois; ${l.taken===0?'nenhum rival derruba ele em um golpe':l.taken===1?'1 rival derruba ele em um golpe':l.taken+' rivais derrubam ele em um golpe'}.`,`OHKOs ${l.kos} foe${l.kos===1?'':'s'} and 2HKOs ${l.two}; ${l.taken} foe${l.taken===1?'':'s'} can OHKO it.`)}</p>`;};
   const left=team.map((_,i)=>i).filter(i=>!rec.includes(i));
   const unk=rv.sets.map(x=>!(x.moves||[]).some(V.isDamaging));
   const cell=(i,j)=>{const o=A.off[i][j],d=A.def[i][j];const g=o&&o.ko1>=.5,r=d&&d.ko1>=.5;return `<td class="${g&&!r?'g':r&&!g?'r':''}"><span class="o">${o?o.pHi.toFixed(0)+'%':'—'}</span><span class="d">${d?d.pHi.toFixed(0)+'%':unk[j]?'?':'—'}</span></td>`;};
-  html+=`<h2>${H.t('Análise','Analysis')} <span class="sub">${same}/4 ${H.t('iguais à sugestão','match the suggestion')}${sameLeads===2?' · '+H.t('mesmos leads','same leads'):''}</span></h2>
-  <div class="cmp"><div class="card"><b>${H.t('Sua escolha','Your pick')}</b>${strip(sel,2)}</div><div class="card"><b>${H.t('Sugestão da calculadora','Calculator suggestion')}</b>${strip(rec,2)}</div></div>
-  <div class="card" style="margin-top:12px">${H.t('<b>Leads sugeridos</b>','<b>Suggested leads</b>')}${A.leads.map(why).join('')}<br>${H.t('<b>No banco</b>','<b>In the back</b>')}${A.back.map(why).join('')}${left.length?`<br>${H.t('<b>Fica de fora</b>','<b>Left out</b>')}${left.map(why).join('')}`:''}</div>
+  html+=`<h2>${H.t('Análise','Analysis')} <span class="sub">${same}/4 ${H.t('iguais à sugestão','match the suggestion')}${sameLeads===2?', '+H.t('mesmos leads','same leads'):''}</span></h2>
+  <div class="cmp"><div class="card"><b>${H.t('Sua escolha','Your pick')}</b>${strip(sel,2)}</div><div class="card"><b>${H.t('Sugestão','Suggestion')}</b>${strip(rec,2)}</div></div>
+  <div class="card" style="margin-top:12px">${H.t('<b>Leads sugeridos</b>','<b>Suggested leads</b>')}${A.leads.map(why).join('')}<br>${H.t('<b>No banco</b>','<b>In the back</b>')}${A.back.map(why).join('')}${left.length?`<br>${H.t('<b>Fica de fora</b>','<b>Left out</b>')}${left.map(why).join('')}`:''}${A.t1.length?`<br><b>${H.t('Turno 1','Turn 1')}</b><ol style="margin:6px 0 0;padding-left:20px;font-weight:700">${A.t1.map(t=>`<li>${H.esc(t)}</li>`).join('')}</ol>`:''}</div>
   <div class="card mtx" style="margin-top:12px"><p class="muted" style="margin:0 0 6px;font-size:13px">${H.t('Em cima: seu melhor golpe no rival. Embaixo, em vermelho: o melhor golpe dele em você. Verde = você derruba e ele não; vermelho = o contrário.','Top: your best hit on the foe. Bottom, in red: their best hit on you. Green = you KO and they do not; red = the reverse.')}</p>
   <table><thead><tr><th></th>${rv.sets.map(s=>`<th>${H.sprite(V.megaFor(s.name,s.item))}</th>`).join('')}</tr></thead><tbody>${team.map((s,i)=>`<tr><th>${H.sprite(V.megaFor(s.name,s.item))}</th>${rv.sets.map((_,j)=>cell(i,j)).join('')}</tr>`).join('')}</tbody></table></div>
   ${unk.some(Boolean)?`<p class="muted" style="font-size:13px">${H.t('? = esse rival está fora do top 50 e o site não conhece o set dele, então o dano dele não entra na conta.','? = this foe is outside the top 50 and the site does not know its set, so its damage is not counted.')}</p>`:''}
-  <p class="foot">${H.t('A sugestão vem da calculadora: compara o dano dos sets mais usados de cada lado, a velocidade e quem tem Fake Out e controle de velocidade. Jogador bom também lê o que o rival costuma levar, então use como ponto de partida.','The suggestion comes from the calculator: it compares damage from the most used sets on each side, speed, and who has Fake Out and speed control. Good players also read what the opponent usually brings, so use it as a starting point.')}</p>`;}
+  <p class="foot">${H.t('Mesma conta do plano','Same math as the')} <a href="../montador/#rival">${H.t('Contra um rival','Against a rival')}</a>${H.t(', no Montador.',' plan in the Team builder.')}</p>`;}
  return html;}
 function wirePreview(){
  main.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{st.tp.src=b.dataset.s;st.tp.team=null;st.tp.sel=[];st.tp.done=false;if(st.tp.src==='top'){const pool=rivalPool();st.tp.team=pool[0].sets;}draw();});
@@ -164,8 +157,8 @@ function wirePreview(){
  const an=$('ana');if(an)an.onclick=()=>{if(st.tp.sel.length!==4)return;an.textContent=H.t('Calculando…','Calculating…');setTimeout(()=>{st.tp.done=true;draw();const h=main.querySelectorAll('h2');if(h.length)h[h.length-1].scrollIntoView({behavior:'smooth'});},30);};
  const c=$('clr');if(c)c.onclick=()=>{st.tp.sel=[];st.tp.done=false;draw();};}
 
-function draw(){if(!ready)return;main.innerHTML=`<div class="tabs"><button class="tab${tab==='puzzle'?' on':''}" data-t="puzzle" type="button">🧩 ${H.t('Puzzle do dia','Daily puzzle')}</button><button class="tab${tab==='preview'?' on':''}" data-t="preview" type="button">👀 ${H.t('Team preview','Team preview')}</button></div>${tab==='puzzle'?puzzleHTML():previewHTML()}`;
- main.querySelectorAll('.tab').forEach(b=>b.onclick=async()=>{tab=b.dataset.t;history.replaceState(null,'',tab==='preview'?'#preview':'#');H.render();if(tab==='preview'&&!E){try{await data();}catch(e){}H.render();}});
+function draw(){if(!ready)return;main.innerHTML=`<nav class="mtabs"><button class="mtab${tab==='puzzle'?' on':''}" data-t="puzzle" type="button">${H.t('Puzzle do dia','Daily puzzle')}</button><button class="mtab${tab==='preview'?' on':''}" data-t="preview" type="button">${H.t('Team preview','Team preview')}</button></nav>${tab==='puzzle'?puzzleHTML():previewHTML()}`;
+ main.querySelectorAll('.mtab').forEach(b=>b.onclick=async()=>{tab=b.dataset.t;history.replaceState(null,'',tab==='preview'?'#preview':'#');H.render();if(tab==='preview'&&!E){try{await data();}catch(e){}H.render();}});
  if(tab==='puzzle')wirePuzzle();else wirePreview();}
 ready=true;H.render();
 if(tab==='preview'){try{await data();}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os dados agora.','Could not load the data right now.')}</div>`;return;}H.render();}

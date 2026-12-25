@@ -7,33 +7,29 @@
 <meta name="description" content="Sugere times pro meta atual de Pokémon Champions VGC e faz o raio-x do seu time: fraquezas, velocidade e quem do meta te derruba.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest">
-<link rel="stylesheet" href="../hub/hub.css?v=3">
+<link rel="stylesheet" href="../hub/hub.css?v=5">
 <style>
-.tabs{display:flex;gap:8px;margin:0 0 18px;flex-wrap:wrap}
-.tab{height:46px;padding:0 20px;border-radius:23px;border:2px solid var(--violet);background:rgba(36,26,99,.55);font:800 italic 18px/1 Saira,sans-serif;cursor:pointer;color:var(--ink)}
-.tab.on{background:linear-gradient(#ecf88f,var(--lime));color:var(--navy);border-color:#fff}
+.mtab{background:none;border-top:0;border-left:0;border-right:0;cursor:pointer}
 .ctl{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:12px;align-items:end}
-.ctl label{display:block;font:800 12px/1 Nunito,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin:0 0 6px}
-.ctl .btn{height:46px;font-size:17px;padding:0 26px}
+.ctl label{display:block;font:800 13px/1 Nunito,sans-serif;color:var(--muted);margin:0 0 6px}
+.ctl .btn{height:40px;padding:0 22px}
 .opt{margin:16px 0 0}
 .oh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px}
 .oh b{font:800 italic 22px/1 Saira,sans-serif}
-.oh .chip{background:var(--violet)}
+.oh .chip{background:none;padding:0;color:var(--muted);font-size:14px}
 .oh .sp{flex:1}
 .oh .btn{height:38px;font-size:14px;padding:0 14px}
 .oh .acts{display:flex;gap:8px;flex-wrap:wrap}
 .mems{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.mem{padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.mem{padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.03)}
 .mem .hd{display:flex;gap:10px;align-items:center}
 .mem .spr{width:56px;height:56px}
 .mem .hd b{display:block;font:800 16px/1.1 Nunito,sans-serif}
 .mem .hd small{color:var(--lime);font-weight:800;font-size:13px}
 .mem .ab{font-size:13px;color:var(--muted);font-weight:700;margin:6px 0 4px}
 .mem ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:3px 8px;font-size:13px;font-weight:700}
-.mem ul li::before{content:"› ";color:var(--cyan)}
 .mem .why{margin:8px 0 0;padding:8px 0 0;border-top:1px dashed var(--line);font-size:13px;color:var(--ink)}
 .mem .why p{margin:0 0 3px}
-.mem .why p::before{content:"★ ";color:var(--lime)}
 .like{margin:12px 0 0;font-size:13px;color:var(--muted);font-weight:700}
 .like .s{display:inline-flex;vertical-align:middle;margin:0 4px}
 .like .s .spr{width:30px;height:30px}
@@ -43,10 +39,9 @@ textarea{width:100%;min-height:160px;font:600 13px/1.4 ui-monospace,Consolas,mon
 .strip{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .strip .spr{width:58px;height:58px}
 .alerts{display:grid;gap:8px}
-.al{display:flex;gap:10px;align-items:flex-start;padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.05);border-left:5px solid #f0b23a;font-weight:700}
-.al.l2{border-left-color:#ff6b6b}
-.al.ok{border-left-color:var(--green,#5ee38a)}
-.al i{font-style:normal;font-size:18px;line-height:1.2}
+.alerts{gap:0}.al{padding:9px 0;border-bottom:1px solid var(--line);font-weight:700}
+.al.l2{color:#ffb0b0}
+.al.ok{color:var(--green)}
 .grid18{overflow-x:auto}
 .grid18 table{border-collapse:separate;border-spacing:3px;width:100%;min-width:520px}
 .grid18 th{font:800 12px/1 Nunito,sans-serif;color:var(--muted)}
@@ -59,7 +54,7 @@ textarea{width:100%;min-height:160px;font:600 13px/1.4 ui-monospace,Consolas,mon
 .ladder{display:grid;gap:4px}
 .lr{display:grid;grid-template-columns:52px 40px 1fr auto;align-items:center;gap:8px;padding:4px 10px;border-radius:10px;background:rgba(255,255,255,.03)}
 .lr .spr{width:40px;height:40px}
-.lr.me{background:rgba(212,232,58,.16);border:1px solid var(--lime)}
+.lr.me{background:rgba(212,232,58,.12)}
 .lr .v{font:800 italic 20px/1 Saira,sans-serif;text-align:right}
 .lr .n{font-weight:800}
 .lr .n small{display:block;color:var(--muted);font-weight:700;font-size:12px}
@@ -79,28 +74,27 @@ textarea{width:100%;min-height:160px;font:600 13px/1.4 ui-monospace,Consolas,mon
 .ans{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px}
 .an{display:grid;grid-template-columns:36px 1fr auto;gap:8px;align-items:center;padding:6px 10px;border-radius:10px;background:rgba(255,255,255,.04);font-size:13px;font-weight:700}
 .an .spr{width:36px;height:36px}
-.an.wall{border:1px solid #ff6b6b}
+.an.wall{background:rgba(255,107,107,.1)}
 .roles{display:flex;flex-wrap:wrap;gap:8px}
-.ro{padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-weight:800;font-size:14px}
+.ro{padding:6px 10px;border-radius:10px;background:rgba(255,255,255,.04);font-weight:800;font-size:14px}
 .ro b{color:var(--lime);font:800 italic 18px/1 Saira,sans-serif;margin-right:4px}
-.ro.no{border-color:#ff6b6b}.ro.no b{color:#ff8b8b}
+.ro.no{color:#ffb0b0}.ro.no b{color:#ff8b8b}
 .empty{padding:24px;text-align:center}
 .rv h2{margin-top:22px}
 .rv .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.rv label{display:block;font:800 12px/1 Nunito,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin:0 0 6px}
+.rv label{display:block;font:800 13px/1 Nunito,sans-serif;color:var(--muted);margin:0 0 6px}
 .rv select{width:100%;height:42px;border-radius:12px;border:1px solid var(--line);background:rgba(8,10,36,.8);color:var(--ink);font:700 14px Nunito,sans-serif;padding:0 10px;margin:0 0 10px}
 .rv textarea{min-height:120px}
 .pick{display:flex;flex-wrap:wrap;gap:10px}
-.pk{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 10px 10px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid var(--line);min-width:104px}
-.pk.ld{border-color:var(--lime);background:rgba(212,232,58,.12)}
+.pk{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 10px 10px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid transparent;min-width:104px}
+.pk.ld{border-color:var(--lime)}
 .pk.bn{opacity:.45}
 .pk .spr{width:64px;height:64px}
 .pk b{font:800 14px/1.1 Nunito,sans-serif;text-align:center}
-.pk small{font:800 11px/1 Nunito,sans-serif;text-transform:uppercase;letter-spacing:.5px;color:var(--lime)}
+.pk small{font:800 12px/1 Nunito,sans-serif;color:var(--lime)}
 .pk.bn small{color:var(--muted)}
 .steps{margin:0;padding:0 0 0 22px;display:grid;gap:8px;font-weight:700}
 .bul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-weight:700}
-.bul li::before{content:"› ";color:var(--cyan)}
 .mx{overflow-x:auto}
 .mx table{border-collapse:separate;border-spacing:3px;min-width:560px;width:100%}
 .mx th{font:800 11px/1.1 Nunito,sans-serif;color:var(--muted);vertical-align:bottom}
@@ -115,14 +109,14 @@ textarea{width:100%;min-height:160px;font:600 13px/1.4 ui-monospace,Consolas,mon
 .lr.rv2{background:rgba(255,107,107,.10)}
 @media (max-width:700px){.rv .two{grid-template-columns:1fr}.pk{min-width:0;flex:1 1 40%}}
 @media (max-width:900px){.mems{grid-template-columns:1fr 1fr}.ctl{grid-template-columns:1fr 1fr}.ctl .go{grid-column:1/-1}}
-@media (max-width:560px){.mems{grid-template-columns:1fr}.ctl{grid-template-columns:1fr}.tab{flex:1;font-size:16px;padding:0 10px}.oh .sp{display:none}.oh .acts{width:100%;flex-wrap:nowrap}.oh .btn{flex:1 1 0;min-width:0;font-size:12px;padding:0 6px;white-space:normal;line-height:1.1;height:40px}.lr{grid-template-columns:44px 34px 1fr auto}}
+@media (max-width:560px){.mems{grid-template-columns:1fr}.ctl{grid-template-columns:1fr}.mtab{flex:1;justify-content:center;padding:0 6px;font-size:14px}.oh .sp{display:none}.oh .acts{width:100%;flex-wrap:nowrap}.oh .btn{flex:1 1 0;min-width:0;font-size:12px;padding:0 6px;white-space:normal;line-height:1.1;height:40px}.lr{grid-template-columns:44px 34px 1fr auto}}
 </style>
 </head>
 <body>
 <main id="main"><p class="muted">…</p></main>
 <datalist id="dlS"></datalist>
 <script src="../calculadora/calc.min.js?v=1"></script>
-<script src="../hub/hub.js?v=4"></script>
+<script src="../hub/hub.js?v=6"></script>
 <script src="../hub/vgc.js?v=3"></script>
 <script src="rival.js?v=2"></script>
 <script>
@@ -130,7 +124,7 @@ textarea{width:100%;min-height:160px;font:600 13px/1.4 ui-monospace,Consolas,mon
 const H=HUB,V=VGC,$=id=>document.getElementById(id),main=$('main');
 let E,M,T;const tabDe=()=>location.hash==='#raiox'?'raiox':location.hash==='#rival'?'rival':'sugerir';let tab=tabDe();let G=null;
 const st={rtxt:'',rsel:'',rplan:null,seeds:['',''],style:'auto',opts:null,raiox:null,src:'',paste:'',spd:'normal',busy:false};
-H.mount({art:'09-montador',titulo:{pt:'Montador de times',en:'Team builder'},selo:()=>tab==='raiox'?H.t('Raio-X do time','Team X-ray'):tab==='rival'?H.t('Plano contra um rival','Plan against a rival'):H.t('Sugestões pro meta atual','Suggestions for the current meta'),render:()=>{if(M)draw();}});
+H.mount({art:'09-montador',titulo:{pt:'Montador de times',en:'Team builder'},render:()=>{if(M)draw();}});
 try{[E,M,T]=await Promise.all([H.especies(),H.json('meta.json'),H.json('times.json').catch(()=>null)]);}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os dados agora. Tente de novo em instantes.','Could not load the data right now. Please try again shortly.')}</div>`;return;}
 V.init({calc:window.calc,E,M,T});
 $('dlS').innerHTML=[...M.pokemon.map(p=>p.name),...Object.values(E.especies).map(s=>s.n).filter(n=>!/-Mega/.test(n)&&!M.pokemon.some(p=>p.name===n))].map(n=>`<option value="${H.esc(n)}">`).join('');
@@ -138,27 +132,26 @@ const store={get:k=>{try{return JSON.parse(localStorage.getItem(k)||'null');}cat
 const STYLE={auto:['Automático','Automatic'],tailwind:['Tailwind','Tailwind'],trickroom:['Trick Room','Trick Room'],sun:['Sol','Sun'],rain:['Chuva','Rain'],sand:['Areia','Sand']};
 const sName=k=>H.lang==='pt'?STYLE[k][0]:STYLE[k][1];
 const STL={pt:{hp:'PS',atk:'Atq',def:'Def',spa:'At.E',spd:'Df.E',spe:'Vel'},en:{hp:'HP',atk:'Atk',def:'Def',spa:'SpA',spd:'SpD',spe:'Spe'}};
-const spTxt=s=>['hp','atk','def','spa','spd','spe'].filter(k=>s.sp&&s.sp[k]).map(k=>`${s.sp[k]} ${STL[H.lang][k]}`).join(' · ');
+const spTxt=s=>['hp','atk','def','spa','spd','spe'].filter(k=>s.sp&&s.sp[k]).map(k=>`${s.sp[k]} ${STL[H.lang][k]}`).join(', ');
 const disp=s=>{const m=V.megaFor(s.name,s.item);return m;};
 const pct=v=>(v*100).toFixed(v===1||v===0?0:0)+'%';
 
 function memHTML(s,why){return `<div class="mem"><div class="hd">${H.sprite(disp(s))}<div><b>${H.esc(disp(s))}</b><small>${H.esc(s.item)}</small></div></div>
- <div class="ab">${H.esc(s.ability)} · ${H.esc(s.nature)} · ${spTxt(s)}</div><ul>${s.moves.map(m=>`<li>${H.esc(m)}</li>`).join('')}</ul>
+ <div class="ab">${H.esc(s.ability)}, ${H.esc(s.nature)}, ${spTxt(s)}</div><ul>${s.moves.map(m=>`<li>${H.esc(m)}</li>`).join('')}</ul>
  ${why&&why.length?`<div class="why">${why.map(r=>`<p>${H.esc(H.lang==='pt'?r[0]:r[1])}</p>`).join('')}</div>`:''}</div>`;}
 
 function sugerirHTML(){
  const opts=st.opts;
- return `<p class="lead"><span class="live">${H.t('Usa o meta de agora','Uses the current meta')}</span><span>${H.t('Dados de','Data from')} ${H.date(M.atualizadoFonte)}</span><span>${H.esc(M.nome||'')}</span></p>
- <div class="card"><div class="ctl">
+ return `<div class="card"><div class="ctl">
   <div><label for="s1">${H.t('Começar com (opcional)','Start with (optional)')}</label><input id="s1" list="dlS" value="${H.esc(st.seeds[0])}" placeholder="${H.t('Ex.: Kingambit','E.g. Kingambit')}"></div>
   <div><label for="s2">${H.t('E também (opcional)','And also (optional)')}</label><input id="s2" list="dlS" value="${H.esc(st.seeds[1])}" placeholder="${H.t('Ex.: Whimsicott','E.g. Whimsicott')}"></div>
   <div><label for="sty">${H.t('Estilo','Style')}</label><select id="sty">${V.STYLES.map(k=>`<option value="${k}"${st.style===k?' selected':''}>${sName(k)}</option>`).join('')}</select></div>
-  <div class="go"><button class="btn" id="go" type="button" style="width:100%">✨ ${opts?H.t('Sugerir outros','Suggest others'):H.t('Sugerir time','Suggest a team')}</button></div>
- </div><p class="muted" style="margin:10px 0 0;font-size:13px">${H.t('Cada aperto monta 3 opções diferentes. As escolhas seguem as duplas que mais aparecem juntas, os itens e golpes mais usados, e evitam fraquezas repetidas. Os stat points são sugestão: ajuste à vontade.','Each press builds 3 different options. Picks follow the pairs that show up together most, the most used items and moves, and avoid stacked weaknesses. Stat points are a suggestion: adjust freely.')}</p></div>
+  <div class="go"><button class="btn" id="go" type="button" style="width:100%">${opts?H.t('Sugerir outros','Suggest others'):H.t('Sugerir time','Suggest a team')}</button></div>
+ </div></div>
  ${opts?opts.map((o,i)=>`<section class="card opt" data-i="${i}"><div class="oh"><b>${H.t('Opção','Option')} ${i+1}</b><span class="chip">${sName(o.style)}</span><span class="sp"></span>
    <span class="acts"><button class="btn cp" type="button">${H.t('Copiar pro Showdown','Copy for Showdown')}</button><button class="btn ghost rx" type="button">${H.t('Raio-X','X-ray')}</button><button class="btn ghost sv" type="button">${H.t('Usar na calculadora','Use in calculator')}</button></span></div>
    <div class="mems">${o.members.map(s=>memHTML(s,o.reasons[s.name])).join('')}</div>
-   ${o.like&&o.like.length?`<p class="like">${H.t('Parecido com times que jogam de verdade','Close to real teams')}: ${o.like.map(x=>`<span class="s">${x.t.pokemon.map(p=>H.sprite(p)).join('')}</span>${x.t.kind==='torneio'?`${H.esc(x.t.autor)} ${H.esc(x.t.record)}`:`${x.t.usos} ${H.t('times no Showdown','Showdown teams')}`} (${x.n}/6)`).join(' · ')}</p>`:''}
+   ${o.like&&o.like.length?`<p class="like">${H.t('Parecido com times que jogam de verdade','Close to real teams')}: ${o.like.map(x=>`<span class="s">${x.t.pokemon.map(p=>H.sprite(p)).join('')}</span>${x.t.kind==='torneio'?`${H.esc(x.t.autor)} ${H.esc(x.t.record)}`:`${x.t.usos} ${H.t('times no Showdown','Showdown teams')}`} (${x.n}/6)`).join(', ')}</p>`:''}
  </section>`).join(''):`<div class="card empty muted" style="margin-top:16px">${H.t('Aperte "Sugerir time" para ver 3 opções.','Press "Suggest a team" to see 3 options.')}</div>`}`;}
 
 function teamFromSource(){
@@ -170,7 +163,7 @@ function srcUI(my){
   <button class="btn${st.src==='mine'?'':' ghost'}" data-src="mine" type="button"${my&&my.length?'':' disabled style="opacity:.45"'}>${H.t('Meu time da calculadora','My calculator team')}</button>
   ${st.raiox?`<button class="btn${st.src==='gen'?'':' ghost'}" data-src="gen" type="button">${H.t('Time sugerido','Suggested team')}</button>`:''}
   <button class="btn${st.src==='paste'?'':' ghost'}" data-src="paste" type="button">${H.t('Colar do Showdown','Paste from Showdown')}</button>
-  <a class="btn ghost" href="../calculadora/">📷 ${H.t('Importar por print','Import from screenshot')}</a></div>`;
+  <a class="btn ghost" href="../calculadora/">${H.t('Importar por print','Import from screenshot')}</a></div>`;
  const pasteBox=st.src==='paste'?`<div class="card" style="margin:0 0 14px"><textarea id="paste" placeholder="${H.t('Cole aqui o time exportado do Showdown (Teambuilder → Import/Export).','Paste the team exported from Showdown (Teambuilder → Import/Export).')}">${H.esc(st.paste)}</textarea><div style="margin-top:8px"><button class="btn" id="readp" type="button">${H.t('Analisar','Analyze')}</button></div></div>`:'';
  return{srcBar,pasteBox};}
 function raioxHTML(){
@@ -180,7 +173,7 @@ function raioxHTML(){
  if(!team.length)return srcBar+pasteBox+`<div class="card empty muted">${H.t('Ainda não tem time aqui. Importe o print na calculadora, cole o time do Showdown ou gere um time na aba "Sugerir time".','No team yet. Import a screenshot in the calculator, paste a Showdown team, or build one in "Suggest a team".')}</div>`;
  const A=V.analyze(team,{top:20});
  const L2=A.alerts.filter(a=>a.lvl===2).length;
- const alerts=A.alerts.length?A.alerts.slice(0,6).map(a=>`<div class="al l${a.lvl}"><i>${a.lvl===2?'⚠️':'💡'}</i><span>${H.esc(H.lang==='pt'?a.pt:a.en)}</span></div>`).join(''):`<div class="al ok"><i>✅</i><span>${H.t('Nenhum problema grave encontrado. Bom time!','No serious problems found. Good team!')}</span></div>`;
+ const alerts=A.alerts.length?A.alerts.slice(0,6).map(a=>`<div class="al l${a.lvl}">${H.esc(H.lang==='pt'?a.pt:a.en)}</div>`).join(''):`<div class="al ok">${H.t('Nenhum problema grave encontrado.','No serious problems found.')}</div>`;
  const cls=e=>e===0?'z':e>=4?'x4':e>1?'x2':e<=.25?'q':e<1?'h':'';
  const lab=e=>e===0?'0':e>=4?'×4':e>1?'×2':e<=.25?'¼':e<1?'½':'';
  const grid=`<div class="grid18"><table><thead><tr><th></th>${A.team.map(s=>`<th>${H.sprite(disp(s))}</th>`).join('')}<th>${H.t('Fracos','Weak')}</th><th>${H.t('Resistem','Resist')}</th></tr></thead><tbody>
@@ -190,12 +183,12 @@ function raioxHTML(){
  rows.sort((a,b)=>mode==='tr'?a.v-b.v:b.v-a.v);
  const ladder=`<div class="seg">${[['normal',H.t('Normal','Normal')],['tw',H.t('Com Tailwind no seu lado','With your Tailwind')],['tr',H.t('Trick Room','Trick Room')]].map(([k,l])=>`<button data-spd="${k}" class="${st.spd===k?'on':''}" type="button">${l}</button>`).join('')}</div>
   <p class="muted" style="margin:0 0 8px;font-size:13px">${mode==='tr'?H.t('No Trick Room quem é mais lento age primeiro: o topo da lista ataca antes.','In Trick Room the slowest moves first: the top of the list goes first.'):H.t('Os rivais aparecem com 32 SP em Velocidade e natureza neutra; o número pequeno é com natureza que aumenta a Velocidade.','Foes are shown with 32 Speed SP and a neutral nature; the small number is with a Speed-boosting nature.')}</p>
-  <div class="ladder">${rows.map(r=>`<div class="lr${r.mine?' me':''}"><span class="v">${r.v}</span>${H.sprite(r.mega)}<span class="n">${H.esc(r.mega)}<small>${r.mine?H.t('seu time','your team'):'top '+r.rank+(r.tr?' · '+H.t('lento de propósito, usa Trick Room','slow on purpose, runs Trick Room'):'')}</small></span><span class="p">${r.mine||!r.plus?'':(mode==='normal'?'+'+r.plus:'')}</span></div>`).join('')}</div>`;
+  <div class="ladder">${rows.map(r=>`<div class="lr${r.mine?' me':''}"><span class="v">${r.v}</span>${H.sprite(r.mega)}<span class="n">${H.esc(r.mega)}<small>${r.mine?H.t('seu time','your team'):'top '+r.rank+(r.tr?', '+H.t('lento de propósito, usa Trick Room','slow on purpose, runs Trick Room'):'')}</small></span><span class="p">${r.mine||!r.plus?'':(mode==='normal'?'+'+r.plus:'')}</span></div>`).join('')}</div>`;
  // ameaças
  const kl=h=>!h?'<span class="k0">—</span>':h.sash&&h.pHi>=100?`<span class="k2">${H.t('Sash segura','Sash holds')}</span>`:h.ko1>=1?`<span class="k1">${H.t('nocaute','KO')}</span>`:h.ko1>0?`<span class="k1">${pct(h.ko1)} KO</span>`:h.ko2>=.5?`<span class="k2">2 ${H.t('golpes','hits')}</span>`:`<span class="k0">${H.t('aguenta','holds')}</span>`;
- const threats=A.threats.slice(0,6).map(t=>`<div class="card th1"><div class="hd">${H.sprite(disp(t.m))}<div><b>${H.esc(disp(t.m))}</b><small>top ${t.m.rank} · ${H.esc(t.m.item)} · ${t.ohko} ${H.t('nocautes num golpe','one-hit KOs')}</small></div></div>
-  ${t.hits.map((h,i)=>`<div class="hit">${H.sprite(disp(A.team[i]))}<span>${h?`${H.esc(h.move)} · ${h.pLo.toFixed(0)}–${h.pHi.toFixed(0)}%`:H.t('sem golpe de dano','no damaging move')}</span><span class="k">${kl(h)}</span></div>`).join('')}</div>`).join('');
- const answers=A.answers.map(a=>{const w=!a.best||a.best.h.pHi<50;return `<div class="an${w?' wall':''}">${H.sprite(disp(a.m))}<span>${H.esc(disp(a.m))}<br><small class="muted">${a.best?`${H.esc(disp(A.team[a.best.i]))} · ${H.esc(a.best.h.move)}`:H.t('nada causa dano','nothing deals damage')}</small></span><span class="k ${a.best&&a.best.h.ko1>=.5?'k1':a.best&&a.best.h.ko2>=.5?'k2':'k0'}">${a.best?a.best.h.pHi.toFixed(0)+'%':'0%'}</span></div>`;}).join('');
+ const threats=A.threats.slice(0,6).map(t=>`<div class="card th1"><div class="hd">${H.sprite(disp(t.m))}<div><b>${H.esc(disp(t.m))}</b><small>top ${t.m.rank}, ${H.esc(t.m.item)}, ${t.ohko} ${H.t('nocautes num golpe','one-hit KOs')}</small></div></div>
+  ${t.hits.map((h,i)=>`<div class="hit">${H.sprite(disp(A.team[i]))}<span>${h?`${H.esc(h.move)}, ${h.pLo.toFixed(0)}–${h.pHi.toFixed(0)}%`:H.t('sem golpe de dano','no damaging move')}</span><span class="k">${kl(h)}</span></div>`).join('')}</div>`).join('');
+ const answers=A.answers.map(a=>{const w=!a.best||a.best.h.pHi<50;return `<div class="an${w?' wall':''}">${H.sprite(disp(a.m))}<span>${H.esc(disp(a.m))}<br><small class="muted">${a.best?`${H.esc(disp(A.team[a.best.i]))}, ${H.esc(a.best.h.move)}`:H.t('nada causa dano','nothing deals damage')}</small></span><span class="k ${a.best&&a.best.h.ko1>=.5?'k1':a.best&&a.best.h.ko2>=.5?'k2':'k0'}">${a.best?a.best.h.pHi.toFixed(0)+'%':'0%'}</span></div>`;}).join('');
  const R=A.roles;const ro=(n,l,ok)=>`<span class="ro${ok?'':' no'}"><b>${n}</b>${l}</span>`;
  const roles=`<div class="roles">${ro(R.fakeout,'Fake Out',R.fakeout>0)}${ro(R.speed,H.t('controle de velocidade','speed control'),R.speed>0)}${ro(R.intimidate,'Intimidate',true)}${ro(R.redirect,H.t('redirecionamento','redirection'),true)}${ro(R.protect+'/'+A.team.length,'Protect',R.protect>=3)}${ro(R.spread,H.t('com golpe em área','with spread moves'),R.spread>0)}${ro(R.priority,H.t('com prioridade','with priority'),true)}${ro(R.megas,'Mega',R.megas<=1)}</div>`;
  return srcBar+pasteBox+`<div class="card"><div class="strip">${A.team.map(s=>H.sprite(disp(s))).join('')}<span class="muted" style="margin-left:8px;font-weight:700">${A.team.length} ${H.t('Pokémon','Pokémon')}</span></div></div>
@@ -207,19 +200,19 @@ function raioxHTML(){
  <h2>${H.t('Velocidade contra o meta','Speed vs the meta')}</h2><div class="card">${ladder}</div>
  <p class="foot">${H.t('Cálculos com a calculadora da Smogon, em duplas, nível 50. Meta do Pikalytics de','Calculated with the Smogon calculator, doubles, level 50. Meta from Pikalytics,')} ${H.date(M.atualizadoFonte)}.</p>`;}
 
-function rivalOpts(){const tt=(T&&T.times)||[];return `<option value="">${H.t('Escolher um time de torneio…','Pick a tournament team…')}</option>`+tt.map((t,i)=>`<option value="${i}"${st.rsel===String(i)?' selected':''}>${H.esc(t.autor)} · ${H.esc(t.record||'')} · ${H.esc(t.pokemon.slice(0,3).join(', '))}…</option>`).join('');}
+function rivalOpts(){const tt=(T&&T.times)||[];return `<option value="">${H.t('Escolher um time de torneio…','Pick a tournament team…')}</option>`+tt.map((t,i)=>`<option value="${i}"${st.rsel===String(i)?' selected':''}>${H.esc(t.autor)} ${H.esc(t.record||'')}: ${H.esc(t.pokemon.slice(0,3).join(', '))}…</option>`).join('');}
 function rivalTeam(){if(st.rsel!==''&&T&&T.times[+st.rsel])return RIVAL.deTime(V,T.times[+st.rsel]);return RIVAL.lerRival(V,st.rtxt);}
 function rivalHTML(){
  const my=store.get('ca-meu-time');if(!st.src)st.src=(st.raiox?'gen':(my&&my.length?'mine':'paste'));
  const team=teamFromSource();const {srcBar,pasteBox}=srcUI(my);
  const strip=team.length?`<div class="strip">${team.map(s=>H.sprite(disp(s))).join('')}</div>`:`<p class="muted" style="margin:0">${H.t('Escolha ou cole o seu time acima.','Pick or paste your team above.')}</p>`;
- let out=`<div class="rv"><p class="muted" style="margin:0 0 14px">${H.t('No team preview você vê os 6 do rival e escolhe 4. Coloque os dois times aqui e o site sugere quem levar, quem começa e o que fazer no turno 1.','At team preview you see the foe\u2019s 6 and pick 4. Enter both teams and the site suggests who to bring, who leads and what to do on turn 1.')}</p>
+ let out=`<div class="rv">
  <h2>1. ${H.t('Seu time','Your team')}</h2>${srcBar}${pasteBox}<div class="card">${strip}</div>
  <h2>2. ${H.t('Time do rival','Foe\u2019s team')}</h2><div class="card"><select id="rsel">${rivalOpts()}</select>
  <label for="rtxt">${H.t('Ou escreva os 6 nomes (ou cole o time do Showdown)','Or type the 6 names (or paste the Showdown team)')}</label>
  <textarea id="rtxt" placeholder="${H.t('Ex.: Incineroar, Kingambit, Sneasler, Gholdengo, Farigiraf, Charizard-Mega-Y','E.g. Incineroar, Kingambit, Sneasler, Gholdengo, Farigiraf, Charizard-Mega-Y')}">${H.esc(st.rtxt)}</textarea>
  <p class="muted" style="font-size:13px;margin:6px 0 10px">${H.t('Só com os nomes, o site usa o set mais comum de cada um no meta.','With names only, the site uses each one\u2019s most common set in the meta.')}</p>
- <button class="btn" id="rgo" type="button"${team.length>=4?'':' disabled style="opacity:.45"'}>⚔️ ${H.t('Montar o plano','Build the plan')}</button>${team.length<4?`<span class="muted" style="margin-left:10px;font-size:13px">${H.t('Seu time precisa de pelo menos 4 Pokémon.','Your team needs at least 4 Pokémon.')}</span>`:''}</div>`;
+ <button class="btn" id="rgo" type="button"${team.length>=4?'':' disabled style="opacity:.45"'}>${H.t('Montar o plano','Build the plan')}</button>${team.length<4?`<span class="muted" style="margin-left:10px;font-size:13px">${H.t('Seu time precisa de pelo menos 4 Pokémon.','Your team needs at least 4 Pokémon.')}</span>`:''}</div>`;
  const p=st.rplan;if(p){const L=(a,b)=>H.lang==='pt'?a:b;const x=RIVAL.texto(V,p,L);const N=s=>disp(s);
   const pk=(i,tag,cls)=>`<div class="pk ${cls}">${H.sprite(N(p.mine[i]))}<b>${H.esc(N(p.mine[i]))}</b><small>${tag}</small></div>`;
   const pick=`<div class="pick">${p.lead.map(i=>pk(i,H.t('Começa','Lead'),'ld')).join('')}${p.atras.map(i=>pk(i,H.t('Atrás','Back'),'')).join('')}${p.banco.map(i=>pk(i,H.t('Banco','Bench'),'bn')).join('')}</div>`;
@@ -254,9 +247,9 @@ function bindRival(){
    const h=main.querySelector('.rv .pick');if(h)h.closest('.card').previousElementSibling.scrollIntoView({behavior:'smooth',block:'start'});},30);};}
 
 function draw(){
- main.innerHTML=`<div class="tabs"><button class="tab${tab==='sugerir'?' on':''}" data-t="sugerir" type="button">✨ ${H.t('Sugerir time','Suggest a team')}</button><button class="tab${tab==='raiox'?' on':''}" data-t="raiox" type="button">🩻 ${H.t('Raio-X do time','Team X-ray')}</button><button class="tab${tab==='rival'?' on':''}" data-t="rival" type="button">⚔️ ${H.t('Contra um rival','Against a rival')}</button></div>
+ main.innerHTML=`<nav class="mtabs"><button class="mtab${tab==='sugerir'?' on':''}" data-t="sugerir" type="button">${H.t('Sugerir time','Suggest a team')}</button><button class="mtab${tab==='raiox'?' on':''}" data-t="raiox" type="button">${H.t('Raio-X do time','Team X-ray')}</button><button class="mtab${tab==='rival'?' on':''}" data-t="rival" type="button">${H.t('Contra um rival','Against a rival')}</button></nav>
  ${tab==='sugerir'?sugerirHTML():tab==='rival'?rivalHTML():raioxHTML()}`;
- main.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{tab=b.dataset.t;history.replaceState(null,'',tab==='sugerir'?'#':'#'+tab);H.render();scrollTo({top:0});});
+ main.querySelectorAll('.mtab').forEach(b=>b.onclick=()=>{tab=b.dataset.t;history.replaceState(null,'',tab==='sugerir'?'#':'#'+tab);H.render();scrollTo({top:0});});
  if(tab==='rival'){bindRival();return;}
  if(tab==='sugerir'){
   const go=$('go');go.onclick=()=>{st.seeds=[$('s1').value.trim(),$('s2').value.trim()];st.style=$('sty').value;

@@ -48,12 +48,12 @@ H.mount=page=>{H.page=page;
  H.render();};
 H.render=()=>{const p=H.page;document.documentElement.lang=H.lang==='pt'?'pt-BR':'en';
  document.getElementById('hbBack').textContent=H.t('Hub','Hub');
- document.getElementById('hbTitle').innerHTML=H.esc(p.titulo[H.lang])+(p.selo?`<small>${H.esc(typeof p.selo==='function'?p.selo():p.selo)}</small>`:'');
+ document.getElementById('hbTitle').innerHTML=H.esc(p.titulo[H.lang])+'';
  document.title=p.titulo[H.lang]+' · Champion Academy';
  const m=document.getElementById('hbMus');m.innerHTML='♪<span class="ml"> '+(H.musicOn?H.t('Música ligada','Music on'):H.t('Música desligada','Music off'))+'</span>';m.title=H.musicOn?H.t('Desligar a música','Turn music off'):H.t('Ligar a música','Turn music on');m.classList.toggle('off',!H.musicOn);
  document.querySelectorAll('#hbLang b').forEach(b=>b.classList.toggle('on',b.dataset.l===H.lang));
  if(p.render)p.render();};
-// Abas do painel do meta (Mais usados · Tier list · Guias)
-H.metaTabs=on=>{const T=[['meta','📊',['Mais usados','Most used']],['tier','🏆',['Tier list','Tier list']],['guia','📖',['Guias','Guides']]];
- return `<nav class="mtabs">${T.map(([k,i,n])=>`<a class="mtab${k===on?' on':''}" href="${BASE}${k}/">${i} ${H.t(n[0],n[1])}</a>`).join('')}</nav>`;};
+// Abas do painel do meta: Mais usados, Tier list, Guias
+H.metaTabs=on=>{const T=[['meta',['Mais usados','Most used']],['tier',['Tier list','Tier list']],['guia',['Guias','Guides']]];
+ return `<nav class="mtabs">${T.map(([k,n])=>`<a class="mtab${k===on?' on':''}" href="${BASE}${k}/">${H.t(n[0],n[1])}</a>`).join('')}</nav>`;};
 })();

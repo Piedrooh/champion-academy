@@ -1,82 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Regras da temporada · Champion Academy</title>
-<meta name="description" content="A regulação que vale agora no Pokémon Champions VGC: formato, cláusulas, tempos, datas e o que mudou. Atualiza sozinho quando sai regulação nova.">
-<meta name="theme-color" content="#0b1033">
-<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="../hub/hub.css?v=3">
-<style>
-.hero{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:24px 26px}
-.hero .k{font:800 13px/1 Nunito,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--cyan)}
-.hero h2{display:block;margin:8px 0 6px;font-size:clamp(34px,5vw,58px)}
-.hero h2::before{display:none}
-.hero h2 em{font-style:inherit;color:var(--lime);white-space:nowrap}
-.hero p{margin:0;max-width:640px;font-weight:700}
-.days{text-align:center;padding:14px 22px;border-radius:18px;background:rgba(212,232,58,.1);border:1px solid rgba(212,232,58,.45)}
-.days b{display:block;font:800 italic 56px/1 Saira,sans-serif;color:var(--lime)}
-.days span{font-weight:800;color:var(--muted)}
-.prog{grid-column:1/-1}
-.prog .bar{height:12px}
-.prog .ends{display:flex;justify-content:space-between;font-weight:800;font-size:14px;margin-top:6px;color:var(--muted)}
-.alert{margin:14px 0 0;padding:14px 18px;border-radius:14px;font-weight:800;border:1px solid var(--cyan);background:rgba(56,225,255,.1)}
-.alert.warn{border-color:var(--lime);background:rgba(212,232,58,.1)}
-.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.rule{padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
-.rule i{display:inline-flex;align-items:center;justify-content:center;min-width:52px;height:38px;padding:0 10px;border-radius:12px;background:var(--violet);font:800 italic 17px/1 Saira,sans-serif;font-style:normal;margin-bottom:10px}
-.rule b{display:block;font:800 17px/1.2 Nunito,sans-serif;margin-bottom:4px}
-.rule span{color:var(--muted);font-weight:700;font-size:14px}
-.timers{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.timer{padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line);text-align:center}
-.timer b{display:block;font:800 italic 38px/1 Saira,sans-serif;color:var(--cyan)}
-.timer span{font-weight:800;color:var(--muted)}
-.news{margin:0;padding:0;list-style:none;display:grid;gap:10px}
-.news li{padding:14px 16px 14px 46px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-weight:700;position:relative}
-.news li::before{content:"NOVO";position:absolute;left:10px;top:15px;font:900 9px/1 Nunito,sans-serif;background:var(--lime);color:var(--navy);padding:3px 4px;border-radius:5px;transform:rotate(-8deg)}
-.tl{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px}
-.seg{padding:14px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-weight:700;font-size:14px}
-.seg b{display:block;font:800 italic 24px/1 Saira,sans-serif;margin-bottom:4px}
-.seg.now{background:linear-gradient(#ecf88f,var(--lime));color:var(--navy);border-color:#fff}
-.seg.past{opacity:.55}
-.seg.next{border-style:dashed;border-color:var(--cyan)}
-.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-@media (max-width:900px){.rules,.timers{grid-template-columns:1fr 1fr}.tl{grid-auto-flow:row}}
-@media (max-width:560px){.hero{grid-template-columns:1fr;padding:18px}.hero h2{font-size:34px}.days{display:flex;align-items:center;justify-content:center;gap:12px;padding:10px}.days b{font-size:40px;display:inline}.rule{padding:12px}.rule b{font-size:15px}.timer b{font-size:30px}}
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="../arena/#regras">
+<meta http-equiv="refresh" content="0;url=../arena/#regras">
+<script>location.replace('../arena/#regras');</script>
 </head>
-<body>
-<main id="main"><p class="muted">…</p></main>
-<script src="../hub/hub.js?v=4"></script>
-<script>
-(async()=>{
-const H=HUB,$=id=>document.getElementById(id),main=$('main');let R=null,SS={};
-H.mount({art:'08-regras',titulo:{pt:'Regras da temporada',en:'Season rules'},selo:()=>R?('Regulation '+R.atual.nome):'',render:draw});
-try{[R,SS]=await Promise.all([H.json('regras.json'),H.status()]);}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar as regras agora.','Could not load the rules right now.')}</div>`;return;}
-const day=s=>new Date(s+'T12:00:00');
-function draw(){if(!R)return;const a=R.atual,hoje=new Date();
- const tot=(day(a.fim)-day(a.inicio))/864e5, foi=Math.min(tot,Math.max(0,(hoje-day(a.inicio))/864e5)), faltam=Math.max(0,Math.ceil((day(a.fim)-hoje)/864e5));
- const L=x=>x?(x[H.lang]||x.pt):'';
- const seg=s=>{const st=day(s.fim)<hoje?'past':day(s.inicio)>hoje?'next':'now';return `<div class="seg ${st}"><b>${H.esc(s.nome)}</b>${H.date(s.inicio,{day:'2-digit',month:'short'})} → ${H.date(s.fim,{day:'2-digit',month:'short',year:'numeric'})}${st==='now'?`<br>${H.t('valendo agora','in force now')}`:st==='next'?`<br>${H.t('próxima','next')}`:''}</div>`;};
- main.innerHTML=`<p class="lead"><span class="live">${H.t('Atualiza sozinho quando sai regulação nova','Updates itself when a new regulation comes out')}</span><span>${H.t('Conferido','Checked')} ${H.ago(SS.conferidoEm||R.geradoEm)}</span></p>
- <section class="card hero"><div><div class="k">Pokémon Champions · VGC</div><h2>Regulation Set <em>${H.esc(a.nome)}</em></h2><p>${H.esc(L(a.resumo))}</p></div>
-  <div class="days"><b>${faltam}</b><span>${H.t(faltam===1?'dia restante':'dias restantes',faltam===1?'day left':'days left')}</span></div>
-  <div class="prog"><div class="bar"><i style="width:${(foi/tot*100).toFixed(1)}%"></i></div><div class="ends"><span>${H.t('Começou','Started')} ${H.date(a.inicio)}</span><span>${H.t('Termina','Ends')} ${H.date(a.fim)}</span></div></div></section>
- ${a.revisar?`<div class="alert warn">${H.t('Saiu regulação nova! As datas já estão certas; os detalhes abaixo estão sendo revisados. Confira a fonte oficial no link do fim da página.','A new regulation is out! The dates are already right; the details below are being reviewed. Check the official source linked at the bottom.')}</div>`:''}
- ${R.proxima?`<div class="alert">${H.t('Próxima regulação','Next regulation')}: <b>${H.esc(R.proxima.nome)}</b> ${H.t('começa em','starts on')} ${H.date(R.proxima.inicio)}.</div>`:''}
- <h2>${H.t('Como funciona','How it works')}</h2>
- <div class="rules">${(a.regras||[]).map(r=>`<div class="rule"><i>${H.esc(r.icone.toUpperCase())}</i><b>${H.esc(L(r)[0])}</b><span>${H.esc(L(r)[1])}</span></div>`).join('')}</div>
- <h2>${H.t('Relógios da partida','Match timers')}</h2>
- <div class="timers">${(a.tempos||[]).map(t=>`<div class="timer"><b>${H.esc(t.valor)}</b><span>${H.esc(L(t))}</span></div>`).join('')}</div>
- ${(a.novidades||[]).length?`<h2>${H.t('O que mudou nesta regulação','What changed in this regulation')}</h2><ul class="news">${a.novidades.map(n=>`<li>${H.esc(L(n))}</li>`).join('')}</ul>`:''}
- <h2>${H.t('Linha do tempo das regulações','Regulation timeline')}</h2>
- <div class="tl">${[...(R.temporadas||[]),...(R.proxima&&!(R.temporadas||[]).find(s=>s.nome===R.proxima.nome)?[R.proxima]:[])].map(seg).join('')}</div>
- <div class="links"><a class="btn" href="${H.esc(R.fonte)}" target="_blank" rel="noopener">${H.t('Lista completa de Pokémon liberados','Full list of allowed Pokémon')} ↗</a><a class="btn ghost" href="../meta/">${H.t('Ver quem domina esta regulação','See who rules this regulation')} →</a></div>
- <p class="foot">${H.t('Fonte: Victory Road (regulamentos oficiais do Pokémon Champions). Formato no Showdown','Source: Victory Road (official Pokémon Champions regulations). Showdown format')}: <code>${H.esc(R.formatoShowdown)}</code></p>`;
-}
-H.render();
-})();
-</script>
-</body>
+<body><p><a href="../arena/#regras">Regras da temporada</a></p></body>
 </html>
