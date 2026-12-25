@@ -54,6 +54,8 @@ H.render=()=>{const p=H.page;document.documentElement.lang=H.lang==='pt'?'pt-BR'
  document.querySelectorAll('#hbLang b').forEach(b=>b.classList.toggle('on',b.dataset.l===H.lang));
  if(p.render)p.render();};
 // Abas do painel do meta: Mais usados, Tier list, Guias
+// Guarda o site no aparelho para funcionar sem internet (sw.js)
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register(BASE+'sw.js').then(r=>{const w=navigator.serviceWorker.controller||r.active;if(w)w.postMessage({tipo:'encher'});}).catch(()=>{});});
 H.metaTabs=on=>{const T=[['meta',['Mais usados','Most used']],['tier',['Tier list','Tier list']],['guia',['Guias','Guides']]];
  return `<nav class="mtabs">${T.map(([k,n])=>`<a class="mtab${k===on?' on':''}" href="${BASE}${k}/">${H.t(n[0],n[1])}</a>`).join('')}</nav>`;};
 })();

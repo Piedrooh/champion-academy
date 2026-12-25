@@ -134,6 +134,8 @@ addEventListener('resize',fit);fit();
 setArt('01-hub-principal');render();
 document.addEventListener('visibilitychange',()=>{if(document.hidden)audio.pause();else if(started)playMusic();});
 }
+
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').then(r=>{const w=navigator.serviceWorker.controller||r.active;if(w)w.postMessage({tipo:'encher'});}).catch(()=>{});});
 </script>
 </body>
 </html>

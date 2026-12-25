@@ -27,7 +27,7 @@ main img{width:100%;max-width:860px;height:auto;aspect-ratio:993/1404;background
 @media(min-width:900px){.wrap{grid-template-columns:300px minmax(0,1fr)}nav{position:sticky;top:0;height:100vh;overflow:auto;border-bottom:0;border-right:1px solid var(--line);padding-bottom:64px}nav details summary{display:none}main{padding:24px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style></head><body>
-<header><div class="brand"><h1><picture><source srcset="../logo.webp" type="image/webp"><img class="logoimg" src="../logo.png" alt="Champions Academy VGC" width="926" height="438"></picture></h1><div><p id="sub">Do zero ao Master Ball · Pokémon Champions · narrado por Piedro</p></div></div><div class="acts"><button class="btn lang" id="lang" type="button" title="Change language">EN<span class="lname"> · English</span></button><a class="btn" id="back" href="../">← Hub</a><a class="btn" id="dl" href="champions-academy-vgc.pdf" download>Baixar PDF</a><span class="tag" id="tag">Edição de dezembro de 2026 · 80 páginas</span></div></header>
+<header><div class="brand"><h1><picture><source srcset="../logo.webp" type="image/webp"><img class="logoimg" src="../logo.png" alt="Champions Academy VGC" width="926" height="438"></picture></h1><div><p id="sub">Do zero ao Master Ball · Pokémon Champions · narrado por Piedro</p></div></div><div class="acts"><button class="btn lang" id="lang" type="button" title="Change language">EN<span class="lname"> · English</span></button><a class="btn" id="back" href="../">← Hub</a><a class="btn" id="dl" href="champions-academy-vgc.pdf" download>Baixar PDF</a><button class="btn" id="off" type="button" hidden></button><span class="tag" id="tag">Edição de dezembro de 2026 · 80 páginas</span></div></header>
 <div class="wrap"><nav><details id="dt" open><summary id="sum">Sumário</summary><ol id="toc"></ol></details></nav>
 <main id="pages"><p class="note" id="note">Role para ler. O sumário leva direto a cada módulo e capítulo.</p></main></div>
 <script>
@@ -44,6 +44,18 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 document.getElementById('toc').innerHTML=D.toc.map(e=>`<li><a class="${e.l===0?'m':''}" href="#p${e.p}" data-p="${e.p}"><span>${esc(e.t)}</span><span>${e.p}</span></a></li>`).join('');
 const pad=n=>String(n).padStart(2,'0');
 document.getElementById('pages').insertAdjacentHTML('beforeend',Array.from({length:D.n},(_,i)=>`<img id="p${i+1}" src="${D.pg}/860/${pad(i+1)}.webp" srcset="${[720,860,1080,1290,1720].map(w=>`${D.pg}/${w}/${pad(i+1)}.webp ${w}w`).join(', ')}" sizes="(min-width:900px) min(860px, calc(min(100vw, 1240px) - 349px)), min(860px, calc(100vw - 24px))" alt="${esc(D.alt.replace('{n}',i+1))}" loading="${i<3?'eager':'lazy'}" width="993" height="1404">`).join(''));
+// Guardar o Manual no aparelho para ler sem internet (o resto do site já fica guardado sozinho)
+{const b=document.getElementById('off'),T=LANG==='en'?{dl:'Save for offline',ok:'Saved for offline',ing:'Saving',err:'Could not save. Try again with internet.',sem:'You are offline and this manual has not been saved on this device yet. Open it once with internet and press "Save for offline".'}:{dl:'Baixar para usar offline',ok:'Disponível offline',ing:'Baixando',err:'Não deu pra baixar. Tente de novo com internet.',sem:'Você está sem internet e este manual ainda não foi guardado neste aparelho. Abra com internet e aperte "Baixar para usar offline".'};
+ if('caches' in window&&'serviceWorker' in navigator){
+  const C='ca-manual-v1',abs=x=>new URL(x,location.href).href,pd=n=>String(n).padStart(2,'0');
+  const lista=()=>['index.html','pdfjs/pdf.min.mjs','pdfjs/pdf.worker.min.mjs',D.pdf,...Array.from({length:D.n},(_,i)=>`${D.pg}/860/${pd(i+1)}.webp`)].map(abs);
+  const marca=()=>{b.textContent=T.ok;b.disabled=true;b.hidden=false;};
+  caches.open(C).then(c=>c.match(abs(D.pdf))).then(r=>{if(r)marca();else{b.textContent=T.dl;b.hidden=false;if(!navigator.onLine)document.getElementById('note').textContent=T.sem;}}).catch(()=>{});
+  b.onclick=async()=>{b.disabled=true;const L=lista();let n=0;b.textContent=`${T.ing} 0%`;
+   try{const c=await caches.open(C);for(let i=0;i<L.length;i+=6){await Promise.all(L.slice(i,i+6).map(async u=>{if(!(await c.match(u))){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(u);await c.put(u,r);}n++;b.textContent=`${T.ing} ${Math.round(n/L.length*100)}%`;}));}marca();}
+   catch(e){b.disabled=false;b.textContent=T.dl;document.getElementById('note').textContent=T.err;}};
+  navigator.serviceWorker.register('../sw.js').then(r=>{const w=navigator.serviceWorker.controller||r.active;if(w)w.postMessage({tipo:'encher'});}).catch(()=>{});
+ }}
 const dt=document.getElementById('dt');
 const mq=matchMedia('(max-width:899px)');
 const setOpen=()=>{dt.open=!mq.matches};setOpen();mq.addEventListener('change',setOpen);

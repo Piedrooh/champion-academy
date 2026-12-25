@@ -1,0 +1,15 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>teste offline</title></head>
+<body style="font:16px sans-serif;background:#111;color:#eee;padding:20px">
+<button id="on">Simular offline 4 min</button> <button id="off">Parar</button> <button id="st">Status</button> <button id="en">Encher agora</button>
+<pre id="o">…</pre>
+<script>
+const o=document.getElementById('o');
+navigator.serviceWorker.register('sw.js');
+navigator.serviceWorker.addEventListener('message',e=>o.textContent=JSON.stringify(e.data,null,1));
+const send=m=>navigator.serviceWorker.ready.then(r=>(navigator.serviceWorker.controller||r.active).postMessage(m));
+document.getElementById('on').onclick=()=>{send({tipo:'teste-offline',ms:240000});setTimeout(()=>send({tipo:'status'}),300);};
+document.getElementById('off').onclick=()=>{send({tipo:'teste-offline',ms:0});setTimeout(()=>send({tipo:'status'}),300);};
+document.getElementById('st').onclick=()=>send({tipo:'status'});
+document.getElementById('en').onclick=()=>{send({tipo:'encher'});o.textContent='enchendo…';};
+setTimeout(()=>send({tipo:'status'}),800);
+</script></body></html>

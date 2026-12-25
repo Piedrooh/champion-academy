@@ -823,3 +823,5 @@ async function finish(){
 window.addEventListener('load',()=>{ home(); });
 window.__sim={parseLog,expectedChoices};
 })();
+// Guarda o site no aparelho para funcionar sem internet (sw.js)
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').then(r=>{const w=navigator.serviceWorker.controller||r.active;if(w)w.postMessage({tipo:'encher'});}).catch(()=>{});});

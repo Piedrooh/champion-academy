@@ -23,11 +23,13 @@ jobs:
           node-version: '20'
       - name: Baixar dados (Pikalytics, Limitless, Victory Road)
         run: node scripts/atualizar-dados.mjs
+      - name: Atualizar a lista do modo offline
+        run: node scripts/gerar-lista-offline.mjs
       - name: Publicar se mudou
         run: |
           git config user.name "champion-academy-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/meta.json data/times.json data/regras.json data/status.json data/tier.json data/tier-historico.json data/guias.json data/torneios.json data/noticias.json data/ladder.json
+          git add data/meta.json data/times.json data/regras.json data/status.json data/tier.json data/tier-historico.json data/guias.json data/torneios.json data/noticias.json data/ladder.json sw-arquivos.json
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "Dados do meta atualizados ($(date -u +%Y-%m-%d))"
           git pull --rebase -q
