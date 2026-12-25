@@ -15,8 +15,6 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
 self.addEventListener('message', e => {
   const d = e.data || {};
   if(d.tipo === 'encher') e.waitUntil((d.forcar ? encher() : encherSePreciso()).catch(() => {}));
-  if(d.tipo === 'teste-offline') testeAte = Date.now() + (d.ms || 0); // TESTE TEMPORÁRIO
-  if(d.tipo === 'status') e.waitUntil(status().then(x => e.source && e.source.postMessage(x)));
 });
 
 // ---------- guardar a lista ----------
@@ -54,13 +52,10 @@ self.addEventListener('fetch', e => {
   e.respondWith(site(req));
 });
 
-let testeAte = 0; // TESTE TEMPORÁRIO
-async function status(){ const out = {}; for(const k of [CORE, MAN]) out[k] = (await (await caches.open(k)).keys()).length; out.quando = await lerInfo('quando'); out.teste = testeAte > Date.now(); return out; }
 async function site(req){
   const chave = semBusca(req.url), p = chave.slice(BASE.length);
   const faixa = req.headers.has('range');
   try{
-    if(testeAte > Date.now()) throw new Error('teste offline');
     const res = await fetch(req);
     if(res.ok && res.status === 200 && !faixa && res.type === 'basic'){
       if(!ehManualPesado(p)) (await caches.open(CORE)).put(chave, res.clone());
