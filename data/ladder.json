@@ -175,15 +175,6 @@
   },
   {
    "pos": 20,
-   "nome": "vgcltmdojifijod",
-   "w": 92,
-   "l": 42,
-   "gxe": 77.5,
-   "elo": 1767,
-   "glicko": 1734
-  },
-  {
-   "pos": 21,
    "nome": "vgcltmdpanic",
    "w": 60,
    "l": 22,
@@ -192,7 +183,7 @@
    "glicko": 1735
   },
   {
-   "pos": 22,
+   "pos": 21,
    "nome": "slayer2239",
    "w": 190,
    "l": 122,
@@ -201,13 +192,22 @@
    "glicko": 1704
   },
   {
-   "pos": 23,
+   "pos": 22,
    "nome": "roxtiger",
    "w": 106,
    "l": 37,
    "gxe": 76.5,
    "elo": 1754,
    "glicko": 1723
+  },
+  {
+   "pos": 23,
+   "nome": "ulps",
+   "w": 492,
+   "l": 352,
+   "gxe": 73.1,
+   "elo": 1747,
+   "glicko": 1689
   },
   {
    "pos": 24,
@@ -229,6 +229,15 @@
   },
   {
    "pos": 26,
+   "nome": "lastrestort",
+   "w": 66,
+   "l": 27,
+   "gxe": 77.5,
+   "elo": 1741,
+   "glicko": 1734
+  },
+  {
+   "pos": 27,
    "nome": "yuikw",
    "w": 170,
    "l": 112,
@@ -237,7 +246,7 @@
    "glicko": 1692
   },
   {
-   "pos": 27,
+   "pos": 28,
    "nome": "floatzelon",
    "w": 197,
    "l": 163,
@@ -246,7 +255,16 @@
    "glicko": 1628
   },
   {
-   "pos": 28,
+   "pos": 29,
+   "nome": "nickimirai",
+   "w": 72,
+   "l": 34,
+   "gxe": 75,
+   "elo": 1734,
+   "glicko": 1708
+  },
+  {
+   "pos": 30,
    "nome": "pecurto23",
    "w": 92,
    "l": 47,
@@ -255,7 +273,7 @@
    "glicko": 1725
   },
   {
-   "pos": 29,
+   "pos": 31,
    "nome": "kennyluong",
    "w": 88,
    "l": 48,
@@ -264,7 +282,7 @@
    "glicko": 1686
   },
   {
-   "pos": 30,
+   "pos": 32,
    "nome": "wiloma",
    "w": 96,
    "l": 41,
@@ -273,7 +291,7 @@
    "glicko": 1749
   },
   {
-   "pos": 31,
+   "pos": 33,
    "nome": "beerscriteria",
    "w": 226,
    "l": 150,
@@ -282,7 +300,16 @@
    "glicko": 1693
   },
   {
-   "pos": 32,
+   "pos": 34,
+   "nome": "mastermind212",
+   "w": 133,
+   "l": 82,
+   "gxe": 72.9,
+   "elo": 1729,
+   "glicko": 1686
+  },
+  {
+   "pos": 35,
    "nome": "vgcltmdswm",
    "w": 72,
    "l": 23,
@@ -291,7 +318,7 @@
    "glicko": 1772
   },
   {
-   "pos": 33,
+   "pos": 36,
    "nome": "ruinedroads",
    "w": 203,
    "l": 135,
@@ -300,7 +327,7 @@
    "glicko": 1684
   },
   {
-   "pos": 34,
+   "pos": 37,
    "nome": "ventoluce",
    "w": 46,
    "l": 10,
@@ -309,7 +336,7 @@
    "glicko": 1784
   },
   {
-   "pos": 35,
+   "pos": 38,
    "nome": "gruntildavgc",
    "w": 127,
    "l": 69,
@@ -318,7 +345,7 @@
    "glicko": 1721
   },
   {
-   "pos": 36,
+   "pos": 39,
    "nome": "pikachooni",
    "w": 70,
    "l": 30,
@@ -327,16 +354,7 @@
    "glicko": 1709
   },
   {
-   "pos": 37,
-   "nome": "nickimirai",
-   "w": 71,
-   "l": 34,
-   "gxe": 74.8,
-   "elo": 1719,
-   "glicko": 1705
-  },
-  {
-   "pos": 38,
+   "pos": 40,
    "nome": "vgcltmdspyansym",
    "w": 6,
    "l": 3,
@@ -345,7 +363,16 @@
    "glicko": 1710
   },
   {
-   "pos": 39,
+   "pos": 41,
+   "nome": "wh4teva",
+   "w": 331,
+   "l": 261,
+   "gxe": 70.4,
+   "elo": 1717,
+   "glicko": 1663
+  },
+  {
+   "pos": 42,
    "nome": "doofan",
    "w": 52,
    "l": 18,
@@ -354,7 +381,7 @@
    "glicko": 1724
   },
   {
-   "pos": 40,
+   "pos": 43,
    "nome": "vgcltmddondozo",
    "w": 90,
    "l": 42,
@@ -363,16 +390,16 @@
    "glicko": 1726
   },
   {
-   "pos": 41,
-   "nome": "lastrestort",
-   "w": 62,
-   "l": 26,
-   "gxe": 76.7,
-   "elo": 1715,
-   "glicko": 1725
+   "pos": 44,
+   "nome": "megamancerob",
+   "w": 69,
+   "l": 29,
+   "gxe": 76.9,
+   "elo": 1713,
+   "glicko": 1728
   },
   {
-   "pos": 42,
+   "pos": 45,
    "nome": "zerotooneaqours",
    "w": 121,
    "l": 67,
@@ -381,7 +408,7 @@
    "glicko": 1706
   },
   {
-   "pos": 43,
+   "pos": 46,
    "nome": "furiabifronte",
    "w": 105,
    "l": 54,
@@ -390,7 +417,7 @@
    "glicko": 1714
   },
   {
-   "pos": 44,
+   "pos": 47,
    "nome": "tttx",
    "w": 300,
    "l": 231,
@@ -399,7 +426,7 @@
    "glicko": 1658
   },
   {
-   "pos": 45,
+   "pos": 48,
    "nome": "ido1234567890",
    "w": 136,
    "l": 75,
@@ -408,7 +435,7 @@
    "glicko": 1717
   },
   {
-   "pos": 46,
+   "pos": 49,
    "nome": "norockslide",
    "w": 72,
    "l": 33,
@@ -417,16 +444,16 @@
    "glicko": 1725
   },
   {
-   "pos": 47,
-   "nome": "tmrsk",
-   "w": 84,
-   "l": 46,
-   "gxe": 68.6,
-   "elo": 1709,
-   "glicko": 1648
+   "pos": 50,
+   "nome": "thetinggoesbrrr",
+   "w": 62,
+   "l": 24,
+   "gxe": 77.9,
+   "elo": 1710,
+   "glicko": 1738
   },
   {
-   "pos": 48,
+   "pos": 51,
    "nome": "kooluve",
    "w": 315,
    "l": 227,
@@ -435,16 +462,7 @@
    "glicko": 1681
   },
   {
-   "pos": 49,
-   "nome": "thetinggoesbrrr",
-   "w": 60,
-   "l": 23,
-   "gxe": 77.8,
-   "elo": 1707,
-   "glicko": 1737
-  },
-  {
-   "pos": 50,
+   "pos": 52,
    "nome": "vgcltmdmli392",
    "w": 150,
    "l": 102,
@@ -453,16 +471,7 @@
    "glicko": 1711
   },
   {
-   "pos": 51,
-   "nome": "kkkkmmmmyyyy",
-   "w": 230,
-   "l": 175,
-   "gxe": 68.7,
-   "elo": 1706,
-   "glicko": 1648
-  },
-  {
-   "pos": 52,
+   "pos": 53,
    "nome": "pokechan1109",
    "w": 156,
    "l": 102,
@@ -471,7 +480,16 @@
    "glicko": 1670
   },
   {
-   "pos": 53,
+   "pos": 54,
+   "nome": "luca8",
+   "w": 163,
+   "l": 122,
+   "gxe": 70,
+   "elo": 1703,
+   "glicko": 1660
+  },
+  {
+   "pos": 55,
    "nome": "furiabifront",
    "w": 80,
    "l": 37,
@@ -480,7 +498,7 @@
    "glicko": 1736
   },
   {
-   "pos": 54,
+   "pos": 56,
    "nome": "roseliasayo",
    "w": 151,
    "l": 85,
@@ -489,7 +507,7 @@
    "glicko": 1695
   },
   {
-   "pos": 55,
+   "pos": 57,
    "nome": "salamance69",
    "w": 110,
    "l": 68,
@@ -498,7 +516,7 @@
    "glicko": 1666
   },
   {
-   "pos": 56,
+   "pos": 58,
    "nome": "guidinglands",
    "w": 148,
    "l": 98,
@@ -507,7 +525,7 @@
    "glicko": 1681
   },
   {
-   "pos": 57,
+   "pos": 59,
    "nome": "slfjfjfjfff",
    "w": 1,
    "l": 0,
@@ -516,7 +534,7 @@
    "glicko": 1629
   },
   {
-   "pos": 58,
+   "pos": 60,
    "nome": "therazer456",
    "w": 97,
    "l": 38,
@@ -525,7 +543,7 @@
    "glicko": 1754
   },
   {
-   "pos": 59,
+   "pos": 61,
    "nome": "pansiming",
    "w": 67,
    "l": 36,
@@ -534,7 +552,7 @@
    "glicko": 1687
   },
   {
-   "pos": 60,
+   "pos": 62,
    "nome": "qlsf",
    "w": 204,
    "l": 141,
@@ -543,7 +561,7 @@
    "glicko": 1680
   },
   {
-   "pos": 61,
+   "pos": 63,
    "nome": "blacklion55",
    "w": 45,
    "l": 13,
@@ -552,7 +570,7 @@
    "glicko": 1748
   },
   {
-   "pos": 62,
+   "pos": 64,
    "nome": "improbableblob",
    "w": 151,
    "l": 111,
@@ -561,7 +579,7 @@
    "glicko": 1647
   },
   {
-   "pos": 63,
+   "pos": 65,
    "nome": "tausendwandler",
    "w": 96,
    "l": 46,
@@ -570,7 +588,7 @@
    "glicko": 1716
   },
   {
-   "pos": 64,
+   "pos": 66,
    "nome": "daoudlahouiss",
    "w": 77,
    "l": 39,
@@ -579,31 +597,13 @@
    "glicko": 1691
   },
   {
-   "pos": 65,
-   "nome": "nigelthedog",
-   "w": 85,
-   "l": 46,
-   "gxe": 74.8,
-   "elo": 1695,
-   "glicko": 1705
-  },
-  {
-   "pos": 66,
-   "nome": "wh4teva",
-   "w": 330,
-   "l": 261,
-   "gxe": 70.1,
-   "elo": 1694,
-   "glicko": 1661
-  },
-  {
    "pos": 67,
-   "nome": "megamancerob",
-   "w": 68,
-   "l": 29,
-   "gxe": 76.5,
-   "elo": 1693,
-   "glicko": 1723
+   "nome": "singdasong",
+   "w": 70,
+   "l": 33,
+   "gxe": 74.9,
+   "elo": 1694,
+   "glicko": 1706
   },
   {
    "pos": 68,
@@ -670,6 +670,15 @@
   },
   {
    "pos": 75,
+   "nome": "nigelthedog",
+   "w": 87,
+   "l": 47,
+   "gxe": 75,
+   "elo": 1691,
+   "glicko": 1708
+  },
+  {
+   "pos": 76,
    "nome": "chernaovtsa",
    "w": 50,
    "l": 17,
@@ -678,7 +687,7 @@
    "glicko": 1726
   },
   {
-   "pos": 76,
+   "pos": 77,
    "nome": "unstylishharry",
    "w": 51,
    "l": 22,
@@ -687,7 +696,16 @@
    "glicko": 1739
   },
   {
-   "pos": 77,
+   "pos": 78,
+   "nome": "tradersjoe",
+   "w": 238,
+   "l": 187,
+   "gxe": 67.4,
+   "elo": 1689,
+   "glicko": 1637
+  },
+  {
+   "pos": 79,
    "nome": "vgcltmdsmartyf",
    "w": 131,
    "l": 65,
@@ -696,7 +714,7 @@
    "glicko": 1731
   },
   {
-   "pos": 78,
+   "pos": 80,
    "nome": "roderickve",
    "w": 57,
    "l": 23,
@@ -705,7 +723,7 @@
    "glicko": 1715
   },
   {
-   "pos": 79,
+   "pos": 81,
    "nome": "senzumihere",
    "w": 86,
    "l": 47,
@@ -714,7 +732,7 @@
    "glicko": 1701
   },
   {
-   "pos": 80,
+   "pos": 82,
    "nome": "bigbigotes",
    "w": 145,
    "l": 105,
@@ -723,7 +741,7 @@
    "glicko": 1635
   },
   {
-   "pos": 81,
+   "pos": 83,
    "nome": "newvgcbotdropped",
    "w": 93,
    "l": 45,
@@ -732,16 +750,7 @@
    "glicko": 1729
   },
   {
-   "pos": 82,
-   "nome": "mastermind212",
-   "w": 127,
-   "l": 80,
-   "gxe": 72.3,
-   "elo": 1685,
-   "glicko": 1680
-  },
-  {
-   "pos": 83,
+   "pos": 84,
    "nome": "tpoket",
    "w": 56,
    "l": 23,
@@ -750,7 +759,16 @@
    "glicko": 1718
   },
   {
-   "pos": 84,
+   "pos": 85,
+   "nome": "kamiltas",
+   "w": 162,
+   "l": 117,
+   "gxe": 69.7,
+   "elo": 1684,
+   "glicko": 1657
+  },
+  {
+   "pos": 86,
    "nome": "superkazuhiro",
    "w": 71,
    "l": 34,
@@ -759,7 +777,7 @@
    "glicko": 1730
   },
   {
-   "pos": 85,
+   "pos": 87,
    "nome": "tortapoundervgc",
    "w": 159,
    "l": 106,
@@ -768,7 +786,7 @@
    "glicko": 1685
   },
   {
-   "pos": 86,
+   "pos": 88,
    "nome": "vgcltmdgrok",
    "w": 119,
    "l": 72,
@@ -777,7 +795,16 @@
    "glicko": 1712
   },
   {
-   "pos": 87,
+   "pos": 89,
+   "nome": "xxxinnovationxxx",
+   "w": 830,
+   "l": 544,
+   "gxe": 75.9,
+   "elo": 1683,
+   "glicko": 1716
+  },
+  {
+   "pos": 90,
    "nome": "withtomorrow",
    "w": 58,
    "l": 28,
@@ -786,7 +813,7 @@
    "glicko": 1694
   },
   {
-   "pos": 88,
+   "pos": 91,
    "nome": "pleazhelpmeee",
    "w": 67,
    "l": 30,
@@ -795,7 +822,7 @@
    "glicko": 1726
   },
   {
-   "pos": 89,
+   "pos": 92,
    "nome": "vgcltmdbored",
    "w": 105,
    "l": 52,
@@ -804,7 +831,7 @@
    "glicko": 1733
   },
   {
-   "pos": 90,
+   "pos": 93,
    "nome": "z2rnewplayer",
    "w": 119,
    "l": 80,
@@ -813,16 +840,7 @@
    "glicko": 1669
   },
   {
-   "pos": 91,
-   "nome": "xxxinnovationxxx",
-   "w": 828,
-   "l": 543,
-   "gxe": 75.8,
-   "elo": 1678,
-   "glicko": 1715
-  },
-  {
-   "pos": 92,
+   "pos": 94,
    "nome": "queengambitvgc",
    "w": 118,
    "l": 58,
@@ -831,7 +849,7 @@
    "glicko": 1724
   },
   {
-   "pos": 93,
+   "pos": 95,
    "nome": "louresshopping",
    "w": 66,
    "l": 29,
@@ -840,31 +858,13 @@
    "glicko": 1724
   },
   {
-   "pos": 94,
-   "nome": "singdasong",
-   "w": 69,
-   "l": 33,
-   "gxe": 74.5,
-   "elo": 1675,
-   "glicko": 1703
-  },
-  {
-   "pos": 95,
+   "pos": 96,
    "nome": "vgcltmdboring",
    "w": 74,
    "l": 34,
    "gxe": 78.5,
    "elo": 1675,
    "glicko": 1744
-  },
-  {
-   "pos": 96,
-   "nome": "kamiltas",
-   "w": 161,
-   "l": 117,
-   "gxe": 69.5,
-   "elo": 1675,
-   "glicko": 1655
   },
   {
    "pos": 97,
@@ -903,5 +903,5 @@
    "glicko": 1713
   }
  ],
- "geradoEm": "2026-12-24T22:53:17.234Z"
+ "geradoEm": "2026-12-25T05:56:35.465Z"
 }
