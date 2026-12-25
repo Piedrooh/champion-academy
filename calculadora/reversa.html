@@ -58,8 +58,8 @@ addEventListener('error',e=>{const m=document.getElementById('main');if(m&&/…/
 addEventListener('unhandledrejection',e=>{const m=document.getElementById('main');if(m&&/…/.test(m.textContent))m.innerHTML='<div class="card">Erro: '+String(e.reason&&e.reason.stack||e.reason).replace(/</g,'&lt;')+'</div>';});
 (async()=>{
 const H=HUB,V=VGC,$=id=>document.getElementById(id),main=$('main');
-H.mount({art:'07-calculadora',titulo:{pt:'Calculadora reversa',en:'Reverse calculator'},selo:()=>H.t('Quanto de stat point você precisa','How many stat points you need'),render:()=>{if(M)draw();}});
 let E,M;
+H.mount({art:'07-calculadora',titulo:{pt:'Calculadora reversa',en:'Reverse calculator'},selo:()=>H.t('Quanto de stat point você precisa','How many stat points you need'),render:()=>{if(M)draw();}});
 try{[E,M]=await Promise.all([H.especies(),H.json('meta.json')]);}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os dados agora.','Could not load the data right now.')}</div>`;return;}
 V.init({calc:window.calc,E,M});
 const ST=['hp','atk','def','spa','spd','spe'];
