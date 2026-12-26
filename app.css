@@ -503,3 +503,31 @@ body.touring .side .piedro{z-index:61}
   body.touring .piedro .say{max-height:24vh;overflow:auto}
   body.touring .tour .in{max-height:calc(100vh - 230px);max-height:calc(100dvh - 230px)}
 }
+
+/* ===== Padrão visual do site (DESIGN.md): tela inicial da Academia e botões.
+   A batalha (campo, barras de PS, golpes) mantém o visual do jogo. ===== */
+body{background:var(--navy);color:var(--fg-1);font-family:var(--f-text)}
+.topbar .sub{color:var(--fg-2);font:700 var(--t-foot)/var(--lh-foot) var(--f-text);text-transform:none;letter-spacing:0}
+.btn,.btn.small{clip-path:none;border-radius:var(--r-pill);min-height:var(--hit);padding:0 var(--s-5);font:800 var(--t-sub)/1 var(--f-text);letter-spacing:0;text-transform:none;font-style:normal;box-shadow:none;transform:none;display:inline-flex;align-items:center;justify-content:center;gap:var(--s-2)}
+.btn{background:var(--fill);color:var(--fg-1);border:1px solid var(--fill-line)}
+.btn:hover{background:var(--fill-hover)}
+.btn.lime{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.btn.lime:hover{filter:brightness(1.06)}
+.btn.ghost{background:var(--fill);color:var(--fg-1);border:1px solid var(--fill-line);box-shadow:none}
+.hero{clip-path:none;border-radius:var(--r-l);background:var(--surface);border:1px solid var(--line);box-shadow:none;padding:var(--s-5) var(--s-5) 0;gap:var(--s-5)}
+.hero::after{display:none}
+.hero .kick{clip-path:none;border-radius:var(--r-pill);background:var(--fill);color:var(--accent);font:800 var(--t-caption)/var(--lh-caption) var(--f-text);letter-spacing:.04em;padding:var(--s-1) var(--s-3)}
+.hero h1{font:800 italic var(--t-title1)/var(--lh-title1) var(--f-display);text-transform:none;color:var(--fg-1);margin:var(--s-2) 0}
+.hero h1 em{color:var(--accent);font-style:inherit}
+.hero p{color:var(--fg-2);font:400 var(--t-callout)/var(--lh-callout) var(--f-text);max-width:70ch}
+.cards{gap:var(--s-4)}
+.card{clip-path:none;border-radius:var(--r-l);background:var(--surface);border:1px solid var(--line);box-shadow:none;color:var(--fg-1);padding:var(--s-4);gap:var(--s-3)}
+.card::before,.card::after{display:none}
+.card .lvl{clip-path:none;border-radius:var(--r-pill);background:var(--fill);color:var(--accent);font:800 var(--t-caption)/var(--lh-caption) var(--f-text);letter-spacing:.04em;padding:var(--s-1) var(--s-3)}
+.card h3{font:800 var(--t-headline)/var(--lh-headline) var(--f-text);font-style:normal;text-transform:none;color:var(--fg-1)}
+.card p{color:var(--fg-2);font:400 var(--t-sub)/var(--lh-sub) var(--f-text)}
+.card .mons .vs{color:var(--fg-3)}
+.card .done{color:var(--green);font:800 var(--t-foot)/var(--lh-foot) var(--f-text)}
+.howto{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);color:var(--fg-2);clip-path:none}
+.howto h3,.howto b{color:var(--fg-1)}
+h2.sec,.sec{color:var(--fg-1)}
