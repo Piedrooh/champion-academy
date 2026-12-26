@@ -63,7 +63,7 @@ main{max-width:960px}
  .say{grid-template-columns:56px 1fr;gap:var(--s-3);padding:var(--s-3)}
  .say img{width:56px;height:56px}
  .leg{grid-template-columns:repeat(2,1fr)}.leg .mon img{width:88px;height:88px}
- .reg{grid-template-columns:1fr 1fr}.reg .mon img{width:52px;height:52px}
+ .reg{grid-template-columns:1fr 1fr}.reg .mon:last-child:nth-child(odd){grid-column:1/-1}.reg .mon img{width:52px;height:52px}
  .hp{width:110px}
  .nav{flex-wrap:wrap}.nav .sp{order:-1;flex:1 0 100%;margin:0 0 var(--s-1)}.nav .btn{flex:1}
  .leg .mon:last-child:nth-child(odd){grid-column:1/-1}
