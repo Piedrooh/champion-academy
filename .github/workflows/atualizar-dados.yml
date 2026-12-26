@@ -15,7 +15,7 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,6 +23,22 @@ jobs:
           node-version: '20'
       - name: Baixar dados (Pikalytics, Limitless, Victory Road)
         run: node scripts/atualizar-dados.mjs
+      - name: Recuperar replays já lidos
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: replays-${{ github.run_id }}
+          restore-keys: replays-
+      - name: Ler replays do Showdown (Como jogar de cada time)
+        continue-on-error: true
+        timeout-minutes: 8
+        run: node scripts/replays.mjs
+      - name: Guardar replays lidos
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache
+          key: replays-${{ github.run_id }}
       - name: Copiar os sprites do meta para o site (modo offline)
         run: node scripts/atualizar-sprites.mjs
       - name: Atualizar a lista do modo offline
@@ -31,7 +47,7 @@ jobs:
         run: |
           git config user.name "champion-academy-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/meta.json data/times.json data/regras.json data/status.json data/tier.json data/tier-historico.json data/guias.json data/torneios.json data/noticias.json data/ladder.json data/sprites.json sprites/home sw-arquivos.json
+          git add data/meta.json data/times.json data/regras.json data/status.json data/tier.json data/tier-historico.json data/guias.json data/torneios.json data/noticias.json data/ladder.json data/planos-reais.json data/sprites.json sprites/home sw-arquivos.json
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "Dados do meta atualizados ($(date -u +%Y-%m-%d))"
           git pull --rebase -q

@@ -6,7 +6,7 @@ import {createHash} from 'node:crypto';
 import {join, relative} from 'node:path';
 
 const RAIZ = new URL('..', import.meta.url).pathname;
-const FORA = new Set(['.git', '.github', 'scripts', 'manual', 'node_modules', 'README.md', '.nojekyll', 'sw.js', 'sw-arquivos.json']);
+const FORA = new Set(['.git', '.github', '.cache', '.gitignore', 'scripts', 'manual', 'node_modules', 'README.md', '.nojekyll', 'sw.js', 'sw-arquivos.json']);
 const arquivos = {};
 function anda(dir){
   for(const nome of readdirSync(dir)){
