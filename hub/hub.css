@@ -90,3 +90,4 @@ label{font:700 var(--t-sub)/var(--lh-sub) var(--f-text);color:var(--muted)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media (prefers-contrast:more){:root{--line:rgba(200,190,255,.6);--fg-2:var(--fg-1);--fg-3:var(--fg-1)}}
+main>.card+.card{margin-top:var(--s-4)}
