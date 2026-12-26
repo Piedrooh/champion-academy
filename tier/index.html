@@ -7,39 +7,39 @@
 <meta name="description" content="Tier list S a D de Pokémon Champions VGC, com quem subiu e quem caiu na semana. Atualiza sozinha com o Pikalytics.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="../hub/hub.css?v=5">
+<link rel="stylesheet" href="../hub/hub.css?v=6">
 <style>
-.mvcols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.mvcols h3{margin:0 0 10px;font:800 italic 22px/1 Saira,sans-serif}
-.mvcols .up h3{color:#5ee0a0}.mvcols .dn h3{color:#ff8a8a}
-.mc{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;padding:4px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
-.mc:hover b{color:var(--lime)}
+.mvcols{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-4)}
+.mvcols h3{margin:0 0 var(--s-3);font:800 italic var(--t-title2)/1 var(--f-display)}
+.mvcols .up h3{color:var(--green)}.mvcols .dn h3{color:var(--red)}
+.mc{display:grid;grid-template-columns:52px 1fr auto;gap:var(--s-3);align-items:center;padding:var(--s-1) var(--s-1);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.mc:hover b{color:var(--accent)}
 .mc .spr{width:52px;height:52px}
-.mc b{display:block;font:800 16px/1.1 Nunito,sans-serif}
-.mc small{color:var(--muted);font-weight:700;font-size:12px}
-.mc .st{font:800 italic 20px/1 Saira,sans-serif;text-align:right}
-.mc .st i{display:block;font:700 11px/1.2 Nunito,sans-serif;font-style:normal;color:var(--muted)}
-.up .st{color:#5ee0a0}.dn .st{color:#ff8a8a}
-.tchg{display:inline-flex;gap:3px;align-items:center;margin-left:4px;font:800 11px/1 Nunito,sans-serif;color:var(--muted)}
-.tl{display:inline-grid;place-items:center;border-radius:10px;font:800 italic 1em/1 Saira,sans-serif;color:#0b1033;min-width:1.6em;height:1.6em;padding:0 .2em}
+.mc b{display:block;font:800 var(--t-callout)/1.1 var(--f-text)}
+.mc small{color:var(--muted);font-weight:700;font-size:var(--t-caption)}
+.mc .st{font:800 italic var(--t-title3)/1 var(--f-display);text-align:right}
+.mc .st i{display:block;font:700 var(--t-caption)/1.2 var(--f-text);font-style:normal;color:var(--muted)}
+.up .st{color:var(--green)}.dn .st{color:var(--red)}
+.tchg{display:inline-flex;gap:var(--s-1);align-items:center;margin-left:var(--s-1);font:800 var(--t-caption)/1 var(--f-text);color:var(--muted)}
+.tl{display:inline-grid;place-items:center;border-radius:var(--r-m);font:800 italic 1em/1 var(--f-display);color:#0b1033;min-width:1.6em;height:1.6em;padding:0 .2em}
 .tl.S{background:#ff6b6b}.tl.A{background:#ffb347}.tl.B{background:#d4e83a}.tl.C{background:#5ee0a0}.tl.D{background:#7aa7ff}
-.trow{display:grid;grid-template-columns:86px 1fr;gap:0;margin-bottom:8px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
-.trow>.tl{border-radius:0;height:auto;font-size:44px;min-height:100%}
-.tp{display:grid;grid-template-columns:repeat(auto-fill,minmax(116px,1fr));gap:6px;padding:10px}
-.tc{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 4px 8px;border-radius:12px;text-decoration:none;color:var(--ink);font:800 13px/1.15 Nunito,sans-serif;text-align:center;border:1px solid transparent}
-.tc:hover,.tc:focus-visible{border-color:var(--lime);background:rgba(212,232,58,.08)}
+.trow{display:grid;grid-template-columns:86px 1fr;gap:0;margin-bottom:var(--s-2);border-radius:var(--r-l);overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.trow>.tl{border-radius:0;height:auto;font-size:var(--t-large);min-height:100%}
+.tp{display:grid;grid-template-columns:repeat(auto-fill,minmax(116px,1fr));gap:var(--s-2);padding:var(--s-3)}
+.tc{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px;padding:var(--s-2) var(--s-1) var(--s-2);border-radius:var(--r-m);text-decoration:none;color:var(--ink);font:800 var(--t-foot)/1.15 var(--f-text);text-align:center;border:1px solid transparent}
+.tc:hover,.tc:focus-visible{border-color:var(--accent);background:rgba(212,232,58,.08)}
 .tc .spr{width:64px;height:64px}
-.tc small{color:var(--muted);font-weight:700;font-size:11px;line-height:1.3}
-.tc .ar{position:absolute;top:4px;right:6px;font:800 11px/1 Nunito,sans-serif}
-.tc .ar.u{color:#5ee0a0}.tc .ar.d{color:#ff8a8a}
-.tc .rk{position:absolute;top:4px;left:6px;font:800 italic 12px/1 Saira,sans-serif;color:var(--muted)}
-.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
-.fact{display:grid;grid-template-columns:56px 1fr;gap:10px;align-items:center;padding:8px 4px;border-bottom:1px solid var(--line);line-height:1.4}
+.tc small{color:var(--muted);font-weight:700;font-size:var(--t-caption);line-height:1.3}
+.tc .ar{position:absolute;top:4px;right:6px;font:800 var(--t-caption)/1 var(--f-text)}
+.tc .ar.u{color:var(--green)}.tc .ar.d{color:var(--red)}
+.tc .rk{position:absolute;top:4px;left:6px;font:800 italic var(--t-caption)/1 var(--f-display);color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--s-3)}
+.fact{display:grid;grid-template-columns:56px 1fr;gap:var(--s-3);align-items:center;padding:var(--s-2) var(--s-1);border-bottom:1px solid var(--line);line-height:1.4}
 .fact .spr{width:56px;height:56px}
-.fact b{display:block;font:800 13px/1.2 Nunito,sans-serif;color:var(--lime);margin-bottom:3px}
+.fact b{display:block;font:800 var(--t-foot)/1.2 var(--f-text);color:var(--accent);margin-bottom:var(--s-1)}
 .how{line-height:1.5}
-.err{padding:30px;text-align:center}
-@media (max-width:700px){.mvcols{grid-template-columns:1fr}.trow{grid-template-columns:52px 1fr}.trow>.tl{font-size:30px}.tp{grid-template-columns:repeat(auto-fill,minmax(92px,1fr));padding:6px}.tc .spr{width:54px;height:54px}.tc{font-size:12px}}
+.err{padding:var(--s-6);text-align:center}
+@media (max-width:700px){.mvcols{grid-template-columns:1fr}.trow{grid-template-columns:52px 1fr}.trow>.tl{font-size:var(--t-title1)}.tp{grid-template-columns:repeat(auto-fill,minmax(92px,1fr));padding:var(--s-2)}.tc .spr{width:54px;height:54px}.tc{font-size:var(--t-caption)}}
 </style>
 </head>
 <body>
