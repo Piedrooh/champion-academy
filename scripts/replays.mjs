@@ -61,27 +61,36 @@ export function lerLog(log){
 async function coletar(cache){
   const lidos = new Set(cache.partidas.map(p => p.id).concat(cache.ruins || []));
   const corte = Date.now() / 1000 - DIAS * 86400;
-  const fila = []; let before = null, paginas = 0;
-  while(paginas < MAX_PAGINAS && fila.length < MAX_NOVAS){
-    const url = `${BASE}/search.json?format=${formato}` + (before ? `&before=${before}` : '');
-    let lista; try{ lista = await get(url); }catch(e){ console.log('busca falhou:', e.message); break; }
-    paginas++;
-    if(!Array.isArray(lista) || !lista.length) break;
-    let jaVistos = 0;
-    for(const x of lista.slice(0, 50)){
-      if(x.uploadtime < corte) { before = null; break; }
-      if(lidos.has(x.id)){ jaVistos++; continue; }
-      if(x.private || x.password) continue;
-      if((x.rating || 0) < RATING_MIN) continue;
-      if((x.players || []).every(n => BOT.test(n))) continue;
-      fila.push(x);
+  const fila = []; let paginas = 0;
+  // passo 1: do mais novo até alcançar o que já foi lido; passo 2: continua de onde parou para trás (até a janela de dias)
+  async function varre(before, pararNoVisto){
+    while(paginas < MAX_PAGINAS && fila.length < MAX_NOVAS){
+      const url = `${BASE}/search.json?format=${formato}` + (before ? `&before=${before}` : '');
+      let lista; try{ lista = await get(url); }catch(e){ console.log('busca falhou:', e.message); return; }
+      paginas++;
+      if(!Array.isArray(lista) || !lista.length) return;
+      let vistos = 0, fim = false;
+      for(const x of lista.slice(0, 50)){
+        if(x.uploadtime < corte){ fim = true; break; }
+        if(lidos.has(x.id)){ vistos++; continue; }
+        lidos.add(x.id);
+        if(x.private || x.password) continue;
+        if((x.rating || 0) < RATING_MIN) continue;
+        if((x.players || []).every(n => BOT.test(n))) continue;
+        fila.push(x);
+      }
+      const ult = lista[Math.min(lista.length, 50) - 1];
+      if(ult) cache.maisAntigo = Math.min(cache.maisAntigo || Infinity, ult.uploadtime);
+      if(fim || !ult || lista.length < 51) { if(!pararNoVisto) cache.completo = true; return; }
+      if(pararNoVisto && vistos >= 25) return;
+      before = ult.uploadtime;
+      await sleep(250);
     }
-    const ult = lista[Math.min(lista.length, 50) - 1];
-    if(!ult || ult.uploadtime < corte || lista.length < 51) break;
-    if(jaVistos >= 50 && cache.partidas.length > 500) break;   // já alcançamos o que tínhamos
-    before = ult.uploadtime;
-    await sleep(250);
   }
+  const tinha = cache.partidas.length > 0;
+  if(tinha && !cache.maisAntigo) cache.maisAntigo = Math.min(...cache.partidas.map(p => p.t));
+  await varre(null, tinha);
+  if(tinha && !cache.completo && cache.maisAntigo) await varre(cache.maisAntigo, false);
   console.log(`páginas lidas: ${paginas}, logs novos para ler: ${fila.length}`);
   let ok = 0, i = 0;
   await Promise.all(Array.from({length: 4}, async () => {
