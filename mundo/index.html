@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mundo Pokémon · Champion Academy</title>
+<meta name="description" content="Nunca jogou Pokémon? Comece aqui: o que é um Pokémon, tipos, batalhas, evolução e a história desse mundo, com o Piedro.">
+<meta name="theme-color" content="#0b1033">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../hub/hub.css?v=8">
+<style>
+main{max-width:960px}
+.hd{display:flex;align-items:baseline;gap:var(--s-3);flex-wrap:wrap;margin:0 0 var(--s-4)}
+.hd h2{margin:0;font:800 italic var(--t-title1)/1.1 var(--f-display)}
+.hd small{color:var(--fg-3);font:800 var(--t-sub)/1 var(--f-text)}
+.stage{position:relative;min-height:300px;border-radius:var(--r-l);border:1px solid var(--line);background:radial-gradient(120% 90% at 50% 0%,rgba(150,190,255,.22),transparent 60%),linear-gradient(180deg,#1b2a6b,#14204f);padding:var(--s-5) var(--s-4);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--s-4);overflow:hidden}
+.row{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:var(--s-4)}
+.mon{display:flex;flex-direction:column;align-items:center;gap:var(--s-2);text-align:center;max-width:170px}
+.mon img{width:150px;height:150px;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+.mon.lg img{width:210px;height:210px}
+.mon.sm img{width:96px;height:96px}
+.mon b{font:800 var(--t-sub)/1.1 var(--f-text)}
+.mon small{font:700 var(--t-foot)/1.3 var(--f-text);color:var(--fg-2)}
+.ball img{width:64px;height:64px;image-rendering:pixelated;filter:none}
+.arr{font:800 var(--t-title2)/1 var(--f-text);color:var(--fg-3);align-self:center}
+.say{display:grid;grid-template-columns:88px 1fr;gap:var(--s-4);align-items:start;margin:var(--s-4) 0 0;padding:var(--s-4);border-radius:var(--r-l);background:var(--surface);border:1px solid var(--line)}
+.say img{width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:top;background:rgba(255,255,255,.08)}
+.say b{display:block;font:800 italic var(--t-title3)/1.1 var(--f-display);margin:0 0 var(--s-2)}
+.say p{margin:0 0 var(--s-2);font:600 var(--t-body)/1.5 var(--f-text);color:var(--fg-1)}
+.say p:last-child{margin:0}
+.say strong{color:var(--accent)}
+.act{display:flex;flex-wrap:wrap;gap:var(--s-2);justify-content:center}
+.fb{min-height:24px;text-align:center;font:800 var(--t-callout)/1.4 var(--f-text);max-width:560px}
+.fb.ok{color:var(--green)}.fb.no{color:#ff9b9b}
+.hp{width:150px;height:10px;border-radius:var(--r-pill);background:rgba(255,255,255,.14);overflow:hidden}
+.hp i{display:block;height:100%;width:100%;background:var(--green);transition:width 1.2s var(--ease),background 1.2s}
+.mon.out img{opacity:.25;transform:translateY(16px);transition:all .8s var(--ease)}
+.tri{display:flex;gap:var(--s-2);flex-wrap:wrap;justify-content:center}
+.tri .chip{height:28px;font-size:var(--t-foot);padding:0 var(--s-3)}
+.t-fogo{background:#e8623a}.t-agua{background:#3a8ee8}.t-planta{background:#3fae4f}.t-ele{background:#e8c23a;color:#1b1b1b}.t-voa{background:#7e9be8}
+.reg{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-3);width:100%}
+.reg .mon{max-width:none}
+.reg .mon img{width:84px;height:84px}
+.leg{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s-3);width:100%}
+.leg .mon{max-width:none}
+.leg .mon img{width:110px;height:110px}
+.nav{display:flex;align-items:center;gap:var(--s-3);margin:var(--s-4) 0 0}
+.nav .sp{flex:1;display:flex;justify-content:center;gap:var(--s-2)}
+.dot{width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.18);border:0;padding:0;cursor:pointer}
+.dot.on{background:var(--accent)}
+.dot.seen{background:rgba(212,232,58,.4)}
+.fim{display:flex;gap:var(--s-3);flex-wrap:wrap;justify-content:center;margin:var(--s-4) 0 0}
+@media (max-width:700px){
+ .stage{min-height:0;padding:var(--s-4) var(--s-3)}
+ .mon img{width:110px;height:110px}.mon.lg img{width:160px;height:160px}.mon.sm img{width:72px;height:72px}
+ .row{gap:var(--s-3)}
+ .say{grid-template-columns:56px 1fr;gap:var(--s-3);padding:var(--s-3)}
+ .say img{width:56px;height:56px}
+ .leg{grid-template-columns:repeat(2,1fr)}.leg .mon img{width:88px;height:88px}
+ .reg .mon img{width:64px;height:64px}
+ .hp{width:110px}
+ .nav .btn{padding:0 var(--s-3)}
+}
+@media (prefers-reduced-motion:reduce){.hp i,.mon.out img{transition:none}}
+</style>
+<script src="../hub/controle.js?v=1" defer></script>
+</head>
+<body>
+<main id="main"><p class="muted">…</p></main>
+<script src="../hub/hub.js?v=8"></script>
+<script>
+(()=>{
+const H=HUB,$=id=>document.getElementById(id),main=$('main');
+const A=n=>`arte/${n}.webp`;
+const mon=(n,id,cap,cls='')=>`<div class="mon ${cls}" data-id="${id}"><img src="${A(id)}" alt="${n}"><b>${n}</b>${cap?`<small>${cap}</small>`:''}</div>`;
+const L=(pt,en)=>H.t(pt,en);
+const S=[
+ {pose:'saudacao',t:()=>L('O que é um Pokémon?','What is a Pokémon?'),
+  stage:()=>`<div class="row">${mon('Pikachu',25,L('O mais famoso de todos','The most famous of all'),'lg')}${mon('Eevee',133,L('Pode evoluir de 8 jeitos diferentes','Can evolve in 8 different ways'))}${mon('Snorlax',143,L('Come e dorme o dia todo','Eats and sleeps all day'))}${mon('Lapras',131,L('Leva pessoas pelo mar','Carries people across the sea'))}</div>`,
+  fala:()=>[L('Oi! Eu sou o <strong>Piedro</strong>, e vou te mostrar esse mundo do começo.','Hi! I\u2019m <strong>Piedro</strong>, and I\u2019ll show you this world from the start.'),
+   L('Pokémon vem de <strong>Pocket Monsters</strong>, monstros de bolso. São criaturas com poderes especiais que vivem por todo lado: florestas, mares, cavernas e até cidades. Já são mais de mil espécies.','Pokémon comes from <strong>Pocket Monsters</strong>. They are creatures with special powers that live everywhere: forests, seas, caves and even cities. There are already more than a thousand species.')]},
+ {pose:'explica',t:()=>L('Treinadores e Poké Balls','Trainers and Poké Balls'),
+  stage:()=>`<div class="row">${mon('Poké Ball','poke-ball',L('A comum','The basic one'),'ball')}${mon('Great Ball','great-ball',L('Pega mais fácil','Catches more easily'),'ball')}${mon('Ultra Ball','ultra-ball',L('Mais fácil ainda','Even easier'),'ball')}${mon('Master Ball','master-ball',L('Nunca falha','Never fails'),'ball')}</div>`,
+  fala:()=>[L('Quem vive com Pokémon é chamado de <strong>Treinador</strong>. Você encontra um Pokémon selvagem, enfraquece ele numa batalha e joga uma <strong>Poké Ball</strong> para capturá-lo. A partir daí, ele é seu parceiro.','People who live with Pokémon are called <strong>Trainers</strong>. You find a wild Pokémon, weaken it in a battle and throw a <strong>Poké Ball</strong> to catch it. From then on, it\u2019s your partner.'),
+   L('Nas batalhas ninguém se machuca de verdade: quando um Pokémon fica sem energia, ele só <strong>desmaia</strong>, e o Centro Pokémon cura tudo.','No one gets truly hurt in battles: when a Pokémon runs out of energy, it just <strong>faints</strong>, and the Pokémon Center heals everything.')]},
+ {pose:'ensina',t:()=>L('Tipos: pedra, papel e tesoura','Types: rock, paper, scissors'),
+  stage:()=>`<div class="row">${mon('Charmander',4,`<span class="chip t-fogo">${L('Fogo','Fire')}</span>`)}${mon('Bulbasaur',1,`<span class="chip t-planta">${L('Planta','Grass')}</span>`)}${mon('Squirtle',7,`<span class="chip t-agua">${L('Água','Water')}</span>`)}</div>
+   <div class="tri"><span class="chip t-fogo">${L('Fogo queima Planta','Fire burns Grass')}</span><span class="chip t-planta">${L('Planta absorve Água','Grass soaks up Water')}</span><span class="chip t-agua">${L('Água apaga Fogo','Water puts out Fire')}</span></div>
+   <p class="fb" id="q">${L('Charmander enfrenta Squirtle. Quem leva vantagem?','Charmander faces Squirtle. Who has the edge?')}</p>
+   <div class="act"><button class="btn ghost" data-q="no" type="button">Charmander</button><button class="btn ghost" data-q="ok" type="button">Squirtle</button></div>`,
+  fala:()=>[L('Todo Pokémon tem <strong>um ou dois tipos</strong>, e são 18 no total. Alguns tipos vencem outros, como no pedra, papel e tesoura.','Every Pokémon has <strong>one or two types</strong>, and there are 18 in total. Some types beat others, like rock, paper, scissors.'),
+   L('Um golpe do tipo certo causa <strong>o dobro de dano</strong>. Os três primeiros que todo mundo aprende são Fogo, Água e Planta. Tenta responder ali em cima!','A move of the right type deals <strong>double damage</strong>. The first three everyone learns are Fire, Water and Grass. Try answering up there!')]},
+ {pose:'foco',t:()=>L('Como é uma batalha','How a battle works'),
+  stage:()=>`<div class="row"><div class="mon" id="pk"><img src="${A(25)}" alt="Pikachu" style="transform:scaleX(-1)"><b>Pikachu</b><span class="chip t-ele">${L('Elétrico','Electric')}</span></div><span class="arr">VS</span><div class="mon" id="gy"><img src="${A(130)}" alt="Gyarados"><b>Gyarados</b><span class="tri"><span class="chip t-agua">${L('Água','Water')}</span><span class="chip t-voa">${L('Voador','Flying')}</span></span><div class="hp"><i id="hp"></i></div></div></div>
+   <div class="act"><button class="btn" id="tb" type="button">${L('Pikachu, use Thunderbolt!','Pikachu, use Thunderbolt!')}</button></div><p class="fb" id="bt"></p>`,
+  fala:()=>[L('Cada Pokémon tem uma barra de <strong>PS</strong>, que é a vida dele, e até <strong>4 golpes</strong>. A cada turno você escolhe um golpe, e quem for mais rápido ataca primeiro. Quando os PS chegam a zero, ele desmaia.','Each Pokémon has an <strong>HP</strong> bar, which is its health, and up to <strong>4 moves</strong>. Every turn you pick a move, and whoever is faster attacks first. When HP hits zero, it faints.'),
+   L('Experimenta: o Gyarados é Água e Voador, e os dois tipos sofrem com golpe Elétrico.','Try it: Gyarados is Water and Flying, and both types are weak to Electric moves.')]},
+ {pose:'mega',t:()=>L('Evolução e Mega Evolução','Evolution and Mega Evolution'),
+  stage:()=>`<div class="row">${mon('Charmander',4,'','sm')}<span class="arr">→</span>${mon('Charmeleon',5)}<span class="arr">→</span><div class="mon lg" id="cz"><img src="${A(6)}" alt="Charizard"><b id="czn">Charizard</b></div></div><div class="act"><button class="btn" id="mg" type="button">${L('Mega Evoluir','Mega Evolve')}</button></div>`,
+  fala:()=>[L('Com treino, muitos Pokémon <strong>evoluem</strong>: mudam de forma e ficam mais fortes. O Charmander vira Charmeleon, que vira Charizard.','With training, many Pokémon <strong>evolve</strong>: they change shape and get stronger. Charmander becomes Charmeleon, which becomes Charizard.'),
+   L('Alguns ainda têm a <strong>Mega Evolução</strong>, uma transformação extra que só acontece durante a batalha, uma vez por partida, e só se ele estiver segurando a Mega Pedra certa.','Some also have <strong>Mega Evolution</strong>, an extra transformation that only happens during battle, once per match, and only if it\u2019s holding the right Mega Stone.')]},
+ {pose:'confiante',t:()=>L('O mundo: regiões e a jornada','The world: regions and the journey'),
+  stage:()=>`<div class="reg">${[['Bulbasaur',1,'Kanto',L('Japão','Japan')],['Chikorita',152,'Johto',L('Japão','Japan')],['Treecko',252,'Hoenn',L('Japão','Japan')],['Turtwig',387,'Sinnoh',L('Japão','Japan')],['Snivy',495,'Unova',L('Estados Unidos','United States')],['Chespin',650,'Kalos',L('França','France')],['Rowlet',722,'Alola',L('Havaí','Hawaii')],['Grookey',810,'Galar',L('Reino Unido','United Kingdom')],['Sprigatito',906,'Paldea',L('Espanha e Portugal','Spain and Portugal')]].map(([n,id,r,p])=>`<div class="mon" data-id="${id}"><img src="${A(id)}" alt="${n}"><b>${r}</b><small>${p} · ${n}</small></div>`).join('')}</div>`,
+  fala:()=>[L('Os jogos acontecem em <strong>regiões</strong> inspiradas em lugares de verdade. Ali em cima está o primeiro Pokémon de Planta de cada uma.','The games take place in <strong>regions</strong> inspired by real places. Up there is the first Grass Pokémon of each one.'),
+   L('Na jornada clássica, um <strong>Professor</strong> te dá seu primeiro Pokémon. Você viaja vencendo os <strong>Líderes de Ginásio</strong> para ganhar insígnias, enfrenta a <strong>Liga Pokémon</strong> e, se vencer todo mundo, vira <strong>Campeão</strong>.','In the classic journey, a <strong>Professor</strong> gives you your first Pokémon. You travel beating <strong>Gym Leaders</strong> to earn badges, take on the <strong>Pokémon League</strong> and, if you beat everyone, become <strong>Champion</strong>.')]},
+ {pose:'duvida',t:()=>L('Lendários e a história','Legendaries and the story'),
+  stage:()=>`<div class="leg">${[['Mew',151,L('Diz a lenda que tem o DNA de todos os Pokémon','Legend says it holds the DNA of every Pokémon')],['Mewtwo',150,L('Criado num laboratório a partir do Mew','Created in a lab from Mew')],['Groudon',383,L('Expandiu os continentes','Expanded the continents')],['Kyogre',382,L('Expandiu os mares','Expanded the seas')],['Dialga',483,L('Ligado ao tempo','Tied to time')],['Palkia',484,L('Ligado ao espaço','Tied to space')],['Arceus',493,L('Segundo a mitologia, criou o universo','According to myth, it created the universe')]].map(([n,id,c])=>mon(n,id,c)).join('')}</div>`,
+  fala:()=>[L('Além dos Pokémon comuns, existem os <strong>Lendários</strong>: raros, poderosos e ligados às lendas desse mundo. Muitas histórias dos jogos giram em torno deles e de equipes de vilões, como a <strong>Equipe Rocket</strong>, que querem usar esse poder.','Besides regular Pokémon, there are <strong>Legendaries</strong>: rare, powerful and tied to this world\u2019s legends. Many of the games\u2019 stories revolve around them and villain teams, like <strong>Team Rocket</strong>, who want that power.'),
+   L('Você não precisa saber nada disso para jogar, mas ajuda a entender as referências.','You don\u2019t need any of this to play, but it helps you get the references.')]},
+ {pose:'comemora',t:()=>L('Pokémon Champions e o VGC','Pokémon Champions and VGC'),
+  stage:()=>`<div class="row">${mon('Incineroar',727,'','sm')}${mon('Rillaboom',812,'','sm')}${mon('Sneasler',903,'','sm')}${mon('Kingambit',983,'','sm')}</div>
+   <div class="tri"><span class="chip" style="background:var(--fill)">${L('Duplas: 2 de cada lado','Doubles: 2 per side')}</span><span class="chip" style="background:var(--fill)">${L('Leve 6, escolha 4','Bring 6, pick 4')}</span><span class="chip" style="background:var(--fill)">${L('Nível 50','Level 50')}</span></div>`,
+  fala:()=>[L('O <strong>Pokémon Champions</strong> é um jogo só de batalhas: você monta o time e luta. É nele que acontece o <strong>VGC</strong>, o campeonato oficial de Pokémon, das partidas ranqueadas até o Mundial.','<strong>Pokémon Champions</strong> is a battle-only game: you build your team and fight. It\u2019s where <strong>VGC</strong> happens, the official Pokémon championship, from ranked matches up to the World Championships.'),
+   L('No VGC a batalha é em <strong>duplas</strong>: cada lado leva 6, escolhe 4 e coloca 2 em campo ao mesmo tempo. Ali em cima estão alguns dos mais usados agora. Pronto para a primeira aula?','In VGC battles are <strong>doubles</strong>: each side brings 6, picks 4 and puts 2 on the field at once. Up there are some of the most used right now. Ready for your first lesson?')]},
+];
+const KEY='ca-mundo';
+let i=Math.min(S.length-1,Math.max(0,+(H.store.get(KEY)||0)));
+let seen=new Set(JSON.parse(H.store.get(KEY+'-v')||'[]'));
+let talk=null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function speak(img,pose,ps){
+ clearInterval(talk);const box=$('fala');box.innerHTML=ps.map(p=>`<p>${p}</p>`).join('');
+ if(reduce)return;
+ const a=`../rosto/${pose}.webp`,b=`../rosto/${pose}-b.webp`;let on=false,n=0;
+ const max=Math.round(Math.min(3600,600+box.textContent.length*22)/120);
+ talk=setInterval(()=>{on=!on;img.src=on?b:a;if(++n>=max){clearInterval(talk);img.src=a;}},120);}
+function draw(){
+ const s=S[i];seen.add(i);H.store.set(KEY,String(i));H.store.set(KEY+'-v',JSON.stringify([...seen]));
+ const last=i===S.length-1;
+ main.innerHTML=`<div class="hd"><h2>${s.t()}</h2><small>${i+1} ${L('de','of')} ${S.length}</small></div>
+ <section class="stage">${s.stage()}</section>
+ <div class="say"><img id="face" src="../rosto/${s.pose}.webp" alt="Piedro"><div><b>Piedro</b><div id="fala"></div></div></div>
+ ${last?`<div class="fim"><a class="btn" href="../academia.html#aula0">${L('Começar a Aula 0','Start Lesson 0')}</a><a class="btn ghost" href="../">${L('Voltar ao Hub','Back to the Hub')}</a></div>`:''}
+ <nav class="nav"><button class="btn ghost" id="prev" type="button"${i===0?' disabled':''}>← ${L('Anterior','Back')}</button><span class="sp">${S.map((_,k)=>`<button class="dot${k===i?' on':seen.has(k)?' seen':''}" data-k="${k}" type="button" aria-label="${L('Tela','Screen')} ${k+1}"></button>`).join('')}</span><button class="btn${last?' ghost':''}" id="next" type="button"${last?' disabled':''}>${L('Próximo','Next')} →</button></nav>`;
+ speak($('face'),s.pose,s.fala());
+ $('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);
+ main.querySelectorAll('.dot').forEach(d=>d.onclick=()=>go(+d.dataset.k));
+ main.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{const ok=b.dataset.q==='ok';const q=$('q');q.className='fb '+(ok?'ok':'no');
+  q.textContent=ok?L('Isso! Squirtle é Água, e Água apaga Fogo: o golpe dele causa o dobro de dano no Charmander.','Right! Squirtle is Water, and Water puts out Fire: its move deals double damage to Charmander.'):L('Quase. Squirtle é Água, e Água apaga Fogo. Quem leva vantagem é o Squirtle.','Close. Squirtle is Water, and Water puts out Fire. Squirtle has the edge.');
+  main.querySelectorAll('[data-q]').forEach(x=>{x.disabled=true;if(x.dataset.q==='ok')x.className='btn';});});
+ const tb=$('tb');if(tb)tb.onclick=()=>{tb.disabled=true;const hp=$('hp');hp.style.width='0%';hp.style.background='#ff6b6b';
+  $('bt').className='fb ok';$('bt').textContent=L('É super efetivo! Elétrico pega nos dois tipos do Gyarados e causa 4 vezes o dano.','It\u2019s super effective! Electric hits both of Gyarados\u2019s types for 4 times the damage.');
+  setTimeout(()=>{$('gy').classList.add('out');$('bt').textContent+=' '+L('Gyarados desmaiou.','Gyarados fainted.');},reduce?0:1300);};
+ const mg=$('mg');if(mg)mg.onclick=()=>{const m=mg.dataset.m!=='1';mg.dataset.m=m?'1':'';$('cz').querySelector('img').src=A(m?10035:6);$('czn').textContent=m?'Mega Charizard Y':'Charizard';mg.textContent=m?L('Voltar ao normal','Change back'):L('Mega Evoluir','Mega Evolve');};
+}
+function go(k){if(k<0||k>=S.length)return;i=k;draw();window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});}
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select'))return;if(e.key==='ArrowRight')go(i+1);else if(e.key==='ArrowLeft')go(i-1);});
+let ready=false;
+H.mount({art:'00-mundo',titulo:{pt:'Bem-vindo ao mundo Pokémon',en:'Welcome to the world of Pokémon'},render:()=>{if(ready)draw();}});
+ready=true;draw();
+for(const s of S){new Image().src=`../rosto/${s.pose}-b.webp`;}
+})();
+</script>
+</body>
+</html>

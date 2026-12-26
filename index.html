@@ -68,6 +68,7 @@ html,body{margin:0;height:100%;background:var(--navy);color:var(--ink);font:700 
 <script>
 {
 const OPTS=[
+ {k:'mundo',art:'00-mundo',href:'mundo/',pt:['MUNDO POKÉMON','Nunca jogou? Comece aqui: o que é um Pokémon, tipos, batalhas, evolução e a história desse mundo.'],en:['POKÉMON WORLD','Never played? Start here: what a Pokémon is, types, battles, evolution and the story of this world.']},
  {k:'academia',art:'02-academia',href:'academia.html',pt:['ACADEMIA','Comece do zero com o Piedro: Aula 0, cinco batalhas guiadas e o modo desafio.'],en:['ACADEMY','Start from zero with Piedro: Lesson 0, five guided battles and challenge mode.']},
  {k:'meta',art:'03-painel-do-meta',href:'meta/',pt:['PAINEL DO META','Quem domina a temporada agora: os mais usados, a tier list com quem sobe e cai, e um guia de cada Pokémon.'],en:['META DASHBOARD','Who rules the season right now: most used, the tier list with risers and fallers, and a guide for every Pokémon.']},
  {k:'times',art:'04-times-prontos',href:'times/',pt:['TIMES PRONTOS','Times que acabaram de ganhar torneios, prontos pra copiar e jogar no Showdown.'],en:['READY TEAMS','Teams that just won tournaments, ready to copy and play on Showdown.']},
@@ -99,7 +100,7 @@ function layout(){const p=parseFloat(getComputedStyle(roll).getPropertyValue('--
  setArt(OPTS[sel].art);$('cap').textContent=OPTS[sel][lang][1];sessionStorage.setItem('ca-menu',sel);}
 function go(i,sound){i=Math.max(0,Math.min(n-1,i));if(i===sel)return;sel=i;layout();if(sound)plim();if(document.activeElement&&document.activeElement.classList.contains('it'))its[sel].focus({preventScroll:true});}
 function render(){document.documentElement.lang=lang==='pt'?'pt-BR':'en';const L=T[lang];
- const sc=t=>t.charAt(0)+t.slice(1).toLowerCase();its.forEach((a,i)=>a.textContent=sc(OPTS[i][lang][0]));
+ const sc=t=>(t.charAt(0)+t.slice(1).toLowerCase()).replace(/pokémon/g,'Pokémon');its.forEach((a,i)=>a.textContent=sc(OPTS[i][lang][0]));
  $('hint').innerHTML=L.hint;
  $('mus').textContent=musicOn?L.on:L.off;$('mus').classList.toggle('off',!musicOn);
  document.querySelectorAll('.lang b').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));layout();}

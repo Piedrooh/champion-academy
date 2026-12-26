@@ -820,7 +820,7 @@ async function finish(){
   home();
 }
 
-window.addEventListener('load',()=>{ home(); });
+window.addEventListener('load',()=>{ if(location.hash==='#aula0'){ history.replaceState(null,'',location.pathname+location.search); lesson(); } else home(); });
 window.__sim={parseLog,expectedChoices};
 })();
 // Guarda o site no aparelho para funcionar sem internet (sw.js)
