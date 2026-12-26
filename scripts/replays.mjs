@@ -9,8 +9,8 @@ const CACHE = '.cache/replays.json';
 const OUT = 'data/planos-reais.json';
 const DIAS = 21;               // janela de partidas consideradas
 const RATING_MIN = 1300;       // partidas abaixo disso ficam de fora
-const MAX_NOVAS = Number(process.env.MAX_NOVAS || 900);   // logs novos lidos por rodada
-const MAX_PAGINAS = Number(process.env.MAX_PAGINAS || 120);
+const MAX_NOVAS = Number(process.env.MAX_NOVAS || 2000);   // logs novos lidos por rodada
+const MAX_PAGINAS = Number(process.env.MAX_PAGINAS || 200);
 const BOT = /bot\b|bot$|^bot|stockvish|coach|-ai\b|\bai$|mizuki-ai|^guest /i;
 
 const times = JSON.parse(fs.readFileSync('data/times.json', 'utf8'));
@@ -120,10 +120,10 @@ function agregar(partidas){
       n: ps.length, nivel,
       vitorias: ps.filter(p => p.v).length,
       rating: Math.round(ps.reduce((a, p) => a + (p.r || 0), 0) / ps.length),
-      leads: conta(ps.filter(p => p.lead.length === 2), p => p.lead.join('+')).slice(0, 3),
-      leva: conta(ps.filter(p => p.leva.length === 4), p => p.leva.join('+')).slice(0, 3),
+      leads: conta(ps.filter(p => p.lead.length === 2 && p.lead.every(x => seis.includes(x))), p => p.lead.join('+')).slice(0, 3),
+      leva: conta(ps.filter(p => p.leva.length === 4 && p.leva.every(x => seis.includes(x))), p => p.leva.join('+')).slice(0, 3),
       t1,
-      mega: conta(ps, p => p.mega).slice(0, 2),
+      mega: conta(ps.filter(p => !p.mega || seis.includes(p.mega)), p => p.mega).slice(0, 2),
       semMega: ps.filter(p => !p.mega).length,
       ultima: Math.max(...ps.map(p => p.t))
     };
