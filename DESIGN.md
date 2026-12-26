@@ -45,3 +45,10 @@ Nada de branco, cinza ou cor solta fora dessas variáveis. Cor nunca é o único
 ## Movimento
 200 ms nas trocas de estado, 300 ms nas maiores. Quem pede menos movimento no
 aparelho fica sem animação.
+
+## Controle (Xbox e outros)
+`hub/controle.js` entra em todas as páginas. Direcional ou analógico esquerdo move o foco para o
+controle mais próximo naquela direção, A aciona, B volta (fecha janela aberta antes), LB e RB trocam
+de aba, Start vai ao Hub, analógico direito rola a página. No menu inicial o direcional rola os atalhos.
+No Edge do Xbox, a página pede `gamepadInputEmulation = "gamepad"` para receber o controle em vez do cursor.
+O anel de foco fica sempre visível enquanto se usa o controle.
