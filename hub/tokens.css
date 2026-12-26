@@ -40,7 +40,9 @@
    Vidro (Apple "material" / Fluent "acrylic"): um fundo, uma borda, um brilho, um desfoque. Nada de branco ou cinza solto. */
 :root{
   --fg-1:#f4f1ff; --fg-2:rgba(232,226,255,.78); --fg-3:rgba(232,226,255,.6);
-  --accent:#b9a8ff;
+  --accent:#d4e83a; /* verde do Pokémon Champions: botão principal, item ativo, abas, links, foco */
+  /* superfície neutra das páginas internas (vidro sem tinta), para o roxo não dominar */
+  --fill:rgba(255,255,255,.06); --fill-hover:rgba(255,255,255,.12); --fill-line:rgba(255,255,255,.16);
   --glass:rgba(76,56,190,.4); --glass-hover:rgba(96,74,222,.52); --glass-line:rgba(185,168,255,.42); --glass-shine:rgba(215,205,255,.22);
   --glass-blur:blur(24px) saturate(160%);
   --shadow-text:0 1px 10px rgba(6,9,30,.7);

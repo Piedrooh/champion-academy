@@ -36,9 +36,9 @@ Texto em três níveis, como label / secondary / tertiary da Apple e on-surface 
 - `--fg-1` título, item escolhido, texto principal (18:1)
 - `--fg-2` texto secundário, itens ao lado (10:1)
 - `--fg-3` dicas, estados apagados (6,2:1)
-Destaque: um só, `--accent` (lavanda #b9a8ff), em links, abas, botão principal e anel de foco.
+Destaque: um só, `--accent` (o verde do Pokémon Champions, #d4e83a), em links, abas, item ativo, botão principal e anel de foco.
 Vidro (material da Apple, acrílico do Fluent): `--glass`, `--glass-hover`, `--glass-line`, `--glass-shine`,
-`--glass-blur`. Botões secundários, topo e item escolhido do menu usam esse vidro.
+`--glass-blur`. O vidro roxo é só do menu inicial. Nas páginas internas, botões secundários, topo e filtros usam a superfície neutra (`--fill`, `--fill-hover`, `--fill-line`), para o roxo não dominar.
 Verde e vermelho só para vitória e derrota. Cores de tipo de Pokémon só nos selos de tipo.
 Nada de branco, cinza ou cor solta fora dessas variáveis. Cor nunca é o único sinal.
 
