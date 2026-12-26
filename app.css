@@ -540,3 +540,4 @@ h2.sec,.sec{color:var(--fg-1)}
 .ca-musica-btn{background:var(--fill)!important;border:1px solid var(--fill-line)!important;color:var(--fg-1)!important;min-height:var(--hit);border-radius:var(--r-pill)!important;font:800 var(--t-sub)/1 var(--f-text)!important;padding:0 var(--s-4)!important;-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}
 .hero h1{text-transform:none}
 .hero h1 em{color:var(--accent);text-shadow:none}
+a.btn{padding-top:0!important;padding-bottom:0!important;text-decoration:none;line-height:1.2}
