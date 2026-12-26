@@ -382,6 +382,15 @@
   },
   {
    "pos": 43,
+   "nome": "fragox",
+   "w": 85,
+   "l": 46,
+   "gxe": 73.9,
+   "elo": 1715,
+   "glicko": 1696
+  },
+  {
+   "pos": 44,
    "nome": "vgcltmdspyansym",
    "w": 6,
    "l": 3,
@@ -390,7 +399,7 @@
    "glicko": 1710
   },
   {
-   "pos": 44,
+   "pos": 45,
    "nome": "doofan",
    "w": 52,
    "l": 18,
@@ -399,7 +408,7 @@
    "glicko": 1724
   },
   {
-   "pos": 45,
+   "pos": 46,
    "nome": "furiabifronte",
    "w": 105,
    "l": 54,
@@ -408,7 +417,7 @@
    "glicko": 1714
   },
   {
-   "pos": 46,
+   "pos": 47,
    "nome": "tttx",
    "w": 300,
    "l": 231,
@@ -417,7 +426,7 @@
    "glicko": 1658
   },
   {
-   "pos": 47,
+   "pos": 48,
    "nome": "vgcltmddondozo",
    "w": 90,
    "l": 42,
@@ -426,7 +435,7 @@
    "glicko": 1726
   },
   {
-   "pos": 48,
+   "pos": 49,
    "nome": "zerotooneaqours",
    "w": 121,
    "l": 67,
@@ -435,7 +444,7 @@
    "glicko": 1706
   },
   {
-   "pos": 49,
+   "pos": 50,
    "nome": "ulps",
    "w": 496,
    "l": 355,
@@ -444,22 +453,13 @@
    "glicko": 1688
   },
   {
-   "pos": 50,
+   "pos": 51,
    "nome": "norockslide",
    "w": 72,
    "l": 33,
    "gxe": 76.7,
    "elo": 1706,
    "glicko": 1725
-  },
-  {
-   "pos": 51,
-   "nome": "fragox",
-   "w": 84,
-   "l": 46,
-   "gxe": 73.6,
-   "elo": 1704,
-   "glicko": 1694
   },
   {
    "pos": 52,
@@ -903,5 +903,5 @@
    "glicko": 1676
   }
  ],
- "geradoEm": "2026-12-26T00:26:29.907Z"
+ "geradoEm": "2026-12-26T00:31:07.073Z"
 }
