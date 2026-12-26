@@ -50,6 +50,18 @@ main{max-width:960px}
 .jogo b{display:block;font:800 var(--t-sub)/1.2 var(--f-text)}
 .jogo small{display:block;font:700 var(--t-caption)/1.3 var(--f-text);color:var(--fg-3);margin:2px 0 var(--s-1)}
 .jogo p{margin:0;font:600 var(--t-foot)/1.4 var(--f-text);color:var(--fg-2)}
+.gba{position:relative;height:360px;border-radius:var(--r-l);overflow:hidden;border:1px solid var(--line);cursor:pointer;user-select:none;
+ background:repeating-linear-gradient(180deg,rgba(255,255,255,.0) 0 6px,rgba(255,255,255,.18) 6px 7px),linear-gradient(180deg,#e9f3ef 0%,#d4e6de 58%,#86bfae 58.2%,#5d9f8c 100%)}
+.gba .plat{position:absolute;left:50%;bottom:44px;width:360px;height:56px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,#d8f0d0,#a9d8a0 70%,#8cc584);box-shadow:0 0 0 3px rgba(255,255,255,.5) inset}
+.gba .pd{position:absolute;left:50%;bottom:64px;height:270px;transform:translateX(-50%);transition:transform .5s var(--ease)}
+.gba.duo .pd{transform:translateX(-95%)}
+.gba .pk{position:absolute;left:50%;bottom:58px;width:210px;height:210px;object-fit:contain;transform:translateX(5%) scale(.2);opacity:0;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .3s}
+.gba.duo .pk{transform:translateX(5%) scale(1);opacity:1}
+.dlg{margin:var(--s-3) 0 0;min-height:112px;padding:var(--s-4) var(--s-5);border-radius:12px;background:#fbfbf7;color:#2b2f3a;border:4px solid #5f6fa8;box-shadow:0 0 0 3px #fbfbf7 inset,0 0 0 5px #9aa6d6 inset;font:800 var(--t-title3)/1.45 var(--f-text);cursor:pointer;position:relative}
+.dlg .mk{position:absolute;right:var(--s-4);bottom:var(--s-3);color:#e0473b;font-size:18px;animation:pisca 1s steps(2) infinite}
+@keyframes pisca{50%{opacity:0}}
+.skip{display:flex;justify-content:flex-end;margin:var(--s-2) 0 0}
+.skip button{background:none;border:0;color:var(--fg-3);font:800 var(--t-foot)/1 var(--f-text);cursor:pointer;padding:var(--s-2)}
 .nav{display:flex;align-items:center;gap:var(--s-3);margin:var(--s-4) 0 0}
 .nav .sp{flex:1;display:flex;justify-content:center;gap:var(--s-2)}
 .dot{width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.18);border:0;padding:0;cursor:pointer}
@@ -65,6 +77,7 @@ main{max-width:960px}
  .leg{grid-template-columns:repeat(2,1fr)}.leg .mon img{width:88px;height:88px}
  .reg{grid-template-columns:1fr 1fr}.reg .mon:last-child:nth-child(odd){grid-column:1/-1}.reg .mon img{width:52px;height:52px}
  .hp{width:110px}
+ .gba{height:300px}.gba .pd{height:220px;bottom:56px}.gba .pk{width:150px;height:150px;bottom:52px}.gba .plat{width:300px;bottom:38px}.dlg{font-size:var(--t-body)}
  .nav{flex-wrap:wrap}.nav .sp{order:-1;flex:1 0 100%;margin:0 0 var(--s-1)}.nav .btn{flex:1}
  .leg .mon:last-child:nth-child(odd){grid-column:1/-1}
  .jogos{grid-template-columns:1fr}.jogo{grid-template-columns:120px 1fr}.jogo img{width:120px}
@@ -79,11 +92,19 @@ main{max-width:960px}
 <script>
 (()=>{
 const H=HUB,$=id=>document.getElementById(id),main=$('main');
-const A=n=>`arte/${n}.webp`;
+const A=n=>/ball$/.test(n)?`arte/${n}.png`:`arte/${n}.webp`;
 const mon=(n,id,cap,cls='')=>`<div class="mon ${cls}" data-id="${id}"><img src="${A(id)}" alt="${n}"><b>${n}</b>${cap?`<small>${cap}</small>`:''}</div>`;
 const L=(pt,en)=>H.t(pt,en);
 const JOGOS=[['https://upload.wikimedia.org/wikipedia/en/a/af/Pok%C3%A9mon_Red_and_Blue_cover_art.webp','Red & Blue','1996','Game Boy','Kanto','Onde tudo começou: você sai de casa com seu primeiro Pokémon, vence 8 ginásios, enfrenta a Equipe Rocket e tem 151 Pokémon para capturar.','Where it all began: you leave home with your first Pokémon, beat 8 Gyms, face Team Rocket and have 151 Pokémon to catch.'],['https://upload.wikimedia.org/wikipedia/en/4/4c/Pok%C3%A9mon_box_art_-_Gold_Version.png','Gold & Silver','1999','Game Boy Color','Johto','Trouxe 100 Pokémon novos, o ciclo de dia e noite, os ovos e os tipos Aço e Sombrio. Depois da Liga, dá para voltar a Kanto.','Added 100 new Pokémon, the day and night cycle, eggs and the Steel and Dark types. After the League, you can go back to Kanto.'],['https://upload.wikimedia.org/wikipedia/en/b/be/PokemonRubySapphireBox.jpg','Ruby & Sapphire','2002','Game Boy Advance','Hoenn','Ilhas, mar e duas equipes de vilões, Magma e Aqua, disputando Groudon e Kyogre. Foi aqui que estrearam as batalhas em dupla e as habilidades.','Islands, sea and two villain teams, Magma and Aqua, fighting over Groudon and Kyogre. Double battles and Abilities debuted here.'],['https://upload.wikimedia.org/wikipedia/en/2/2e/PokemonDiamondPearlBoxArt.jpg','Diamond & Pearl','2006','Nintendo DS','Sinnoh','A Equipe Galáctica quer usar Dialga e Palkia para refazer o universo. Separou os golpes em físicos e especiais e levou as trocas e batalhas para a internet.','Team Galactic wants to use Dialga and Palkia to remake the universe. It split moves into physical and special and took trades and battles online.'],['https://upload.wikimedia.org/wikipedia/en/e/e1/Pokemon_Black_Box_Artwork.jpg','Black & White','2010','Nintendo DS','Unova','Só Pokémon novos até o fim da história, e um enredo sobre a Equipe Plasma, que quer separar Pokémon e pessoas.','Only new Pokémon until the end of the story, and a plot about Team Plasma, who want to separate Pokémon from people.'],['https://upload.wikimedia.org/wikipedia/en/d/dc/Pokemon_X_and_Y_box_art.jpg','X & Y','2013','Nintendo 3DS','Kalos','O primeiro todo em 3D. Estreou a Mega Evolução e o tipo Fada.','The first one fully in 3D. Mega Evolution and the Fairy type debuted here.'],['https://upload.wikimedia.org/wikipedia/en/b/ba/Pokemon_Sun_Boxart.jpg','Sun & Moon','2016','Nintendo 3DS','Alola','Troca os ginásios por provas nas ilhas e traz as formas de Alola, versões regionais de Pokémon antigos, além dos golpes Z.','Swaps Gyms for island trials and brings Alolan forms, regional versions of older Pokémon, plus Z-Moves.'],['https://upload.wikimedia.org/wikipedia/en/f/fa/Pok%C3%A9mon_Sword_and_Shield.jpg','Sword & Shield','2019','Nintendo Switch','Galar','Ginásios em estádios lotados, Pokémon gigantes com a Dinamax e a Área Selvagem, um campo aberto para explorar.','Gyms in packed stadiums, giant Pokémon with Dynamax and the Wild Area, an open field to explore.'],['https://upload.wikimedia.org/wikipedia/en/9/9c/Pokemon_Legends_Arceus_cover.jpg','Legends: Arceus','2022','Nintendo Switch','Hisui','Volta ao passado de Sinnoh, quando a região se chamava Hisui. Você captura Pokémon direto no campo para montar a primeira Pokédex.','Goes back to Sinnoh\u2019s past, when the region was called Hisui. You catch Pokémon right in the field to build the first Pokédex.'],['https://upload.wikimedia.org/wikipedia/en/0/00/Pok%C3%A9mon_Scarlet_and_Violet_banner.png','Scarlet & Violet','2022','Nintendo Switch','Paldea','Mundo aberto de verdade: você explora na ordem que quiser e usa a Terastalização para mudar o tipo do seu Pokémon.','A true open world: you explore in any order and use Terastallization to change your Pokémon\u2019s type.'],['https://upload.wikimedia.org/wikipedia/en/2/2d/Pokemon_Legends_Z-A_Key_Art_Logo.png','Legends: Z-A','2025','Nintendo Switch','Kalos','Toda a aventura acontece em Lumiose, a capital de Kalos, com batalhas em tempo real e a volta da Mega Evolução.','The whole adventure takes place in Lumiose, the capital of Kalos, with real-time battles and the return of Mega Evolution.'],['https://upload.wikimedia.org/wikipedia/en/4/4c/Pok%C3%A9mon_Champions_key_art_logo.jpg','Champions','2026','','VGC','Feito só para batalhar: é o jogo do VGC, com Mega Evolução, partidas ranqueadas e o Mundial. É o jogo que este site ensina.','Made only for battling: it\u2019s the VGC game, with Mega Evolution, ranked matches and the World Championships. It\u2019s the game this site teaches.']];
 const S=[
+ {intro:true,pose:'saudacao',t:()=>L('Bem-vindo!','Welcome!'),
+  falas:()=>[
+   ['saudacao',0,L('Olá! Bem-vindo ao mundo Pokémon!','Hello there! Welcome to the world of Pokémon!')],
+   ['confiante',0,L('Meu nome é Piedro. Aqui na Champion Academy, todo mundo me chama de treinador.','My name is Piedro. Here at Champion Academy, everyone calls me coach.')],
+   ['explica',1,L('Este mundo é habitado por criaturas chamadas Pokémon!','This world is inhabited by creatures called Pokémon!')],
+   ['ensina',1,L('Este aqui é o Incineroar, meu parceiro. Para algumas pessoas, os Pokémon são companheiros de casa. Outras batalham com eles.','This is Incineroar, my partner. For some people, Pokémon are companions at home. Others battle with them.')],
+   ['comemora',1,L('E eu? Eu ensino a batalhar! Mas antes, vou te mostrar como esse mundo funciona.','And me? I teach how to battle! But first, I\u2019ll show you how this world works.')],
+   ['foco',1,L('A sua aventura no mundo Pokémon começa agora. Vamos lá!','Your very own Pokémon adventure is about to begin. Let\u2019s go!')]]},
  {pose:'saudacao',t:()=>L('O que é um Pokémon?','What is a Pokémon?'),
   stage:()=>`<div class="row">${mon('Pikachu',25,L('O mais famoso de todos','The most famous of all'),'lg')}${mon('Eevee',133,L('Pode evoluir de 8 jeitos diferentes','Can evolve in 8 different ways'))}${mon('Snorlax',143,L('Come e dorme o dia todo','Eats and sleeps all day'))}${mon('Lapras',131,L('Leva pessoas pelo mar','Carries people across the sea'))}</div>`,
   fala:()=>[L('Oi! Eu sou o <strong>Piedro</strong>, e vou te mostrar esse mundo do começo.','Hi! I\u2019m <strong>Piedro</strong>, and I\u2019ll show you this world from the start.'),
@@ -137,15 +158,31 @@ function speak(img,pose,ps){
  const a=`../rosto/${pose}.webp`,b=`../rosto/${pose}-b.webp`;let on=false,n=0;
  const max=Math.round(Math.min(3600,600+box.textContent.length*22)/120);
  talk=setInterval(()=>{on=!on;img.src=on?b:a;if(++n>=max){clearInterval(talk);img.src=a;}},120);}
+let il=0,typing=null;
+function introLine(){
+ const s=S[i],f=s.falas(),[pose,duo,txt]=f[il];const sc=$('gba'),pd=$('pd'),box=$('dlgt'),mk=$('mk');
+ sc.classList.toggle('duo',!!duo);pd.src=`../piedro/${pose}.webp`;mk.style.visibility='hidden';
+ clearInterval(typing);clearInterval(talk);let k=0;
+ const done=()=>{clearInterval(typing);clearInterval(talk);box.textContent=txt;pd.src=`../piedro/${pose}.webp`;mk.style.visibility='visible';typing=null;
+  if(il===f.length-1){$('next').focus();}};
+ if(reduce){done();return;}
+ let on=false;talk=setInterval(()=>{on=!on;pd.src=`../piedro/${pose}${on?'-b':''}.webp`;},120);
+ typing=setInterval(()=>{k++;box.textContent=txt.slice(0,k);if(k>=txt.length)done();},28);}
+function introNext(){const f=S[i].falas();if(typing){clearInterval(typing);typing=null;const [pose,,txt]=f[il];clearInterval(talk);$('dlgt').textContent=txt;$('pd').src=`../piedro/${pose}.webp`;$('mk').style.visibility='visible';return;}
+ if(il<f.length-1){il++;introLine();}else go(i+1);}
 function draw(){
  const s=S[i];seen.add(i);H.store.set(KEY,String(i));H.store.set(KEY+'-v',JSON.stringify([...seen]));
  const last=i===S.length-1;
  main.innerHTML=`<div class="hd"><h2>${s.t()}</h2><small>${i+1} ${L('de','of')} ${S.length}</small></div>
- <section class="stage">${s.stage()}</section>
- <div class="say"><img id="face" src="../rosto/${s.pose}.webp" alt="Piedro"><div><b>Piedro</b><div id="fala"></div></div></div>
+ ${s.intro?`<section class="gba" id="gba"><div class="plat"></div><img class="pd" id="pd" src="../piedro/saudacao.webp" alt="Piedro"><img class="pk" src="${A(727)}" alt="Incineroar"></section>
+ <div class="dlg" id="dlg" role="button" tabindex="0" aria-live="polite"><span id="dlgt"></span><span class="mk" id="mk">▼</span></div>
+ <div class="skip"><button type="button" id="skp">${L('Pular abertura','Skip intro')}</button></div>`:`<section class="stage">${s.stage()}</section>
+ <div class="say"><img id="face" src="../rosto/${s.pose}.webp" alt="Piedro"><div><b>Piedro</b><div id="fala"></div></div></div>`}
  ${last?`<div class="fim"><a class="btn" href="../academia.html#aula0">${L('Começar a Aula 0','Start Lesson 0')}</a><a class="btn ghost" href="../">${L('Voltar ao Hub','Back to the Hub')}</a></div>`:''}
  <nav class="nav"><button class="btn ghost" id="prev" type="button"${i===0?' disabled':''}>← ${L('Anterior','Back')}</button><span class="sp">${S.map((_,k)=>`<button class="dot${k===i?' on':seen.has(k)?' seen':''}" data-k="${k}" type="button" aria-label="${L('Tela','Screen')} ${k+1}"></button>`).join('')}</span><button class="btn${last?' ghost':''}" id="next" type="button"${last?' disabled':''}>${L('Próximo','Next')} →</button></nav>`;
- speak($('face'),s.pose,s.fala());
+ clearInterval(typing);typing=null;
+ if(s.intro){il=0;introLine();$('gba').onclick=introNext;$('dlg').onclick=introNext;$('dlg').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();introNext();}};$('skp').onclick=()=>go(i+1);}
+ else speak($('face'),s.pose,s.fala());
  $('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);
  main.querySelectorAll('.dot').forEach(d=>d.onclick=()=>go(+d.dataset.k));
  main.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{const ok=b.dataset.q==='ok';const q=$('q');q.className='fb '+(ok?'ok':'no');
@@ -157,11 +194,11 @@ function draw(){
  const mg=$('mg');if(mg)mg.onclick=()=>{const m=mg.dataset.m!=='1';mg.dataset.m=m?'1':'';$('cz').querySelector('img').src=A(m?10035:6);$('czn').textContent=m?'Mega Charizard Y':'Charizard';mg.textContent=m?L('Voltar ao normal','Change back'):L('Mega Evoluir','Mega Evolve');};
 }
 function go(k){if(k<0||k>=S.length)return;i=k;draw();window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});}
-addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select'))return;if(e.key==='ArrowRight')go(i+1);else if(e.key==='ArrowLeft')go(i-1);});
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select'))return;if(S[i].intro&&(e.key==='Enter'||e.key===' ')&&!e.target.closest('button,a,[role=button]')){e.preventDefault();introNext();return;}if(e.key==='ArrowRight')go(i+1);else if(e.key==='ArrowLeft')go(i-1);});
 let ready=false;
 H.mount({art:'00-mundo',titulo:{pt:'Bem-vindo ao mundo Pokémon',en:'Welcome to the world of Pokémon'},render:()=>{if(ready)draw();}});
 ready=true;draw();
-for(const s of S){new Image().src=`../rosto/${s.pose}-b.webp`;}
+for(const s of S){new Image().src=`../rosto/${s.pose}-b.webp`;}for(const p of ['saudacao','confiante','explica','ensina','comemora','foco'])for(const x of ['','-b'])new Image().src=`../piedro/${p}${x}.webp`;
 })();
 </script>
 </body>
