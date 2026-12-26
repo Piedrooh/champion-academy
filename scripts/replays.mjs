@@ -122,7 +122,7 @@ function agregar(partidas){
     const chave = seis.slice().sort().join('|');
     const iguais = n => partidas.filter(p => p.prev.filter(x => seis.includes(x)).length >= n);
     let ps = iguais(6), nivel = 6;
-    if(ps.length < 5){ ps = iguais(5); nivel = 5; }
+    if(ps.length < 10){ ps = iguais(5); nivel = 5; }
     if(ps.length < 3) continue;
     const t1 = {};
     for(const sp of seis){ const mv = conta(ps.filter(p => p.t1 && p.t1[sp]), p => p.t1[sp]).slice(0, 3); if(mv.length) t1[sp] = mv; }
