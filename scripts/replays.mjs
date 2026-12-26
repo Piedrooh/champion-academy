@@ -133,6 +133,12 @@ function agregar(partidas){
       leads: conta(ps.filter(p => p.lead.length === 2 && p.lead.every(x => seis.includes(x))), p => p.lead.join('+')).slice(0, 3),
       leva: conta(ps.filter(p => p.leva.length === 4 && p.leva.every(x => seis.includes(x))), p => p.leva.join('+')).slice(0, 3),
       t1,
+      pares: conta(ps.filter(p => p.lead.length === 2 && p.lead.every(x => seis.includes(x))), p => p.lead.join('+')).slice(0, 3).map(([par, c]) => {
+        const qs = ps.filter(p => p.lead.join('+') === par), sp = par.split('+');
+        const t = {}; for(const x of sp) t[x] = conta(qs.filter(p => p.t1 && p.t1[x]), p => p.t1[x]).slice(0, 3);
+        const atras = conta(qs.filter(p => p.leva.length === 4 && p.leva.every(y => seis.includes(y))), p => p.leva.filter(y => !sp.includes(y)).join('+'))[0] || null;
+        return {par, n: c, v: qs.filter(p => p.v).length, t1: t, atras};
+      }),
       mega: conta(ps.filter(p => !p.mega || seis.includes(base(p.mega))), p => p.mega).slice(0, 2),
       semMega: ps.filter(p => !p.mega).length,
       ultima: Math.max(...ps.map(p => p.t))
