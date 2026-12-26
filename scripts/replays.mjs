@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 
 const BASE = 'https://replay.pokemonshowdown.com';
-const CACHE = '.cache/replays.json';
+const CACHE = '.cache/replays-v2.json';
 const OUT = 'data/planos-reais.json';
 const DIAS = 21;               // janela de partidas consideradas
 const RATING_MIN = 1300;       // partidas abaixo disso ficam de fora
@@ -46,7 +46,8 @@ export function lerLog(log){
       if(turno === 0 && s.lead.length < 2) s.lead.push(sp);
     }
     else if(tag === 'turn'){ turno = Number(c[2]); }
-    else if(tag === '-mega'){ const quem = c[2].slice(0, 2); lado[quem].mega = base(c[3]); }
+    else if(tag === 'detailschange' && /-Mega/.test(c[3] || '')){ const quem = c[2].slice(0, 2); lado[quem].mega = String(c[3]).split(',')[0].trim(); }
+    else if(tag === '-mega'){ const quem = c[2].slice(0, 2); if(!lado[quem].mega) lado[quem].mega = base(c[3]) + '-Mega'; }
     else if(tag === 'move' && turno === 1 && !/\[from\]/.test(l)){
       const quem = c[2].slice(0, 2), sp = apelido[c[2]] || base(c[2].replace(/^p\d[ab]: /, ''));
       const s = lado[quem]; if(s.lead.includes(sp) && !s.t1[sp]) s.t1[sp] = c[3];
@@ -132,7 +133,7 @@ function agregar(partidas){
       leads: conta(ps.filter(p => p.lead.length === 2 && p.lead.every(x => seis.includes(x))), p => p.lead.join('+')).slice(0, 3),
       leva: conta(ps.filter(p => p.leva.length === 4 && p.leva.every(x => seis.includes(x))), p => p.leva.join('+')).slice(0, 3),
       t1,
-      mega: conta(ps.filter(p => !p.mega || seis.includes(p.mega)), p => p.mega).slice(0, 2),
+      mega: conta(ps.filter(p => !p.mega || seis.includes(base(p.mega))), p => p.mega).slice(0, 2),
       semMega: ps.filter(p => !p.mega).length,
       ultima: Math.max(...ps.map(p => p.t))
     };

@@ -102,23 +102,22 @@ async function carregar(){if(motor)return motor;await load('../calculadora/calc.
  const [E,M]=await Promise.all([H.especies(),H.json('meta.json')]);VGC.init({calc:window.calc,E,M,T:D});return motor=VGC;}
 const PC={};
 function planHTML(t){if(!motor)return '';const V=motor;const p=PC[t.rank]||(PC[t.rank]=PLANO.plan(V,t));if(!p)return `<p>${H.t('Esse time não tem sets completos para montar um plano.','This team lacks full sets to build a plan.')}</p>`;
- const x=PLANO.texto(V,p,H.t);const N=s=>V.megaFor(s.name,s.item);
+ const N=s=>V.megaFor(s.name,s.item);
  const bas=n=>{const y=String(n).replace(/-Mega(-[XYZ])?$/,'');return /^Urshifu/.test(y)?'Urshifu':y;};
  const chave=t.sets.map(s=>bas(s.species)).sort().join('|');const R=REAL&&REAL.times&&REAL.times[chave];
  const sp=arr=>arr.map(n=>H.sprite(n)).join('')+`<span>${arr.map(n=>H.esc(n)).join(' + ')}</span>`;
  const de=(k,n)=>H.t(`${k} de ${n} partidas`,`${k} of ${n} games`);
  const thr=p.threats.map(th=>`<li><b>${H.esc(V.megaFor(th.m.name,th.m.item))}</b> ${H.t(`(top ${th.m.rank} do meta) derruba ${th.ohko} do time com um golpe.`,`(meta top ${th.m.rank}) can OHKO ${th.ohko} of the team.`)}${th.ans?' '+H.t(`Quem responde melhor: ${H.esc(N(th.ans.s))}, com ${H.esc(th.ans.h.move)} (${Math.round(th.ans.h.pLo)}–${Math.round(th.ans.h.pHi)}%).`,`Best answer: ${H.esc(N(th.ans.s))} with ${H.esc(th.ans.h.move)} (${Math.round(th.ans.h.pLo)}–${Math.round(th.ans.h.pHi)}%).`):''}</li>`).join('');
  const cuidado=thr?`<h4>${H.t('Cuidado com','Watch out for')}</h4><ul class="l">${thr}</ul><p class="note">${H.t('Contas feitas pela calculadora de dano contra os sets mais usados do meta.','Computed by the damage calculator against the most used meta sets.')}</p>`:'';
- if(!R)return `<h4>${H.t('O plano','The plan')}</h4><p>${H.esc(x.resumo)}</p>
- <p class="note">${H.t(`Ainda não achei partidas no ladder do Showdown com esse time nos últimos ${(REAL&&REAL.dias)||21} dias, então não mostro com quem começar nem o turno 1. A busca roda de novo a cada 6 horas.`,`No Showdown ladder games with this team in the last ${(REAL&&REAL.dias)||21} days yet, so no lead or turn 1 is shown. The search runs again every 6 hours.`)}</p>${cuidado}`;
+ if(!R)return `<p class="note">${H.t(`Ainda não achei partidas no ladder do Showdown com esse time nos últimos ${(REAL&&REAL.dias)||21} dias, então não mostro com quem começar nem o turno 1. A busca roda de novo a cada 6 horas.`,`No Showdown ladder games with this team in the last ${(REAL&&REAL.dias)||21} days yet, so no lead or turn 1 is shown. The search runs again every 6 hours.`)}</p>${cuidado}`;
  const lead=R.leads.length?R.leads[0][0].split('+'):[],leva=R.leva.length?R.leva[0][0].split('+'):[];
  const atras=lead.every(n=>leva.includes(n))?leva.filter(n=>!lead.includes(n)):[];
  const outrosLeads=R.leads.slice(1).map(([k,c])=>`${k.split('+').join(' + ')} (${c}x)`).join(', ');
- const megaTxt=R.mega.length?H.t(`Mega usada: ${R.mega[0][0]}-Mega em ${de(R.mega[0][1],R.n)}`,`Mega used: ${R.mega[0][0]}-Mega in ${de(R.mega[0][1],R.n)}`)+(R.mega[1]?H.t(`; ${R.mega[1][0]}-Mega em ${R.mega[1][1]}.`,`; ${R.mega[1][0]}-Mega in ${R.mega[1][1]}.`):'.'):'';
+ const mg=k=>/-Mega/.test(k)?k:k+'-Mega';const megaTxt=R.mega.length?H.t(`Mega Evolução: ${mg(R.mega[0][0])} em ${de(R.mega[0][1],R.n)}`,`Mega Evolution: ${mg(R.mega[0][0])} in ${de(R.mega[0][1],R.n)}`)+(R.mega[1]?H.t(`; ${mg(R.mega[1][0])} em ${R.mega[1][1]}.`,`; ${mg(R.mega[1][0])} in ${R.mega[1][1]}.`):'.'):'';
  const t1=lead.map(n=>{const m=(R.t1[n]||[]);if(!m.length)return '';const tot=m.reduce((a,b)=>a+b[1],0);return `<li><b>${H.esc(n)}</b>: ${m.map(([mv,c],i)=>i?`${H.esc(mv)} (${c})`:`${H.esc(mv)} (${H.t(`${c} de ${tot} vezes`,`${c} of ${tot} times`)})`).join(', ')}</li>`;}).join('');
- return `<h4>${H.t('O plano','The plan')}</h4><p>${H.esc(x.resumo)}${megaTxt?' '+H.esc(megaTxt):''}</p>
- <h4>${H.t('O que os jogadores fizeram','What players actually did')}</h4><div class="pick">${lead.length?`<div><b>${H.t('Começaram em campo','Lead')} · ${de(R.leads[0][1],R.n)}</b><div class="s">${sp(lead)}</div></div>`:''}${atras.length?`<div><b>${H.t('Ficaram atrás','Back')}</b><div class="s">${sp(atras)}</div></div>`:leva.length?`<div><b>${H.t('Os 4 mais levados','Most brought 4')} · ${de(R.leva[0][1],R.n)}</b><div class="s">${sp(leva)}</div></div>`:''}</div>
+ return `<h4>${H.t('O que os jogadores fizeram','What players actually did')}</h4><div class="pick">${lead.length?`<div><b>${H.t('Começaram em campo','Lead')} · ${de(R.leads[0][1],R.n)}</b><div class="s">${sp(lead)}</div></div>`:''}${atras.length?`<div><b>${H.t('Ficaram atrás','Back')}</b><div class="s">${sp(atras)}</div></div>`:leva.length?`<div><b>${H.t('Os 4 mais levados','Most brought 4')} · ${de(R.leva[0][1],R.n)}</b><div class="s">${sp(leva)}</div></div>`:''}</div>
  ${outrosLeads?`<p class="note">${H.t('Outros começos:','Other leads:')} ${H.esc(outrosLeads)}</p>`:''}
+ ${megaTxt?`<p>${H.esc(megaTxt)}</p>`:''}
  ${t1?`<h4>${H.t('Turno 1','Turn 1')}</h4><ul class="l">${t1}</ul>`:''}
  ${cuidado}
  <p class="note">${H.t(`Tirado de ${R.n} partidas do ladder do Showdown ${R.nivel===6?'com esse mesmo time':'com pelo menos 5 dos 6 Pokémon desse time'} nos últimos ${REAL.dias} dias (rating médio ${R.rating}, ${Math.round(R.vitorias/R.n*100)}% de vitórias). Atualiza a cada 6 horas.`,`From ${R.n} Showdown ladder games ${R.nivel===6?'with this exact team':'with at least 5 of these 6 Pokémon'} in the last ${REAL.dias} days (average rating ${R.rating}, ${Math.round(R.vitorias/R.n*100)}% wins). Updates every 6 hours.`)}</p>`;}
