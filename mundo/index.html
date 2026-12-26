@@ -55,8 +55,8 @@ main{max-width:960px}
 .gba .plat{position:absolute;left:50%;bottom:44px;width:360px;height:56px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,#d8f0d0,#a9d8a0 70%,#8cc584);box-shadow:0 0 0 3px rgba(255,255,255,.5) inset}
 .gba .pd{position:absolute;left:50%;bottom:64px;height:270px;transform:translateX(-50%);transition:transform .5s var(--ease)}
 .gba.duo .pd{transform:translateX(-95%)}
-.gba .pk{position:absolute;left:50%;bottom:58px;width:210px;height:210px;object-fit:contain;transform:translateX(5%) scale(.2);opacity:0;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .3s}
-.gba.duo .pk{transform:translateX(5%) scale(1);opacity:1}
+.gba .pk{position:absolute;left:50%;bottom:50px;width:290px;height:290px;object-fit:contain;object-position:bottom;transform-origin:50% 100%;transform:translateX(-12%) scale(.2);opacity:0;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .3s}
+.gba.duo .pk{transform:translateX(-12%) scale(1);opacity:1}
 .dlg{margin:var(--s-3) 0 0;min-height:112px;padding:var(--s-4) var(--s-5);border-radius:12px;background:#fbfbf7;color:#2b2f3a;border:4px solid #5f6fa8;box-shadow:0 0 0 3px #fbfbf7 inset,0 0 0 5px #9aa6d6 inset;font:800 var(--t-title3)/1.45 var(--f-text);cursor:pointer;position:relative}
 .dlg .mk{position:absolute;right:var(--s-4);bottom:var(--s-3);color:#e0473b;font-size:18px;animation:pisca 1s steps(2) infinite}
 @keyframes pisca{50%{opacity:0}}
@@ -87,7 +87,7 @@ main{max-width:960px}
  .reg{grid-template-columns:1fr 1fr}.reg .mon:last-child:nth-child(odd){grid-column:1/-1}.reg .mon img{width:52px;height:52px}
  .hp{width:110px}
  .cmp2{grid-template-columns:1fr}
- .gba{height:300px}.gba .pd{height:220px;bottom:56px}.gba .pk{width:150px;height:150px;bottom:52px}.gba .plat{width:300px;bottom:38px}.dlg{font-size:var(--t-body)}
+ .gba{height:300px}.gba .pd{height:220px;bottom:56px}.gba .pk{width:225px;height:225px;bottom:44px;left:auto;right:-14px;transform:scale(.2)}.gba.duo .pk{transform:scale(1)}.gba .plat{width:300px;bottom:38px}.dlg{font-size:var(--t-body)}
  .nav{flex-wrap:wrap}.nav .sp{order:-1;flex:1 0 100%;margin:0 0 var(--s-1)}.nav .btn{flex:1}
  .leg .mon:last-child:nth-child(odd){grid-column:1/-1}
  .jogos{grid-template-columns:1fr}.jogo{grid-template-columns:120px 1fr}.jogo img{width:120px}
