@@ -534,7 +534,7 @@ h2.sec,.sec{color:var(--fg-1)}
 .card.aula{background:var(--surface);border-color:var(--accent)}
 .card.aula::before{display:none}
 .hero .btn.big{text-transform:none;font-style:normal;font-size:var(--t-callout);padding:0 var(--s-6);min-height:48px}
-.hero .btn.dark{background:var(--fill)!important;color:var(--fg-1)!important;border:1px solid var(--fill-line)}
+.hero .btn.dark,.card .btn.dark{background:var(--fill)!important;color:var(--fg-1)!important;border:1px solid var(--fill-line)}
 .topbar a.btn.manual{border-color:var(--fill-line);color:var(--fg-1);background:var(--fill)}
 .topbar a.btn.manual:hover{background:var(--fill-hover);color:var(--fg-1)}
 .ca-musica-btn{background:var(--fill)!important;border:1px solid var(--fill-line)!important;color:var(--fg-1)!important;min-height:var(--hit);border-radius:var(--r-pill)!important;font:800 var(--t-sub)/1 var(--f-text)!important;padding:0 var(--s-4)!important;-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}
