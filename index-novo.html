@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Champion Academy: aprenda VGC de Pokémon Champions do zero. Academia guiada, painel do meta ao vivo, times campeões, calculadora de dano e regras da temporada.">
+<meta name="theme-color" content="#0b1033">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png?v=17"><link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=17"><link rel="shortcut icon" href="favicon.ico?v=17"><link rel="apple-touch-icon" href="hub/app-180.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
+<title>Champion Academy · Hub</title>
+<meta name="claude:search" content="Menu inicial do Champion Academy, um site para aprender VGC de Pokémon Champions. O logo fica no centro com nove atalhos em volta, como um menu de DVD: Academia, Painel do meta, Times prontos, Montador de times, Manual, Arena, Calculadora de dano, Treino e Regras da temporada. Cada opção troca a arte de fundo em fade e toca a música do título em loop.">
+<style>@import url(hub/tokens.css);
+@font-face{font-family:Saira;src:url(fonts/saira-latin-800-italic.woff2) format('woff2');font-weight:800;font-style:italic}
+@font-face{font-family:Nunito;src:url(fonts/nunito-latin-700-normal.woff2) format('woff2');font-weight:700}
+@font-face{font-family:Nunito;src:url(fonts/nunito-latin-800-normal.woff2) format('woff2');font-weight:800}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--navy);color:var(--ink);font:700 var(--t-body)/var(--lh-body) var(--f-text);overflow:hidden}
+:focus-visible{outline:var(--ring);outline-offset:var(--ring-off)}
+.bg{position:fixed;inset:-4%;background:center/cover no-repeat;opacity:0;transition:opacity 1.1s ease;animation:zoom 24s ease-in-out infinite alternate}
+.bg.on{opacity:1}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.06)}}
+.veil{position:fixed;inset:0;background:radial-gradient(ellipse at center,rgba(11,16,51,.5) 0%,rgba(11,16,51,.74) 60%,rgba(11,16,51,.92) 100%),linear-gradient(to bottom,transparent 70%,rgba(5,8,30,.9));pointer-events:none}
+/* palco de 1280×720 numa grade de 12 colunas (margem 32, vão 24): botões nas colunas 1–4 e 9–12, logo nas 5–8 */
+.stage{position:fixed;left:50%;top:50%;width:1280px;height:720px;transform-origin:0 0}
+.logo{position:absolute;left:640px;top:340px;width:390px;transform:translate(-50%,-50%);animation:float 4s ease-in-out infinite;filter:drop-shadow(0 0 40px rgba(120,100,255,.55))}
+@keyframes float{50%{margin-top:-8px}}
+svg.lines{position:absolute;inset:0;width:1280px;height:720px;pointer-events:none}
+svg.lines line{stroke:rgba(140,120,255,.35);stroke-width:2;stroke-dasharray:6 8;transition:stroke var(--dur-l) var(--ease)}
+svg.lines line.on{stroke:var(--lime);stroke-width:3}
+.opt{position:absolute;width:389px;height:56px;transform:translate(-50%,-50%);display:flex;align-items:center;gap:var(--s-3);padding:0 var(--s-5) 0 var(--s-8);border-radius:var(--r-pill);border:2px solid var(--violet);background:linear-gradient(rgba(70,56,150,.55),rgba(36,26,99,.92) 50%);color:var(--ink);font:800 italic var(--t-title2)/1 var(--f-display);text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform var(--dur) var(--ease),background var(--dur) var(--ease),color var(--dur) var(--ease),box-shadow var(--dur) var(--ease)}
+.opt::before{content:"";position:absolute;left:var(--s-4);top:50%;width:16px;height:16px;margin-top:-8px;border:2px solid #aaa0eb;border-radius:50%}
+.opt.on{transform:translate(-50%,-50%) scale(1.04);background:linear-gradient(#ecf88f,var(--lime) 50%);color:var(--navy);border-color:#fff;box-shadow:0 0 24px rgba(212,232,58,.55)}
+.opt.on::before{border:0;width:24px;height:24px;margin-top:-12px;left:var(--s-3);background:radial-gradient(circle,#fff 0 3px,#0b1033 3px 5px,transparent 5px),linear-gradient(#e63946 0 46%,#0b1033 46% 54%,#fff 54%);border-radius:50%;box-shadow:0 0 0 2px #0b1033;animation:hop .5s ease-in-out infinite alternate}
+@keyframes hop{to{margin-top:-16px}}
+.opt .t{flex:1;text-align:center}
+.opt .d{display:none}
+.cap{position:fixed;left:50%;bottom:var(--s-9);transform:translateX(-50%);width:min(70ch,calc(100% - 2 * var(--g-margin)));margin:0;text-align:center;font:800 var(--t-body)/var(--lh-body) var(--f-text);text-shadow:0 2px 6px #000,0 0 2px #000;min-height:var(--lh-body)}
+.hint{position:fixed;left:0;right:0;bottom:var(--s-4);margin:0;text-align:center;font:700 var(--t-foot)/var(--lh-foot) var(--f-text);color:#c8c4f0}
+.hint kbd{font:inherit;border:1px solid #c8c4f0;border-radius:var(--r-s);padding:0 var(--s-1)}
+.top{position:fixed;top:var(--s-4);right:var(--g-margin);display:flex;gap:var(--s-3);z-index:5}
+.top button{height:var(--hit);min-width:var(--hit);padding:0 var(--s-4);border-radius:var(--r-pill);border:1px solid rgba(56,225,255,.7);background:rgba(11,16,51,.85);color:var(--cyan);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer;transition:background var(--dur) var(--ease),color var(--dur) var(--ease)}
+.top button:hover{background:var(--cyan);color:var(--navy)}
+.top button.off{color:var(--muted);border-color:rgba(169,166,214,.5)}
+.lang b{opacity:.5;font-weight:800}.lang b.on{opacity:1}
+.toast{position:fixed;left:50%;top:22%;transform:translateX(-50%);padding:var(--s-3) var(--s-5);border-radius:var(--r-l);border:2px solid var(--cyan);background:rgba(11,16,51,.95);font:800 var(--t-callout)/var(--lh-callout) var(--f-text);text-align:center;opacity:0;transition:opacity var(--dur-l) var(--ease);pointer-events:none}
+.toast.on{opacity:1}
+/* celular e tablet (compact e medium, até 839 px) ou tela baixa: lista que rola, com a descrição dentro de cada botão */
+@media (max-width:839px),(max-height:559px){
+ html,body{overflow:auto;height:auto;min-height:100%}
+ .stage{position:relative;left:0;top:0;width:100%;height:auto;transform:none!important;display:grid;grid-template-columns:1fr;gap:var(--s-3);max-width:calc(840px - 2 * var(--g-margin));margin:0 auto;padding:calc(var(--hit) + var(--s-6)) var(--g-margin) var(--s-9)}
+ svg.lines,.cap,.hint{display:none}
+ .logo{position:static;transform:none;width:min(320px,72vw);justify-self:center;margin-bottom:var(--s-4)}
+ .opt{position:relative;left:auto!important;top:auto!important;transform:none;width:100%;height:auto;min-height:var(--hit);flex-direction:column;align-items:flex-start;gap:var(--s-1);padding:var(--s-3) var(--s-4) var(--s-3) var(--s-8);border-radius:var(--r-l);font-size:var(--t-title3);line-height:var(--lh-title3);white-space:normal;text-align:left}
+ .opt .t{text-align:left}
+ .opt .d{display:block;font:700 var(--t-sub)/var(--lh-sub) var(--f-text);font-style:normal;color:#d0cdf4}
+ .opt.on{transform:none}
+ .opt.on .d{color:#1b2050}
+ .opt::before,.opt.on::before{top:var(--s-5)}
+ .top{position:absolute}
+}
+@media (min-width:600px) and (max-width:839px){.stage{grid-template-columns:1fr 1fr;gap:var(--g-gutter)}.logo{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+</head>
+<body>
+<div class="bg" id="bgA"></div><div class="bg" id="bgB"></div>
+<div class="veil"></div>
+<div class="stage" id="stage">
+ <svg class="lines" id="lines"></svg>
+ <img class="logo" src="hub/logo.webp" alt="Champion Academy">
+</div>
+<p class="cap" id="cap"></p>
+<p class="hint" id="hint"></p>
+<div class="top">
+ <button class="lang" id="lang" type="button" aria-label="Idioma"><b data-l="pt">PT</b> / <b data-l="en">EN</b></button>
+ <button id="mus" type="button"></button>
+</div>
+<div class="toast" id="toast"></div>
+<audio id="audio" src="hub/musica-titulo.mp3" loop preload="auto"></audio>
+<script>
+{
+const OPTS=[
+ {k:'academia',art:'02-academia',x:227,y:184,href:'academia.html',pt:['ACADEMIA','Comece do zero com o Piedro: Aula 0, cinco batalhas guiadas e o modo desafio.'],en:['ACADEMY','Start from zero with Piedro: Lesson 0, five guided battles and challenge mode.']},
+ {k:'meta',art:'03-painel-do-meta',x:227,y:288,href:'meta/',pt:['PAINEL DO META','Quem domina a temporada agora: os mais usados, a tier list com quem sobe e cai, e um guia de cada Pokémon.'],en:['META DASHBOARD','Who rules the season right now: most used, the tier list with risers and fallers, and a guide for every Pokémon.']},
+ {k:'times',art:'04-times-prontos',x:227,y:392,href:'times/',pt:['TIMES PRONTOS','Times que acabaram de ganhar torneios, prontos pra copiar e jogar no Showdown.'],en:['READY TEAMS','Teams that just won tournaments, ready to copy and play on Showdown.']},
+ {k:'montador',art:'09-montador',x:227,y:496,href:'montador/',pt:['MONTADOR DE TIMES','Um botão sugere times pro meta atual, e o raio-x mostra os pontos fracos do seu.'],en:['TEAM BUILDER','One button suggests teams for the current meta, and the X-ray shows your team’s weak spots.']},
+ {k:'calc',art:'07-calculadora',x:1053,y:184,href:'calculadora/',pt:['CALCULADORA DE DANO','Descubra se o golpe nocauteia antes de apertar o botão.'],en:['DAMAGE CALCULATOR','Find out if a move knocks out before you press the button.']},
+ {k:'treino',art:'10-treino',x:1053,y:288,href:'treino/',pt:['TREINO','Um puzzle de turno por dia e o treino de team preview: escolha 4 e compare.'],en:['TRAINING','A daily turn puzzle and team preview practice: pick 4 and compare.']},
+ {k:'arena',art:'06-arena',x:1053,y:392,href:'arena/',pt:['ARENA','Jogue no Showdown e acompanhe os torneios, as regras da temporada, o ladder ao vivo e as notícias.'],en:['ARENA','Play on Showdown and follow tournaments, season rules, the live ladder and news.']},
+ {k:'manual',art:'05-manual',x:1053,y:496,href:'manual/',pt:['MANUAL','Todas as regras e mecânicas do VGC explicadas passo a passo.'],en:['MANUAL','Every VGC rule and mechanic explained step by step.']},
+];
+const T={pt:{on:'\u266A Música ligada',off:'\u266A Música desligada',soon:'Em breve',soonMsg:'Essa parte ainda está sendo montada. Volte logo!',hint:'<kbd>\u2191</kbd> <kbd>\u2193</kbd> <kbd>\u2190</kbd> <kbd>\u2192</kbd> escolher \u00b7 <kbd>Enter</kbd> entrar'},
+         en:{on:'\u266A Music on',off:'\u266A Music off',soon:'Soon',soonMsg:'This part is still being built. Come back soon!',hint:'<kbd>\u2191</kbd> <kbd>\u2193</kbd> <kbd>\u2190</kbd> <kbd>\u2192</kbd> choose \u00b7 <kbd>Enter</kbd> open'}};
+const $=id=>document.getElementById(id);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let lang=store.get('ca-lang')||(/^pt/i.test(navigator.language||'pt')?'pt':'en');
+let musicOn=store.get('ca-musica')!=='off';
+let sel=-1, front=$('bgA'), back=$('bgB'), curArt='';
+const stage=$('stage'), audio=$('audio'); audio.volume=.45;
+for(const o of OPTS){const n=new Image();n.src='hub/art/'+o.art+'.webp';}
+stage.insertAdjacentHTML('beforeend',OPTS.map((o,i)=>`<a class="opt" data-i="${i}" style="left:${o.x}px;top:${o.y}px" href="${o.href}"${o.ext?' target="_blank" rel="noopener"':''}><span class="t"></span><span class="d"></span></a>`).join(''));
+$('lines').innerHTML=OPTS.map(o=>{const l=o.x<640,x2=l?o.x+195:o.x-195,x1=l?445:835;return `<line x1="${x1}" y1="${340+(o.y-340)*.35}" x2="${x2}" y2="${o.y}"/>`}).join('');
+const btns=[...stage.querySelectorAll('.opt')], lines=[...$('lines').querySelectorAll('line')];
+function setArt(name){if(name===curArt)return;curArt=name;back.style.backgroundImage=`url(hub/art/${name}.webp)`;back.classList.add('on');front.classList.remove('on');[front,back]=[back,front];}
+let ac=null;function plim(){if(!musicOn)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type='square';o.frequency.setValueAtTime(1320,ac.currentTime);o.frequency.setValueAtTime(1760,ac.currentTime+.05);g.gain.setValueAtTime(.05,ac.currentTime);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+.16);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.17)}catch(e){}}
+function choose(i,sound){if(i===sel)return;sel=i;btns.forEach((b,j)=>b.classList.toggle('on',j===i));lines.forEach((l,j)=>l.classList.toggle('on',j===i));setArt(OPTS[i].art);$('cap').textContent=OPTS[i][lang][1];if(sound)plim();}
+let toastT;function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),2200);}
+function render(){document.documentElement.lang=lang==='pt'?'pt-BR':'en';const L=T[lang];
+ btns.forEach((b,i)=>{b.querySelector('.t').textContent=OPTS[i][lang][0];b.querySelector('.d').textContent=OPTS[i][lang][1];const s=b.querySelector('.soon');if(s)s.textContent=L.soon;});
+ if(sel>=0)$('cap').textContent=OPTS[sel][lang][1];
+ $('hint').innerHTML=L.hint;
+ $('mus').textContent=musicOn?L.on:L.off;$('mus').classList.toggle('off',!musicOn);
+ document.querySelectorAll('.lang b').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));}
+let started=false;
+function playMusic(){if(!musicOn)return;const t=+sessionStorage.getItem('ca-musica-t')||0;if(!started&&t)try{audio.currentTime=t}catch(e){}audio.play().then(()=>{started=true}).catch(()=>{});}
+function saveT(){if(started)sessionStorage.setItem('ca-musica-t',audio.currentTime);}
+const firstGesture=()=>{playMusic();removeEventListener('pointerdown',firstGesture,true);removeEventListener('keydown',firstGesture,true);};
+addEventListener('pointerdown',firstGesture,true);addEventListener('keydown',firstGesture,true);
+addEventListener('pagehide',saveT);
+btns.forEach((b,i)=>{
+ b.addEventListener('mouseenter',()=>choose(i,true));
+ b.addEventListener('focus',()=>choose(i,false));
+ b.addEventListener('click',()=>{choose(i,false);saveT();});
+});
+$('lang').onclick=()=>{lang=lang==='pt'?'en':'pt';store.set('ca-lang',lang);render();};
+$('mus').onclick=()=>{musicOn=!musicOn;store.set('ca-musica',musicOn?'on':'off');if(musicOn)playMusic();else audio.pause();render();};
+addEventListener('keydown',e=>{
+ const n=OPTS.length;
+ if(e.key==='ArrowDown'){e.preventDefault();btns[(sel+1)%n].focus();}
+ else if(e.key==='ArrowUp'){e.preventDefault();btns[(sel-1+n)%n].focus();}
+ else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();btns[sel<0?0:(sel+4)%n].focus();}
+});
+function fit(){if(matchMedia('(max-width:839px),(max-height:559px)').matches){stage.style.transform='none';return;}
+ const s=Math.min(innerWidth/1280,innerHeight/720);stage.style.transform=`scale(${s}) translate(-640px,-360px)`;}
+addEventListener('resize',fit);fit();
+setArt('01-hub-principal');render();
+document.addEventListener('visibilitychange',()=>{if(document.hidden)audio.pause();else if(started)playMusic();});
+}
+
+
+</script>
+</body>
+</html>

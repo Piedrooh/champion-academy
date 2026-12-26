@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Times prontos · Champion Academy</title>
+<meta name="description" content="Times que acabaram de ganhar torneios de Pokémon Champions VGC, prontos para copiar e colar no Pokémon Showdown. Atualiza sozinho.">
+<meta name="theme-color" content="#0b1033">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../hub/hub-novo.css?v=1">
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:0 0 var(--s-4)}
+.fbtn{display:inline-flex;align-items:center;gap:var(--s-1);height:var(--hit);padding:0 var(--s-4);border-radius:var(--r-pill);border:1px solid var(--line);background:rgba(11,16,51,.7);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer}
+.fbtn.on{background:var(--lime);color:var(--navy);border-color:var(--lime)}
+.fbtn small{opacity:.75}
+.team{padding:var(--s-4) 0}
+.th{display:grid;grid-template-columns:auto 1fr auto;gap:var(--s-2) var(--s-4);align-items:center}
+.six{display:flex}.six .spr{width:48px;height:48px}
+.who b{font:800 var(--t-headline)/var(--lh-headline) var(--f-text)}
+.who .rec{margin-left:var(--s-2);color:var(--green);font:800 var(--t-sub)/var(--lh-sub) var(--f-text)}
+.who .tn,.who .sty{color:var(--muted);font:700 var(--t-foot)/var(--lh-foot) var(--f-text)}
+.tacts{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-3)}
+.tacts a{font:700 var(--t-sub)/var(--lh-sub) var(--f-text);display:inline-flex;align-items:center;min-height:var(--hit)}
+.sets{display:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-4);margin-top:var(--s-4)}
+.team.open .sets{display:grid}
+.set{padding:var(--s-3);border-radius:var(--r-m);background:var(--surface2);border:1px solid var(--line);font:400 var(--t-sub)/var(--lh-sub) var(--f-text)}
+.set .hd{display:flex;align-items:center;gap:var(--s-2)}
+.set .hd .spr{width:48px;height:48px}
+.set .hd b{font:800 var(--t-headline)/var(--lh-headline) var(--f-text)}
+.set .hd small{display:block;color:var(--cyan);font-weight:800}
+.set .meta{color:var(--muted);font-weight:700;margin:var(--s-2) 0}
+.set ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:var(--s-1)}
+.set li{padding:var(--s-1) var(--s-2);border-radius:var(--r-s);background:rgba(255,255,255,.06);font:700 var(--t-foot)/var(--lh-foot) var(--f-text)}
+.mini{display:grid;grid-template-columns:auto 1fr;gap:var(--s-4);align-items:center;padding:var(--s-3) 0}
+.mini .s{display:flex;flex-wrap:wrap}.mini .s .spr{width:40px;height:40px}
+.mini .i{color:var(--muted);font:700 var(--t-foot)/var(--lh-foot) var(--f-text)}
+.mini .i b{display:block;color:var(--ink);font-size:var(--t-sub);line-height:var(--lh-sub)}
+.plan{display:none;margin-top:var(--s-4);padding:var(--s-4);border-radius:var(--r-l);background:var(--surface2);border:1px solid var(--line)}
+.team.plano .plan{display:block}
+.plan h4:first-child{margin-top:0}
+.plan ol,.plan ul.l{margin:0;padding-left:var(--s-5)}
+.plan li{margin-bottom:var(--s-1)}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-3)}
+.pick>div{padding:var(--s-3);border-radius:var(--r-m);background:var(--surface2)}
+.pick b{display:block;margin-bottom:var(--s-2);color:var(--muted);font:800 var(--t-foot)/var(--lh-foot) var(--f-text)}
+.pick .s{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-1);font-weight:800}
+.pick .s .spr{width:48px;height:48px}
+@media (max-width:839px){.th{grid-template-columns:1fr}.sets{grid-template-columns:1fr 1fr}}
+@media (max-width:599px){.sets,.pick{grid-template-columns:1fr}.six .spr{width:44px;height:44px}.tacts .btn{flex:1}}
+</style>
+</head>
+<body>
+<main id="main"><p class="muted">…</p></main>
+<script src="../hub/hub.js?v=8"></script>
+<script>
+(async()=>{
+const H=HUB,$=id=>document.getElementById(id),main=$('main');
+let D=null,SS={},filtro='',abertos=new Set(),planos=new Set(),motor=null;
+H.mount({art:'04-times-prontos',titulo:{pt:'Times prontos',en:'Ready teams'},render:draw});
+try{[D,SS]=await Promise.all([H.json('times.json'),H.status()]);}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os times agora. Tente de novo em instantes.','Could not load the teams right now. Please try again shortly.')}</div>`;return;}
+const NOMES={tailwind:['Tailwind','Tailwind'],'trick-room':['Trick Room','Trick Room'],sun:['Sol','Sun'],rain:['Chuva','Rain'],sand:['Areia','Sand'],snow:['Neve','Snow'],'perish-trap':['Perish Trap','Perish Trap']};
+const nomeEstilo=k=>{const n=NOMES[k]||[k,k];return H.lang==='pt'?n[0]:n[1];};
+const load=src=>new Promise((ok,no)=>{const sc=document.createElement('script');sc.src=src;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc);});
+let REAL=null;
+async function carregar(){if(motor)return motor;await load('../calculadora/calc.min.js?v=1');await load('../hub/vgc.js?v=3');await load('plano.js?v=3');REAL=await H.json('planos-reais.json').catch(()=>null);
+ const [E,M]=await Promise.all([H.especies(),H.json('meta.json')]);VGC.init({calc:window.calc,E,M,T:D});return motor=VGC;}
+const PC={};
+function planHTML(t){if(!motor)return '';const V=motor;const p=PC[t.rank]||(PC[t.rank]=PLANO.plan(V,t));if(!p)return `<p>${H.t('Esse time não tem sets completos para montar um plano.','This team lacks full sets to build a plan.')}</p>`;
+ const N=s=>V.megaFor(s.name,s.item);
+ const bas=n=>{const y=String(n).replace(/-Mega(-[XYZ])?$/,'');return /^Urshifu/.test(y)?'Urshifu':y;};
+ const chave=t.sets.map(s=>bas(s.species)).sort().join('|');const R=REAL&&REAL.times&&REAL.times[chave];
+ const sp=arr=>arr.map(n=>H.sprite(n)).join('')+`<span>${arr.map(n=>H.esc(n)).join(' + ')}</span>`;
+ const de=(k,n)=>H.t(`${k} de ${n} partidas`,`${k} of ${n} games`);
+ const thr=p.threats.map(th=>`<li><b>${H.esc(V.megaFor(th.m.name,th.m.item))}</b> ${H.t(`(top ${th.m.rank} do meta) derruba ${th.ohko} do time com um golpe.`,`(meta top ${th.m.rank}) can OHKO ${th.ohko} of the team.`)}${th.ans?' '+H.t(`Quem responde melhor: ${H.esc(N(th.ans.s))}, com ${H.esc(th.ans.h.move)} (${Math.round(th.ans.h.pLo)}–${Math.round(th.ans.h.pHi)}%).`,`Best answer: ${H.esc(N(th.ans.s))} with ${H.esc(th.ans.h.move)} (${Math.round(th.ans.h.pLo)}–${Math.round(th.ans.h.pHi)}%).`):''}</li>`).join('');
+ const cuidado=thr?`<h4>${H.t('Cuidado com','Watch out for')}</h4><ul class="l">${thr}</ul><p class="note">${H.t('Contas feitas pela calculadora de dano contra os sets mais usados do meta.','Computed by the damage calculator against the most used meta sets.')}</p>`:'';
+ const MIN_TIME=10,MIN_PAR=5,MIN_GOLPE=3,dias=(REAL&&REAL.dias)||21;
+ if(!R||R.n<MIN_TIME||!R.pares)return `<p class="note">${R?H.t(`Só achei ${R.n} partida${R.n>1?'s':''} no ladder do Showdown com esse time nos últimos ${dias} dias. Com tão poucas, o que um jogador fez numa partida não vira plano, então não mostro com quem começar nem o turno 1 (mostro a partir de ${MIN_TIME} partidas).`,`Only ${R.n} Showdown ladder game${R.n>1?'s':''} with this team in the last ${dias} days. That is too few to call it a plan, so no lead or turn 1 is shown (needs ${MIN_TIME}+ games).`):H.t(`Ainda não achei partidas no ladder do Showdown com esse time nos últimos ${dias} dias, então não mostro com quem começar nem o turno 1.`,`No Showdown ladder games with this team in the last ${dias} days yet, so no lead or turn 1 is shown.`)} ${H.t('A busca roda de novo a cada 6 horas.','The search runs again every 6 hours.')}</p>${cuidado}`;
+ const pc=(a,b)=>Math.round(a/b*100)+'%';
+ const mg=k=>/-Mega/.test(k)?k:k+'-Mega';
+ const megaTxt=R.mega.length&&R.mega[0][1]>=MIN_GOLPE?H.t(`Mega Evolução: ${mg(R.mega[0][0])} em ${R.mega[0][1]} de ${R.n} partidas`,`Mega Evolution: ${mg(R.mega[0][0])} in ${R.mega[0][1]} of ${R.n} games`)+(R.mega[1]&&R.mega[1][1]>=MIN_GOLPE?H.t(`, ${mg(R.mega[1][0])} em ${R.mega[1][1]}.`,`, ${mg(R.mega[1][0])} in ${R.mega[1][1]}.`):'.'):'';
+ const pares=R.pares.filter(x=>x.n>=MIN_PAR).slice(0,2);
+ const bloco=(x,i)=>{const sp=x.par.split('+');
+  const t1=sp.map(n=>{const meus=(t.sets.find(z=>bas(z.species)===n)||{}).moves||[];const m=(x.t1[n]||[]).filter(([mv,c])=>c>=MIN_GOLPE&&(!meus.length||meus.includes(mv)));if(!m.length)return `<li><b>${H.esc(n)}</b>: ${H.t('variou muito, nenhum golpe desse set se repetiu 3 vezes','varied a lot, no move from this set repeated 3 times')}</li>`;return `<li><b>${H.esc(n)}</b>: ${m.map(([mv,c],k)=>k?`${H.esc(mv)} (${c})`:`${H.esc(mv)} ${H.t(`em ${c} de ${x.n}`,`in ${c} of ${x.n}`)} (${pc(c,x.n)})`).join(', ')}</li>`;}).join('');
+  const at=x.atras&&x.atras[1]>=MIN_GOLPE?x.atras[0].split('+'):null;
+  return `<div class="pick"><div><b>${i?H.t('Outro começo','Another lead'):H.t('Começo mais usado','Most used lead')} · ${H.t(`${x.n} de ${R.n} partidas, ${pc(x.v,x.n)} de vitórias`,`${x.n} of ${R.n} games, ${pc(x.v,x.n)} wins`)}</b><div class="s">${sp.map(n=>H.sprite(n)).join('')}<span>${sp.map(H.esc).join(' + ')}</span></div></div>${at?`<div><b>${H.t('Atrás',`Back`)} · ${H.t(`${x.atras[1]} vezes`,`${x.atras[1]} times`)}</b><div class="s">${at.map(n=>H.sprite(n)).join('')}<span>${at.map(H.esc).join(' + ')}</span></div></div>`:''}</div>
+  <p class="note">${H.t('Turno 1 com esse começo:','Turn 1 with this lead:')}</p><ul class="l">${t1}</ul>`;};
+ return `<h4>${H.t('O que os jogadores fizeram','What players actually did')}</h4>
+ ${megaTxt?`<p>${H.esc(megaTxt)}</p>`:''}
+ ${pares.length?pares.map(bloco).join(''):`<p class="note">${H.t('Os começos variaram demais (nenhum se repetiu 5 vezes).','Leads varied too much (none repeated 5 times).')}</p>`}
+ ${cuidado}
+ <p class="note">${H.t(`Tirado de ${R.n} partidas do ladder do Showdown ${R.nivel===6?'com esse mesmo time':'com pelo menos 5 dos 6 Pokémon desse time'} nos últimos ${dias} dias (rating médio ${R.rating}). Só aparece o que se repetiu: começos usados 5 vezes ou mais e golpes desse set usados 3 vezes ou mais. Atualiza a cada 6 horas.`,`From ${R.n} Showdown ladder games ${R.nivel===6?'with this exact team':'with at least 5 of these 6 Pokémon'} in the last ${dias} days (average rating ${R.rating}). Only repeated choices are shown: leads used 5+ times and moves from this set used 3+ times. Updates every 6 hours.`)}</p>`;}
+function draw(){if(!D)return;
+ const estilos={};D.times.forEach(t=>t.estilos.forEach(e=>estilos[e]=(estilos[e]||0)+1));
+ const ok=t=>!filtro||t.estilos.includes(filtro);
+ const completos=D.times.filter(t=>t.sets&&ok(t)), outros=D.times.filter(t=>!t.sets&&ok(t));
+ const team=t=>`<article class="team${abertos.has(t.rank)?' open':''}${planos.has(t.rank)?' plano':''}" data-r="${t.rank}"><div class="th"><div class="six">${t.pokemon.map(p=>H.sprite(p)).join('')}</div><div class="who"><b>${H.esc(t.autor)}</b><span class="rec">${H.esc(t.record)}</span><div class="tn">${H.esc(t.torneio)}</div><div class="sty">${t.estilos.map(e=>H.esc(nomeEstilo(e))).join(', ')}</div></div>
+  <div class="tacts"><button class="btn cp">${H.t('Copiar','Copy')}</button><button class="btn ghost ver">${abertos.has(t.rank)?H.t('Esconder sets','Hide sets'):H.t('Sets','Sets')}</button><button class="btn ghost how2">${planos.has(t.rank)?H.t('Esconder o plano','Hide the plan'):H.t('Como jogar','How to play')}</button>${t.link?`<a href="${H.esc(t.link)}" target="_blank" rel="noopener" title="${H.t('Lista original do torneio','Original tournament list')}">Limitless</a>`:''}</div></div>
+  <div class="plan">${planos.has(t.rank)?planHTML(t):''}</div>
+  <div class="sets">${t.sets.map(s=>`<div class="set"><div class="hd">${H.sprite(s.species)}<div><b>${H.esc(s.species)}</b><small>${H.esc(s.item)}</small></div></div><div class="meta">${H.esc(s.ability)}${s.nature?', '+H.esc(s.nature):''}</div><ul>${s.moves.map(m=>`<li>${H.esc(m)}</li>`).join('')}</ul></div>`).join('')}</div></article>`;
+ const mini=(t,i)=>`<div class="mini"><div class="s">${t.pokemon.map(p=>H.sprite(p)).join('')}</div><div class="i">${t.autor?`<b>${H.esc(t.autor)} <span style="color:var(--green)">${H.esc(t.record)}</span></b>${H.esc(t.torneio)}`:`<b>${t.usos} ${H.t('times','teams')}</b>${H.t('vitórias','win rate')} ${H.esc(t.win)}`}</div></div>`;
+ main.innerHTML=`<div class="filters"><button class="fbtn${!filtro?' on':''}" data-f="">${H.t('Todos','All')}<small>${D.times.length}</small></button>${Object.entries(estilos).sort((a,b)=>b[1]-a[1]).map(([e,n])=>`<button class="fbtn${filtro===e?' on':''}" data-f="${H.esc(e)}">${H.esc(nomeEstilo(e))}<small>${n}</small></button>`).join('')}</div>
+ <div class="list">${completos.map(team).join('')||`<p class="muted">${H.t('Nenhum time completo com esse estilo agora.','No full team with this style right now.')}</p>`}</div>
+ ${outros.length?`<h2>${H.t('Outros times campeões','More winning teams')}</h2><div class="list">${outros.map(mini).join('')}</div>`:''}
+ ${D.composicoes&&D.composicoes.length&&!filtro?`<h2>${H.t('Mais repetidos no Showdown','Most repeated on Showdown')}</h2><div class="list">${D.composicoes.slice(0,10).map(mini).join('')}</div>`:''}
+ <p class="foot">${H.t('Pikalytics e Limitless, dados de','Pikalytics and Limitless, data from')} ${H.date(D.atualizadoFonte)}. ${H.t('Os stat points não são públicos: ajuste no Showdown.','Stat points are not public: adjust them on Showdown.')}</p>`;
+ main.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;draw();});
+ main.querySelectorAll('.team').forEach(el=>{const t=D.times.find(x=>x.rank===+el.dataset.r);
+  el.querySelector('.cp').onclick=()=>H.copy(t.paste,H.t('Copiado. No Showdown: Teambuilder, New team, Import from text.','Copied. On Showdown: Teambuilder, New team, Import from text.'));
+  el.querySelector('.how2').onclick=async()=>{if(planos.has(t.rank)){planos.delete(t.rank);el.classList.remove('plano');el.querySelector('.how2').textContent=H.t('Como jogar','How to play');return;}
+   el.querySelector('.how2').textContent='…';try{await carregar();}catch(e){H.toast(H.t('Não consegui montar o plano agora.','Could not build the plan right now.'));el.querySelector('.how2').textContent=H.t('Como jogar','How to play');return;}
+   planos.add(t.rank);el.querySelector('.plan').innerHTML=planHTML(t);el.classList.add('plano');el.querySelector('.how2').textContent=H.t('Esconder o plano','Hide the plan');};
+  el.querySelector('.ver').onclick=()=>{abertos.has(t.rank)?abertos.delete(t.rank):abertos.add(t.rank);el.classList.toggle('open');el.querySelector('.ver').textContent=abertos.has(t.rank)?H.t('Esconder sets','Hide sets'):H.t('Sets','Sets');};});
+}
+H.render();
+})();
+</script>
+</body>
+</html>

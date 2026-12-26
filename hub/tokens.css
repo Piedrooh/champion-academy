@@ -1,0 +1,36 @@
+/* Champion Academy · padrão visual (ver DESIGN.md)
+   Base: Apple HIG (legibilidade, toque de 44 px, contraste AA, texto que cresce).
+   Espaços: uma escala só, base 4 px (Fluent), com os passos de Carbon e Atlassian.
+   Grade e tamanhos de tela: Material 3 (compact, medium, expanded, large) com 4/8/12 colunas (Carbon). */
+:root{
+  /* espaço: use só estes valores em margin, padding, gap e inset */
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:24px; --s-6:32px; --s-7:40px; --s-8:48px; --s-9:64px; --s-10:80px;
+  /* grade (valores para telas compact; mudam nas faixas abaixo) */
+  --g-margin:16px; --g-gutter:16px; --g-cols:4; --g-max:1200px;
+  /* texto: escala da Apple em rem (cresce com o zoom e a fonte do aparelho) */
+  --t-large:2.125rem;  --lh-large:2.5625rem;  /* 34/41 */
+  --t-title1:1.75rem;  --lh-title1:2.125rem;  /* 28/34 */
+  --t-title2:1.375rem; --lh-title2:1.75rem;   /* 22/28 */
+  --t-title3:1.25rem;  --lh-title3:1.5625rem; /* 20/25 */
+  --t-headline:1.0625rem; --lh-headline:1.375rem; /* 17/22, peso 800 */
+  --t-body:1.0625rem;  --lh-body:1.625rem;    /* 17/26 */
+  --t-callout:1rem;    --lh-callout:1.5rem;   /* 16/24 */
+  --t-sub:.9375rem;    --lh-sub:1.25rem;      /* 15/20 */
+  --t-foot:.8125rem;   --lh-foot:1.125rem;    /* 13/18 */
+  --t-caption:.75rem;  --lh-caption:1rem;     /* 12/16, o menor tamanho permitido */
+  --f-display:Saira,'Nunito',system-ui,sans-serif;  /* só títulos grandes e o menu */
+  --f-text:Nunito,system-ui,-apple-system,'Segoe UI',sans-serif;
+  /* toque e formas */
+  --hit:44px;            /* altura mínima de tudo que se aperta */
+  --r-s:8px; --r-m:12px; --r-l:16px; --r-pill:999px;
+  --ring:3px solid var(--cyan); --ring-off:2px;
+  /* movimento */
+  --dur:200ms; --dur-l:300ms; --ease:cubic-bezier(.2,0,0,1);
+  /* cor (contraste conferido sobre --navy: ink 16,3:1, muted 8:1, lime 13,6:1, cyan 11,8:1; violet 2,9:1 só em enfeite, nunca em texto) */
+  --navy:#0b1033; --navy2:#111845; --indigo:#241a63; --violet:#5b45d6; --lime:#d4e83a; --cyan:#38e1ff;
+  --ink:#f1efff; --muted:#a9a6d6; --line:rgba(140,120,255,.24); --surface:rgba(20,22,70,.78); --surface2:rgba(255,255,255,.04);
+  --red:#ff7a8a; --green:#5ee38a; --card:var(--surface);
+}
+/* faixas de tela (Material 3): medium 600–839, expanded 840–1199, large 1200+ */
+@media (min-width:600px){:root{--g-margin:24px; --g-gutter:24px; --g-cols:8}}
+@media (min-width:840px){:root{--g-margin:32px; --g-gutter:24px; --g-cols:12}}
