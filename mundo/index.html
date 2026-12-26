@@ -40,7 +40,7 @@ main{max-width:960px}
 .t-fogo{background:#e8623a}.t-agua{background:#3a8ee8}.t-planta{background:#3fae4f}.t-ele{background:#e8c23a;color:#1b1b1b}.t-voa{background:#7e9be8}
 .reg{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-3);width:100%}
 .reg .mon{max-width:none}
-.reg .mon img{width:84px;height:84px}
+.tri3{display:flex;justify-content:center;gap:2px}.reg .mon img{width:72px;height:72px;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}.reg .mon small+small{color:var(--fg-3)}
 .leg{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s-3);width:100%}
 .leg .mon{max-width:none}
 .leg .mon img{width:110px;height:110px}
@@ -63,7 +63,7 @@ main{max-width:960px}
  .say{grid-template-columns:56px 1fr;gap:var(--s-3);padding:var(--s-3)}
  .say img{width:56px;height:56px}
  .leg{grid-template-columns:repeat(2,1fr)}.leg .mon img{width:88px;height:88px}
- .reg .mon img{width:64px;height:64px}
+ .reg{grid-template-columns:1fr 1fr}.reg .mon img{width:52px;height:52px}
  .hp{width:110px}
  .nav{flex-wrap:wrap}.nav .sp{order:-1;flex:1 0 100%;margin:0 0 var(--s-1)}.nav .btn{flex:1}
  .leg .mon:last-child:nth-child(odd){grid-column:1/-1}
@@ -109,8 +109,8 @@ const S=[
   fala:()=>[L('Com treino, muitos Pokémon <strong>evoluem</strong>: mudam de forma e ficam mais fortes. O Charmander vira Charmeleon, que vira Charizard.','With training, many Pokémon <strong>evolve</strong>: they change shape and get stronger. Charmander becomes Charmeleon, which becomes Charizard.'),
    L('Alguns ainda têm a <strong>Mega Evolução</strong>, uma transformação extra que só acontece durante a batalha, uma vez por partida, e só se ele estiver segurando a Mega Pedra certa.','Some also have <strong>Mega Evolution</strong>, an extra transformation that only happens during battle, once per match, and only if it\u2019s holding the right Mega Stone.')]},
  {pose:'confiante',t:()=>L('O mundo: regiões e a jornada','The world: regions and the journey'),
-  stage:()=>`<div class="reg">${[['Bulbasaur',1,'Kanto',L('Japão','Japan')],['Chikorita',152,'Johto',L('Japão','Japan')],['Treecko',252,'Hoenn',L('Japão','Japan')],['Turtwig',387,'Sinnoh',L('Japão','Japan')],['Snivy',495,'Unova',L('Estados Unidos','United States')],['Chespin',650,'Kalos',L('França','France')],['Rowlet',722,'Alola',L('Havaí','Hawaii')],['Grookey',810,'Galar',L('Reino Unido','United Kingdom')],['Sprigatito',906,'Paldea',L('Espanha e Portugal','Spain and Portugal')]].map(([n,id,r,p])=>`<div class="mon" data-id="${id}"><img src="${A(id)}" alt="${n}"><b>${r}</b><small>${p} · ${n}</small></div>`).join('')}</div>`,
-  fala:()=>[L('Os jogos acontecem em <strong>regiões</strong> inspiradas em lugares de verdade. Ali em cima está o primeiro Pokémon de Planta de cada uma.','The games take place in <strong>regions</strong> inspired by real places. Up there is the first Grass Pokémon of each one.'),
+  stage:()=>`<div class="reg">${[['Kanto',L('Japão','Japan'),[[1,'Bulbasaur'],[4,'Charmander'],[7,'Squirtle']]],['Johto',L('Japão','Japan'),[[152,'Chikorita'],[155,'Cyndaquil'],[158,'Totodile']]],['Hoenn',L('Japão','Japan'),[[252,'Treecko'],[255,'Torchic'],[258,'Mudkip']]],['Sinnoh',L('Japão','Japan'),[[387,'Turtwig'],[390,'Chimchar'],[393,'Piplup']]],['Unova',L('Estados Unidos','United States'),[[495,'Snivy'],[498,'Tepig'],[501,'Oshawott']]],['Kalos',L('França','France'),[[650,'Chespin'],[653,'Fennekin'],[656,'Froakie']]],['Alola',L('Havaí','Hawaii'),[[722,'Rowlet'],[725,'Litten'],[728,'Popplio']]],['Galar',L('Reino Unido','United Kingdom'),[[810,'Grookey'],[813,'Scorbunny'],[816,'Sobble']]],['Paldea',L('Espanha e Portugal','Spain and Portugal'),[[906,'Sprigatito'],[909,'Fuecoco'],[912,'Quaxly']]]].map(([r,p,ini])=>`<div class="mon"><div class="tri3">${ini.map(([id,n])=>`<img src="${A(id)}" alt="${n}" title="${n}">`).join('')}</div><b>${r}</b><small>${p}</small><small>${ini.map(x=>x[1]).join(', ')}</small></div>`).join('')}</div>`,
+  fala:()=>[L('Os jogos acontecem em <strong>regiões</strong> inspiradas em lugares de verdade. Ali em cima estão os três <strong>iniciais</strong> de cada uma, de Planta, Fogo e Água: no começo da jornada você escolhe um deles.','The games take place in <strong>regions</strong> inspired by real places. Up there are the three <strong>starters</strong> of each one, Grass, Fire and Water: at the start of the journey you pick one of them.'),
    L('Na jornada clássica, um <strong>Professor</strong> te dá seu primeiro Pokémon. Você viaja vencendo os <strong>Líderes de Ginásio</strong> para ganhar insígnias, enfrenta a <strong>Liga Pokémon</strong> e, se vencer todo mundo, vira <strong>Campeão</strong>.','In the classic journey, a <strong>Professor</strong> gives you your first Pokémon. You travel beating <strong>Gym Leaders</strong> to earn badges, take on the <strong>Pokémon League</strong> and, if you beat everyone, become <strong>Champion</strong>.')]},
  {pose:'explica',t:()=>L('Os jogos','The games'),
   stage:()=>`<div class="jogos">${JOGOS.map(([img,n,y,pl,r,pt,en])=>`<div class="jogo"><img src="${img}" alt="Pokémon ${n}" loading="lazy" onerror="this.style.visibility='hidden'"><div><b>Pokémon ${n}</b><small>${y}${pl?' · '+pl:''} · ${r}</small><p>${L(pt,en)}</p></div></div>`).join('')}</div>`,
