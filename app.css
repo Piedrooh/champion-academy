@@ -508,12 +508,12 @@ body.touring .side .piedro{z-index:61}
    A batalha (campo, barras de PS, golpes) mantém o visual do jogo. ===== */
 body{background:var(--navy);color:var(--fg-1);font-family:var(--f-text)}
 .topbar .sub{color:var(--fg-2);font:700 var(--t-foot)/var(--lh-foot) var(--f-text);text-transform:none;letter-spacing:0}
-.btn,.btn.small{clip-path:none;border-radius:var(--r-pill);min-height:var(--hit);padding:0 var(--s-5);font:800 var(--t-sub)/1 var(--f-text);letter-spacing:0;text-transform:none;font-style:normal;box-shadow:none;transform:none;display:inline-flex;align-items:center;justify-content:center;gap:var(--s-2)}
-.btn{background:var(--fill);color:var(--fg-1);border:1px solid var(--fill-line)}
-.btn:hover{background:var(--fill-hover)}
-.btn.lime{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
-.btn.lime:hover{filter:brightness(1.06)}
-.btn.ghost{background:var(--fill);color:var(--fg-1);border:1px solid var(--fill-line);box-shadow:none}
+.topbar .btn,.hero .btn,.card .btn,.card .btn.small{clip-path:none;border-radius:var(--r-pill);min-height:var(--hit);padding:0 var(--s-5);font:800 var(--t-sub)/1 var(--f-text);letter-spacing:0;text-transform:none;font-style:normal;box-shadow:none;transform:none;display:inline-flex;align-items:center;justify-content:center;gap:var(--s-2)}
+.topbar .btn,.hero .btn,.card .btn{background:var(--fill);color:var(--fg-1);border:1px solid var(--fill-line)}
+.topbar .btn:hover,.hero .btn:hover,.card .btn:hover{background:var(--fill-hover)}
+.hero .btn.lime,.card .btn.lime{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.hero .btn.lime:hover,.card .btn.lime:hover{filter:brightness(1.06)}
+.topbar .btn.ghost,.hero .btn.ghost,.card .btn.ghost{background:var(--fill);color:var(--fg-1);border:1px solid var(--fill-line);box-shadow:none}
 .hero{clip-path:none;border-radius:var(--r-l);background:var(--surface);border:1px solid var(--line);box-shadow:none;padding:var(--s-5) var(--s-5) 0;gap:var(--s-5)}
 .hero::after{display:none}
 .hero .kick{clip-path:none;border-radius:var(--r-pill);background:var(--fill);color:var(--accent);font:800 var(--t-caption)/var(--lh-caption) var(--f-text);letter-spacing:.04em;padding:var(--s-1) var(--s-3)}
@@ -533,11 +533,11 @@ body{background:var(--navy);color:var(--fg-1);font-family:var(--f-text)}
 h2.sec,.sec{color:var(--fg-1)}
 .card.aula{background:var(--surface);border-color:var(--accent)}
 .card.aula::before{display:none}
-.btn.big{text-transform:none;font-style:normal;font-size:var(--t-callout);padding:0 var(--s-6);min-height:48px}
-.btn.dark{background:var(--fill)!important;color:var(--fg-1)!important;border:1px solid var(--fill-line)}
+.hero .btn.big{text-transform:none;font-style:normal;font-size:var(--t-callout);padding:0 var(--s-6);min-height:48px}
+.hero .btn.dark{background:var(--fill)!important;color:var(--fg-1)!important;border:1px solid var(--fill-line)}
 .topbar a.btn.manual{border-color:var(--fill-line);color:var(--fg-1);background:var(--fill)}
 .topbar a.btn.manual:hover{background:var(--fill-hover);color:var(--fg-1)}
 .ca-musica-btn{background:var(--fill)!important;border:1px solid var(--fill-line)!important;color:var(--fg-1)!important;min-height:var(--hit);border-radius:var(--r-pill)!important;font:800 var(--t-sub)/1 var(--f-text)!important;padding:0 var(--s-4)!important;-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}
 .hero h1{text-transform:none}
 .hero h1 em{color:var(--accent);text-shadow:none}
-a.btn{padding-top:0!important;padding-bottom:0!important;text-decoration:none;line-height:1.2}
+.topbar a.btn,.hero a.btn,.card a.btn{padding-top:0!important;padding-bottom:0!important;text-decoration:none;line-height:1.2}
