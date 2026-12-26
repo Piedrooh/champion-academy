@@ -29,12 +29,18 @@ Saira itálico só em títulos e botões do menu. Nunito no resto.
 ## Controles
 Tudo que se toca tem 44 × 44 px no mínimo (Apple). 12 px entre dois controles.
 Cantos: 8 (pequeno), 12 (campo), 16 (cartão), pílula (botão).
-Foco visível em todo controle: anel ciano de 3 px.
+Foco visível em todo controle: anel de 3 px na cor de destaque.
 
-## Cor e contraste (WCAG AA, regra da Apple)
-Texto até 17 px: contraste de 4,5:1. Texto grande ou negrito: 3:1.
-Sobre o fundo azul-marinho: texto 16,3:1 · secundário 8:1 · lima 13,6:1 · ciano 11,8:1.
-O violeta (2,9:1) é só enfeite e borda, nunca texto. Cor nunca é o único sinal.
+## Cor (uma escala só, em lavanda sobre azul-marinho)
+Texto em três níveis, como label / secondary / tertiary da Apple e on-surface do Material:
+- `--fg-1` título, item escolhido, texto principal (18:1)
+- `--fg-2` texto secundário, itens ao lado (10:1)
+- `--fg-3` dicas, estados apagados (6,2:1)
+Destaque: um só, `--accent` (lavanda #b9a8ff), em links, abas, botão principal e anel de foco.
+Vidro (material da Apple, acrílico do Fluent): `--glass`, `--glass-hover`, `--glass-line`, `--glass-shine`,
+`--glass-blur`. Botões secundários, topo e item escolhido do menu usam esse vidro.
+Verde e vermelho só para vitória e derrota. Cores de tipo de Pokémon só nos selos de tipo.
+Nada de branco, cinza ou cor solta fora dessas variáveis. Cor nunca é o único sinal.
 
 ## Movimento
 200 ms nas trocas de estado, 300 ms nas maiores. Quem pede menos movimento no

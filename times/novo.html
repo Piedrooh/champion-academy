@@ -11,8 +11,8 @@
 <link rel="stylesheet" href="../hub/hub-novo.css?v=1">
 <style>
 .filters{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:0 0 var(--s-4)}
-.fbtn{display:inline-flex;align-items:center;gap:var(--s-1);height:var(--hit);padding:0 var(--s-4);border-radius:var(--r-pill);border:1px solid var(--line);background:rgba(11,16,51,.7);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer}
-.fbtn.on{background:var(--lime);color:var(--navy);border-color:var(--lime)}
+.fbtn{display:inline-flex;align-items:center;gap:var(--s-1);height:var(--hit);padding:0 var(--s-4);border-radius:var(--r-pill);border:1px solid var(--glass-line);background:var(--glass);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);color:var(--fg-2);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer}
+.fbtn.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .fbtn small{opacity:.75}
 .team{padding:var(--s-4) 0}
 .th{display:grid;grid-template-columns:auto 1fr auto;gap:var(--s-2) var(--s-4);align-items:center}
@@ -28,10 +28,10 @@
 .set .hd{display:flex;align-items:center;gap:var(--s-2)}
 .set .hd .spr{width:48px;height:48px}
 .set .hd b{font:800 var(--t-headline)/var(--lh-headline) var(--f-text)}
-.set .hd small{display:block;color:var(--cyan);font-weight:800}
+.set .hd small{display:block;color:var(--accent);font-weight:800}
 .set .meta{color:var(--muted);font-weight:700;margin:var(--s-2) 0}
 .set ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:var(--s-1)}
-.set li{padding:var(--s-1) var(--s-2);border-radius:var(--r-s);background:rgba(255,255,255,.06);font:700 var(--t-foot)/var(--lh-foot) var(--f-text)}
+.set li{padding:var(--s-1) var(--s-2);border-radius:var(--r-s);background:var(--surface2);font:700 var(--t-foot)/var(--lh-foot) var(--f-text)}
 .mini{display:grid;grid-template-columns:auto 1fr;gap:var(--s-4);align-items:center;padding:var(--s-3) 0}
 .mini .s{display:flex;flex-wrap:wrap}.mini .s .spr{width:40px;height:40px}
 .mini .i{color:var(--muted);font:700 var(--t-foot)/var(--lh-foot) var(--f-text)}

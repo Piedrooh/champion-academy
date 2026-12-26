@@ -34,3 +34,16 @@
 /* faixas de tela (Material 3): medium 600–839, expanded 840–1199, large 1200+ */
 @media (min-width:600px){:root{--g-margin:24px; --g-gutter:24px; --g-cols:8}}
 @media (min-width:840px){:root{--g-margin:32px; --g-gutter:24px; --g-cols:12}}
+
+/* Cores de texto e de vidro: uma escala só (Apple: label/secondary/tertiary; Material: on-surface/variant; Fluent: neutral foreground 1-3).
+   Todas em lavanda sobre o azul-marinho; contraste sobre #0b1033: fg-1 18:1, fg-2 10:1, fg-3 6,2:1 (AA mesmo em texto pequeno).
+   Vidro (Apple "material" / Fluent "acrylic"): um fundo, uma borda, um brilho, um desfoque. Nada de branco ou cinza solto. */
+:root{
+  --fg-1:#f4f1ff; --fg-2:rgba(232,226,255,.78); --fg-3:rgba(232,226,255,.6);
+  --accent:#b9a8ff;
+  --glass:rgba(76,56,190,.4); --glass-hover:rgba(96,74,222,.52); --glass-line:rgba(185,168,255,.42); --glass-shine:rgba(215,205,255,.22);
+  --glass-blur:blur(24px) saturate(160%);
+  --shadow-text:0 1px 10px rgba(6,9,30,.7);
+  --ring:3px solid var(--accent);
+  --ink:var(--fg-1); --muted:var(--fg-2); --on-accent:#0b1033;
+}
