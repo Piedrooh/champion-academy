@@ -59,7 +59,8 @@ main{max-width:960px}
  .leg{grid-template-columns:repeat(2,1fr)}.leg .mon img{width:88px;height:88px}
  .reg .mon img{width:64px;height:64px}
  .hp{width:110px}
- .nav .btn{padding:0 var(--s-3)}
+ .nav{flex-wrap:wrap}.nav .sp{order:-1;flex:1 0 100%;margin:0 0 var(--s-1)}.nav .btn{flex:1}
+ .leg .mon:last-child:nth-child(odd){grid-column:1/-1}
 }
 @media (prefers-reduced-motion:reduce){.hp i,.mon.out img{transition:none}}
 </style>
