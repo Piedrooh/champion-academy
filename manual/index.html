@@ -30,6 +30,26 @@ main img{width:100%;max-width:860px;height:auto;aspect-ratio:993/1404;background
 .note{font-size:var(--t-foot);color:var(--mut);text-align:center;max-width:860px}
 @media(min-width:900px){.wrap{grid-template-columns:300px minmax(0,1fr)}nav{position:sticky;top:0;height:100vh;overflow:auto;border-bottom:0;border-right:1px solid var(--line);padding-bottom:var(--s-9)}nav details summary{display:none}main{padding:var(--s-5)}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+/* Estádio à noite (mesmo visual das páginas internas) */
+:root,:root[data-theme]{color-scheme:dark;--bg:#05081a;--ink:#f2f3fa;--navy:#05081a;--side:rgba(10,15,38,.82);--mut:#a3a8c8;--line:rgba(255,255,255,.09)}
+html{background:#05081a}
+body{background:transparent;position:relative}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(60% 55% at 18% -8%,rgba(207,227,255,.15),transparent 70%),radial-gradient(60% 55% at 82% -8%,rgba(207,227,255,.12),transparent 70%),radial-gradient(90% 40% at 50% 112%,rgba(212,232,58,.05),transparent 70%),#05081a}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.35;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:6px 6px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent)}
+header{background:rgba(5,8,26,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+header p{color:var(--mut)}
+header .btn{border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.04);min-height:36px;display:inline-flex;align-items:center}
+@media(hover:hover){header .btn:hover{background:rgba(255,255,255,.1)}}
+nav{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+nav details summary{color:var(--ink)}
+nav a{color:#d6d9ea}
+nav a.m{color:var(--accent)}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.06)}
+nav a.on{background:rgba(212,232,58,.12);color:#fff;box-shadow:inset 2px 0 0 var(--accent)}
+main img{box-shadow:0 0 0 1px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.45)}
+.note{color:var(--mut)}
+.ca-musica-btn{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.14)!important;color:#f2f3fa!important;box-shadow:none!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+@media(hover:hover){.ca-musica-btn:hover{background:rgba(255,255,255,.12)!important;color:#fff!important}}
 </style><script src="../hub/controle.js?v=1" defer></script>
 </head><body>
 <header><div class="brand"><h1><picture><source srcset="../logo.webp" type="image/webp"><img class="logoimg" src="../logo.png" alt="Champions Academy VGC" width="926" height="438"></picture></h1><div><p id="sub">Do zero ao Master Ball · Pokémon Champions · narrado por Piedro</p></div></div><div class="acts"><button class="btn lang" id="lang" type="button" title="Change language">EN<span class="lname"> · English</span></button><a class="btn" id="back" href="../">← Hub</a><a class="btn" id="dl" href="champions-academy-vgc.pdf" download>Baixar PDF</a><button class="btn" id="off" type="button" hidden></button><span class="tag" id="tag">Edição de dezembro de 2026 · 80 páginas</span></div></header>
