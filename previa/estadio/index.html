@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Prévia: Painel do meta · Estádio à noite</title>
+<link rel="stylesheet" href="../../hub/hub.css?v=9">
+<link rel="stylesheet" href="estadio.css?v=1">
+<style>
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s-4)}
+.c1{grid-column:span 7;grid-row:span 2;padding:var(--s-6);display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:var(--s-4);align-items:center;min-height:420px}
+.c1 .nm{font:800 clamp(2.4rem,4.4vw,3.6rem)/1 var(--f-text);color:var(--fg-1);margin:var(--s-2) 0 var(--s-4);letter-spacing:-.02em}
+.c1 .big .sb{font-size:clamp(4rem,8vw,6.4rem)}
+.c1 .row{display:flex;gap:var(--s-6);margin-top:var(--s-4)}
+.c1 .row .sb{font-size:2rem}
+.c1 .mv{margin-top:var(--s-5);display:grid;gap:var(--s-2)}
+.c1 .mv div{display:grid;grid-template-columns:140px minmax(0,1fr) 52px;align-items:center;gap:var(--s-3);font-weight:700;color:var(--fg-2)}
+.seg{height:8px;display:grid;grid-template-columns:repeat(20,1fr);gap:2px}
+.seg i{background:rgba(255,255,255,.08);border-radius:1px}.seg i.on{background:var(--led)}
+.c1 .mv b{text-align:right;color:var(--fg-1);font-variant-numeric:tabular-nums}
+.c1 .spr{width:230px;height:230px}
+.c2,.c3{grid-column:span 5;padding:var(--s-5)}
+.c2 h3,.c3 h3{margin:0 0 var(--s-3);font:800 var(--t-headline)/1.2 var(--f-text);color:var(--fg-1)}
+.li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-top:1px solid var(--seam)}
+.li:first-of-type{border-top:0}.li .spr{width:44px;height:44px}.li b{color:var(--fg-1)}.li small{display:block;color:var(--fg-3);font-weight:700}
+.li .sb{font-size:1.6rem}
+.c4{grid-column:span 4;padding:var(--s-5)}.c4 .sb{font-size:2.6rem;margin-top:var(--s-2)}
+.rank{margin-top:var(--s-7)}
+.rk{display:grid;grid-template-columns:56px 52px minmax(0,1fr) 220px 70px 70px;align-items:center;gap:var(--s-3);padding:var(--s-2) var(--s-4);border-top:1px solid var(--seam)}
+.rk.h{border-top:0;color:var(--fg-3);font:700 var(--t-foot)/1 var(--f-text);padding-top:var(--s-4)}
+.rk .sb{font-size:1.7rem}.rk .spr{width:48px;height:48px}.rk b{color:var(--fg-1);font-size:var(--t-body)}
+.rk .r{text-align:right;font-variant-numeric:tabular-nums;font-weight:800;color:var(--fg-1)}
+.rk .w{text-align:right;font-variant-numeric:tabular-nums;color:var(--fg-2);font-weight:700}
+@media (hover:hover){.rk:not(.h):hover{background:rgba(255,255,255,.03)}}
+@media (max-width:900px){.c1{grid-column:1/-1;grid-template-columns:minmax(0,1fr) 150px;min-height:0}.c1 .spr{width:150px;height:150px}.c2,.c3{grid-column:1/-1}.c4{grid-column:span 6}.c4:last-child{grid-column:1/-1}
+ .rk{grid-template-columns:44px 44px minmax(0,1fr) 70px}.rk .bar,.rk .w,.rk.h span:nth-child(4),.rk.h span:nth-child(6){display:none}}
+</style>
+<script src="../../hub/hub.js?v=8"></script>
+<script src="placar.js?v=1"></script>
+</head>
+<body>
+<main id="main"><p class="lbl">…</p></main>
+<footer class="foot" id="foot"></footer>
+<script>
+(async function(){
+const H=window.HUB,$=id=>document.getElementById(id);H.mount({titulo:{pt:'Painel do meta',en:'Meta dashboard'}});
+const f1=n=>n.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1});
+const seg=p=>{const on=Math.round(p/5);return `<div class="seg">${Array.from({length:20},(_,i)=>`<i class="${i<on?'on':''}"></i>`).join('')}</div>`;};
+const [m,t]=await Promise.all([H.json('meta.json'),H.json('tier.json')]);
+const P=m.pokemon, top=P[0];
+const vit=[...P.slice(0,20)].sort((a,b)=>b.win-a.win).slice(0,3);
+const dt=new Date((m.atualizadoFonte||'')+'T12:00:00');
+function draw(){
+ $('main').innerHTML=`
+ <h2 class="h">Painel do meta</h2><p class="sub">Quem mais aparece nas partidas ranqueadas de Reg M-D, segundo o Pikalytics, atualizado sozinho a cada 6 horas.</p>
+ <div class="bento">
+  <section class="pl c1"><div>
+    <span class="lbl">Mais usado da temporada</span>
+    <div class="nm">${H.esc(top.name)}</div>
+    <div class="big">${Placar.html(f1(top.usage)+'%')}</div>
+    <span class="lbl">dos times usam</span>
+    <div class="row"><div>${Placar.html(f1(top.win)+'%','white')}<br><span class="lbl">de vitórias</span></div><div>${Placar.html('#'+top.rank,'white')}<br><span class="lbl">no ranking</span></div></div>
+    <div class="mv">${top.moves.slice(0,4).map(([n,p])=>`<div><span>${H.esc(n)}</span>${seg(p)}<b>${Math.round(p)}%</b></div>`).join('')}</div>
+   </div>${H.sprite(top.name,'spr')}</section>
+  <section class="pl c2"><h3>Subindo nesta semana</h3>${t.sobe.slice(0,3).map(x=>`<div class="li">${H.sprite(x.name,'spr')}<div><b>${H.esc(x.name)}</b><small>agora no tier ${H.esc(x.tier)}, ${f1(x.usage)}% de uso</small></div>${Placar.html('#'+x.rank,'white')}</div>`).join('')}</section>
+  <section class="pl c3"><h3>Mais vitórias no top 20</h3>${vit.map(x=>`<div class="li">${H.sprite(x.name,'spr')}<div><b>${H.esc(x.name)}</b><small>${f1(x.usage)}% de uso</small></div>${Placar.html(f1(x.win)+'%')}</div>`).join('')}</section>
+  <section class="pl c4"><span class="lbl">Partidas analisadas</span><br>${Placar.html(t.jogos.toLocaleString('pt-BR'),'white')}</section>
+  <section class="pl c4"><span class="lbl">Times no levantamento</span><br>${Placar.html(t.times.toLocaleString('pt-BR'),'white')}</section>
+  <section class="pl c4"><span class="lbl">Dados de</span><br>${Placar.html(dt.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'}),'white')}</section>
+ </div>
+ <section class="pl rank">
+  <div class="rk h"><span>Posição</span><span></span><span>Pokémon</span><span>Uso</span><span style="text-align:right">Uso</span><span style="text-align:right">Vitórias</span></div>
+  ${P.slice(0,12).map(x=>`<div class="rk">${Placar.html(String(x.rank).padStart(2,'0'))}${H.sprite(x.name,'spr')}<b>${H.esc(x.name)}</b><div class="bar">${seg(x.usage*2)}</div><span class="r">${f1(x.usage)}%</span><span class="w">${f1(x.win)}%</span></div>`).join('')}
+ </section>`;
+ $('foot').innerHTML=`<div><img src="../../hub/logo.webp" alt="Champion Academy"><p>Projeto de fã, sem ligação com a Nintendo, a The Pokémon Company ou a Game Freak.</p></div>
+ <div><h4>Aprender</h4><a href="../../mundo/">Mundo Pokémon</a><a href="../../academia.html">Academia</a><a href="../../treino/">Treino</a></div>
+ <div><h4>Competir</h4><a href="../../meta/">Painel do meta</a><a href="../../times/">Times prontos</a><a href="../../arena/">Arena</a><p>Dados do meta de ${dt.toLocaleDateString('pt-BR')}</p></div>`;
+ requestAnimationFrame(()=>Placar.play());
+}
+draw();
+})();
+</script>
+</body>
+</html>
