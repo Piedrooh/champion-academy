@@ -16,6 +16,7 @@
 .next small{display:block;font:800 var(--t-foot)/1 var(--f-text);color:var(--accent);margin-bottom:var(--s-2)}
 .next h3{margin:0 0 var(--s-1);font:800 italic var(--t-title2)/1.1 var(--f-display)}
 .next .cd{text-align:center;font:800 italic var(--t-large)/1 var(--f-display);color:var(--accent)}
+.next .cd .sb{font-size:1.15em}
 .next .cd i{display:block;font:800 var(--t-foot)/1.2 var(--f-text);font-style:normal;color:var(--muted)}
 .filters{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:0 0 var(--s-4)}
 .fbtn{height:var(--hit);padding:0 var(--s-4);border-radius:var(--r-l);border:1px solid var(--line);background:rgba(11,16,51,.7);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer;color:var(--ink)}
@@ -115,7 +116,7 @@ function torneios(){if(!TO)return `<div class="card err">${H.t('O calendário ai
  let lastM='',rows='';for(const e of list){const d=D(e.inicio);const k=d.getFullYear()+'-'+d.getMonth();if(k!==lastM){rows+=`<div class="mes">${MESL[H.lang][d.getMonth()]} ${d.getFullYear()}</div>`;lastM=k;}rows+=evHTML(e);}
  const tbd=ev.filter(e=>!e.inicio&&F[filtro](e));
  const past=ev.filter(e=>e.vencedor&&e.fim&&days(e.fim)<0&&F[filtro](e)).sort((a,b)=>b.fim.localeCompare(a.fim)).slice(0,8);
- const big=(e,br)=>`<div class="next"><div><small>${br?H.t('Próximo no Brasil','Next in Brazil'):e===nb&&e!==nx?H.t('Próximo na América Latina','Next in Latin America'):H.t('Próximo grande evento','Next big event')}</small><h3>${flag(e.pais)}${H.esc(nomePT(e.nome))}</h3><span class="muted">${dataTxt(e)}${e.cidade?', '+H.esc(e.cidade):''}${e.reg?', Reg '+e.reg:''}${stTxt(e.status)?'. '+H.esc(stTxt(e.status)):''}</span></div><div class="cd">${days(e.inicio)<=0?H.t('hoje','today'):days(e.inicio)}<i>${days(e.inicio)<=0?'':days(e.inicio)===1?H.t('dia','day'):H.t('dias','days')}</i></div></div>`;
+ const big=(e,br)=>`<div class="next"><div><small>${br?H.t('Próximo no Brasil','Next in Brazil'):e===nb&&e!==nx?H.t('Próximo na América Latina','Next in Latin America'):H.t('Próximo grande evento','Next big event')}</small><h3>${flag(e.pais)}${H.esc(nomePT(e.nome))}</h3><span class="muted">${dataTxt(e)}${e.cidade?', '+H.esc(e.cidade):''}${e.reg?', Reg '+e.reg:''}${stTxt(e.status)?'. '+H.esc(stTxt(e.status)):''}</span></div><div class="cd">${days(e.inicio)<=0?H.t('hoje','today'):H.placar(days(e.inicio))}<i>${days(e.inicio)<=0?'':days(e.inicio)===1?H.t('dia','day'):H.t('dias','days')}</i></div></div>`;
  return `${nx?big(nx):''}${nb&&nb!==nx?big(nb):''}${nbr&&nbr!==nb&&nbr!==nx?big(nbr,1):''}
  <div class="filters">${[['proximos',H.t('Todos','All')],['presencial',H.t('Presenciais','In person')],['online',H.t('Online','Online')],['latam',H.t('América Latina','Latin America')]].map(([k,n])=>`<button class="fbtn${filtro===k?' on':''}" data-f="${k}">${n}</button>`).join('')}</div>
  ${rows||`<p class="muted">${H.t('Nenhum evento com esse filtro por enquanto.','No events with this filter yet.')}</p>`}
@@ -136,7 +137,7 @@ function regras(){if(!RG)return `<div class="card err">${H.t('As regras ainda n�
  const a=RG.atual,hoje=new Date(),L=x=>x?(x[H.lang]||x.pt):'';
  const tot=(dia(a.fim)-dia(a.inicio))/864e5,foi=Math.min(tot,Math.max(0,(hoje-dia(a.inicio))/864e5)),faltam=Math.max(0,Math.ceil((dia(a.fim)-hoje)/864e5));
  const segs=[...(RG.temporadas||[]),...(RG.proxima&&!(RG.temporadas||[]).find(s=>s.nome===RG.proxima.nome)?[RG.proxima]:[])];
- return `<div class="card"><div class="rg"><h3>Regulation <em>${H.esc(a.nome)}</em></h3><span class="dl"><b>${faltam}</b>${H.t(faltam===1?'dia restante':'dias restantes',faltam===1?'day left':'days left')}</span></div>
+ return `<div class="card"><div class="rg"><h3>Regulation <em>${H.esc(a.nome)}</em></h3><span class="dl"><b>${H.placar(faltam)}</b>${H.t(faltam===1?'dia restante':'dias restantes',faltam===1?'day left':'days left')}</span></div>
   <p class="muted" style="margin:6px 0 0;font-weight:700">${H.esc(L(a.resumo))}</p>
   <div class="rgp"><div class="bar"><i style="width:${(foi/tot*100).toFixed(1)}%"></i></div><div class="ends"><span>${H.date(a.inicio)}</span><span>${H.date(a.fim)}</span></div></div>
   ${a.revisar?`<p class="note warn">${H.t('Saiu regulação nova. As datas já estão certas e os detalhes abaixo estão em revisão.','A new regulation is out. The dates are right and the details below are under review.')}</p>`:''}
