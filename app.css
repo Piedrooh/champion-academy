@@ -548,3 +548,7 @@ h2.sec,.sec{color:var(--fg-1)}
 h2.sec{text-transform:none;letter-spacing:0;font-size:var(--t-title3)}
 h2.sec::after{background:var(--fill-line)}
 .btn.lang .lname{margin-left:var(--s-2);color:var(--fg-2);font-weight:700}
+/* painéis claros (ficha do Pokémon, tour, fim da batalha): texto escuro, porque a página usa texto claro */
+.setbox .in,.end,.tour .in{color:#1d1640}
+.setbox small{color:#5b5880}
+.mvc p.tec,.tour p.tec{color:#5b5880}
