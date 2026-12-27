@@ -100,7 +100,7 @@ main>.card+.card{margin-top:var(--s-4)}
 
 /* ===== Estádio à noite: páginas internas =====
    Material: telão de LED. Luz: dois holofotes vindo de cima. Interação: números de placar que viram (H.placar). */
-body.estadio{--screen:#0a0f26;--seam:rgba(255,255,255,.07);--seam-2:rgba(255,255,255,.12)}
+body.estadio{--screen:#0a0f26;--seam:rgba(255,255,255,.07);--seam-2:rgba(255,255,255,.12);--navy:#05081a;--navy2:#0a0f26;--surface:#0a0f26;--card:#0a0f26;--line:rgba(255,255,255,.09);--muted:#a3a8c8}
 html:has(body.estadio){background:#05081a}
 body.estadio .pbg,body.estadio .pveil{display:none}
 body.estadio::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
