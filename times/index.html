@@ -64,7 +64,9 @@
 .field figure{margin:0;text-align:center;position:relative;z-index:1}
 .field .spr{width:100%;height:auto;aspect-ratio:1;max-width:84px;margin:0 auto;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
 .field figcaption{font:700 var(--t-caption)/1.2 var(--f-text);color:var(--fg-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--s-3)}
+.tft{display:grid;gap:var(--s-3)}
+.tft .tacts a{color:var(--fg-2);text-decoration:none;padding:0 var(--s-2)}
+@media (hover:hover){.tft .tacts a:hover{color:var(--accent)}}
 .tft .sty{color:var(--fg-2);font-weight:700;font-size:var(--t-foot)}
 @media (max-width:899px){.tgrid{grid-template-columns:1fr}}
 @media (max-width:599px){.tgrid .team{padding:var(--s-4) var(--s-4) var(--s-3)}.field{margin:var(--s-3) calc(-1*var(--s-4));padding:var(--s-3) var(--s-4) var(--s-2)}.field::after{left:var(--s-4);right:var(--s-4)}.field figcaption{display:none}.thd .rc .sb{font-size:2rem}}
