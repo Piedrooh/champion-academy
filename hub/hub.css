@@ -133,3 +133,21 @@ body.estadio input,body.estadio select,body.estadio textarea{background:rgba(5,8
 @media (hover:hover){.sfoot a:hover{color:var(--accent)}}
 .sfoot p{margin:0}
 @media (max-width:599px){.sfoot{grid-template-columns:1fr 1fr;gap:var(--s-5)}.sfoot>div:first-child{grid-column:1/-1}}
+/* Acabamento premium: entrada em sequência, resposta ao copiar, troca de página suave, próximo passo */
+.rv{opacity:0;transform:translateY(14px);filter:blur(6px)}
+.rv.in{opacity:1;transform:none;filter:none;transition:opacity .5s var(--ease) var(--d,0ms),transform .6s var(--ease) var(--d,0ms),filter .5s var(--ease) var(--d,0ms)}
+.btn.copied{position:relative;overflow:hidden;color:var(--accent)!important;border-color:var(--accent)!important}
+.btn.copied::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-100%);animation:brilho .8s var(--ease) forwards;pointer-events:none}
+@keyframes brilho{to{transform:translateX(100%)}}
+@view-transition{navigation:auto}
+.top{view-transition-name:topo}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s;animation-timing-function:var(--ease)}
+::view-transition-group(*){animation-duration:.42s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+.nxt{position:relative;max-width:var(--g-max);margin:0 auto var(--s-7);width:calc(100% - 2 * var(--g-margin));display:flex;align-items:center;gap:var(--s-5);padding:var(--s-6);border-radius:var(--r-l);border:1px solid rgba(212,232,58,.28);background:radial-gradient(80% 140% at 0% 0%,rgba(212,232,58,.10),transparent 60%),#0a0f26;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.35);box-sizing:border-box}
+.nxt[hidden]{display:none}
+.nxt>div{flex:1}
+.nxt h2{margin:var(--s-1) 0;font:800 italic var(--t-title2)/1.15 var(--f-display);color:var(--fg-1)}
+.nxt p{margin:0;color:var(--fg-2);font-size:var(--t-sub)}
+.nxt .btn{white-space:nowrap}
+@media (max-width:599px){.nxt{flex-direction:column;align-items:stretch;gap:var(--s-4);padding:var(--s-5)}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;filter:none}::view-transition-group(*),::view-transition-old(root),::view-transition-new(root){animation:none}}

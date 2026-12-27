@@ -7,7 +7,7 @@
 <meta name="description" content="Times que acabaram de ganhar torneios de Pokémon Champions VGC, prontos para copiar e colar no Pokémon Showdown. Atualiza sozinho.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="../hub/hub.css?v=11">
+<link rel="stylesheet" href="../hub/hub.css?v=12">
 <style>
 .filters{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:0 0 var(--s-4)}
 .fbtn{display:inline-flex;align-items:center;gap:var(--s-1);height:var(--hit);padding:0 var(--s-4);border-radius:var(--r-pill);border:1px solid var(--fill-line);background:var(--fill);color:var(--fg-2);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer}
@@ -75,7 +75,7 @@
 </head>
 <body>
 <main id="main"><p class="muted">…</p></main>
-<script src="../hub/hub.js?v=9"></script>
+<script src="../hub/hub.js?v=10"></script>
 <script>
 (async()=>{
 const H=HUB,$=id=>document.getElementById(id),main=$('main');
@@ -120,7 +120,7 @@ function draw(){if(!D)return;
  const completos=D.times.filter(t=>t.sets&&ok(t)), outros=D.times.filter(t=>!t.sets&&ok(t));
  const team=t=>`<article class="card team${abertos.has(t.rank)?' open':''}${planos.has(t.rank)?' plano':''}" data-r="${t.rank}"><div class="thd"><div><span class="lbl">${H.t(`${t.rank}º do levantamento`,`#${t.rank} in the survey`)}</span><span class="au">${H.esc(t.autor)}</span><div class="tn">${H.esc(t.torneio)}</div></div><div class="rc">${H.placar(t.record)}<span class="lbl">${H.t('vitórias e derrotas','wins and losses')}</span></div></div>
   <div class="field">${t.pokemon.map(p=>`<figure>${H.sprite(p)}<figcaption>${H.esc(p.replace(/-Mega/,' Mega'))}</figcaption></figure>`).join('')}</div>
-  <div class="tft"><span class="sty">${t.estilos.map(e=>H.esc(nomeEstilo(e))).join(', ')}</span><div class="tacts"><button class="btn ghost ver">${abertos.has(t.rank)?H.t('Esconder sets','Hide sets'):H.t('Sets','Sets')}</button><button class="btn ghost how2">${planos.has(t.rank)?H.t('Esconder o plano','Hide the plan'):H.t('Como jogar','How to play')}</button><button class="btn cp">${H.t('Copiar time','Copy team')}</button>${t.link?`<a href="${H.esc(t.link)}" target="_blank" rel="noopener" title="${H.t('Lista original do torneio','Original tournament list')}">Limitless</a>`:''}</div></div>
+  <div class="tft"><span class="sty">${t.estilos.map(e=>H.esc(nomeEstilo(e))).join(', ')}</span><div class="tacts"><button class="btn ghost ver">${abertos.has(t.rank)?H.t('Esconder sets','Hide sets'):H.t('Ver os sets','See sets')}</button><button class="btn ghost how2">${planos.has(t.rank)?H.t('Esconder o plano','Hide the plan'):H.t('Como jogar','How to play')}</button><button class="btn cp">${H.t('Copiar time','Copy team')}</button>${t.link?`<a href="${H.esc(t.link)}" target="_blank" rel="noopener" title="${H.t('Lista original do torneio','Original tournament list')}">Limitless</a>`:''}</div></div>
   <div class="plan">${planos.has(t.rank)?planHTML(t):''}</div>
   <div class="sets">${t.sets.map(s=>`<div class="set"><div class="hd">${H.sprite(s.species)}<div><b>${H.esc(s.species)}</b><small>${H.esc(s.item)}</small></div></div><div class="meta">${H.esc(s.ability)}${s.nature?', '+H.esc(s.nature):''}</div><ul>${s.moves.map(m=>`<li>${H.esc(m)}</li>`).join('')}</ul></div>`).join('')}</div></article>`;
  const mini=(t,i)=>`<div class="mini"><div class="s">${t.pokemon.map(p=>H.sprite(p)).join('')}</div><div class="i">${t.autor?`<b>${H.esc(t.autor)} <span style="color:var(--green)">${H.esc(t.record)}</span></b>${H.esc(t.torneio)}`:`<b>${t.usos} ${H.t('times','teams')}</b>${H.t('vitórias','win rate')} ${H.esc(String(t.win)).replace('.',H.lang==='pt'?',':'.')}`}</div></div>`;
@@ -133,10 +133,11 @@ function draw(){if(!D)return;
  main.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;draw();});
  main.querySelectorAll('.team').forEach(el=>{const t=D.times.find(x=>x.rank===+el.dataset.r);
   el.querySelector('.cp').onclick=()=>H.copy(t.paste,H.t('Copiado. No Showdown: Teambuilder, New team, Import from text.','Copied. On Showdown: Teambuilder, New team, Import from text.'));
-  el.querySelector('.how2').onclick=async()=>{if(planos.has(t.rank)){planos.delete(t.rank);el.classList.remove('plano');el.querySelector('.how2').textContent=H.t('Como jogar','How to play');return;}
+  const cards=()=>[...main.querySelectorAll('.team')];
+  el.querySelector('.how2').onclick=async()=>{if(planos.has(t.rank)){H.vt(()=>{planos.delete(t.rank);el.classList.remove('plano');el.querySelector('.how2').textContent=H.t('Como jogar','How to play');},cards());return;}
    el.querySelector('.how2').textContent='…';try{await carregar();}catch(e){H.toast(H.t('Não consegui montar o plano agora.','Could not build the plan right now.'));el.querySelector('.how2').textContent=H.t('Como jogar','How to play');return;}
-   planos.add(t.rank);el.querySelector('.plan').innerHTML=planHTML(t);el.classList.add('plano');el.querySelector('.how2').textContent=H.t('Esconder o plano','Hide the plan');};
-  el.querySelector('.ver').onclick=()=>{abertos.has(t.rank)?abertos.delete(t.rank):abertos.add(t.rank);el.classList.toggle('open');el.querySelector('.ver').textContent=abertos.has(t.rank)?H.t('Esconder sets','Hide sets'):H.t('Sets','Sets');};});
+   H.vt(()=>{planos.add(t.rank);el.querySelector('.plan').innerHTML=planHTML(t);el.classList.add('plano');el.querySelector('.how2').textContent=H.t('Esconder o plano','Hide the plan');},cards());};
+  el.querySelector('.ver').onclick=()=>H.vt(()=>{abertos.has(t.rank)?abertos.delete(t.rank):abertos.add(t.rank);el.classList.toggle('open');el.querySelector('.ver').textContent=abertos.has(t.rank)?H.t('Esconder sets','Hide sets'):H.t('Ver os sets','See sets');},cards());});
 }
 H.render();
 })();
