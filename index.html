@@ -134,7 +134,7 @@ const firstGesture=()=>{playMusic();['pointerdown','keydown','wheel','touchstart
 addEventListener('pagehide',saveT);
 $('lang').onclick=()=>{lang=lang==='pt'?'en':'pt';store.set('ca-lang',lang);render();};
 $('mus').onclick=()=>{musicOn=!musicOn;store.set('ca-musica',musicOn?'on':'off');if(musicOn)playMusic();else audio.pause();render();};
-addEventListener('resize',layout);
+addEventListener('resize',()=>requestAnimationFrame(layout));
 render();
 document.addEventListener('visibilitychange',()=>{if(document.hidden)audio.pause();else if(started)playMusic();});
 }
