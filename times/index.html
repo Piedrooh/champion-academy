@@ -7,7 +7,7 @@
 <meta name="description" content="Times que acabaram de ganhar torneios de Pokémon Champions VGC, prontos para copiar e colar no Pokémon Showdown. Atualiza sozinho.">
 <meta name="theme-color" content="#0b1033">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17"><link rel="apple-touch-icon" href="../hub/app-180.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Champion Academy"><meta name="mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="../hub/hub.css?v=9">
+<link rel="stylesheet" href="../hub/hub.css?v=10">
 <style>
 .filters{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:0 0 var(--s-4)}
 .fbtn{display:inline-flex;align-items:center;gap:var(--s-1);height:var(--hit);padding:0 var(--s-4);border-radius:var(--r-pill);border:1px solid var(--fill-line);background:var(--fill);color:var(--fg-2);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer}
@@ -49,12 +49,31 @@
 @media (max-width:839px){.th{grid-template-columns:1fr}.sets{grid-template-columns:1fr 1fr}}
 @media (max-width:599px){.sets,.pick{grid-template-columns:1fr}.six .spr{width:44px;height:44px}.tacts .btn{flex:1}}
 .pick .ms{display:block;margin-top:2px;font:600 var(--t-foot)/var(--lh-foot) var(--f-text);color:var(--fg-2)}
+/* estádio: cada time é um painel com o recorde no placar e os 6 em campo */
+.est{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-5);margin:0 0 var(--s-5)}
+.est div{display:flex;align-items:baseline;gap:var(--s-2);color:var(--fg-2);font-weight:700}.est .sb{font-size:1.6rem}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-4)}
+.tgrid .team{padding:var(--s-5) var(--s-5) var(--s-4)}
+.tgrid .team.open,.tgrid .team.plano{grid-column:1/-1}
+.thd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s-3);align-items:start}
+.thd .au{display:block;margin:2px 0;font:800 var(--t-title3)/1.15 var(--f-text);color:var(--fg-1)}
+.thd .tn{color:var(--fg-3);font-weight:700;font-size:var(--t-foot)}
+.thd .rc{text-align:right}.thd .rc .sb{font-size:2.5rem}.thd .rc .lbl{display:block}
+.field{position:relative;margin:var(--s-4) calc(-1*var(--s-5)) var(--s-3);padding:var(--s-4) var(--s-5) var(--s-2);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--s-1);border-top:1px solid rgba(255,255,255,.07);border-bottom:1px solid rgba(255,255,255,.07);background:linear-gradient(180deg,transparent 55%,rgba(212,232,58,.05) 55%,rgba(212,232,58,.02))}
+.field::after{content:"";position:absolute;left:var(--s-5);right:var(--s-5);top:55%;height:1px;background:rgba(212,232,58,.18)}
+.field figure{margin:0;text-align:center;position:relative;z-index:1}
+.field .spr{width:100%;height:auto;aspect-ratio:1;max-width:84px;margin:0 auto;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
+.field figcaption{font:700 var(--t-caption)/1.2 var(--f-text);color:var(--fg-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--s-3)}
+.tft .sty{color:var(--fg-2);font-weight:700;font-size:var(--t-foot)}
+@media (max-width:899px){.tgrid{grid-template-columns:1fr}}
+@media (max-width:599px){.tgrid .team{padding:var(--s-4) var(--s-4) var(--s-3)}.field{margin:var(--s-3) calc(-1*var(--s-4));padding:var(--s-3) var(--s-4) var(--s-2)}.field::after{left:var(--s-4);right:var(--s-4)}.field figcaption{display:none}.thd .rc .sb{font-size:2rem}}
 </style>
 <script src="../hub/controle.js?v=1" defer></script>
 </head>
 <body>
 <main id="main"><p class="muted">…</p></main>
-<script src="../hub/hub.js?v=8"></script>
+<script src="../hub/hub.js?v=9"></script>
 <script>
 (async()=>{
 const H=HUB,$=id=>document.getElementById(id),main=$('main');
@@ -92,17 +111,20 @@ function planHTML(t){if(!motor)return '';const V=motor;const p=PC[t.rank]||(PC[t
  ${pares.length?pares.map(bloco).join(''):`<p class="note">${H.t('Os começos variaram demais (nenhum se repetiu 5 vezes).','Leads varied too much (none repeated 5 times).')}</p>`}
  ${cuidado}
  <p class="note">${H.t(`Tirado de ${R.n} partidas do ladder do Showdown ${R.nivel===6?'com esse mesmo time':'com pelo menos 5 dos 6 Pokémon desse time'} nos últimos ${dias} dias (rating médio ${R.rating}). Só aparece o que se repetiu: começos usados 5 vezes ou mais e golpes desse set usados 3 vezes ou mais. Atualiza a cada 6 horas.`,`From ${R.n} Showdown ladder games ${R.nivel===6?'with this exact team':'with at least 5 of these 6 Pokémon'} in the last ${dias} days (average rating ${R.rating}). Only repeated choices are shown: leads used 5+ times and moves from this set used 3+ times. Updates every 6 hours.`)}</p>`;}
+function estiloNome2(n){const pt={'Sun':'Sol','Rain':'Chuva','Sand':'Areia','Snow':'Neve'};return H.lang==='pt'?(pt[n]||n):n;}
 function draw(){if(!D)return;
  const estilos={};D.times.forEach(t=>t.estilos.forEach(e=>estilos[e]=(estilos[e]||0)+1));
  const ok=t=>!filtro||t.estilos.includes(filtro);
  const completos=D.times.filter(t=>t.sets&&ok(t)), outros=D.times.filter(t=>!t.sets&&ok(t));
- const team=t=>`<article class="team${abertos.has(t.rank)?' open':''}${planos.has(t.rank)?' plano':''}" data-r="${t.rank}"><div class="th"><div class="six">${t.pokemon.map(p=>H.sprite(p)).join('')}</div><div class="who"><b>${H.esc(t.autor)}</b><span class="rec">${H.esc(t.record)}</span><div class="tn">${H.esc(t.torneio)}</div><div class="sty">${t.estilos.map(e=>H.esc(nomeEstilo(e))).join(', ')}</div></div>
-  <div class="tacts"><button class="btn cp">${H.t('Copiar','Copy')}</button><button class="btn ghost ver">${abertos.has(t.rank)?H.t('Esconder sets','Hide sets'):H.t('Sets','Sets')}</button><button class="btn ghost how2">${planos.has(t.rank)?H.t('Esconder o plano','Hide the plan'):H.t('Como jogar','How to play')}</button>${t.link?`<a href="${H.esc(t.link)}" target="_blank" rel="noopener" title="${H.t('Lista original do torneio','Original tournament list')}">Limitless</a>`:''}</div></div>
+ const team=t=>`<article class="card team${abertos.has(t.rank)?' open':''}${planos.has(t.rank)?' plano':''}" data-r="${t.rank}"><div class="thd"><div><span class="lbl">${H.t(`${t.rank}º do levantamento`,`#${t.rank} in the survey`)}</span><span class="au">${H.esc(t.autor)}</span><div class="tn">${H.esc(t.torneio)}</div></div><div class="rc">${H.placar(t.record)}<span class="lbl">${H.t('vitórias e derrotas','wins and losses')}</span></div></div>
+  <div class="field">${t.pokemon.map(p=>`<figure>${H.sprite(p)}<figcaption>${H.esc(p.replace(/-Mega/,' Mega'))}</figcaption></figure>`).join('')}</div>
+  <div class="tft"><span class="sty">${t.estilos.map(e=>H.esc(nomeEstilo(e))).join(', ')}</span><div class="tacts"><button class="btn ghost ver">${abertos.has(t.rank)?H.t('Esconder sets','Hide sets'):H.t('Sets','Sets')}</button><button class="btn ghost how2">${planos.has(t.rank)?H.t('Esconder o plano','Hide the plan'):H.t('Como jogar','How to play')}</button><button class="btn cp">${H.t('Copiar time','Copy team')}</button>${t.link?`<a href="${H.esc(t.link)}" target="_blank" rel="noopener" title="${H.t('Lista original do torneio','Original tournament list')}">Limitless</a>`:''}</div></div>
   <div class="plan">${planos.has(t.rank)?planHTML(t):''}</div>
   <div class="sets">${t.sets.map(s=>`<div class="set"><div class="hd">${H.sprite(s.species)}<div><b>${H.esc(s.species)}</b><small>${H.esc(s.item)}</small></div></div><div class="meta">${H.esc(s.ability)}${s.nature?', '+H.esc(s.nature):''}</div><ul>${s.moves.map(m=>`<li>${H.esc(m)}</li>`).join('')}</ul></div>`).join('')}</div></article>`;
  const mini=(t,i)=>`<div class="mini"><div class="s">${t.pokemon.map(p=>H.sprite(p)).join('')}</div><div class="i">${t.autor?`<b>${H.esc(t.autor)} <span style="color:var(--green)">${H.esc(t.record)}</span></b>${H.esc(t.torneio)}`:`<b>${t.usos} ${H.t('times','teams')}</b>${H.t('vitórias','win rate')} ${H.esc(String(t.win)).replace('.',H.lang==='pt'?',':'.')}`}</div></div>`;
  main.innerHTML=`<div class="filters"><button class="fbtn${!filtro?' on':''}" data-f="">${H.t('Todos','All')}<small>${D.times.length}</small></button>${Object.entries(estilos).sort((a,b)=>b[1]-a[1]).map(([e,n])=>`<button class="fbtn${filtro===e?' on':''}" data-f="${H.esc(e)}">${H.esc(nomeEstilo(e))}<small>${n}</small></button>`).join('')}</div>
- <div class="list">${completos.map(team).join('')||`<p class="muted">${H.t('Nenhum time completo com esse estilo agora.','No full team with this style right now.')}</p>`}</div>
+ ${!filtro&&D.estilos?`<div class="est">${D.estilos.slice(0,5).map(e=>`<div>${H.placar(String(e.share).replace('.',H.lang==='pt'?',':'.'))}<span>${H.esc(estiloNome2(e.nome))}</span></div>`).join('')}</div>`:''}
+ <div class="tgrid">${completos.map(team).join('')||`<p class="muted">${H.t('Nenhum time completo com esse estilo agora.','No full team with this style right now.')}</p>`}</div>
  ${outros.length?`<h2>${H.t('Outros times campeões','More winning teams')}</h2><div class="list">${outros.map(mini).join('')}</div>`:''}
  ${D.composicoes&&D.composicoes.length&&!filtro?`<h2>${H.t('Mais repetidos no Showdown','Most repeated on Showdown')}</h2><div class="list">${D.composicoes.slice(0,10).map(mini).join('')}</div>`:''}
  <p class="foot">${H.t('Pikalytics e Limitless, dados de','Pikalytics and Limitless, data from')} ${H.date(D.atualizadoFonte)}. ${H.t('Os stat points não são públicos: ajuste no Showdown.','Stat points are not public: adjust them on Showdown.')}</p>`;

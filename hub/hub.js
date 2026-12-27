@@ -42,6 +42,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)audio.pause
 
 // Barra do topo
 H.mount=page=>{H.page=page;
+ if(page.estadio!==false){document.body.classList.add('estadio');const f=document.createElement('footer');f.className='sfoot';f.id='hbFoot';document.body.appendChild(f);}
  if(page.art){const bg=document.createElement('div');bg.className='pbg';bg.style.backgroundImage=`url(${BASE}hub/art/${page.art}.webp)`;const v=document.createElement('div');v.className='pveil';document.body.prepend(v);document.body.prepend(bg);}
  const top=document.createElement('header');top.className='top';
  top.innerHTML=`<a class="back" href="${BASE}"><img src="${BASE}hub/logo.webp" alt=""><span id="hbBack"></span></a><h1 id="hbTitle"></h1><button class="tbtn" id="hbLang" type="button"><b data-l="pt">PT</b> / <b data-l="en">EN</b></button><button class="tbtn" id="hbMus" type="button"></button>`;
@@ -55,7 +56,21 @@ H.render=()=>{const p=H.page;document.documentElement.lang=H.lang==='pt'?'pt-BR'
  document.title=p.titulo[H.lang]+' · Champion Academy';
  const m=document.getElementById('hbMus');m.innerHTML='♪<span class="ml"> '+(H.musicOn?H.t('Música ligada','Music on'):H.t('Música desligada','Music off'))+'</span>';m.title=H.musicOn?H.t('Desligar a música','Turn music off'):H.t('Ligar a música','Turn music on');m.classList.toggle('off',!H.musicOn);
  document.querySelectorAll('#hbLang b').forEach(b=>b.classList.toggle('on',b.dataset.l===H.lang));
+ const ft=document.getElementById('hbFoot');if(ft)ft.innerHTML=`<div><img src="${BASE}hub/logo.webp" alt="Champion Academy"><p>${H.t('Projeto de fã, sem ligação com a Nintendo, a The Pokémon Company ou a Game Freak.','Fan project, not affiliated with Nintendo, The Pokémon Company or Game Freak.')}</p></div><div><h4>${H.t('Aprender','Learn')}</h4><a href="${BASE}mundo/">${H.t('Mundo Pokémon','Pokémon World')}</a><a href="${BASE}academia.html">${H.t('Academia','Academy')}</a><a href="${BASE}treino/">${H.t('Treino','Practice')}</a><a href="${BASE}manual/">${H.t('Manual','Manual')}</a></div><div><h4>${H.t('Competir','Compete')}</h4><a href="${BASE}meta/">${H.t('Painel do meta','Meta dashboard')}</a><a href="${BASE}times/">${H.t('Times prontos','Ready teams')}</a><a href="${BASE}montador/">${H.t('Montador de times','Team builder')}</a><a href="${BASE}calculadora/">${H.t('Calculadora','Calculator')}</a><a href="${BASE}arena/">Arena</a></div>`;
  if(p.render)p.render();};
+// Placar: H.placar('41,8%') devolve o número; ele vira dígito a dígito quando aparece na tela, uma vez por valor.
+const COL=Array.from({length:10},(_,i)=>`<i>${i}</i>`).join('');
+H.placar=(txt,cls='')=>{txt=String(txt);return `<span class="sb ${cls}" data-v="${H.esc(txt)}" aria-label="${H.esc(txt)}">${[...txt].map(c=>/\d/.test(c)?`<span class="d" aria-hidden="true"><span>${COL}</span></span>`:`<span aria-hidden="true">${H.esc(c)}</span>`).join('')}</span>`;};
+const jaViu=new Set(),calmo=matchMedia('(prefers-reduced-motion:reduce)');
+const virar=el=>{const v=el.dataset.v;if(calmo.matches||jaViu.has(v+(el.dataset.k||''))){el.textContent=v;return;}jaViu.add(v+(el.dataset.k||''));
+ const ds=[...v].filter(c=>/\d/.test(c)),cols=el.querySelectorAll('.d>span');
+ cols.forEach((c,j)=>setTimeout(()=>c.style.setProperty('--y',`-${ds[j]}em`),40+j*45));
+ setTimeout(()=>{el.textContent=v;},40+cols.length*45+460);};
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);virar(e.target);}})):null;
+let agendado=0;
+const varrer=()=>{agendado=0;document.querySelectorAll('.sb[data-v]:not(.ok)').forEach(el=>{el.classList.add('ok');io?io.observe(el):virar(el);});};
+new MutationObserver(()=>{if(!agendado)agendado=requestAnimationFrame(varrer);}).observe(document.documentElement,{childList:true,subtree:true});
+H.led=(pct,n=20)=>{const on=Math.round(Math.max(0,Math.min(100,pct))/100*n);return `<span class="led" style="grid-template-columns:repeat(${n},1fr)">${Array.from({length:n},(_,i)=>`<i${i<on?' class="on"':''}></i>`).join('')}</span>`;};
 // Abas do painel do meta: Mais usados, Tier list, Guias
 // Guarda o site no aparelho para funcionar sem internet (sw.js)
 if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register(BASE+'sw.js').then(r=>{const w=navigator.serviceWorker.controller||r.active;if(w)w.postMessage({tipo:'encher'});}).catch(()=>{});});

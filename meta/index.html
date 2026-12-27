@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Painel do meta · Champion Academy</title>
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png?v=17">
-<link rel="stylesheet" href="../hub/hub.css?v=9">
+<link rel="stylesheet" href="../hub/hub.css?v=10">
 <style>
 .tools{display:flex;gap:var(--s-2);margin:0 0 var(--s-3)}
 .tools input{max-width:280px}.tools select{max-width:180px}
@@ -35,30 +35,68 @@
 .head2{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s-3)}
 .head2 a{font-weight:700;font-size:var(--t-sub)}
 @media (max-width:760px){.two{grid-template-columns:1fr}.tbl .hide-m{display:none}.tbl .us .bar{width:56px}.tbl td{padding:var(--s-1) var(--s-2)}}
+/* bento do estádio */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s-4);margin:0 0 var(--s-6)}
+.bento .card{margin:0}
+.b1{grid-column:span 7;grid-row:span 2;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:var(--s-4);align-items:center;padding:var(--s-6)!important}
+.b1 .nm{display:block;margin:var(--s-2) 0 var(--s-3);font:800 clamp(2.2rem,4.2vw,3.4rem)/1 var(--f-text);letter-spacing:-.02em;color:var(--fg-1);text-decoration:none}
+.b1 .big{font-size:clamp(3.6rem,7.5vw,6rem)}
+.b1 .row{display:flex;gap:var(--s-6);margin-top:var(--s-4)}.b1 .row .sb{font-size:2rem}.b1 .row .lbl{display:block;margin-top:var(--s-1)}
+.b1 .mv{margin-top:var(--s-5);display:grid;gap:var(--s-2)}
+.b1 .mv>div{display:grid;grid-template-columns:150px minmax(0,1fr) 48px;align-items:center;gap:var(--s-3);font-weight:700;color:var(--fg-2)}
+.b1 .mv b{text-align:right;color:var(--fg-1);font-variant-numeric:tabular-nums}
+.b1 .art{display:block}.b1 .art .spr{width:220px;height:220px;filter:drop-shadow(0 12px 18px rgba(0,0,0,.5))}
+.b2,.b3{grid-column:span 5}
+.b2 h3,.b3 h3{margin:0 0 var(--s-2);font:800 var(--t-headline)/1.2 var(--f-text)}
+.li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-top:1px solid rgba(255,255,255,.07);color:inherit;text-decoration:none}
+.li:first-of-type{border-top:0}.li .spr{width:44px;height:44px}.li b{color:var(--fg-1)}.li small{display:block;color:var(--fg-3);font-weight:700}
+.li .sb{font-size:1.6rem}
+@media (hover:hover){.li:hover b{color:var(--accent)}}
+.b4{grid-column:span 4}.b4 .sb{font-size:2.4rem;margin-top:var(--s-2)}
+.tbl .rk{font:800 1.35rem/1 SairaC,var(--f-display);color:var(--accent);width:48px}
+.tbl .us .led{width:120px}
+@media (max-width:899px){.b1{grid-column:1/-1;grid-template-columns:minmax(0,1fr) 150px}.b1 .art .spr{width:150px;height:150px}.b2,.b3{grid-column:1/-1}.b4{grid-column:span 6}.b4:last-child{grid-column:1/-1}}
+@media (max-width:599px){.b1{display:block;padding:var(--s-5)!important}.b1 .art{position:absolute;right:var(--s-3);top:var(--s-4)}.b1 .art .spr{width:120px;height:120px}.b1 .mv>div{grid-template-columns:110px minmax(0,1fr) 40px;gap:var(--s-2)}.b4 .sb{font-size:1.9rem}.tbl .us .led{width:56px}}
 </style>
 <script src="../hub/controle.js?v=1" defer></script>
 </head>
 <body>
 <main id="main"><p class="muted">…</p></main>
-<script src="../hub/hub.js?v=8"></script>
+<script src="../hub/hub.js?v=9"></script>
 <script>
 (async()=>{
 {const pp=new URLSearchParams(location.search).get("p");if(pp){location.replace("../guia/?p="+encodeURIComponent(pp));return;}}
 const H=HUB,$=id=>document.getElementById(id),main=$('main');
-let M=null,TM=null,E=null,q='',tipo='';
+let M=null,TM=null,E=null,TR=null,q='',tipo='';
 H.mount({art:'03-painel-do-meta',titulo:{pt:'Painel do meta',en:'Meta dashboard'},render:draw});
-try{[M,TM,E]=await Promise.all([H.json('meta.json'),H.json('times.json').catch(()=>null),H.especies()]);}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os dados agora.','Could not load the data right now.')}</div>`;return;}
+try{[M,TM,E,TR]=await Promise.all([H.json('meta.json'),H.json('times.json').catch(()=>null),H.especies(),H.json('tier.json').catch(()=>null)]);}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os dados agora.','Could not load the data right now.')}</div>`;return;}
 const types=n=>{const s=E.especies[H.toID(n)];return s?s.t:[];};
 const pct=v=>(+v).toFixed(1).replace('.',H.lang==='pt'?',':'.')+'%';
 const guia=n=>`${H.BASE}guia/?p=${encodeURIComponent(n)}`;
+function bento(){const P=M.pokemon,top=P[0],f1=v=>(+v).toFixed(1).replace('.',H.lang==='pt'?',':'.');
+ const vit=[...P.slice(0,20)].sort((a,b)=>b.win-a.win).slice(0,3);
+ const n=v=>(+v).toLocaleString(H.lang==='pt'?'pt-BR':'en-US');
+ const sobe=TR&&TR.sobe?TR.sobe.slice(0,3):[];
+ return `<div class="bento">
+ <section class="card b1"><div><span class="lbl">${H.t('Mais usado da temporada','Most used this season')}</span>
+  <a class="nm" href="${guia(top.name)}">${H.esc(top.name)}</a>
+  <div class="big">${H.placar(f1(top.usage)+'%')}</div><span class="lbl">${H.t('dos times levam','of teams bring it')}</span>
+  <div class="row"><div>${H.placar(f1(top.win)+'%','w')}<span class="lbl">${H.t('de vitórias','win rate')}</span></div>${TR&&TR.jogos?`<div>${H.placar(n(Math.round(TR.times*top.usage/100)),'w')}<span class="lbl">${H.t('times com ele','teams with it')}</span></div>`:''}</div>
+  <div class="mv">${top.moves.slice(0,4).map(([m,p])=>`<div><span>${H.esc(m)}</span>${H.led(p)}<b>${Math.round(p)}%</b></div>`).join('')}</div></div>
+  <a class="art" href="${guia(top.name)}" aria-label="${H.esc(top.name)}">${H.sprite(top.name)}</a></section>
+ ${sobe.length?`<section class="card b2"><h3>${H.t('Subindo nesta semana','Rising this week')}</h3>${sobe.map(x=>`<a class="li" href="${guia(x.name)}">${H.sprite(x.name)}<div><b>${H.esc(x.name)}</b><small>${H.t(`tier ${x.tier}, ${f1(x.usage)}% de uso`,`tier ${x.tier}, ${f1(x.usage)}% usage`)}</small></div>${H.placar('#'+x.rank,'w')}</a>`).join('')}</section>`:''}
+ <section class="card b3"><h3>${H.t('Mais vitórias no top 20','Best win rate in the top 20')}</h3>${vit.map(x=>`<a class="li" href="${guia(x.name)}">${H.sprite(x.name)}<div><b>${H.esc(x.name)}</b><small>${H.t(`${f1(x.usage)}% de uso`,`${f1(x.usage)}% usage`)}</small></div>${H.placar(f1(x.win)+'%')}</a>`).join('')}</section>
+ ${TR&&TR.jogos?`<section class="card b4"><span class="lbl">${H.t('Partidas analisadas','Games analyzed')}</span><br>${H.placar(n(TR.jogos),'w')}</section><section class="card b4"><span class="lbl">${H.t('Times no levantamento','Teams counted')}</span><br>${H.placar(n(TR.times),'w')}</section>`:''}
+ <section class="card b4"><span class="lbl">${H.t('Dados de','Data from')}</span><br>${H.placar(H.date(M.atualizadoFonte,{day:'2-digit',month:'2-digit'}),'w')}</section>
+ </div>`;}
 function draw(){if(!M)return;
  const all=M.pokemon,alltypes=[...new Set(all.flatMap(p=>types(p.name)))].sort();
  const list=all.filter(p=>(!q||H.toID(p.name).includes(H.toID(q)))&&(!tipo||types(p.name).includes(tipo)));
  const max=all[0].usage;
- const rows=list.map(p=>`<tr class="row" data-href="${guia(p.name)}"><td class="rk">${p.rank}</td><td><div class="who">${H.sprite(p.name)}<a class="nm" href="${guia(p.name)}">${H.esc(p.name)}</a></div></td><td class="hide-m"><div class="ty">${types(p.name).map(H.type).join('')}</div></td><td class="r"><div class="us"><span class="bar"><i style="width:${p.usage/max*100}%"></i></span>${pct(p.usage)}</div></td><td class="r num hide-m">${pct(p.win)}</td></tr>`).join('');
+ const rows=list.map(p=>`<tr class="row" data-href="${guia(p.name)}"><td class="rk">${p.rank}</td><td><div class="who">${H.sprite(p.name)}<a class="nm" href="${guia(p.name)}">${H.esc(p.name)}</a></div></td><td class="hide-m"><div class="ty">${types(p.name).map(H.type).join('')}</div></td><td class="r"><div class="us">${H.led(p.usage/max*100)}${pct(p.usage)}</div></td><td class="r num hide-m">${pct(p.win)}</td></tr>`).join('');
  const cores=n=>(M.cores[n]||[]).slice(0,5).map(c=>`<div class="core">${c.core.map(x=>H.sprite(x)).join('')}<span class="n">${c.core.map(H.esc).join(' + ')}</span><span class="p">${H.esc(String(c.usage)).replace('.',H.lang==='pt'?',':'.')}</span></div>`).join('');
  const est=TM&&TM.estilos?TM.estilos.map(s=>`<div class="sty"><span>${H.esc(estiloNome(s.nome))}</span><b>${H.esc(String(s.share)).replace('.',H.lang==='pt'?',':'.')}</b></div>`).join(''):'';
- main.innerHTML=`${H.metaTabs('meta')}
+ main.innerHTML=`${H.metaTabs('meta')}${bento()}
  <div class="tools"><input id="q" type="search" placeholder="${H.t('Buscar Pokémon','Search Pokémon')}" value="${H.esc(q)}"><select id="tp"><option value="">${H.t('Todos os tipos','All types')}</option>${alltypes.map(t=>`<option value="${t}"${t===tipo?' selected':''}>${H.lang==='pt'?H.type(t).replace(/<[^>]+>/g,''):t}</option>`).join('')}</select></div>
  <table class="tbl"><thead><tr><th>#</th><th>Pokémon</th><th class="hide-m">${H.t('Tipo','Type')}</th><th class="r">${H.t('Uso','Usage')}</th><th class="r hide-m">${H.t('Vitórias','Win rate')}</th></tr></thead><tbody>${rows||`<tr><td colspan="5" class="muted">${H.t('Nenhum Pokémon com esse filtro.','No Pokémon match this filter.')}</td></tr>`}</tbody></table>
  <div class="two"><div><h2>${H.t('Duplas mais comuns','Most common pairs')}</h2>${cores(2)}<h2>${H.t('Trios mais comuns','Most common trios')}</h2>${cores(3)}</div>

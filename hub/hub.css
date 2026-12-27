@@ -97,3 +97,39 @@ main>.card+.card{margin-top:var(--s-4)}
 :where(button,.btn,.tbtn,[role=button]):not(:disabled):not([aria-disabled=true]):active{scale:.96}
 /* fechar é mais rápido que abrir */
 .toast:not(.on){transition-duration:var(--dur-q)}
+
+/* ===== Estádio à noite: páginas internas =====
+   Material: telão de LED. Luz: dois holofotes vindo de cima. Interação: números de placar que viram (H.placar). */
+body.estadio{--screen:#0a0f26;--seam:rgba(255,255,255,.07);--seam-2:rgba(255,255,255,.12)}
+html:has(body.estadio){background:#05081a}
+body.estadio .pbg,body.estadio .pveil{display:none}
+body.estadio::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+ background:radial-gradient(60% 55% at 18% -8%,rgba(207,227,255,.15),transparent 70%),radial-gradient(60% 55% at 82% -8%,rgba(207,227,255,.12),transparent 70%),radial-gradient(90% 40% at 50% 112%,rgba(212,232,58,.05),transparent 70%)}
+body.estadio::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.35;
+ background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:6px 6px;
+ -webkit-mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent)}
+body.estadio .top{background:rgba(5,8,26,.8);border-bottom-color:var(--seam)}
+body.estadio .card,body.estadio .list{position:relative;background:var(--screen);border-color:var(--seam);border-radius:var(--r-m);box-shadow:inset 0 1px 0 var(--seam-2),0 18px 40px rgba(0,0,0,.35)}
+body.estadio .card::before,body.estadio .list::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(207,227,255,.35),transparent);pointer-events:none}
+body.estadio .list>*{border-bottom-color:var(--seam)}
+body.estadio .mtabs{border-bottom-color:var(--seam)}
+body.estadio input,body.estadio select,body.estadio textarea{background:rgba(5,8,26,.7);border-color:var(--seam-2)}
+
+/* placar: cada dígito é uma coluna 0-9 que rola até o valor */
+.sb{display:inline-flex;font:800 1em/1 SairaC,var(--f-display);color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:0;text-shadow:0 0 14px rgba(212,232,58,.28);white-space:nowrap}
+.sb.w{color:var(--fg-1);text-shadow:none}
+.sb .d{display:inline-block;height:1em;overflow:hidden}
+.sb .d>span{display:block;transform:translateY(var(--y,0));transition:transform var(--dur-l) var(--ease)}
+.sb .d i{display:block;height:1em;font-style:normal}
+.lbl{font:700 var(--t-foot)/var(--lh-foot) var(--f-text);color:var(--fg-3)}
+.led{display:grid;grid-template-columns:repeat(20,1fr);gap:2px;height:8px}
+.led i{background:rgba(255,255,255,.08);border-radius:1px}.led i.on{background:var(--accent)}
+
+/* rodapé do site */
+.sfoot{max-width:calc(var(--g-max) + 2 * var(--g-margin));margin:0 auto;padding:var(--s-8) var(--g-margin) var(--s-7);border-top:1px solid rgba(255,255,255,.07);display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:var(--s-6);color:var(--fg-3);font:400 var(--t-foot)/var(--lh-foot) var(--f-text)}
+.sfoot img{width:140px;display:block;margin-bottom:var(--s-3)}
+.sfoot h4{margin:0 0 var(--s-2);color:var(--fg-1);font:800 var(--t-callout)/1.2 var(--f-text)}
+.sfoot a{display:flex;align-items:center;min-height:32px;color:var(--fg-2);text-decoration:none}
+@media (hover:hover){.sfoot a:hover{color:var(--accent)}}
+.sfoot p{margin:0}
+@media (max-width:599px){.sfoot{grid-template-columns:1fr 1fr;gap:var(--s-5)}.sfoot>div:first-child{grid-column:1/-1}}
