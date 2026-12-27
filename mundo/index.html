@@ -37,6 +37,29 @@ main{max-width:960px}
 .mon.out img{opacity:.25;transform:translateY(16px);transition:all .8s var(--ease)}
 .tri{display:flex;gap:var(--s-2);flex-wrap:wrap;justify-content:center}
 .tri .chip{height:28px;font-size:var(--t-foot);padding:0 var(--s-3)}
+.t-nor{background:#a8a29a;color:#1b1b1b}.t-aco{background:#8a9bb0;color:#1b1b1b}.t-lut{background:#c0392b}
+.sim{display:flex;flex-direction:column;align-items:center;gap:var(--s-3);width:100%}
+.bf{display:flex;justify-content:center;align-items:flex-end;gap:var(--s-5);flex-wrap:wrap}
+.side{display:flex;flex-direction:column;align-items:center;gap:var(--s-1);min-width:160px}
+.side img{width:140px;height:140px;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35));transition:opacity .6s}
+.side.out img{opacity:.2}
+.side.hit img{animation:bhit .5s}
+@keyframes bhit{0%,50%,100%{opacity:1}25%,75%{opacity:.2}}
+.side .nm{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:var(--s-1);font:800 var(--t-sub)/1.1 var(--f-text)}
+.side .nm span,.mv .tg span,.bdg span{font:800 11px/1 var(--f-text);padding:4px 8px;border-radius:var(--r-pill)}
+.side .hpw{display:flex;align-items:center;gap:var(--s-2);font:700 var(--t-foot)/1 var(--f-text);color:var(--fg-2)}
+.bdg{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-1);min-height:20px}
+.bdg span{background:rgba(255,255,255,.12)}.bdg .up{color:var(--green)}.bdg .par{background:#e8c23a;color:#1b1b1b}
+.blog{width:100%;max-width:640px;min-height:104px;padding:var(--s-3) var(--s-4);border-radius:12px;background:#fbfbf7;color:#2b2f3a;border:4px solid #5f6fa8;font:700 var(--t-callout)/1.45 var(--f-text)}
+.blog p{margin:0 0 var(--s-1)}.blog .tn{color:#5f6fa8;font-weight:800}.blog .ex{color:#5a5f6b;font-weight:600}
+.moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-2);width:100%;max-width:640px}
+.mv{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s-1);min-height:44px;padding:var(--s-2) var(--s-3);border-radius:12px;border:1px solid var(--line);background:var(--fill);color:var(--fg-1);text-align:left;cursor:pointer;font:inherit}
+.mv:hover{background:var(--fill-hover)}.mv b{font:800 var(--t-callout)/1.1 var(--f-text)}
+.mv .tg{display:flex;flex-wrap:wrap;gap:var(--s-1)}.mv .pw{background:rgba(255,255,255,.1);color:var(--fg-2)}
+.mv small{font:600 var(--t-foot)/1.3 var(--f-text);color:var(--fg-2)}
+.c-fis{background:#e0582f;color:#fff}.c-esp{background:#3a6fe8;color:#fff}.c-sta{background:#8b8f99;color:#fff}
+@media (max-width:700px){.side{min-width:120px}.side img{width:96px;height:96px}.bf{gap:var(--s-2)}.moves{grid-template-columns:1fr}.blog{font-size:var(--t-foot)}}
+@media (prefers-reduced-motion:reduce){.side.hit img{animation:none}}
 .t-fogo{background:#e8623a}.t-agua{background:#3a8ee8}.t-planta{background:#3fae4f}.t-ele{background:#e8c23a;color:#1b1b1b}.t-voa{background:#7e9be8}
 .reg{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-3);width:100%}
 .reg .mon{max-width:none}
@@ -67,6 +90,8 @@ main{max-width:960px}
 .dlg{margin:var(--s-3) 0 0;min-height:112px;padding:var(--s-4) var(--s-5);border-radius:12px;background:#fbfbf7;color:#2b2f3a;border:4px solid #5f6fa8;box-shadow:0 0 0 3px #fbfbf7 inset,0 0 0 5px #9aa6d6 inset;font:800 var(--t-title3)/1.45 var(--f-text);cursor:pointer;position:relative}
 .dlg .mk{position:absolute;right:var(--s-4);bottom:var(--s-3);color:#e0473b;font-size:18px;animation:pisca 1s steps(2) infinite}
 @keyframes pisca{50%{opacity:0}}
+.nomef{display:flex;gap:var(--s-2);justify-content:center;margin:var(--s-3) 0 0}
+.nomef input{min-height:44px;width:min(280px,60vw);padding:0 var(--s-3);border-radius:12px;border:3px solid #5f6fa8;background:#fbfbf7;color:#2b2f3a;font:800 var(--t-body)/1 var(--f-text)}
 .skip{display:flex;justify-content:flex-end;margin:var(--s-2) 0 0}
 .skip button{background:none;border:0;color:var(--fg-3);font:800 var(--t-foot)/1 var(--f-text);cursor:pointer;padding:var(--s-2)}
 .mchips{display:flex;flex-wrap:wrap;gap:var(--s-2);justify-content:center}
@@ -121,9 +146,13 @@ const S=[
    ['saudacao',0,L('Olá! Bem-vindo ao mundo de Pokémon!','Hello there! Welcome to the world of Pokémon!')],
    ['confiante',0,L('Meu nome é Piedro! Aqui na Champion Academy, todos me chamam de professor.','My name is Piedro! Here at Champion Academy, everyone calls me the professor.')],
    ['lanca',1,L('Este mundo é habitado por criaturas chamadas Pokémon!','This world is inhabited by creatures called Pokémon!')],
-   ['ensina',1,L('Para algumas pessoas, os Pokémon são companheiros. Outras os usam para batalhar.','For some people, Pokémon are pets. Others use them for battles.')],
-   ['explica',1,L('Eu? Eu ensino treinadores a batalhar em duplas.','Myself... I teach trainers to battle in doubles.')],
-   ['foco',1,L('Sua própria lenda Pokémon está prestes a começar! Um mundo de sonhos e aventuras com Pokémon te espera! Vamos lá!','Your very own Pokémon legend is about to unfold! A world of dreams and adventures with Pokémon awaits! Let\u2019s go!')]]},
+   ['ensina',1,L('Nós, humanos, vivemos lado a lado com os Pokémon. Às vezes como amigos de brincadeira, às vezes como parceiros de trabalho.','We humans live alongside Pokémon, at times as friendly playmates, and at times as cooperative workmates.')],
+   ['explica',1,L('E às vezes nos juntamos a eles para batalhar contra outros treinadores.','And sometimes, we band together and battle other trainers.')],
+   ['duvida',1,L('Mesmo vivendo tão perto deles, ainda há muito a aprender sobre os Pokémon e sobre como batalhar ao lado deles.','Despite our closeness, there is still a lot to learn about Pokémon and about battling alongside them.')],
+   ['confiante',1,L('Por isso eu ensino treinadores a batalhar em duplas, do primeiro passo até o topo do ranking.','That\u2019s why I teach trainers to battle in doubles, from the very first step to the top of the ranking.')],
+   ['saudacao',1,L('Mas chega de falar de mim! Primeiro, me diga: qual é o seu nome?','But enough about me! First, tell me: what is your name?'),'nome'],
+   ['comemora',1,L(`Então você é ${NOME()}! Prazer em te conhecer.`,`So you\u2019re ${NOME()}! Nice to meet you.`)],
+   ['foco',1,L(`${NOME()}! Sua própria lenda Pokémon está prestes a começar! Um mundo de sonhos e aventuras com Pokémon te espera! Vamos lá!`,`${NOME()}! Your very own Pokémon legend is about to unfold! A world of dreams and adventures with Pokémon awaits! Let\u2019s go!`)]]},
  {pose:'saudacao',t:()=>L('O que é um Pokémon?','What is a Pokémon?'),
   stage:()=>`<div class="row">${mon('Pikachu',25,L('O mais famoso de todos','The most famous of all'),'lg')}${mon('Lucario',448,L('Sente as emoções pela aura','Senses feelings through aura'))}${mon('Mimikyu',778,L('Se fantasia de Pikachu para fazer amigos','Dresses up as Pikachu to make friends'))}${mon('Corviknight',823,L('Faz o táxi aéreo de Galar','Runs Galar\u2019s flying taxi'))}</div>`,
   fala:()=>[L('Vamos começar pelo começo.','Let\u2019s start at the very beginning.'),
@@ -140,10 +169,9 @@ const S=[
   fala:()=>[L('Todo Pokémon tem <strong>um ou dois tipos</strong>, e são 18 no total. Alguns tipos vencem outros, como no pedra, papel e tesoura.','Every Pokémon has <strong>one or two types</strong>, and there are 18 in total. Some types beat others, like rock, paper, scissors.'),
    L('Um golpe do tipo certo causa <strong>o dobro de dano</strong>. Os três primeiros que todo mundo aprende são Fogo, Água e Planta. Tenta responder ali em cima!','A move of the right type deals <strong>double damage</strong>. The first three everyone learns are Fire, Water and Grass. Try answering up there!')]},
  {pose:'foco',t:()=>L('Como é uma batalha','How a battle works'),
-  stage:()=>`<div class="row"><div class="mon" id="pk"><img src="${A(25)}" alt="Pikachu" style="transform:scaleX(-1)"><b>Pikachu</b><span class="chip t-ele">${L('Elétrico','Electric')}</span></div><span class="arr">VS</span><div class="mon" id="gy"><img src="${A(279)}" alt="Pelipper" style="transform:scaleX(-1)"><b>Pelipper</b><span class="tri"><span class="chip t-agua">${L('Água','Water')}</span><span class="chip t-voa">${L('Voador','Flying')}</span></span><div class="hp"><i id="hp"></i></div></div></div>
-   <div class="act"><button class="btn" id="tb" type="button">${L('Pikachu, use Thunderbolt!','Pikachu, use Thunderbolt!')}</button></div><p class="fb" id="bt"></p>`,
-  fala:()=>[L('Cada Pokémon tem uma barra de <strong>PS</strong>, que é a vida dele, e até <strong>4 golpes</strong>. A cada turno você escolhe um golpe, e quem for mais rápido ataca primeiro. Quando os PS chegam a zero, ele desmaia.','Each Pokémon has an <strong>HP</strong> bar, which is its health, and up to <strong>4 moves</strong>. Every turn you pick a move, and whoever is faster attacks first. When HP hits zero, it faints.'),
-   L('Experimenta: o Pelipper é Água e Voador, e os dois tipos sofrem com golpe Elétrico. No VGC ele aparece muito, porque traz a chuva.','Try it: Pelipper is Water and Flying, and both types are weak to Electric moves. It shows up a lot in VGC because it brings rain.')]},
+  stage:()=>`<div class="sim" id="sim"></div>`,
+  fala:()=>[L('Numa batalha, cada lado escolhe <strong>um golpe por turno</strong>. Quem for mais <strong>rápido</strong> age primeiro, a não ser que o golpe tenha <strong>prioridade</strong>. Quando os <strong>PS</strong>, que são a vida, chegam a zero, o Pokémon desmaia.','In a battle, each side picks <strong>one move per turn</strong>. The <strong>faster</strong> Pokémon acts first, unless a move has <strong>priority</strong>. When <strong>HP</strong>, its health, hits zero, the Pokémon faints.'),
+   L('Os golpes são de três categorias: <strong>físicos</strong> usam o Ataque contra a Defesa, <strong>especiais</strong> usam o Ataque Especial contra a Defesa Especial, e os de <strong>status</strong> não tiram vida, mas mudam a batalha. Comanda o Pikachu ali em cima!','Moves come in three categories: <strong>physical</strong> moves use Attack against Defense, <strong>special</strong> moves use Special Attack against Special Defense, and <strong>status</strong> moves deal no damage but change the battle. Take command of Pikachu up there!')]},
  {pose:'mega',t:()=>L('Evolução e Mega Evolução','Evolution and Mega Evolution'),
   stage:()=>`<div class="row">${mon('Ralts',280,'','sm')}<span class="arr">→</span>${mon('Kirlia',281)}<span class="arr">→</span><div class="mon lg" id="cz"><img src="${A(282)}" alt="Gardevoir"><b id="czn">Gardevoir</b></div></div><div class="act"><button class="btn" id="mg" type="button">${L('Mega Evoluir','Mega Evolve')}</button></div>`,
   fala:()=>[L('Com treino, muitos Pokémon <strong>evoluem</strong>: mudam de forma e ficam mais fortes. O Ralts vira Kirlia, que vira Gardevoir.','With training, many Pokémon <strong>evolve</strong>: they change shape and get stronger. Ralts becomes Kirlia, which becomes Gardevoir.'),
@@ -170,7 +198,7 @@ const S=[
   fala:()=>[L('O <strong>Pokémon Champions</strong> é um jogo só de batalhas: você monta o time e luta. É nele que acontece o <strong>VGC</strong>, o campeonato oficial de Pokémon, das partidas ranqueadas até o Mundial.','<strong>Pokémon Champions</strong> is a battle-only game: you build your team and fight. It\u2019s where <strong>VGC</strong> happens, the official Pokémon championship, from ranked matches up to the World Championships.'),
    L('No VGC a batalha é em <strong>duplas</strong>: cada lado leva 6, escolhe 4 e coloca 2 em campo ao mesmo tempo. Ali em cima estão alguns dos mais usados agora. Pronto para a primeira aula?','In VGC battles are <strong>doubles</strong>: each side brings 6, picks 4 and puts 2 on the field at once. Up there are some of the most used right now. Ready for your first lesson?')]},
 ];
-const KEY='ca-mundo';
+const KEY='ca-mundo';const NOME=()=>H.store.get('ca-nome')||'';let pedeNome=false;
 let i=Math.min(S.length-1,Math.max(0,+(H.store.get(KEY)||0)));
 let seen=new Set(JSON.parse(H.store.get(KEY+'-v')||'[]'));
 let talk=null;
@@ -187,13 +215,16 @@ function introLine(){
  sc.classList.toggle('duo',!!duo);pd.src=`../piedro/${pose}.webp`;mk.style.visibility='hidden';
  clearInterval(typing);clearInterval(talk);let k=0;
  const done=()=>{clearInterval(typing);clearInterval(talk);box.textContent=txt;pd.src=`../piedro/${pose}.webp`;mk.style.visibility='visible';typing=null;
+  if(f[il][3]==='nome')abreNome();
   if(il===f.length-1){$('next').focus();}};
  if(reduce){done();return;}
  let on=false;talk=setInterval(()=>{on=!on;pd.src=`../piedro/${pose}${on?'-b':''}.webp`;},120);
  typing=setInterval(()=>{k++;box.textContent=txt.slice(0,k);if(k>=txt.length)done();},28);}
-function introNext(){const f=S[i].falas();if(typing){clearInterval(typing);typing=null;const [pose,,txt]=f[il];clearInterval(talk);$('dlgt').textContent=txt;$('pd').src=`../piedro/${pose}.webp`;$('mk').style.visibility='visible';return;}
+function abreNome(){if(pedeNome)return;pedeNome=true;$('mk').style.visibility='hidden';const fm=document.createElement('form');fm.className='nomef';fm.innerHTML=`<input id="nomei" maxlength="14" autocomplete="nickname" aria-label="${L('Seu nome','Your name')}" placeholder="${L('Seu nome','Your name')}"><button class="btn" type="submit">OK</button>`;$('dlg').after(fm);const inp=$('nomei');inp.value=NOME();setTimeout(()=>inp.focus(),30);
+ fm.onsubmit=e=>{e.preventDefault();const v=inp.value.trim().replace(/\s+/g,' ');if(!v){inp.focus();return;}H.store.set('ca-nome',v);pedeNome=false;fm.remove();il++;introLine();};}
+function introNext(){if(pedeNome){$('nomei')?.focus();return;}const f=S[i].falas();if(typing){clearInterval(typing);typing=null;const [pose,,txt,x]=f[il];clearInterval(talk);$('dlgt').textContent=txt;$('pd').src=`../piedro/${pose}.webp`;$('mk').style.visibility='visible';if(x==='nome')abreNome();return;}
  if(il<f.length-1){il++;introLine();}else go(i+1);}
-function draw(){
+function draw(){pedeNome=false;
  const s=S[i];seen.add(i);H.store.set(KEY,String(i));H.store.set(KEY+'-v',JSON.stringify([...seen]));
  const last=i===S.length-1;
  main.innerHTML=`<div class="hd"><h2>${s.t()}</h2><small>${i+1} ${L('de','of')} ${S.length}</small></div>
@@ -212,11 +243,57 @@ function draw(){
   q.textContent=ok?L('Isso! Quaxly é Água, e Água apaga Fogo: o golpe dele causa o dobro de dano no Fuecoco.','Right! Quaxly is Water, and Water puts out Fire: its move deals double damage to Fuecoco.'):L('Quase. Quaxly é Água, e Água apaga Fogo. Quem leva vantagem é o Quaxly.','Close. Quaxly is Water, and Water puts out Fire. Quaxly has the edge.');
   main.querySelectorAll('[data-q]').forEach(x=>{x.disabled=true;if(x.dataset.q==='ok')x.className='btn';});});
  const cm=$('cmp2');if(cm){const im=(u,a)=>`<div class="fr"><img src="${u}" alt="${a}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"></div>`;const show=k=>{const [r,g,gi,pt,en,ri,npt,nen]=LUGARES[k];cm.innerHTML=`<figure>${im(gi,g)}<figcaption>${g}<small>${L('no jogo','in the game')} · ${r}</small></figcaption></figure><figure>${im(ri,L(pt,en))}<figcaption>${L(pt,en)}<small>${L('na vida real','in real life')}</small></figcaption></figure><p class="cnote">${L(npt,nen)}</p>`;main.querySelectorAll('.mc').forEach(x=>x.classList.toggle('on',+x.dataset.m===k));};show(0);main.querySelectorAll('.mc').forEach(x=>x.onclick=()=>show(+x.dataset.m));}
- const tb=$('tb');if(tb)tb.onclick=()=>{tb.disabled=true;const hp=$('hp');hp.style.width='0%';hp.style.background='#ff6b6b';
-  $('bt').className='fb ok';$('bt').textContent=L('É super efetivo! Elétrico pega nos dois tipos do Pelipper e causa 4 vezes o dano.','It\u2019s super effective! Electric hits both of Pelipper\u2019s types for 4 times the damage.');
-  setTimeout(()=>{$('gy').classList.add('out');$('bt').textContent+=' '+L('Pelipper desmaiou.','Pelipper fainted.');},reduce?0:1300);};
+ const sim=$('sim');if(sim)batalha(sim);
  const mg=$('mg');if(mg)mg.onclick=()=>{const m=mg.dataset.m!=='1';mg.dataset.m=m?'1':'';$('cz').querySelector('img').src=A(m?10051:282);$('czn').textContent=m?'Mega Gardevoir':'Gardevoir';mg.textContent=m?L('Voltar ao normal','Change back'):L('Mega Evoluir','Mega Evolve');};
 }
+function batalha(root){
+ const T={ele:[L('Elétrico','Electric'),'t-ele'],nor:['Normal','t-nor'],voa:[L('Voador','Flying'),'t-voa'],aco:[L('Aço','Steel'),'t-aco'],lut:[L('Lutador','Fighting'),'t-lut']};
+ const C={fis:[L('Físico','Physical'),'c-fis'],esp:[L('Especial','Special'),'c-esp'],sta:['Status','c-sta']};
+ const MV=[
+  {id:'tb',n:'Thunderbolt',t:'ele',c:'esp',p:90,pr:0,d:L('Choque forte. Elétrico é super efetivo contra Voador.','A strong shock. Electric is super effective against Flying.')},
+  {id:'qa',n:'Quick Attack',t:'nor',c:'fis',p:40,pr:1,d:L('Fraco, mas sempre ataca primeiro (prioridade).','Weak, but always strikes first (priority).')},
+  {id:'tw',n:'Thunder Wave',t:'ele',c:'sta',p:0,pr:0,d:L('Paralisa: o alvo fica mais lento e às vezes não age.','Paralyzes: the target slows down and sometimes can\u2019t move.')},
+  {id:'pt',n:'Protect',t:'nor',c:'sta',p:0,pr:4,d:L('Bloqueia o golpe do rival neste turno.','Blocks the foe\u2019s move this turn.')}];
+ let st;
+ const reset=()=>{st={t:1,fim:false,me:{hp:100,par:false,prot:false,lastProt:false},foe:{hp:100,atk:0,def:0,par:false,prot:false}};render([L('Um <b>Corviknight</b> selvagem apareceu! Ele é Voador e Aço, com Defesa muito alta. Escolha um golpe para o Pikachu.','A wild <b>Corviknight</b> appeared! It is Flying and Steel, with very high Defense. Pick a move for Pikachu.'),`<span class="ex">${L('Nos jogos da história a batalha é 1 contra 1. No VGC são 2 contra 2, mas a lógica de cada turno é a mesma.','In the story games battles are 1 vs 1. In VGC they are 2 vs 2, but each turn works the same way.')}</span>`]);};
+ const chip=([n,c])=>`<span class="${c}">${n}</span>`;
+ const hpc=h=>h>50?'var(--green)':h>20?'#f1c40f':'#ff6b6b';
+ const side=(k,nm,img,ty,o,flip)=>{const b=[];if(k==='foe'){if(o.atk)b.push(`<span class="up">${L('Ataque','Attack')} +${o.atk}</span>`);if(o.def)b.push(`<span class="up">${L('Defesa','Defense')} +${o.def}</span>`);}if(o.par)b.push(`<span class="par">${L('Paralisado','Paralyzed')}</span>`);
+  return `<div class="side${o.hp<=0?' out':''}" id="sd-${k}"><img src="${A(img)}" alt="${nm}"${flip?' style="transform:scaleX(-1)"':''}><div class="nm">${nm} ${ty.map(t=>chip(T[t])).join('')}</div><div class="hpw"><div class="hp"><i style="width:${Math.max(0,o.hp)}%;background:${hpc(o.hp)}"></i></div><span>${Math.max(0,Math.round(o.hp))}%</span></div><div class="bdg">${b.join('')}</div></div>`;};
+ function render(lines){
+  root.innerHTML=`<div class="bf">${side('me','Pikachu',25,['ele'],st.me,true)}<span class="arr">VS</span>${side('foe','Corviknight',823,['voa','aco'],st.foe,false)}</div>
+  <div class="blog" aria-live="polite">${lines.map(x=>`<p>${x}</p>`).join('')}</div>
+  ${st.fim?`<div class="act"><button class="btn" id="bre" type="button">${L('Jogar de novo','Play again')}</button></div>`:`<div class="moves">${MV.map(m=>`<button class="mv" type="button" data-m="${m.id}"><b>${m.n}</b><span class="tg">${chip(T[m.t])}${chip(C[m.c])}${m.p?`<span class="pw">${L('Poder','Power')} ${m.p}</span>`:''}</span><small>${m.d}</small></button>`).join('')}</div>`}`;
+  root.querySelectorAll('.mv').forEach(b=>b.onclick=()=>turno(MV.find(m=>m.id===b.dataset.m)));
+  const re=$('bre');if(re)re.onclick=reset;}
+ function turno(m){
+  const L2=[`<span class="tn">${L('Turno','Turn')} ${st.t}</span>`];const me=st.me,foe=st.foe;
+  const fm=st.t===1?'bu':'dp';
+  const prMe=m.pr,prFoe=0;const spMe=110,spFoe=foe.par?43:87;
+  const meFirst=prMe!==prFoe?prMe>prFoe:spMe>=spFoe;
+  if(prMe>0&&m.id==='qa')L2.push(`<span class="ex">${L('Quick Attack tem prioridade, então o Pikachu age antes de qualquer golpe normal.','Quick Attack has priority, so Pikachu moves before any normal move.')}</span>`);
+  else if(meFirst&&m.id!=='pt')L2.push(`<span class="ex">${L(`O Pikachu é mais rápido (Velocidade 110 contra ${spFoe}), então age primeiro.`,`Pikachu is faster (Speed 110 vs ${spFoe}), so it moves first.`)}</span>`);
+  const acts=meFirst?[()=>meAct(m,L2),()=>foeAct(fm,L2)]:[()=>foeAct(fm,L2),()=>meAct(m,L2)];
+  for(const a of acts){if(me.hp<=0||foe.hp<=0)break;a();}
+  me.lastProt=m.id==='pt'&&me.prot;me.prot=false;
+  if(foe.hp<=0){foe.hp=0;st.fim=true;L2.push(`<b>${L('O Corviknight desmaiou! Você venceu.','Corviknight fainted! You won.')}</b>`);}
+  else if(me.hp<=0){me.hp=0;st.fim=true;L2.push(`<b>${L('O Pikachu desmaiou. Tenta de novo: o golpe especial é o caminho contra a Defesa alta.','Pikachu fainted. Try again: the special move is the way past high Defense.')}</b>`);}
+  st.t++;render(L2);
+  const hit=k=>{const e=$('sd-'+k);if(e&&!reduce){e.classList.remove('hit');void e.offsetWidth;e.classList.add('hit');}};
+  if(st._hit)st._hit.forEach(hit);st._hit=[];}
+ function meAct(m,out){const foe=st.foe,me=st.me;st._hit=st._hit||[];
+  out.push(`${L('Pikachu usou','Pikachu used')} <b>${m.n}</b>!`);
+  if(m.id==='pt'){if(me.lastProt){out.push(L('Mas falhou! Usar Protect dois turnos seguidos quase sempre falha.','But it failed! Using Protect two turns in a row almost always fails.'));return;}me.prot=true;out.push(`${L('O Pikachu se protegeu.','Pikachu protected itself.')} <span class="ex">${L('Golpe de status: não causa dano, mas bloqueia o ataque do rival neste turno.','Status move: no damage, but it blocks the foe\u2019s attack this turn.')}</span>`);return;}
+  if(m.id==='tw'){if(foe.par){out.push(L('Mas falhou! O Corviknight já está paralisado.','But it failed! Corviknight is already paralyzed.'));return;}foe.par=true;out.push(`${L('O Corviknight ficou paralisado!','Corviknight is paralyzed!')} <span class="ex">${L('Golpe de status: nenhum dano, mas agora ele tem metade da Velocidade e 25% de chance de não conseguir agir em cada turno.','Status move: no damage, but now it has half its Speed and a 25% chance of being unable to move each turn.')}</span>`);return;}
+  if(m.id==='tb'){foe.hp-=55;st._hit.push('foe');out.push(`<b>${L('É super efetivo!','It\u2019s super effective!')}</b> <span class="ex">${L('Golpe especial: usa o Ataque Especial do Pikachu contra a Defesa Especial do Corviknight, que é bem mais baixa que a Defesa. Elétrico ainda causa o dobro em Voador.','Special move: it uses Pikachu\u2019s Special Attack against Corviknight\u2019s Special Defense, which is much lower than its Defense. Electric also deals double to Flying.')}${foe.def?' '+L('O Bulk Up subiu só a Defesa, então o golpe especial entra igual.','Bulk Up only raised Defense, so the special move hits just as hard.'):''}</span>`);return;}
+  if(m.id==='qa'){const d=foe.def?4:8;foe.hp-=d;st._hit.push('foe');out.push(`<b>${L('Não é muito efetivo...','It\u2019s not very effective...')}</b> <span class="ex">${L('Golpe físico: usa o Ataque do Pikachu contra a Defesa do Corviknight, que é altíssima. E Aço resiste a Normal, então o dano cai pela metade.','Physical move: it uses Pikachu\u2019s Attack against Corviknight\u2019s Defense, which is huge. And Steel resists Normal, so the damage is halved.')}${foe.def?' '+L('Com a Defesa +1, menos ainda.','With Defense +1, even less.'):''}</span>`);}}
+ function foeAct(fm,out){const foe=st.foe,me=st.me;st._hit=st._hit||[];
+  if(foe.par&&Math.random()<.25){out.push(`${L('O Corviknight está paralisado e não consegue se mexer!','Corviknight is paralyzed and can\u2019t move!')}`);return;}
+  if(fm==='bu'){foe.atk=Math.min(6,foe.atk+1);foe.def=Math.min(6,foe.def+1);out.push(`${L('Corviknight usou','Corviknight used')} <b>Bulk Up</b>! ${L('Ataque e Defesa subiram.','Its Attack and Defense rose.')} <span class="ex">${L('Golpe de status do rival: não causa dano agora, mas deixa os próximos golpes físicos dele mais fortes e os seus mais fracos.','The foe\u2019s status move: no damage now, but its next physical moves get stronger and yours get weaker.')}${me.prot?' '+L('O Protect não bloqueia isso, porque o Bulk Up mira no próprio Corviknight.','Protect doesn\u2019t block it, because Bulk Up targets Corviknight itself.'):''}</span>`);return;}
+  out.push(`${L('Corviknight usou','Corviknight used')} <b>Drill Peck</b>!`);
+  if(me.prot){out.push(`${L('O Pikachu se protegeu do golpe!','Pikachu protected itself from the attack!')}`);return;}
+  const d=Math.round(45*(1+.5*foe.atk));me.hp-=d;st._hit.push('me');out.push(`<span class="ex">${L('Golpe físico do tipo Voador: o Ataque do Corviknight contra a Defesa do Pikachu, que é baixa.','A physical Flying move: Corviknight\u2019s Attack against Pikachu\u2019s low Defense.')}${foe.atk?' '+L(`Com o Ataque +${foe.atk}, dói bem mais.`,`With Attack +${foe.atk}, it hurts a lot more.`):''}</span>`);}
+ reset();}
 function go(k){if(k<0||k>=S.length)return;i=k;draw();window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});}
 addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select'))return;if(S[i].intro&&(e.key==='Enter'||e.key===' ')&&!e.target.closest('button,a,[role=button]')){e.preventDefault();introNext();return;}if(e.key==='ArrowRight')go(i+1);else if(e.key==='ArrowLeft')go(i-1);});
 let ready=false;
