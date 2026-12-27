@@ -59,8 +59,9 @@
 .pc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:var(--s-4);margin-top:var(--s-2)}.li{display:grid;grid-template-columns:1fr 54px;gap:var(--s-1) var(--s-3);align-items:center;margin-bottom:var(--s-2);font-weight:700;font-size:var(--t-sub)}.li .bar{grid-column:1/-1;height:6px}.li span:nth-child(2){text-align:right;color:var(--fg-2);font-weight:800}.pc h4{margin:0 0 var(--s-2);font:800 var(--t-sub)/1 var(--f-text);color:var(--muted)}.alt{margin-top:var(--s-2);font-size:var(--t-sub);color:var(--muted);font-weight:700}
 .sr .n{font:800 italic var(--t-body)/1 var(--f-display)}
 .note{color:var(--muted);font-size:var(--t-foot);margin:var(--s-2) 0 0}
-.trend{display:flex;align-items:flex-end;gap:var(--s-2);height:70px;margin-top:var(--s-2)}
-.trend i{flex:1;max-width:46px;border-radius:var(--r-s) var(--r-s) 0 0;background:var(--violet);position:relative}
+.trend{display:flex;align-items:flex-end;gap:var(--s-2);height:70px;margin:var(--s-2) 0 var(--s-5)}
+.trend i::after{content:attr(data-w);position:absolute;bottom:-18px;left:-8px;right:-8px;text-align:center;font:700 var(--t-caption)/1 var(--f-text);color:var(--fg-3);font-style:normal;white-space:nowrap}
+.trend i{flex:1;max-width:46px;border-radius:var(--r-s) var(--r-s) 0 0;background:rgba(255,255,255,.16);position:relative}
 .trend i span{position:absolute;top:-18px;left:0;right:0;text-align:center;font:800 var(--t-caption)/1 var(--f-text);color:var(--muted);font-style:normal}
 .trend i:last-child{background:var(--accent)}
 .err{padding:var(--s-6);text-align:center}
@@ -209,7 +210,7 @@ function guide(name){const S=study(name),g=G.pokemon[name],t=tierOf[name],mv=mov
   <p class="note">${H.t('Rivais calculados com 32 SP em velocidade e natureza neutra. Com Tailwind, a velocidade dobra.','Foes calculated with 32 Speed SP and a neutral nature. Tailwind doubles Speed.')}</p></div></div>`;}
  // tendência
  let trend='';const wk2=(HI&&HI.semanas||[]).filter(s=>s.formato===TL.formato&&s.r[name]);
- if(wk2.length>=2){const mx=Math.max(...wk2.map(s=>s.r[name][2]));trend=`<div class="sec"><h3>${H.t('Uso semana a semana','Usage week by week')}</h3><div class="card"><div class="trend">${wk2.map(s=>`<i style="height:${Math.max(6,s.r[name][2]/mx*100)}%" title="${H.esc(s.semana)}"><span>${pct(s.r[name][2])}</span></i>`).join('')}</div></div></div>`;}
+ if(wk2.length>=2){const mx=Math.max(...wk2.map(s=>s.r[name][2]));trend=`<div class="sec"><h3>${H.t('Uso semana a semana','Usage week by week')}</h3><div class="card"><div class="trend">${wk2.map(s=>`<i style="height:${Math.max(6,s.r[name][2]/mx*100)}%" title="${H.esc(s.semana)}" data-w="${H.esc(H.lang==='pt'?String(s.semana).replace(/^Week/,'Semana').replace(/\s*\(live\)/,''):String(s.semana).replace(/\s*\(live\)/,''))}"><span>${pct(s.r[name][2])}</span></i>`).join('')}</div></div></div>`;}
  else if(mv){trend=`<p class="note">${mv.passo>0?H.t(`Subiu ${mv.passo} ${mv.passo===1?'posição':'posições'}`,`Up ${mv.passo} spot${mv.passo===1?'':'s'}`):H.t(`Caiu ${-mv.passo} ${mv.passo===-1?'posição':'posições'}`,`Down ${-mv.passo} spot${mv.passo===-1?'':'s'}`)} ${H.t('em relação à semana passada','since last week')}${mv.de?H.t(`, e passou da tier ${mv.de} para a ${mv.tier}`,`, moving from tier ${mv.de} to ${mv.tier}`):''}.</p>`;}
  main.innerHTML=`${H.metaTabs('guia')}<a class="back2" href="./">← ${H.t('Todos os guias','All guides')}</a>
  <div class="gh">${H.sprite(S.mega||name)}<div><h2>${H.esc(name)} ${tierB} ${mvB}</h2><div class="ty">${(S.types||[]).map(H.type).join('')}</div><div class="stats">${st.map(([v,l])=>`<div><b>${v}</b>${l}</div>`).join('')}</div></div></div>
