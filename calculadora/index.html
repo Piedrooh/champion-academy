@@ -109,6 +109,7 @@ table.st{width:100%;border-collapse:collapse;margin-top:var(--s-3);font-size:var
 <script src="importar.js?v=1"></script>
 <script src="../hub/hub.js?v=9"></script>
 <script>
+const fx1=v=>v.toLocaleString(window.HUB&&HUB.lang==='en'?'en-US':'pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1});
 (async()=>{
 const H=HUB,$=id=>document.getElementById(id),main=$('main');
 const {Generations,Pokemon,Move,Field,Side,calculate}=window.calc; const gen=Generations.get(0);
@@ -150,7 +151,7 @@ function mon(s){const sp=spOf(s.name);if(!sp)return null;
 function field(attSide){const atk=attSide==='a'?'a':'d';
  return new Field({gameType:'Doubles',weather:F.weather||undefined,terrain:F.terrain||undefined,attackerSide:new Side({isHelpingHand:F.hh}),defenderSide:new Side({isReflect:F.reflect,isLightScreen:F.screen,isAuroraVeil:F.veil,isFriendGuard:F.fg})});}
 function koPT(t){if(!t)return '';if(H.lang!=='pt')return t;
- return t.replace(/guaranteed OHKO/,'nocaute garantido com 1 golpe').replace(/guaranteed (\d)HKO/,'nocaute garantido com $1 golpes').replace(/([\d.]+)% chance to OHKO/,'$1% de chance de nocaute com 1 golpe').replace(/([\d.]+)% chance to (\d)HKO/,'$1% de chance de nocaute com $2 golpes').replace(/possible (\d)HKO/,'nocaute possível com $1 golpes').replace(/possibly the worst case/,'talvez no pior caso').replace(/after /g,'depois de ').replace(/ and /g,' e ');}
+ return t.replace(/(\d+)\.(\d)%/g,'$1,$2%').replace(/guaranteed OHKO/,'nocaute garantido com 1 golpe').replace(/guaranteed (\d)HKO/,'nocaute garantido com $1 golpes').replace(/([\d.]+)% chance to OHKO/,'$1% de chance de nocaute com 1 golpe').replace(/([\d.]+)% chance to (\d)HKO/,'$1% de chance de nocaute com $2 golpes').replace(/possible (\d)HKO/,'nocaute possível com $1 golpes').replace(/possibly the worst case/,'talvez no pior caso').replace(/after /g,'depois de ').replace(/ and /g,' e ');}
 function results(from,to){const A=mon(S[from]),D=mon(S[to]);if(!A||!D)return [];
  return S[from].moves.map((mv,i)=>{if(!mv||!gen.moves.get(H.toID(mv)))return null;
   try{const r=calculate(gen,A,D,new Move(gen,mv,{isCrit:S[from].crit}),field(from));const [lo,hi]=r.range();const hp=D.maxHP();
@@ -174,7 +175,7 @@ function sideHTML(k){const s=S[k],sp=spOf(s.name),mp=metaOf(s.name),st=finalStat
 function resHTML(){const from=dir,to=dir==='a'?'d':'a',list=results(from,to),cur=list.find(r=>r.i===sel[from])||list[0];
  const nA=S.a.name||'?',nD=S.d.name||'?';
  const row=r=>r.err?`<div class="r"><div class="mn">${H.esc(r.mv)}</div><div class="muted">${H.t('Não deu pra calcular esse golpe.','Could not calculate this move.')}</div></div>`:
-  `<div class="r${cur&&cur.i===r.i?' sel':''}" data-i="${r.i}"><div class="top1"><span class="mn">${H.type(r.type)} ${H.esc(r.mv)}</span><span class="pc">${r.st?"—":`${r.pl.toFixed(1)} – ${r.ph.toFixed(1)}%`}</span></div>
+  `<div class="r${cur&&cur.i===r.i?' sel':''}" data-i="${r.i}"><div class="top1"><span class="mn">${H.type(r.type)} ${H.esc(r.mv)}</span><span class="pc">${r.st?"—":`${fx1(r.pl)} – ${fx1(r.ph)}%`}</span></div>
   <div class="hp"><span class="mx" style="width:${Math.min(100,r.ph)}%"></span><span class="mn2" style="width:${Math.min(100,r.pl)}%"></span></div>
   <div class="ko ${/OHKO|1 golpe/.test(r.ko)?'k1':/2HKO|2 golpes/.test(r.ko)?'k2':''}">${r.st?H.t('Golpe de status: não causa dano','Status move: deals no damage'):(H.esc(koPT(r.ko))||(r.hi===0?H.t('Não causa dano (imune)','No damage (immune)'):''))}</div></div>`;
  return `<section class="card res"><div class="jump"><button class="mini" data-go="att">${H.t('Mudar atacante','Edit attacker')} ↓</button><button class="mini" data-go="def">${H.t('Mudar defensor','Edit defender')} ↓</button></div><div class="tabs"><button class="tab${dir==='a'?' on':''}" data-dir="a">${H.esc(nA)} → ${H.esc(nD)}</button><button class="tab${dir==='d'?' on':''}" data-dir="d">${H.esc(nD)} → ${H.esc(nA)}</button></div>
@@ -212,7 +213,7 @@ function vsMeta(){if(!M)return [];const me=S.a,meMon=mon(me);if(!meMon)return []
     const c={mp,ms,mv,pl:rs[0]/hp*100,ph:rs[rs.length-1]/hp*100,c1:koChance(rs,hp,1),c2:koChance(rs,hp,2)};try{c.ko=r.kochance().text}catch(e){c.ko=''}if(!best||c.ph>best.ph)best=c;}catch(e){}}
    if(best)out.push(best);}}
  return out.sort((a,b)=>b.ph-a.ph);}
-function pctS(v){return (v*100).toFixed(v===1||v===0?0:1)+'%';}
+function pctS(v){const t=(v*100).toFixed(v===1||v===0?0:1);return (H.lang==='pt'?t.replace('.',','):t)+'%';}
 function extraHTML(){const L=STL[H.lang];const list=vsMeta();const cm=curMove();
  const rowM=r=>`<div class="mr" data-p="${H.esc(r.mp.name)}">${H.sprite(r.ms.name)}<div class="mi"><b>${H.esc(r.mp.name)}</b><small>${X.modo==='seu'?H.esc(r.ms.item||''):H.esc(r.mv)}</small></div><div class="mb"><div class="hp"><span class="mx" style="width:${Math.min(100,r.ph)}%"></span><span class="mn2" style="width:${Math.min(100,r.pl)}%"></span></div><span class="ko ${r.c1>=1?'k1':r.c1>0||r.c2>=1?'k2':''}">${r.sash&&r.ph>=100?H.t('Focus Sash segura com 1 PS, ','Focus Sash holds at 1 HP, '):''}${r.c1>=1?H.t('nocaute garantido','guaranteed KO'):r.c1>0?H.t(`${pctS(r.c1)} de nocaute em 1`,`${pctS(r.c1)} to OHKO`):r.c2>=1?H.t('nocaute em 2 golpes','2HKO'):r.c2>0?H.t(`${pctS(r.c2)} de nocaute em 2`,`${pctS(r.c2)} to 2HKO`):r.ph===0?H.t('imune, não toma dano','immune, takes no damage'):H.t('aguenta 2 golpes','survives 2 hits')}</span></div><span class="mp">${r.pl.toFixed(0)}–${r.ph.toFixed(0)}%</span></div>`;
  const myMv=S.a.moves[sel.a]||S.a.moves.find(Boolean)||'';

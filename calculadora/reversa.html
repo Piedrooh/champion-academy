@@ -32,10 +32,10 @@ input,select{width:100%;height:var(--hit);border-radius:var(--r-m);border:1px so
 .res .big{font:800 italic var(--t-title1)/1.15 var(--f-display);margin:0 0 var(--s-1)}
 .res .nat{color:var(--accent);font-weight:800}
 .sbars{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--s-2);margin:var(--s-3) 0}
-.sb{text-align:center;padding:var(--s-2) var(--s-1);border-radius:var(--r-m);background:var(--fill)}
-.sb b{display:block;font:800 italic var(--t-title2)/1 var(--f-display)}
-.sb small{display:block;font:800 var(--t-caption)/1 var(--f-text);color:var(--muted);margin-top:var(--s-1)}
-.sb i{display:block;font-style:normal;font-size:var(--t-caption);font-weight:800;color:var(--fg-2);margin-top:var(--s-1);min-height:13px}
+.sbx{text-align:center;padding:var(--s-2) var(--s-1);border-radius:var(--r-m);background:var(--fill)}
+.sbx b{display:block;font:800 italic var(--t-title2)/1 var(--f-display)}
+.sbx small{display:block;font:800 var(--t-caption)/1 var(--f-text);color:var(--muted);margin-top:var(--s-1)}
+.sbx i{display:block;font-style:normal;font-size:var(--t-caption);font-weight:800;color:var(--fg-2);margin-top:var(--s-1);min-height:13px}
 .chk2{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-2)}
 .chk2 li{display:grid;grid-template-columns:64px 1fr;gap:var(--s-2);font-weight:700}
 .chk2 li i{font-style:normal;color:var(--green)}
@@ -179,7 +179,7 @@ function resHTML(){const r=S.res;if(!r)return '';
  const N=n=>V.megaFor(n,(V.setFrom(n)||{}).item);
  if(r.fail)return `<section class="card res"><h2 style="margin-top:0">${H.t('Não dá pra cumprir tudo','Can\u2019t meet every goal')}</h2><div class="bad">${r.over?H.t(`Cada meta sozinha dá, mas juntas precisam de ${r.over} SP, e o limite é 66. Tire uma meta ou afrouxe a chance (90% em vez de sempre).`,`Each goal works alone, but together they need ${r.over} SP and the cap is 66. Drop a goal or loosen the chance (90% instead of always).`):r.b?(r.b.k==='sp'?H.t(`Nem com 32 SP em Velocidade dá pra passar ${N(r.b.p)}.`,`Even 32 Speed SP can\u2019t outspeed ${N(r.b.p)}.`):r.b.k==='ko'?H.t(`Nem com 32 SP no ataque dá pra derrubar ${N(r.b.p)} com ${r.b.mv} com essa chance.`,`Even 32 attack SP can\u2019t KO ${N(r.b.p)} with ${r.b.mv} at that chance.`):H.t(`Nem com 32 SP em PS e na defesa dá pra aguentar ${r.b.mv} de ${N(r.b.p)} com essa chance.`,`Even 32 HP and defense SP can\u2019t survive ${N(r.b.p)}\u2019s ${r.b.mv} at that chance.`)):H.t('Não achei um spread que cumpra tudo.','No spread meets every goal.')}${!S.nat?H.t(' Marcar "Pode trocar a natureza" às vezes resolve.',' Ticking "Allow a nature change" sometimes helps.'):''}</div></section>`;
  const fin=r.fin,need=r.need;const p=V.mon(mk(r.nat,fin));
- const bars=ST.map(k=>`<div class="sb"><b>${fin[k]}</b><small>${L()[k]}</small><i>${p?p.stats[k]:''}</i></div>`).join('');
+ const bars=ST.map(k=>`<div class="sbx"><b>${fin[k]}</b><small>${L()[k]}</small><i>${p?p.stats[k]:''}</i></div>`).join('');
  const sobra=66-r.min;const minTxt=ST.filter(k=>need[k]).map(k=>`${need[k]} ${L()[k]}`).join(', ')||'0';
  const ch=check(r);
  return `<section class="card res"><h2 style="margin-top:0">${H.t('Spread sugerido','Suggested spread')}</h2>
