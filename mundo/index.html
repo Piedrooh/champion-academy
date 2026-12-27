@@ -272,7 +272,8 @@ function batalha(root){
   const prMe=m.pr,prFoe=0;const spMe=110,spFoe=foe.par?43:87;
   const meFirst=prMe!==prFoe?prMe>prFoe:spMe>=spFoe;
   if(prMe>0&&m.id==='qa')L2.push(`<span class="ex">${L('Quick Attack tem prioridade, então o Pikachu age antes de qualquer golpe normal.','Quick Attack has priority, so Pikachu moves before any normal move.')}</span>`);
-  else if(meFirst&&m.id!=='pt')L2.push(`<span class="ex">${L(`O Pikachu é mais rápido (Velocidade 110 contra ${spFoe}), então age primeiro.`,`Pikachu is faster (Speed 110 vs ${spFoe}), so it moves first.`)}</span>`);
+  else if(m.id==='pt')L2.push(`<span class="ex">${L('Protect tem a prioridade mais alta de todas, então sempre sai antes.','Protect has the highest priority of all, so it always goes first.')}</span>`);
+  else if(meFirst)L2.push(`<span class="ex">${L(`O Pikachu é mais rápido (Velocidade 110 contra ${spFoe}), então age primeiro.`,`Pikachu is faster (Speed 110 vs ${spFoe}), so it moves first.`)}</span>`);
   const acts=meFirst?[()=>meAct(m,L2),()=>foeAct(fm,L2)]:[()=>foeAct(fm,L2),()=>meAct(m,L2)];
   for(const a of acts){if(me.hp<=0||foe.hp<=0)break;a();}
   me.lastProt=m.id==='pt'&&me.prot;me.prot=false;
