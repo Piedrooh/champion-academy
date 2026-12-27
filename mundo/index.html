@@ -55,8 +55,15 @@ main{max-width:960px}
 .gba .plat{position:absolute;left:50%;bottom:44px;width:360px;height:56px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,#d8f0d0,#a9d8a0 70%,#8cc584);box-shadow:0 0 0 3px rgba(255,255,255,.5) inset}
 .gba .pd{position:absolute;left:50%;bottom:64px;height:270px;transform:translateX(-50%);transition:transform .5s var(--ease)}
 .gba.duo .pd{transform:translateX(-95%)}
-.gba .pk{position:absolute;left:50%;bottom:60px;width:180px;height:180px;object-fit:contain;object-position:bottom;transform-origin:50% 100%;transform:translateX(10%) scale(.2);opacity:0;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .3s}
-.gba.duo .pk{transform:translateX(10%) scale(1);opacity:1}
+.gba .pk{position:absolute;left:50%;bottom:58px;width:150px;height:150px;object-fit:contain;object-position:bottom;transform-origin:50% 100%;transform:translateX(-8%);opacity:0}
+.gba.duo .pk{animation:pkPop .5s cubic-bezier(.3,1.5,.5,1) .55s both}
+.gba .ball{position:absolute;left:calc(50% - 40px);bottom:190px;width:30px;height:30px;image-rendering:pixelated;opacity:0;pointer-events:none}
+.gba.duo .ball{animation:pkThrow .55s ease-out both}
+.gba .flash{position:absolute;left:calc(50% + 63px);bottom:55px;width:170px;height:170px;margin-left:-85px;border-radius:50%;background:radial-gradient(circle,#fff 0,rgba(255,255,255,.9) 28%,rgba(255,244,210,0) 70%);opacity:0;transform:scale(.2);pointer-events:none}
+.gba.duo .flash{animation:pkFlash .6s ease-out .45s both}
+@keyframes pkThrow{0%{opacity:1;transform:translate(0,0) rotate(0)}60%{opacity:1;transform:translate(70px,-40px) rotate(400deg)}100%{opacity:0;transform:translate(100px,40px) rotate(720deg) scale(.7)}}
+@keyframes pkFlash{0%{opacity:0;transform:scale(.2)}30%{opacity:1}100%{opacity:0;transform:scale(1.7)}}
+@keyframes pkPop{0%{opacity:0;transform:translateX(-8%) scale(.15);filter:brightness(8)}55%{opacity:1;filter:brightness(4)}100%{opacity:1;transform:translateX(-8%) scale(1);filter:brightness(1)}}
 .dlg{margin:var(--s-3) 0 0;min-height:112px;padding:var(--s-4) var(--s-5);border-radius:12px;background:#fbfbf7;color:#2b2f3a;border:4px solid #5f6fa8;box-shadow:0 0 0 3px #fbfbf7 inset,0 0 0 5px #9aa6d6 inset;font:800 var(--t-title3)/1.45 var(--f-text);cursor:pointer;position:relative}
 .dlg .mk{position:absolute;right:var(--s-4);bottom:var(--s-3);color:#e0473b;font-size:18px;animation:pisca 1s steps(2) infinite}
 @keyframes pisca{50%{opacity:0}}
@@ -88,7 +95,7 @@ main{max-width:960px}
  .reg{grid-template-columns:1fr 1fr}.reg .mon:last-child:nth-child(odd){grid-column:1/-1}.reg .mon img{width:52px;height:52px}
  .hp{width:110px}
  .cmp2{grid-template-columns:1fr}
- .gba{height:300px}.gba .pd{height:220px;bottom:56px}.gba .pk{width:140px;height:140px;bottom:52px;left:auto;right:19%;transform:scale(.2)}.gba.duo .pk{transform:scale(1)}.gba .plat{width:300px;bottom:38px}.dlg{font-size:var(--t-body)}
+ .gba{height:300px}.gba .pd{height:220px;bottom:56px}.gba .pk{width:115px;height:115px;bottom:50px}.gba .ball{bottom:150px;left:calc(50% - 30px)}.gba .flash{left:calc(50% + 48px);bottom:45px;width:130px;height:130px;margin-left:-65px}.gba .plat{width:300px;bottom:38px}.dlg{font-size:var(--t-body)}
  .nav{flex-wrap:wrap}.nav .sp{order:-1;flex:1 0 100%;margin:0 0 var(--s-1)}.nav .btn{flex:1}
  .leg .mon:last-child:nth-child(odd){grid-column:1/-1}
  .jogos{grid-template-columns:1fr}.jogo{grid-template-columns:120px 1fr}.jogo img{width:120px}
@@ -111,12 +118,12 @@ const JOGOS=[['https://upload.wikimedia.org/wikipedia/en/a/af/Pok%C3%A9mon_Red_a
 const S=[
  {intro:true,pose:'saudacao',t:()=>L('Bem-vindo!','Welcome!'),
   falas:()=>[
-   ['saudacao',0,L('Olá! Bem-vindo ao mundo Pokémon!','Hello there! Welcome to the world of Pokémon!')],
-   ['confiante',0,L('Meu nome é Piedro. Sou o treinador da Champion Academy.','My name is Piedro. I am the coach at Champion Academy.')],
-   ['explica',1,L('Este mundo é habitado por criaturas chamadas Pokémon!','This world is inhabited by creatures called Pokémon!')],
-   ['ensina',1,L('Este aqui é o Litten, meu parceiro. Para algumas pessoas, os Pokémon são companheiros de casa. Outras batalham com eles.','This is Litten, my partner. For some people, Pokémon are companions at home. Others battle with them.')],
-   ['comemora',1,L('E eu? Eu ensino a batalhar! Mas antes, vou te mostrar como esse mundo funciona.','And me? I teach how to battle! But first, I\u2019ll show you how this world works.')],
-   ['foco',1,L('A sua aventura no mundo Pokémon começa agora. Vamos lá!','Your very own Pokémon adventure is about to begin. Let\u2019s go!')]]},
+   ['saudacao',0,L('Ei, você aí! Chegou na hora certa.','Hey, you! You\u2019re right on time.')],
+   ['confiante',0,L('Eu sou o Piedro. Aqui na Champion Academy eu treino desde quem nunca jogou até quem quer chegar no topo do ranking.','I\u2019m Piedro. Here at Champion Academy I train everyone, from people who have never played to those aiming for the top of the ranking.')],
+   ['lanca',1,L('Mas ninguém batalha sozinho. Vai, Litten!','But nobody battles alone. Go, Litten!')],
+   ['ensina',1,L('Esse é o Litten, meu parceiro desde o primeiro dia. Um dia ele vira um Incineroar, e juntos a gente vai longe.','This is Litten, my partner since day one. Someday he\u2019ll become an Incineroar, and together we\u2019ll go far.')],
+   ['explica',1,L('Existem mais de mil espécies de Pokémon, espalhadas por nove regiões. Cada uma tem seus tipos, seus golpes e seu jeito.','There are over a thousand Pokémon species, spread across nine regions. Each one has its own types, moves and personality.')],
+   ['foco',1,L('Em poucos minutos você vai saber o básico que todo treinador sabe. Depois, a arena é sua. Bora?','In a few minutes you\u2019ll know the basics every trainer knows. After that, the arena is yours. Ready?')]]},
  {pose:'saudacao',t:()=>L('O que é um Pokémon?','What is a Pokémon?'),
   stage:()=>`<div class="row">${mon('Pikachu',25,L('O mais famoso de todos','The most famous of all'),'lg')}${mon('Eevee',133,L('Pode evoluir de 8 jeitos diferentes','Can evolve in 8 different ways'))}${mon('Snorlax',143,L('Come e dorme o dia todo','Eats and sleeps all day'))}${mon('Lapras',131,L('Leva pessoas pelo mar','Carries people across the sea'))}</div>`,
   fala:()=>[L('Oi! Eu sou o <strong>Piedro</strong>, e vou te mostrar esse mundo do começo.','Hi! I\u2019m <strong>Piedro</strong>, and I\u2019ll show you this world from the start.'),
@@ -190,7 +197,7 @@ function draw(){
  const s=S[i];seen.add(i);H.store.set(KEY,String(i));H.store.set(KEY+'-v',JSON.stringify([...seen]));
  const last=i===S.length-1;
  main.innerHTML=`<div class="hd"><h2>${s.t()}</h2><small>${i+1} ${L('de','of')} ${S.length}</small></div>
- ${s.intro?`<section class="gba" id="gba"><div class="plat"></div><img class="pd" id="pd" src="../piedro/saudacao.webp" alt="Piedro"><img class="pk" src="${A(725)}" alt="Litten"></section>
+ ${s.intro?`<section class="gba" id="gba"><div class="plat"></div><img class="pd" id="pd" src="../piedro/saudacao.webp" alt="Piedro"><img class="ball" src="${A('poke-ball')}" alt=""><span class="flash"></span><img class="pk" src="${A(725)}" alt="Litten"></section>
  <div class="dlg" id="dlg" role="button" tabindex="0" aria-live="polite"><span id="dlgt"></span><span class="mk" id="mk">▼</span></div>
  <div class="skip"><button type="button" id="skp">${L('Pular abertura','Skip intro')}</button></div>`:`<section class="stage">${s.stage()}</section>
  <div class="say"><img id="face" src="../rosto/${s.pose}.webp" alt="Piedro"><div><b>Piedro</b><div id="fala"></div></div></div>`}
