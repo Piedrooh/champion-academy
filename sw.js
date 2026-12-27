@@ -56,7 +56,8 @@ async function site(req){
   const chave = semBusca(req.url), p = chave.slice(BASE.length);
   const faixa = req.headers.has('range');
   try{
-    const res = await fetch(req);
+    // páginas: sempre confere com o servidor, para não abrir uma versão velha guardada pelo navegador
+    const res = req.mode === 'navigate' ? await fetch(req.url, {cache: 'no-cache', credentials: 'same-origin'}) : await fetch(req);
     if(res.ok && res.status === 200 && !faixa && res.type === 'basic'){
       if(!ehManualPesado(p)) (await caches.open(CORE)).put(chave, res.clone());
       if(p === 'data/meta.json') encherSePreciso().catch(() => {});
