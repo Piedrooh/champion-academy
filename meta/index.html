@@ -14,8 +14,8 @@
 .tbl th.r,.tbl td.r{text-align:right}
 .tbl td{padding:var(--s-1) var(--s-3);border-bottom:1px solid rgba(140,120,255,.12);font-weight:700;vertical-align:middle}
 .tbl tr.row{cursor:pointer}
-.tbl tr.row:hover td{background:var(--fill)}
-.tbl tr.row:hover .nm{color:var(--accent)}
+@media (hover:hover){.tbl tr.row:hover td{background:var(--fill)}}
+@media (hover:hover){.tbl tr.row:hover .nm{color:var(--accent)}}
 .tbl .rk{width:40px;color:var(--muted);font-variant-numeric:tabular-nums}
 .tbl .who{display:flex;align-items:center;gap:var(--s-3)}
 .tbl .who .spr{width:44px;height:44px;filter:none}

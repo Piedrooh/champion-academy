@@ -33,7 +33,7 @@ main{max-width:960px}
 .fb{min-height:24px;text-align:center;font:800 var(--t-callout)/1.4 var(--f-text);max-width:560px}
 .fb.ok{color:var(--green)}.fb.no{color:#ff9b9b}
 .hp{width:150px;height:10px;border-radius:var(--r-pill);background:rgba(255,255,255,.14);overflow:hidden}
-.hp i{display:block;height:100%;width:100%;background:var(--green);transition:width 1.2s var(--ease),background 1.2s}
+.hp i{display:block;height:100%;width:100%;background:var(--green);transform-origin:left;transition:transform var(--dur-l) var(--ease),background var(--dur-l) var(--ease)}
 .mon.out img{opacity:.25;transform:translateY(16px);transition:all .8s var(--ease)}
 .tri{display:flex;gap:var(--s-2);flex-wrap:wrap;justify-content:center}
 .tri .chip{height:28px;font-size:var(--t-foot);padding:0 var(--s-3)}
@@ -54,7 +54,7 @@ main{max-width:960px}
 .blog p{margin:0 0 var(--s-1)}.blog .tn{color:#5f6fa8;font-weight:800}.blog .ex{color:#5a5f6b;font-weight:600}
 .moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-2);width:100%;max-width:640px}
 .mv{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s-1);min-height:44px;padding:var(--s-2) var(--s-3);border-radius:12px;border:1px solid var(--line);background:var(--fill);color:var(--fg-1);text-align:left;cursor:pointer;font:inherit}
-.mv:hover{background:var(--fill-hover)}.mv b{font:800 var(--t-callout)/1.1 var(--f-text)}
+@media (hover:hover){.mv:hover{background:var(--fill-hover)}}.mv b{font:800 var(--t-callout)/1.1 var(--f-text)}
 .mv .tg{display:flex;flex-wrap:wrap;gap:var(--s-1)}.mv .pw{background:rgba(255,255,255,.1);color:var(--fg-2)}
 .mv small{font:600 var(--t-foot)/1.3 var(--f-text);color:var(--fg-2)}
 .c-fis{background:#e0582f;color:#fff}.c-esp{background:#3a6fe8;color:#fff}.c-sta{background:#8b8f99;color:#fff}
@@ -125,7 +125,7 @@ main{max-width:960px}
  .leg .mon:last-child:nth-child(odd){grid-column:1/-1}
  .jogos{grid-template-columns:1fr}.jogo{grid-template-columns:120px 1fr}.jogo img{width:120px}
 }
-@media (prefers-reduced-motion:reduce){.hp i,.mon.out img{transition:none}}
+
 </style>
 <script src="../hub/controle.js?v=1" defer></script>
 </head>
@@ -259,11 +259,13 @@ function batalha(root){
  const chip=([n,c])=>`<span class="${c}">${n}</span>`;
  const hpc=h=>h>50?'var(--green)':h>20?'#f1c40f':'#ff6b6b';
  const side=(k,nm,img,ty,o,flip)=>{const b=[];if(k==='foe'){if(o.atk)b.push(`<span class="up">${L('Ataque','Attack')} +${o.atk}</span>`);if(o.def)b.push(`<span class="up">${L('Defesa','Defense')} +${o.def}</span>`);}if(o.par)b.push(`<span class="par">${L('Paralisado','Paralyzed')}</span>`);
-  return `<div class="side${o.hp<=0?' out':''}" id="sd-${k}"><img src="${A(img)}" alt="${nm}"${flip?' style="transform:scaleX(-1)"':''}><div class="nm">${nm} ${ty.map(t=>chip(T[t])).join('')}</div><div class="hpw"><div class="hp"><i style="width:${Math.max(0,o.hp)}%;background:${hpc(o.hp)}"></i></div><span>${Math.max(0,Math.round(o.hp))}%</span></div><div class="bdg">${b.join('')}</div></div>`;};
+  return `<div class="side${o.hp<=0?' out':''}" id="sd-${k}"><img src="${A(img)}" alt="${nm}"${flip?' style="transform:scaleX(-1)"':''}><div class="nm">${nm} ${ty.map(t=>chip(T[t])).join('')}</div><div class="hpw"><div class="hp"><i data-k="${k}" style="transform:scaleX(${Math.max(0,(st.prev&&st.prev[k]!=null?st.prev[k]:o.hp))/100});background:${hpc(o.hp)}"></i></div><span>${Math.max(0,Math.round(o.hp))}%</span></div><div class="bdg">${b.join('')}</div></div>`;};
  function render(lines){
   root.innerHTML=`<div class="bf">${side('me','Pikachu',25,['ele'],st.me,true)}<span class="arr">VS</span>${side('foe','Corviknight',823,['voa','aco'],st.foe,false)}</div>
   <div class="blog" aria-live="polite">${lines.map(x=>`<p>${x}</p>`).join('')}</div>
   ${st.fim?`<div class="act"><button class="btn" id="bre" type="button">${L('Jogar de novo','Play again')}</button></div>`:`<div class="moves">${MV.map(m=>`<button class="mv" type="button" data-m="${m.id}"><b>${m.n}</b><span class="tg">${chip(T[m.t])}${chip(C[m.c])}${m.p?`<span class="pw">${L('Poder','Power')} ${m.p}</span>`:''}</span><small>${m.d}</small></button>`).join('')}</div>`}`;
+  root.querySelectorAll('.hp i[data-k]').forEach(el=>{const v=Math.max(0,st[el.dataset.k].hp)/100;requestAnimationFrame(()=>requestAnimationFrame(()=>{el.style.transform=`scaleX(${v})`;}));});
+  st.prev={me:st.me.hp,foe:st.foe.hp};
   root.querySelectorAll('.mv').forEach(b=>b.onclick=()=>turno(MV.find(m=>m.id===b.dataset.m)));
   const re=$('bre');if(re)re.onclick=reset;}
  function turno(m){

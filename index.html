@@ -17,7 +17,7 @@
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;height:100%;background:var(--navy);color:var(--ink);font:700 var(--t-body)/var(--lh-body) var(--f-text);overflow:hidden;overscroll-behavior:none}
 :focus-visible{outline:var(--ring);outline-offset:var(--ring-off)}
-.bg{position:fixed;inset:-4%;background:center/cover no-repeat;opacity:0;transition:opacity .9s ease;animation:zoom 24s ease-in-out infinite alternate}
+.bg{position:fixed;inset:-4%;background:center/cover no-repeat;opacity:0;transition:opacity var(--dur-l) var(--ease);animation:zoom 24s ease-in-out infinite alternate}
 .bg.on{opacity:1}
 @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.06)}}
 .veil{position:fixed;inset:0;background:linear-gradient(rgba(6,9,30,.55),rgba(6,9,30,.35) 40%,rgba(6,9,30,.8));pointer-events:none}
@@ -28,15 +28,15 @@ html,body{margin:0;height:100%;background:var(--navy);color:var(--ink);font:700 
 .roll{--p:72px;position:relative;height:calc(var(--p) * 5);-webkit-mask:linear-gradient(transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
 .it{position:absolute;left:0;right:0;top:50%;height:64px;margin-top:-32px;display:flex;align-items:center;justify-content:center;border-radius:var(--r-l);border:1px solid transparent;color:var(--fg-2);text-decoration:none;font:800 var(--t-title1)/1 var(--f-text);letter-spacing:-.01em;white-space:nowrap;transition:transform var(--dur-l) var(--ease),opacity var(--dur-l) var(--ease),background var(--dur) var(--ease),border-color var(--dur) var(--ease);text-shadow:var(--shadow-text)}
 .it.on{color:var(--fg-1);background:var(--glass);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border-color:var(--glass-line);box-shadow:inset 0 1px 0 var(--glass-shine),0 8px 32px rgba(6,9,30,.45)}
-.it.on:hover{background:var(--glass-hover)}
+@media (hover:hover){.it.on:hover{background:var(--glass-hover)}}
 .it.far{color:var(--fg-3)}
 .foot{display:grid;justify-items:center;gap:var(--s-3);width:100%}
 .cap{margin:0;max-width:52ch;min-height:calc(var(--lh-callout) * 2);text-align:center;font:700 var(--t-callout)/var(--lh-callout) var(--f-text);color:var(--fg-1);text-shadow:var(--shadow-text)}
-.hint{margin:0;font:700 var(--t-foot)/var(--lh-foot) var(--f-text);color:var(--fg-3);text-align:center;text-shadow:var(--shadow-text)}
+.hint{margin:0;font:700 var(--t-foot)/var(--lh-foot) var(--f-text);color:var(--fg-2);text-align:center;text-shadow:var(--shadow-text)}
 .hint kbd{font:inherit;border:1px solid var(--glass-line);border-radius:var(--r-s);padding:0 var(--s-1)}
 .top{position:fixed;top:calc(env(safe-area-inset-top) + var(--s-4));right:var(--g-margin);display:flex;gap:var(--s-3);z-index:5}
 .top button{height:var(--hit);min-width:var(--hit);padding:0 var(--s-4);border-radius:var(--r-pill);border:1px solid var(--glass-line);background:var(--glass);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);box-shadow:inset 0 1px 0 var(--glass-shine);color:var(--fg-1);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer;transition:background var(--dur) var(--ease)}
-.top button:hover{background:var(--glass-hover)}
+@media (hover:hover){.top button:hover{background:var(--glass-hover)}}
 .top button.off{color:var(--fg-2)}
 .lang{color:var(--fg-3)!important}.lang b{color:var(--fg-3);font-weight:800}.lang b.on{color:var(--fg-1)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -47,7 +47,7 @@ html,body{margin:0;height:100%;background:var(--navy);color:var(--ink);font:700 
  .hint{display:none}
 }
 @media (max-height:620px){.roll{--p:56px}.it{height:48px;margin-top:-24px;font-size:var(--t-title2)}.logo{max-height:24vh}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:1ms!important;animation-iteration-count:1!important;transition-property:opacity,color,background-color,border-color!important}}
 </style>
 <script src="hub/controle.js?v=1" defer></script>
 </head>

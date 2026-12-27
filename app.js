@@ -132,7 +132,6 @@ function home(){
   app.innerHTML='';
   const top = h('div',{class:'topbar'}, h('div',{class:'logo'}, h('img',{class:'logoimg',src:'logo.webp',alt:'Champion Academy',width:926,height:438}), h('div',{class:'sub'},T('VGC do zero no Pokémon Champions','VGC from scratch in Pokémon Champions'))), h('div',{class:'sp'}), h('a',{class:'btn ghost small',href:'./'},T('← Hub','← Hub')), langBtn(), h('a',{class:'btn manual',href:'manual/'},MANUAL()));
   const hero = h('div',{class:'hero'}, h('img',{src:'piedro/saudacao.webp',alt:'Piedro'}), h('div',{class:'txt'},
-    h('div',{class:'kick'},T('Temporada Reg M-D · Duplas','Reg M-D season · Doubles')),
     h('h1',{html:T('Aprenda VGC <em>jogando batalhas reais</em>','Learn VGC <em>by playing real battles</em>')}),
     h('p',{},T('Comece pela Aula 0 se você nunca jogou a sério. Depois são cinco partidas de verdade, da mais simples até uma final de Mundial. Em cada turno você escolhe a jogada e o Piedro explica o porquê.','Start with Lesson 0 if you have never played seriously. Then come five real matches, from the simplest one up to a World Championship final. Every turn you choose the play and Piedro explains why.')),
     h('div',{class:'crow',style:'justify-content:flex-start'}, h('button',{class:'btn lime big',onclick:()=>lesson()}, prog.aula?T('Rever a Aula 0','Review Lesson 0'):T('Começar pela Aula 0','Start with Lesson 0')), h('a',{class:'btn dark big',href:'manual/'},MANUAL()))
@@ -308,7 +307,9 @@ function renderSlot(pos){
   const col = m.hp>50?'':m.hp>20?'y':'r';
   const boosts = Object.entries(m.boosts).filter(([,v])=>v).map(([s,v])=>`<span class="tag ${v>0?'up':'dn'}">${v>0?'+':''}${v} ${STAT_AB[s]||s}</span>`).join('');
   const vols = Object.keys(m.vol).map(v=>`<span class="tag v">${v}</span>`).join('');
-  hp.innerHTML = `<div class="nm">${displayName(m)}${m.mega?'<span class="mg">MEGA</span>':''}</div><div class="bar"><i class="${col}" style="width:${m.hp}%"></i></div><div class="row"><span>${m.hp}%</span><span class="tags">${m.status?`<span class="tag ${m.status}">${STATUS_PT[m.status]||m.status}</span>`:''}${boosts}${vols}</span></div>`;
+  const prevI=hp.querySelector('.bar i'), prevHp=prevI?+prevI.dataset.v:m.hp;
+  hp.innerHTML = `<div class="nm">${displayName(m)}${m.mega?'<span class="mg">MEGA</span>':''}</div><div class="bar"><i class="${col}" data-v="${m.hp}" style="transform:scaleX(${prevHp/100})"></i></div><div class="row"><span>${m.hp}%</span><span class="tags">${m.status?`<span class="tag ${m.status}">${STATUS_PT[m.status]||m.status}</span>`:''}${boosts}${vols}</span></div>`;
+  { const ni=hp.querySelector('.bar i'); if(ni) requestAnimationFrame(()=>requestAnimationFrame(()=>{ ni.style.transform=`scaleX(${m.hp/100})`; })); }
 }
 function renderField(){
   const f=B.st.field; const wx=$('#wx');

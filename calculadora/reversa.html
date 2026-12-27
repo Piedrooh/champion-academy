@@ -19,7 +19,7 @@ input,select{width:100%;height:var(--hit);border-radius:var(--r-m);border:1px so
 .chips{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-3) 0 0}
 .mini{height:var(--hit);padding:0 var(--s-3);border-radius:var(--r-l);border:1px solid var(--line);background:rgba(11,16,51,.7);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer;color:var(--ink);display:inline-flex;align-items:center;gap:var(--s-2)}
 .mini .spr{width:26px;height:26px}
-.mini:hover{border-color:var(--accent);color:var(--accent)}
+@media (hover:hover){.mini:hover{border-color:var(--accent);color:var(--accent)}}
 .chk{display:flex;align-items:center;gap:var(--s-2);font-weight:700;font-size:var(--t-sub);cursor:pointer;margin:var(--s-3) 0 0}
 .chk input{width:18px;height:18px;accent-color:var(--accent)}
 .bm{position:relative;padding:var(--s-3) var(--s-1);border-bottom:1px solid var(--line)}

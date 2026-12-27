@@ -25,7 +25,11 @@
   --r-s:8px; --r-m:12px; --r-l:16px; --r-pill:999px;
   --ring:3px solid var(--cyan); --ring-off:2px;
   /* movimento */
-  --dur:200ms; --dur-l:300ms; --ease:cubic-bezier(.2,0,0,1);
+  --dur-q:150ms;          /* toque, hover, fechar */
+  --dur:250ms;            /* abrir, trocar */
+  --dur-l:400ms;          /* painel, arte, barra de vida */
+  --ease:cubic-bezier(.22,1,.36,1);   /* entrar e sair (desacelera forte) */
+  --ease-io:cubic-bezier(.77,0,.175,1); /* mover na tela */
   /* cor (contraste conferido sobre --navy: ink 16,3:1, muted 8:1, lime 13,6:1, cyan 11,8:1; violet 2,9:1 só em enfeite, nunca em texto) */
   --navy:#0b1033; --navy2:#111845; --indigo:#241a63; --violet:#5b45d6; --lime:#d4e83a; --cyan:#38e1ff;
   --ink:#f1efff; --muted:#a9a6d6; --line:rgba(140,120,255,.24); --surface:rgba(20,22,70,.78); --surface2:rgba(255,255,255,.04);
@@ -39,7 +43,7 @@
    Todas em lavanda sobre o azul-marinho; contraste sobre #0b1033: fg-1 18:1, fg-2 10:1, fg-3 6,2:1 (AA mesmo em texto pequeno).
    Vidro (Apple "material" / Fluent "acrylic"): um fundo, uma borda, um brilho, um desfoque. Nada de branco ou cinza solto. */
 :root{
-  --fg-1:#f4f1ff; --fg-2:rgba(232,226,255,.78); --fg-3:rgba(232,226,255,.6);
+  --fg-1:#f4f1ff; --fg-2:rgba(232,226,255,.78); --fg-3:rgba(232,226,255,.68);
   --accent:#d4e83a; /* verde do Pokémon Champions: botão principal, item ativo, abas, links, foco */
   /* superfície neutra das páginas internas (vidro sem tinta), para o roxo não dominar */
   --fill:rgba(255,255,255,.06); --fill-hover:rgba(255,255,255,.12); --fill-line:rgba(255,255,255,.16);

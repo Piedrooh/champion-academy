@@ -22,7 +22,7 @@
 .fbtn.on{background:var(--accent);color:var(--navy);border-color:var(--accent)}
 .mes{margin:var(--s-4) 0 var(--s-2);font:800 var(--t-sub)/1 var(--f-text);color:var(--muted)}
 .ev{display:grid;grid-template-columns:86px 1fr auto;gap:var(--s-3);align-items:center;padding:var(--s-3) var(--s-1);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
-a.ev:hover b{color:var(--accent)}
+@media (hover:hover){a.ev:hover b{color:var(--accent)}}
 .ev .d{font:800 italic var(--t-body)/1.1 var(--f-display);text-align:center}
 .ev .d i{display:block;font:700 var(--t-caption)/1.2 var(--f-text);font-style:normal;color:var(--muted);margin-top:var(--s-1)}
 .ev b{display:block;font:800 var(--t-callout)/1.2 var(--f-text)}
@@ -38,11 +38,11 @@ table.lad{width:100%;border-collapse:collapse;font-weight:700}
 .lad td.n{font:800 italic var(--t-body)/1 var(--f-display);color:var(--muted);width:44px}
 .lad tr:nth-child(-n+3) td.n{color:var(--accent)}
 .lad td.e{font:800 italic var(--t-body)/1 var(--f-display)}
-.lad a{color:var(--ink);text-decoration:none}.lad a:hover{color:var(--fg-2)}
+.lad a{color:var(--ink);text-decoration:none}@media (hover:hover){.lad a:hover{color:var(--fg-2)}}
 .lad .r{text-align:right}
 .news{display:grid}
 .nw{display:block;padding:var(--s-4) var(--s-1);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
-.nw:hover b{color:var(--accent)}
+@media (hover:hover){.nw:hover b{color:var(--accent)}}
 .nw small{color:var(--muted);font-weight:800;font-size:var(--t-caption)}
 .nw b{display:block;margin:var(--s-1) 0;font:800 var(--t-body)/1.25 var(--f-text)}
 .nw p{margin:0;color:var(--muted);line-height:1.45}

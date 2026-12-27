@@ -19,13 +19,13 @@ button{font:inherit;color:inherit}
 
 /* barra do topo: 64 px (8 + 44 + 8 + borda), 56 no celular */
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:var(--s-3);min-height:64px;padding:var(--s-2) var(--g-margin);background:rgba(9,12,40,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.top .back{display:inline-flex;align-items:center;gap:var(--s-2);height:var(--hit);padding:0 var(--s-4) 0 var(--s-3);border-radius:var(--r-pill);border:1px solid var(--fill-line);background:var(--fill);color:var(--ink);font:800 italic var(--t-headline)/1 var(--f-display);text-decoration:none;white-space:nowrap;transition:background var(--dur) var(--ease),color var(--dur) var(--ease)}
-.top .back:hover{background:var(--fill-hover)}
+.top .back{display:inline-flex;align-items:center;gap:var(--s-2);height:var(--hit);padding:0 var(--s-4) 0 var(--s-3);border-radius:var(--r-pill);border:1px solid var(--fill-line);background:var(--fill);color:var(--ink);font:800 italic var(--t-headline)/1 var(--f-display);text-decoration:none;white-space:nowrap;transition:background var(--dur-q) var(--ease),color var(--dur-q) var(--ease)}
+@media (hover:hover){.top .back:hover{background:var(--fill-hover)}}
 .top .back img{height:28px}
 .top h1{margin:0;flex:1;font:800 italic var(--t-title2)/var(--lh-title2) var(--f-display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .top h1 small{display:none}
-.tbtn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s-1);height:var(--hit);min-width:var(--hit);padding:0 var(--s-4);border-radius:var(--r-pill);border:1px solid var(--fill-line);background:var(--fill);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);color:var(--fg-1);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer;white-space:nowrap;transition:background var(--dur) var(--ease),color var(--dur) var(--ease)}
-.tbtn:hover{background:var(--fill-hover)}
+.tbtn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s-1);height:var(--hit);min-width:var(--hit);padding:0 var(--s-4);border-radius:var(--r-pill);border:1px solid var(--fill-line);background:var(--fill);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);color:var(--fg-1);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer;white-space:nowrap;transition:background var(--dur-q) var(--ease),color var(--dur-q) var(--ease)}
+@media (hover:hover){.tbtn:hover{background:var(--fill-hover)}}
 .tbtn.off{color:var(--fg-2)}
 .tbtn b{opacity:.5;font-weight:800}.tbtn b.on{opacity:1}
 
@@ -51,10 +51,10 @@ p{margin:0 0 var(--s-3)}
 .list>*:last-child{border-bottom:0}
 
 /* controles: tudo que se aperta tem 44 px e 12 px entre um e outro */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s-2);height:var(--hit);padding:0 var(--s-5);border-radius:var(--r-pill);border:1px solid var(--accent);background:var(--accent);color:var(--on-accent);font:800 var(--t-callout)/1 var(--f-text);cursor:pointer;text-decoration:none;white-space:nowrap;transition:filter var(--dur) var(--ease),border-color var(--dur) var(--ease),color var(--dur) var(--ease)}
-.btn:hover{filter:brightness(1.08)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s-2);height:var(--hit);padding:0 var(--s-5);border-radius:var(--r-pill);border:1px solid var(--accent);background:var(--accent);color:var(--on-accent);font:800 var(--t-callout)/1 var(--f-text);cursor:pointer;text-decoration:none;white-space:nowrap;transition:filter var(--dur-q) var(--ease),border-color var(--dur-q) var(--ease),color var(--dur-q) var(--ease),scale var(--dur-q) var(--ease)}
+@media (hover:hover){.btn:hover{filter:brightness(1.08)}}
 .btn.ghost{background:var(--fill);border-color:var(--fill-line);color:var(--ink)}
-.btn.ghost:hover{background:var(--fill-hover);filter:none}
+@media (hover:hover){.btn.ghost:hover{background:var(--fill-hover);filter:none}}
 .btn[disabled]{opacity:.5;cursor:default;filter:none}
 .chip{display:inline-flex;align-items:center;height:24px;padding:0 var(--s-2);border-radius:var(--r-pill);font:800 var(--t-caption)/1 var(--f-text);color:#fff;background:#666;white-space:nowrap}
 input,select,textarea{width:100%;min-height:var(--hit);padding:0 var(--s-3);border-radius:var(--r-m);border:1px solid var(--line);background:rgba(8,10,36,.8);color:var(--ink);font:700 var(--t-callout)/1.25 var(--f-text)}
@@ -67,7 +67,7 @@ label{font:700 var(--t-sub)/var(--lh-sub) var(--f-text);color:var(--muted)}
 .mtabs{display:flex;flex-wrap:wrap;gap:var(--s-1);margin:0 0 var(--s-5);border-bottom:1px solid var(--line)}
 .mtab{display:inline-flex;align-items:center;height:var(--hit);padding:0 var(--s-4);border-bottom:3px solid transparent;color:var(--muted);font:800 var(--t-callout)/1 var(--f-text);text-decoration:none}
 .mtab.on{color:var(--ink);border-bottom-color:var(--accent)}
-.mtab:hover{color:var(--ink)}
+@media (hover:hover){.mtab:hover{color:var(--ink)}}
 
 /* dados */
 .spr{display:block;width:64px;height:64px;object-fit:contain}
@@ -88,6 +88,12 @@ label{font:700 var(--t-sub)/var(--lh-sub) var(--f-text);color:var(--muted)}
  main{padding-top:var(--s-4);padding-bottom:var(--s-9)}
  .btn{padding:0 var(--s-4)}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:1ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-property:opacity,color,background-color,border-color,filter!important;scroll-behavior:auto!important}}
 @media (prefers-contrast:more){:root{--line:rgba(200,190,255,.6);--fg-2:var(--fg-1);--fg-3:var(--fg-1)}}
 main>.card+.card{margin-top:var(--s-4)}
+
+/* toque: o botão afunda um pouco ao apertar (150 ms); desativado não se mexe */
+:where(button,.btn,.tbtn,[role=button]){transition:scale var(--dur-q) var(--ease)}
+:where(button,.btn,.tbtn,[role=button]):not(:disabled):not([aria-disabled=true]):active{scale:.96}
+/* fechar é mais rápido que abrir */
+.toast:not(.on){transition-duration:var(--dur-q)}

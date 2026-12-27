@@ -11,7 +11,7 @@
 <style>
 .filters{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:0 0 var(--s-4)}
 .fbtn{display:inline-flex;align-items:center;gap:var(--s-1);height:var(--hit);padding:0 var(--s-4);border-radius:var(--r-pill);border:1px solid var(--fill-line);background:var(--fill);color:var(--fg-2);font:800 var(--t-sub)/1 var(--f-text);cursor:pointer}
-.fbtn:hover{background:var(--fill-hover);color:var(--fg-1)}
+@media (hover:hover){.fbtn:hover{background:var(--fill-hover);color:var(--fg-1)}}
 .fbtn.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .fbtn small{opacity:.75}
 .team{padding:var(--s-4) 0}
@@ -48,6 +48,7 @@
 .pick .s .spr{width:48px;height:48px}
 @media (max-width:839px){.th{grid-template-columns:1fr}.sets{grid-template-columns:1fr 1fr}}
 @media (max-width:599px){.sets,.pick{grid-template-columns:1fr}.six .spr{width:44px;height:44px}.tacts .btn{flex:1}}
+.pick .ms{display:block;margin-top:2px;font:600 var(--t-foot)/var(--lh-foot) var(--f-text);color:var(--fg-2)}
 </style>
 <script src="../hub/controle.js?v=1" defer></script>
 </head>
@@ -84,7 +85,7 @@ function planHTML(t){if(!motor)return '';const V=motor;const p=PC[t.rank]||(PC[t
  const bloco=(x,i)=>{const sp=x.par.split('+');
   const t1=sp.map(n=>{const meus=(t.sets.find(z=>bas(z.species)===n)||{}).moves||[];const m=(x.t1[n]||[]).filter(([mv,c])=>c>=MIN_GOLPE&&(!meus.length||meus.includes(mv)));if(!m.length)return `<li><b>${H.esc(n)}</b>: ${H.t('variou muito, nenhum golpe desse set se repetiu 3 vezes','varied a lot, no move from this set repeated 3 times')}</li>`;return `<li><b>${H.esc(n)}</b>: ${m.map(([mv,c],k)=>k?`${H.esc(mv)} (${c})`:`${H.esc(mv)} ${H.t(`em ${c} de ${x.n}`,`in ${c} of ${x.n}`)} (${pc(c,x.n)})`).join(', ')}</li>`;}).join('');
   const at=x.atras&&x.atras[1]>=MIN_GOLPE?x.atras[0].split('+'):null;
-  return `<div class="pick"><div><b>${i?H.t('Outro começo','Another lead'):H.t('Começo mais usado','Most used lead')} · ${H.t(`${x.n} de ${R.n} partidas, ${pc(x.v,x.n)} de vitórias`,`${x.n} of ${R.n} games, ${pc(x.v,x.n)} wins`)}</b><div class="s">${sp.map(n=>H.sprite(n)).join('')}<span>${sp.map(H.esc).join(' + ')}</span></div></div>${at?`<div><b>${H.t('Atrás',`Back`)} · ${H.t(`${x.atras[1]} vezes`,`${x.atras[1]} times`)}</b><div class="s">${at.map(n=>H.sprite(n)).join('')}<span>${at.map(H.esc).join(' + ')}</span></div></div>`:''}</div>
+  return `<div class="pick"><div><b>${i?H.t('Outro começo','Another lead'):H.t('Começo mais usado','Most used lead')}</b><small class="ms">${H.t(`${x.n} de ${R.n} partidas, ${pc(x.v,x.n)} de vitórias`,`${x.n} of ${R.n} games, ${pc(x.v,x.n)} wins`)}</small><div class="s">${sp.map(n=>H.sprite(n)).join('')}<span>${sp.map(H.esc).join(' + ')}</span></div></div>${at?`<div><b>${H.t('Atrás',`Back`)}</b><small class="ms">${H.t(`${x.atras[1]} vezes`,`${x.atras[1]} times`)}</small><div class="s">${at.map(n=>H.sprite(n)).join('')}<span>${at.map(H.esc).join(' + ')}</span></div></div>`:''}</div>
   <p class="note">${H.t('Turno 1 com esse começo:','Turn 1 with this lead:')}</p><ul class="l">${t1}</ul>`;};
  return `<h4>${H.t('O que os jogadores fizeram','What players actually did')}</h4>
  ${megaTxt?`<p>${H.esc(megaTxt)}</p>`:''}
