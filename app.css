@@ -552,3 +552,4 @@ h2.sec::after{background:var(--fill-line)}
 .setbox .in,.end,.tour .in{color:#1d1640}
 .setbox small{color:#5b5880}
 .mvc p.tec,.tour p.tec{color:#5b5880}
+@media(max-width:640px){body:has(.topbar) .ca-musica-btn{top:calc(19px + env(safe-area-inset-top))!important}.topbar{padding-right:52px}}

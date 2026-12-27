@@ -14,6 +14,8 @@
 .pzh b{font:800 italic var(--t-title2)/1 var(--f-display)}
 .pzh .chip{background:none;padding:0;color:var(--muted);font-size:var(--t-sub)}
 .pzh .sp{flex:1}
+.pzh .nv{display:flex;gap:var(--s-2)}
+@media (max-width:560px){.pzh .sp{display:none}.pzh .nv{flex-basis:100%}.pzh .nv .btn{flex:1}}
 .pzh .btn{height:var(--hit);font-size:var(--t-sub);padding:0 var(--s-4)}
 .board{position:relative;border-radius:var(--r-l);overflow:hidden;border:1px solid var(--line);background:#0a0f26;padding:var(--s-4)}
 .fld{text-align:center;font:800 var(--t-foot)/1 var(--f-text);color:var(--fg-2);margin:0 0 var(--s-2)}
@@ -96,7 +98,7 @@ function monHTML(m,foe){return `<div class="mn${m.me?' act':''}">${H.sprite(m.n)
 function puzzleHTML(){const p=P[st.pi];const res=store.get('ca-puzzles')||{};const today=dayIdx();const answered=st.pick!==null;
  const right=Object.values(res).filter(v=>v===1).length,done=Object.keys(res).length;
  return `<div class="pzh"><b>${st.pi===today?H.t('Puzzle de hoje','Today\u2019s puzzle'):H.t('Puzzle','Puzzle')} ${st.pi+1}/${P.length}</b><span class="chip">${H.esc(L(p.tag))}</span><span class="sp"></span>
-  <button class="btn ghost" id="prev" type="button">← ${H.t('Anterior','Previous')}</button><button class="btn ghost" id="next" type="button">${H.t('Próximo','Next')} →</button></div>
+  <span class="nv"><button class="btn ghost" id="prev" type="button">← ${H.t('Anterior','Previous')}</button><button class="btn ghost" id="next" type="button">${H.t('Próximo','Next')} →</button></span></div>
  <div class="board"><div class="fld">${H.esc(L(p.field))}</div>
   <div class="side foe">${p.foe.map(m=>monHTML(m,1)).join('')}</div><div class="vs">${H.t('Rival em cima, você embaixo','Foe on top, you below')}</div>
   <div class="side me">${p.me.map(m=>monHTML(m,0)).join('')}</div></div>
