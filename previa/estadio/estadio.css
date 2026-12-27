@@ -29,7 +29,7 @@ h2.h{font:800 var(--t-title2)/1.15 var(--f-text);color:var(--fg-1);margin:0 0 va
 /* sprites */
 .spr{object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
 /* rodapé */
-.foot{max-width:1160px;margin:0 auto;padding:var(--s-8) var(--s-4) var(--s-7);border-top:1px solid var(--seam);display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:var(--s-6)}
+.foot{text-align:left;max-width:1160px;margin:0 auto;padding:var(--s-8) var(--s-4) var(--s-7);border-top:1px solid var(--seam);display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:var(--s-6)}
 .foot img{width:150px}
 .foot h4{margin:0 0 var(--s-2);font:800 var(--t-callout)/1.2 var(--f-text);color:var(--fg-1)}
 .foot a{display:block;color:var(--fg-2);text-decoration:none;padding:var(--s-1) 0}

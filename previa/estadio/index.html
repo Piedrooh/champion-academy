@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Prévia: Painel do meta · Estádio à noite</title>
 <link rel="stylesheet" href="../../hub/hub.css?v=9">
-<link rel="stylesheet" href="estadio.css?v=1">
+<link rel="stylesheet" href="estadio.css?v=2">
 <style>
 .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s-4)}
 .c1{grid-column:span 7;grid-row:span 2;padding:var(--s-6);display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:var(--s-4);align-items:center;min-height:420px}
@@ -15,7 +15,7 @@
 .c1 .row{display:flex;gap:var(--s-6);margin-top:var(--s-4)}
 .c1 .row .sb{font-size:2rem}
 .c1 .mv{margin-top:var(--s-5);display:grid;gap:var(--s-2)}
-.c1 .mv div{display:grid;grid-template-columns:140px minmax(0,1fr) 52px;align-items:center;gap:var(--s-3);font-weight:700;color:var(--fg-2)}
+.c1 .mv>div{display:grid;grid-template-columns:140px minmax(0,1fr) 52px;align-items:center;gap:var(--s-3);font-weight:700;color:var(--fg-2)}
 .seg{height:8px;display:grid;grid-template-columns:repeat(20,1fr);gap:2px}
 .seg i{background:rgba(255,255,255,.08);border-radius:1px}.seg i.on{background:var(--led)}
 .c1 .mv b{text-align:right;color:var(--fg-1);font-variant-numeric:tabular-nums}
@@ -70,7 +70,7 @@ function draw(){
   <section class="pl c4"><span class="lbl">Dados de</span><br>${Placar.html(dt.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'}),'white')}</section>
  </div>
  <section class="pl rank">
-  <div class="rk h"><span>Posição</span><span></span><span>Pokémon</span><span>Uso</span><span style="text-align:right">Uso</span><span style="text-align:right">Vitórias</span></div>
+  <div class="rk h"><span>Posição</span><span></span><span>Pokémon</span><span></span><span style="text-align:right">Uso</span><span style="text-align:right">Vitórias</span></div>
   ${P.slice(0,12).map(x=>`<div class="rk">${Placar.html(String(x.rank).padStart(2,'0'))}${H.sprite(x.name,'spr')}<b>${H.esc(x.name)}</b><div class="bar">${seg(x.usage*2)}</div><span class="r">${f1(x.usage)}%</span><span class="w">${f1(x.win)}%</span></div>`).join('')}
  </section>`;
  $('foot').innerHTML=`<div><img src="../../hub/logo.webp" alt="Champion Academy"><p>Projeto de fã, sem ligação com a Nintendo, a The Pokémon Company ou a Game Freak.</p></div>
