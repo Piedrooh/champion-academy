@@ -79,8 +79,8 @@ const OPTS=[
  {k:'arena',art:'06-arena',href:'arena/',pt:['ARENA','Jogue no Showdown e acompanhe os torneios, as regras da temporada, o ladder ao vivo e as notícias.'],en:['ARENA','Play on Showdown and follow tournaments, season rules, the live ladder and news.']},
  {k:'manual',art:'05-manual',href:'manual/',pt:['MANUAL','Todas as regras e mecânicas do VGC explicadas passo a passo.'],en:['MANUAL','Every VGC rule and mechanic explained step by step.']},
 ];
-const T={pt:{on:'\u266A Música ligada',off:'\u266A Música desligada',hint:'Role, deslize ou use <kbd>\u2191</kbd> <kbd>\u2193</kbd> \u00b7 <kbd>Enter</kbd> entra',up:'Anterior',dn:'Próximo'},
-         en:{on:'\u266A Music on',off:'\u266A Music off',hint:'Scroll, swipe or use <kbd>\u2191</kbd> <kbd>\u2193</kbd> \u00b7 <kbd>Enter</kbd> opens',up:'Previous',dn:'Next'}};
+const T={pt:{on:'\u266A Música ligada',off:'\u266A Música desligada',hint:'Role, deslize ou use <kbd>\u2191</kbd> <kbd>\u2193</kbd>. <kbd>Enter</kbd> entra.',up:'Anterior',dn:'Próximo'},
+         en:{on:'\u266A Music on',off:'\u266A Music off',hint:'Scroll, swipe or use <kbd>\u2191</kbd> <kbd>\u2193</kbd>. <kbd>Enter</kbd> opens.',up:'Previous',dn:'Next'}};
 const $=id=>document.getElementById(id);
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 let lang=store.get('ca-lang')||(/^pt/i.test(navigator.language||'pt')?'pt':'en');
