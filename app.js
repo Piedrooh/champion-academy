@@ -138,7 +138,7 @@ function home(){
   ));
   const cards = h('div',{class:'cards'});
   cards.append(h('div',{class:'card aula'},
-    h('span',{class:'lvl'}, T('Aula 0 · primeiros passos','Lesson 0 · first steps')),
+    h('span',{class:'lvl'}, T('Aula 0, primeiros passos','Lesson 0, first steps')),
     h('h3',{},T('Como funciona uma batalha de VGC','How a VGC battle works')),
     h('p',{},T('Duplas, Team Preview, a ordem do turno, como ler um golpe, tipos e os golpes que todo time usa. Uns 5 minutos.','Doubles, Team Preview, turn order, how to read a move, types and the moves every team uses. About 5 minutes.')),
     h('div',{class:'mons'}, ...['Incineroar','Whimsicott','Charizard','Garchomp'].map(sp=>h('img',{src:sprite(sp,'icon'),alt:sp}))),
@@ -150,11 +150,11 @@ function home(){
     const icons = s => parsed.poke[s].map(sp=>h('img',{src:sprite(sp,'icon'),alt:sp,title:sp}));
     const done = prog['b'+b.id]; const rec = prog['d'+b.id];
     cards.append(h('div',{class:'card'},
-      h('span',{class:'lvl'}, i===0? 'Tutorial' : `${T('Batalha','Battle')} ${i} · ${b.nivel}`),
+      h('span',{class:'lvl'}, i===0? 'Tutorial' : `${T('Batalha','Battle')} ${i}, ${String(b.nivel).toLowerCase()}`),
       h('h3',{},b.titulo),
       h('p',{},b.resumo),
       h('div',{class:'mons'}, icons(me), h('span',{class:'vs'},'vs'), icons(foe)),
-      h('div',{class:'foot'}, h('span',{class:'done'}, done? T('✓ concluída','✓ completed'):'', rec? h('span',{class:'rec'}, T(` · recorde ${rec.s}/${rec.t}`,` · best ${rec.s}/${rec.t}`)):''),
+      h('div',{class:'foot'}, h('span',{class:'done'}, done? T('✓ concluída','✓ completed'):'', rec? h('span',{class:'rec'}, T(`, recorde ${rec.s} de ${rec.t}`,`, best ${rec.s} of ${rec.t}`)):''),
         h('div',{class:'fbtns'}, (done && i>0)? h('button',{class:'btn dark desafio',title:T('Sem dicas, uma chance por jogada','No hints, one try per play'),onclick:()=>startBattle(i,true)},T('Modo desafio','Challenge mode')):null, h('button',{class:'btn lime',onclick:()=>startBattle(i)}, done?T('Jogar de novo','Play again'):T('Começar','Start'))))
     ));
   });
@@ -173,7 +173,7 @@ function home(){
   app.append(h('div',{class:'wrap'}, top, hero, h('h2',{class:'sec'},T('Trilha','The path')), cards, how, note));
 }
 
-function langBtn(){ return h('button',{class:'btn ghost small lang',title:T('Mudar o idioma','Change language'),onclick:()=>setLang(EN?'pt':'en')}, EN? 'PT' : 'EN', h('span',{class:'lname'}, EN? ' · Português' : ' · English')); }
+function langBtn(){ return h('button',{class:'btn ghost small lang',title:T('Mudar o idioma','Change language'),onclick:()=>setLang(EN?'pt':'en')}, h('span',{class:'lcode'}, EN? 'PT' : 'EN'), h('span',{class:'lname'}, EN? 'Português' : 'English')); }
 const MANUAL = () => T('Manual Champions Academy VGC','VGC Manual');
 
 /* ---------- Aula 0 ---------- */

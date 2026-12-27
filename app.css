@@ -542,3 +542,9 @@ h2.sec,.sec{color:var(--fg-1)}
 .hero h1{text-transform:none}
 .hero h1 em{color:var(--accent);text-shadow:none}
 .topbar a.btn,.hero a.btn,.card a.btn{padding-top:0!important;padding-bottom:0!important;text-decoration:none;line-height:1.2}
+
+/* polimento (skills de design): rótulos em caixa normal, sem espaçamento extra, título de seção sem caixa alta */
+.card .lvl{text-transform:none;letter-spacing:0}
+h2.sec{text-transform:none;letter-spacing:0;font-size:var(--t-title3)}
+h2.sec::after{background:var(--fill-line)}
+.btn.lang .lname{margin-left:var(--s-2);color:var(--fg-2);font-weight:700}
