@@ -1060,8 +1060,8 @@
    "subgrupo": "Global ladder competitions",
    "vencedor": null,
    "status": {
-    "pt": "Inscrições abertas",
-    "en": "Sign-ups open"
+    "pt": "Em andamento",
+    "en": "Ongoing"
    },
    "reg": "M-D",
    "ots": false,
@@ -1583,5 +1583,5 @@
    "bo1": false
   }
  ],
- "geradoEm": "2026-12-24T12:04:17.230Z"
+ "geradoEm": "2026-12-27T13:11:22.615Z"
 }
