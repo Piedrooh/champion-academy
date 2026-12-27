@@ -86,7 +86,7 @@ document.getElementById('pages').insertAdjacentHTML('beforeend',Array.from({leng
 const dt=document.getElementById('dt');
 const mq=matchMedia('(max-width:899px)');
 const setOpen=()=>{dt.open=!mq.matches};setOpen();mq.addEventListener('change',setOpen);
-document.getElementById('toc').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const t=document.getElementById('p'+a.dataset.p);if(t)t.scrollIntoView();history.replaceState(null,'','#p'+a.dataset.p);if(mq.matches)dt.open=false});
+document.getElementById('toc').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const t=document.getElementById('p'+a.dataset.p);if(mq.matches)dt.open=false;history.replaceState(null,'','#p'+a.dataset.p);if(t)requestAnimationFrame(()=>t.scrollIntoView())});
 const links=[...document.querySelectorAll('#toc a')];
 const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){const n=+x.target.id.slice(1);let cur=null;for(const a of links)if(+a.dataset.p<=n)cur=a;links.forEach(a=>a.classList.toggle('on',a===cur))}},{rootMargin:'-40% 0px -55% 0px'});
 document.querySelectorAll('main img').forEach(i=>io.observe(i));
