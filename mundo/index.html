@@ -190,7 +190,7 @@ function draw(){
  const s=S[i];seen.add(i);H.store.set(KEY,String(i));H.store.set(KEY+'-v',JSON.stringify([...seen]));
  const last=i===S.length-1;
  main.innerHTML=`<div class="hd"><h2>${s.t()}</h2><small>${i+1} ${L('de','of')} ${S.length}</small></div>
- ${s.intro?`<section class="gba" id="gba"><div class="plat"></div><img class="pd" id="pd" src="../piedro/saudacao.webp" alt="Piedro"><img class="pk" src="https://archives.bulbagarden.net/media/upload/8/85/Caf%C3%A9_ReMix_Customer_Litten.png" alt="Litten" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='arte/725.webp'"></section>
+ ${s.intro?`<section class="gba" id="gba"><div class="plat"></div><img class="pd" id="pd" src="../piedro/saudacao.webp" alt="Piedro"><img class="pk" src="${A(725)}" alt="Litten"></section>
  <div class="dlg" id="dlg" role="button" tabindex="0" aria-live="polite"><span id="dlgt"></span><span class="mk" id="mk">▼</span></div>
  <div class="skip"><button type="button" id="skp">${L('Pular abertura','Skip intro')}</button></div>`:`<section class="stage">${s.stage()}</section>
  <div class="say"><img id="face" src="../rosto/${s.pose}.webp" alt="Piedro"><div><b>Piedro</b><div id="fala"></div></div></div>`}
