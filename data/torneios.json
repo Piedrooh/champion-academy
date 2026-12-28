@@ -1058,11 +1058,11 @@
    "link": "https://victoryroad.pro/2027-global-challenge-iii/",
    "grupo": "Official online events",
    "subgrupo": "Global ladder competitions",
-   "vencedor": null,
-   "status": {
-    "pt": "Em andamento",
-    "en": "Ongoing"
+   "vencedor": {
+    "nome": "Kian Campbell",
+    "pais": "USA"
    },
+   "status": null,
    "reg": "M-D",
    "ots": false,
    "cts": true,
@@ -1405,6 +1405,26 @@
    "bo1": false
   },
   {
+   "inicio": "2027-01-02",
+   "fim": "2027-01-03",
+   "dataTxt": "2–3 Jan 2027",
+   "nome": "VR January Challenge #1",
+   "cidade": null,
+   "pais": null,
+   "link": "https://circuit.victoryroad.pro/",
+   "grupo": "Victory Road online events",
+   "subgrupo": "Victory Road events",
+   "vencedor": null,
+   "status": {
+    "pt": "Inscrições abertas",
+    "en": "Sign-ups open"
+   },
+   "reg": "M-D",
+   "ots": true,
+   "cts": false,
+   "bo1": false
+  },
+  {
    "dataTxt": "TBD",
    "nome": "VICTORY ROAD TO SINGAPORE",
    "cidade": null,
@@ -1583,5 +1603,5 @@
    "bo1": false
   }
  ],
- "geradoEm": "2026-12-27T13:11:22.615Z"
+ "geradoEm": "2026-12-28T22:24:50.881Z"
 }

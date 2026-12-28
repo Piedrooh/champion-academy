@@ -2,12 +2,24 @@
  "fonte": "https://victoryroad.pro",
  "noticias": [
   {
-   "titulo": "Battles in the Global Challenge III are live. Sign-ups are still open!",
+   "titulo": "The VR January Challenge #1 has been announced, and sign-ups are open!",
+   "tituloPt": "Anunciado, com inscrições abertas: VR January Challenge #1",
+   "resumo": "You can now sign up to the VR January Challenge #1, our next Regulation Set M-D tournament, held online on 2–3 January 2027 as part of this season's VR Circuit!",
+   "resumoPt": "As inscrições para o VR January Challenge #1 estão abertas. É online, nos dias 2–3 de janeiro de 2027.",
+   "link": "https://circuit.victoryroad.pro/",
+   "data": "2026-12-28T14:00:00.000Z",
+   "cat": [
+    "News",
+    "Online tournaments"
+   ]
+  },
+  {
+   "titulo": "Known results and all info from the 2027 Global Challenge III!",
    "tituloPt": null,
-   "resumo": "This online competition lasts until 28 December at 02:00 UTC, and grants Championship Points to the best players in TPCi regions and invites to the PJCS, PTC or India Series Qualifiers to the best players in Japan, Korea and India.",
+   "resumo": "2027 Global Challenge II Champion Kian Campbell has won his second GC title, back to back! Kian reached a rating of 1863 to finish ahead of 2022 World Champion Eduardo Cunha, and most likely earns the 75 CP as the top player in North America.",
    "resumoPt": null,
    "link": "https://victoryroad.pro/2027-global-challenge-iii/",
-   "data": "2026-12-25T02:00:00.000Z",
+   "data": "2026-12-28T04:00:00.000Z",
    "cat": [
     "News",
     "Online tournaments"
@@ -73,18 +85,6 @@
    ]
   },
   {
-   "titulo": "The VR December Challenge #2 has been announced, and sign-ups are open!",
-   "tituloPt": "Anunciado, com inscrições abertas: VR December Challenge #2",
-   "resumo": "You can now sign up to the VR December Challenge #2, our next Regulation Set M-D tournament, held online on 19–20 December 2026 as part of this season's VR Circuit!",
-   "resumoPt": "As inscrições para o VR December Challenge #2 estão abertas. É online, nos dias 19–20 de dezembro de 2026.",
-   "link": "https://circuit.victoryroad.pro/",
-   "data": "2026-12-14T14:00:00.000Z",
-   "cat": [
-    "News",
-    "Online tournaments"
-   ]
-  },
-  {
    "titulo": "Teams, results and all info from the VR December Challenge #1!",
    "tituloPt": "Times e resultados: VR December Challenge #1",
    "resumo": "2026 LAIC Senior Champion Matthew Henry has won his second VR tournament! Matthew defeated 2025 Global Challenge II Champion Shunsuke Minami in the finals of the VR December Challenge #1, using a Mega Floette + Mega Garchomp Z team!",
@@ -119,31 +119,7 @@
     "Events",
     "News"
    ]
-  },
-  {
-   "titulo": "Team, results and all info from the 2027 Las Vegas Regional Championships!",
-   "tituloPt": "Times e resultados: 2027 Las Vegas Regional Championships",
-   "resumo": "2023 NAIC finalist Raghav Malaviya has won his second Regional title! Raghav defeatead American player Ian Holdeman in the finals of the Las Vegas Regional Championships, using a Mega Delphox + Mega Garchomp Z team.",
-   "resumoPt": "Raghav Malaviya foi campeão, vencendo Ian Holdeman na final, com um time de Mega Delphox + Mega Garchomp Z.",
-   "link": "https://victoryroad.pro/2027-las-vegas/",
-   "data": "2026-12-07T02:00:49.000Z",
-   "cat": [
-    "Events",
-    "News"
-   ]
-  },
-  {
-   "titulo": "Sign-ups for the Atlanta Regional are open again!",
-   "tituloPt": "Inscrições reabertas: Atlanta Regional",
-   "resumo": "All you need to know about the 2027 Atlanta Regional Championships, one of the major VGC events in North America, held on 16–17 January 2027!",
-   "resumoPt": "Tudo sobre o Atlanta Regional Championships, um dos principais eventos de VGC da América do Norte, nos dias 16–17 de janeiro de 2027.",
-   "link": "https://victoryroad.pro/2027-atlanta/",
-   "data": "2026-12-04T00:00:00.000Z",
-   "cat": [
-    "Events",
-    "News"
-   ]
   }
  ],
- "geradoEm": "2026-12-27T13:11:23.754Z"
+ "geradoEm": "2026-12-28T22:24:51.919Z"
 }
