@@ -5,28 +5,28 @@
   "agora": "Week 4 (live)",
   "antes": "Week 3"
  },
- "atualizadoFonte": "2026-12-24",
- "jogos": 40909,
- "times": 81818,
+ "atualizadoFonte": "2026-12-28",
+ "jogos": 46029,
+ "times": 92058,
  "sobe": [
   {
-   "name": "Tyranitar",
-   "slug": "tyranitar",
-   "tier": "B",
+   "name": "Raichu",
+   "slug": "raichu",
+   "tier": "A",
    "de": null,
-   "rank": 21,
-   "usage": 6.1,
-   "win": 51.9,
-   "passo": 2
+   "rank": 5,
+   "usage": 16.7,
+   "win": 51.2,
+   "passo": 3
   },
   {
-   "name": "Volcarona",
-   "slug": "volcarona",
+   "name": "Dragapult",
+   "slug": "dragapult",
    "tier": "C",
    "de": null,
    "rank": 37,
    "usage": 2.9,
-   "win": 51.2,
+   "win": 49.9,
    "passo": 2
   },
   {
@@ -34,71 +34,61 @@
    "slug": "torkoal",
    "tier": "D",
    "de": null,
-   "rank": 51,
-   "usage": 2.7,
-   "win": 50,
+   "rank": 50,
+   "usage": 2.8,
+   "win": 49.8,
    "passo": 2
   },
   {
-   "name": "Raichu",
-   "slug": "raichu",
-   "tier": "A",
+   "name": "Basculegion",
+   "slug": "basculegion",
+   "tier": "S",
    "de": null,
-   "rank": 7,
-   "usage": 16.6,
-   "win": 51.7,
+   "rank": 3,
+   "usage": 18.6,
+   "win": 52,
    "passo": 1
   },
   {
-   "name": "Gardevoir",
-   "slug": "gardevoir",
-   "tier": "C",
+   "name": "Kingambit",
+   "slug": "kingambit",
+   "tier": "A",
    "de": null,
-   "rank": 40,
-   "usage": 3.6,
-   "win": 48.4,
+   "rank": 8,
+   "usage": 14.2,
+   "win": 54.2,
    "passo": 1
   }
  ],
  "cai": [
   {
-   "name": "Pelipper",
-   "slug": "pelipper",
-   "tier": "B",
-   "de": null,
-   "rank": 23,
-   "usage": 8.8,
-   "win": 48.3,
-   "passo": -2
-  },
-  {
-   "name": "Venusaur",
-   "slug": "venusaur",
-   "tier": "C",
-   "de": null,
-   "rank": 39,
-   "usage": 3,
-   "win": 53.2,
-   "passo": -2
-  },
-  {
    "name": "Greninja",
    "slug": "greninja",
    "tier": "D",
    "de": null,
-   "rank": 63,
-   "usage": 2.1,
-   "win": 38.8,
-   "passo": -2
+   "rank": 64,
+   "usage": 2,
+   "win": 39.6,
+   "passo": -3
   },
   {
    "name": "Regigigas",
    "slug": "regigigas",
    "tier": "D",
    "de": null,
-   "rank": 64,
-   "usage": 2.4,
+   "rank": 65,
+   "usage": 2.2,
    "win": 40.3,
+   "passo": -3
+  },
+  {
+   "name": "Regidrago",
+   "slug": "regidrago",
+   "tier": "A",
+   "de": null,
+   "rank": 7,
+   "usage": 17.3,
+   "win": 54,
    "passo": -2
   },
   {
@@ -106,10 +96,20 @@
    "slug": "whimsicott",
    "tier": "A",
    "de": null,
-   "rank": 8,
-   "usage": 21.6,
+   "rank": 9,
+   "usage": 21.1,
    "win": 51.6,
-   "passo": -1
+   "passo": -2
+  },
+  {
+   "name": "Regieleki",
+   "slug": "regieleki",
+   "tier": "B",
+   "de": null,
+   "rank": 17,
+   "usage": 13.9,
+   "win": 47.4,
+   "passo": -2
   }
  ],
  "tiers": {
@@ -118,83 +118,83 @@
     "rank": 1,
     "name": "Rillaboom",
     "slug": "rillaboom",
-    "usage": 41.8,
-    "bring": 66.7,
-    "win": 51.2
+    "usage": 41.1,
+    "bring": 66.9,
+    "win": 51
    },
    {
     "rank": 2,
     "name": "Sneasler",
     "slug": "sneasler",
-    "usage": 31.4,
-    "bring": 69.2,
-    "win": 51
+    "usage": 31.5,
+    "bring": 69.1,
+    "win": 50.8
    },
    {
     "rank": 3,
-    "name": "Heatran",
-    "slug": "heatran",
-    "usage": 26.3,
-    "bring": 68.3,
-    "win": 49.5
+    "name": "Basculegion",
+    "slug": "basculegion",
+    "usage": 18.6,
+    "bring": 68.1,
+    "win": 52
    },
    {
     "rank": 4,
-    "name": "Basculegion",
-    "slug": "basculegion",
-    "usage": 18.1,
-    "bring": 67.3,
-    "win": 51.4
+    "name": "Heatran",
+    "slug": "heatran",
+    "usage": 25,
+    "bring": 68.3,
+    "win": 49.4
    }
   ],
   "A": [
    {
     "rank": 5,
-    "name": "Regidrago",
-    "slug": "regidrago",
-    "usage": 18,
-    "bring": 69.9,
-    "win": 54.1
+    "name": "Raichu",
+    "slug": "raichu",
+    "usage": 16.7,
+    "bring": 58,
+    "win": 51.2
    },
    {
     "rank": 6,
     "name": "Primarina",
     "slug": "primarina",
-    "usage": 16.5,
+    "usage": 16.3,
     "bring": 64.6,
     "win": 52.8
    },
    {
     "rank": 7,
-    "name": "Raichu",
-    "slug": "raichu",
-    "usage": 16.6,
-    "bring": 57.8,
-    "win": 51.7
+    "name": "Regidrago",
+    "slug": "regidrago",
+    "usage": 17.3,
+    "bring": 70,
+    "win": 54
    },
    {
     "rank": 8,
-    "name": "Whimsicott",
-    "slug": "whimsicott",
-    "usage": 21.6,
-    "bring": 72.1,
-    "win": 51.6
+    "name": "Kingambit",
+    "slug": "kingambit",
+    "usage": 14.2,
+    "bring": 65.6,
+    "win": 54.2
    },
    {
     "rank": 9,
-    "name": "Kingambit",
-    "slug": "kingambit",
-    "usage": 13.8,
-    "bring": 65.1,
-    "win": 54.1
+    "name": "Whimsicott",
+    "slug": "whimsicott",
+    "usage": 21.1,
+    "bring": 71.8,
+    "win": 51.6
    },
    {
     "rank": 10,
     "name": "Incineroar",
     "slug": "incineroar",
-    "usage": 19,
-    "bring": 71.5,
-    "win": 50.1
+    "usage": 19.1,
+    "bring": 71.7,
+    "win": 50.3
    },
    {
     "rank": 11,
@@ -202,15 +202,15 @@
     "slug": "farigiraf",
     "usage": 14.9,
     "bring": 66.3,
-    "win": 52.6
+    "win": 52.4
    },
    {
     "rank": 12,
     "name": "Garchomp",
     "slug": "garchomp",
-    "usage": 15.7,
-    "bring": 60.2,
-    "win": 48.9
+    "usage": 16.1,
+    "bring": 60.5,
+    "win": 49.2
    },
    {
     "rank": 13,
@@ -218,7 +218,7 @@
     "slug": "charizard",
     "usage": 12.3,
     "bring": 66.6,
-    "win": 49.2
+    "win": 49.1
    }
   ],
   "B": [
@@ -226,129 +226,129 @@
     "rank": 14,
     "name": "Froslass",
     "slug": "froslass",
-    "usage": 12.5,
-    "bring": 71,
+    "usage": 12.2,
+    "bring": 70.6,
     "win": 51.1
    },
    {
     "rank": 15,
-    "name": "Regieleki",
-    "slug": "regieleki",
-    "usage": 14.6,
-    "bring": 61.4,
-    "win": 47.5
-   },
-   {
-    "rank": 16,
     "name": "Staraptor",
     "slug": "staraptor",
     "usage": 9.2,
-    "bring": 62,
-    "win": 52.7
+    "bring": 62.2,
+    "win": 52.6
+   },
+   {
+    "rank": 16,
+    "name": "Floette-Eternal",
+    "slug": "floette-eternal",
+    "usage": 8.1,
+    "bring": 52.5,
+    "win": 51.1
    },
    {
     "rank": 17,
-    "name": "Floette-Eternal",
-    "slug": "floette-eternal",
-    "usage": 7.9,
-    "bring": 52.6,
-    "win": 50.3
+    "name": "Regieleki",
+    "slug": "regieleki",
+    "usage": 13.9,
+    "bring": 61.1,
+    "win": 47.4
    },
    {
     "rank": 18,
     "name": "Gholdengo",
     "slug": "gholdengo",
-    "usage": 10.5,
-    "bring": 57.3,
-    "win": 50.8
+    "usage": 10.2,
+    "bring": 57,
+    "win": 50.6
    },
    {
     "rank": 19,
     "name": "Salamence",
     "slug": "salamence",
-    "usage": 8.9,
-    "bring": 56.8,
-    "win": 49.6
+    "usage": 9.1,
+    "bring": 57.1,
+    "win": 49.3
    },
    {
     "rank": 20,
     "name": "Indeedee-F",
     "slug": "indeedee-f",
-    "usage": 13.2,
-    "bring": 76.7,
-    "win": 50.4
+    "usage": 13.3,
+    "bring": 76.6,
+    "win": 50.3
    },
    {
     "rank": 21,
-    "name": "Tyranitar",
-    "slug": "tyranitar",
-    "usage": 6.1,
-    "bring": 73.8,
-    "win": 51.9
-   },
-   {
-    "rank": 22,
     "name": "Archaludon",
     "slug": "archaludon",
     "usage": 8.6,
-    "bring": 76.3,
-    "win": 47.3
+    "bring": 76.4,
+    "win": 47.5
+   },
+   {
+    "rank": 22,
+    "name": "Tyranitar",
+    "slug": "tyranitar",
+    "usage": 6.2,
+    "bring": 74.1,
+    "win": 51.5
    },
    {
     "rank": 23,
     "name": "Pelipper",
     "slug": "pelipper",
     "usage": 8.8,
-    "bring": 84,
+    "bring": 84.2,
     "win": 48.3
    },
    {
     "rank": 24,
-    "name": "Ninetales-Alola",
-    "slug": "ninetales-alola",
-    "usage": 7.5,
-    "bring": 68.5,
-    "win": 49.9
+    "name": "Golisopod",
+    "slug": "golisopod",
+    "usage": 5.5,
+    "bring": 60.2,
+    "win": 56.1
    },
    {
     "rank": 25,
-    "name": "Golisopod",
-    "slug": "golisopod",
-    "usage": 5.3,
-    "bring": 59.5,
-    "win": 55.9
+    "name": "Ninetales-Alola",
+    "slug": "ninetales-alola",
+    "usage": 7.4,
+    "bring": 68.4,
+    "win": 49.8
    },
    {
     "rank": 26,
     "name": "Sinistcha",
     "slug": "sinistcha",
-    "usage": 7.9,
-    "bring": 60.7,
-    "win": 48.5
+    "usage": 8,
+    "bring": 60.6,
+    "win": 48.6
    },
    {
     "rank": 27,
     "name": "Metagross",
     "slug": "metagross",
-    "usage": 5.5,
-    "bring": 64.2,
-    "win": 49.1
+    "usage": 5.6,
+    "bring": 63.7,
+    "win": 49.6
    },
    {
     "rank": 28,
     "name": "Excadrill",
     "slug": "excadrill",
-    "usage": 4.6,
-    "bring": 69.9,
-    "win": 49.8
+    "usage": 4.7,
+    "bring": 70.8,
+    "win": 49.9
    },
    {
     "rank": 29,
     "name": "Glimmora",
     "slug": "glimmora",
-    "usage": 4,
-    "bring": 67.9,
-    "win": 51.9
+    "usage": 4.1,
+    "bring": 68.3,
+    "win": 52.1
    }
   ],
   "C": [
@@ -357,281 +357,289 @@
     "name": "Gengar",
     "slug": "gengar",
     "usage": 4.8,
-    "bring": 67.8,
-    "win": 49
+    "bring": 67.3,
+    "win": 49.3
    },
    {
     "rank": 31,
-    "name": "Dondozo",
-    "slug": "dondozo",
-    "usage": 7.6,
-    "bring": 74.2,
-    "win": 48.6
-   },
-   {
-    "rank": 32,
     "name": "Sylveon",
     "slug": "sylveon",
     "usage": 4.4,
-    "bring": 62.9,
-    "win": 51.8
+    "bring": 63,
+    "win": 51.6
+   },
+   {
+    "rank": 32,
+    "name": "Dondozo",
+    "slug": "dondozo",
+    "usage": 7.2,
+    "bring": 73.8,
+    "win": 48.8
    },
    {
     "rank": 33,
-    "name": "Camerupt",
-    "slug": "camerupt",
-    "usage": 3.4,
-    "bring": 69.8,
-    "win": 54.4
+    "name": "Milotic",
+    "slug": "milotic",
+    "usage": 5.2,
+    "bring": 53.6,
+    "win": 47.6
    },
    {
     "rank": 34,
-    "name": "Milotic",
-    "slug": "milotic",
-    "usage": 5.1,
-    "bring": 53.3,
-    "win": 47.1
+    "name": "Camerupt",
+    "slug": "camerupt",
+    "usage": 3.4,
+    "bring": 69.4,
+    "win": 53.9
    },
    {
     "rank": 35,
     "name": "Tatsugiri",
     "slug": "tatsugiri",
-    "usage": 7,
-    "bring": 74.1,
-    "win": 48.1
+    "usage": 6.7,
+    "bring": 73.8,
+    "win": 48.3
    },
    {
     "rank": 36,
-    "name": "Latias",
-    "slug": "latias",
-    "usage": 4.7,
-    "bring": 57.6,
-    "win": 47.9
+    "name": "Volcarona",
+    "slug": "volcarona",
+    "usage": 3.1,
+    "bring": 63.3,
+    "win": 52.3
    },
    {
     "rank": 37,
-    "name": "Volcarona",
-    "slug": "volcarona",
+    "name": "Dragapult",
+    "slug": "dragapult",
     "usage": 2.9,
-    "bring": 63.4,
-    "win": 51.2
+    "bring": 71.5,
+    "win": 49.9
    },
    {
     "rank": 38,
-    "name": "Dragapult",
-    "slug": "dragapult",
-    "usage": 2.6,
-    "bring": 71,
-    "win": 48.7
+    "name": "Latias",
+    "slug": "latias",
+    "usage": 4.5,
+    "bring": 57.3,
+    "win": 48.1
    },
    {
     "rank": 39,
     "name": "Venusaur",
     "slug": "venusaur",
     "usage": 3,
-    "bring": 58.9,
-    "win": 53.2
+    "bring": 59,
+    "win": 52.8
    },
    {
     "rank": 40,
-    "name": "Gardevoir",
-    "slug": "gardevoir",
-    "usage": 3.6,
-    "bring": 63.7,
-    "win": 48.4
-   },
-   {
-    "rank": 41,
     "name": "Delphox",
     "slug": "delphox",
     "usage": 2.7,
-    "bring": 57.4,
-    "win": 52.7
+    "bring": 58.3,
+    "win": 52.1
+   },
+   {
+    "rank": 41,
+    "name": "Grimmsnarl",
+    "slug": "grimmsnarl",
+    "usage": 4.9,
+    "bring": 74.6,
+    "win": 44.4
    },
    {
     "rank": 42,
-    "name": "Armarouge",
-    "slug": "armarouge",
-    "usage": 4,
-    "bring": 71.5,
-    "win": 52.3
+    "name": "Gardevoir",
+    "slug": "gardevoir",
+    "usage": 3.6,
+    "bring": 63.1,
+    "win": 48.5
    },
    {
     "rank": 43,
-    "name": "Grimmsnarl",
-    "slug": "grimmsnarl",
-    "usage": 4.8,
-    "bring": 74.3,
-    "win": 44.1
+    "name": "Armarouge",
+    "slug": "armarouge",
+    "usage": 4,
+    "bring": 71.7,
+    "win": 52.1
    },
    {
     "rank": 44,
     "name": "Indeedee",
     "slug": "indeedee",
     "usage": 1.8,
-    "bring": 75.2,
-    "win": 56.2
+    "bring": 75.3,
+    "win": 55.3
    },
    {
     "rank": 45,
     "name": "Dragonite",
     "slug": "dragonite",
-    "usage": 3,
-    "bring": 57.8,
-    "win": 49.6
+    "usage": 3.1,
+    "bring": 57.2,
+    "win": 50.6
    },
    {
     "rank": 46,
     "name": "Latios",
     "slug": "latios",
-    "usage": 4.1,
-    "bring": 66.8,
-    "win": 48.1
+    "usage": 3.9,
+    "bring": 66.5,
+    "win": 47.8
    },
    {
     "rank": 47,
     "name": "Talonflame",
     "slug": "talonflame",
-    "usage": 3,
-    "bring": 68.9,
-    "win": 48.7
+    "usage": 3.1,
+    "bring": 68.8,
+    "win": 48.9
    },
    {
     "rank": 48,
     "name": "Annihilape",
     "slug": "annihilape",
-    "usage": 2.6,
-    "bring": 65.4,
-    "win": 49.6
-   }
-  ],
-  "D": [
+    "usage": 2.7,
+    "bring": 65.6,
+    "win": 50.3
+   },
    {
     "rank": 49,
     "name": "Basculegion-F",
     "slug": "basculegion-f",
-    "usage": 2,
-    "bring": 68,
-    "win": 57.1
-   },
+    "usage": 1.9,
+    "bring": 68.5,
+    "win": 56.1
+   }
+  ],
+  "D": [
    {
     "rank": 50,
+    "name": "Torkoal",
+    "slug": "torkoal",
+    "usage": 2.8,
+    "bring": 68.9,
+    "win": 49.8
+   },
+   {
+    "rank": 51,
     "name": "Regice",
     "slug": "regice",
     "usage": 2,
     "bring": 71.2,
-    "win": 52.1
-   },
-   {
-    "rank": 51,
-    "name": "Torkoal",
-    "slug": "torkoal",
-    "usage": 2.7,
-    "bring": 68.4,
-    "win": 50
+    "win": 51.8
    },
    {
     "rank": 52,
     "name": "Swampert",
     "slug": "swampert",
     "usage": 2.6,
-    "bring": 64.2,
-    "win": 43.5
+    "bring": 64.5,
+    "win": 43.1
    },
    {
     "rank": 53,
     "name": "Tatsugiri-Droopy",
     "slug": "tatsugiri-droopy",
-    "usage": 2.1,
-    "bring": 77.3,
+    "usage": 2,
+    "bring": 77.4,
     "win": 54.7
    },
    {
     "rank": 54,
     "name": "Terrakion",
     "slug": "terrakion",
-    "usage": 2.8,
-    "bring": 66.5,
-    "win": 48.5
+    "usage": 2.7,
+    "bring": 66.9,
+    "win": 49
    },
    {
     "rank": 55,
-    "name": "Zangoose",
-    "slug": "zangoose",
-    "usage": 3.3,
-    "bring": 73.8,
-    "win": 48.8
-   },
-   {
-    "rank": 56,
     "name": "Blaziken",
     "slug": "blaziken",
     "usage": 1.5,
-    "bring": 67.6,
-    "win": 49
+    "bring": 67.1,
+    "win": 48.7
+   },
+   {
+    "rank": 56,
+    "name": "Zangoose",
+    "slug": "zangoose",
+    "usage": 3.1,
+    "bring": 73.8,
+    "win": 49.1
    },
    {
     "rank": 57,
     "name": "Flamigo",
     "slug": "flamigo",
-    "usage": 2.5,
+    "usage": 2.4,
     "bring": 69.9,
-    "win": 50.6
+    "win": 49.9
    },
    {
     "rank": 58,
     "name": "Arcanine-Hisui",
     "slug": "arcanine-hisui",
     "usage": 1.8,
-    "bring": 66.4,
-    "win": 44.4
+    "bring": 66.8,
+    "win": 44.5
    },
    {
     "rank": 59,
     "name": "Sableye",
     "slug": "sableye",
-    "usage": 2.2,
-    "bring": 70.6,
-    "win": 49
+    "usage": 2.4,
+    "bring": 70.1,
+    "win": 48.7
    },
    {
     "rank": 60,
     "name": "Politoed",
     "slug": "politoed",
     "usage": 2,
-    "bring": 71.4,
-    "win": 42.1
+    "bring": 70.7,
+    "win": 43.4
    },
    {
     "rank": 61,
     "name": "Tsareena",
     "slug": "tsareena",
     "usage": 1.6,
-    "bring": 63.6,
-    "win": 48.6
+    "bring": 63.7,
+    "win": 49.2
    },
    {
     "rank": 62,
-    "name": "Aerodactyl",
-    "slug": "aerodactyl",
-    "usage": 1.7,
-    "bring": 60.8,
-    "win": 46.5
+    "name": "Maushold",
+    "slug": "maushold",
+    "usage": 1.6,
+    "bring": 63.8,
+    "win": 45.8
    },
    {
     "rank": 63,
-    "name": "Greninja",
-    "slug": "greninja",
-    "usage": 2.1,
-    "bring": 66.2,
-    "win": 38.8
+    "name": "Aerodactyl",
+    "slug": "aerodactyl",
+    "usage": 1.7,
+    "bring": 60.4,
+    "win": 47.1
    },
    {
     "rank": 64,
+    "name": "Greninja",
+    "slug": "greninja",
+    "usage": 2,
+    "bring": 66,
+    "win": 39.6
+   },
+   {
+    "rank": 65,
     "name": "Regigigas",
     "slug": "regigigas",
-    "usage": 2.4,
-    "bring": 75.7,
+    "usage": 2.2,
+    "bring": 76.1,
     "win": 40.3
    }
   ]
@@ -639,38 +647,38 @@
  "notas": {
   "melhorLead": {
    "a": "Farigiraf",
-   "b": "Zangoose",
-   "win": 73.1,
-   "jogos": 167
+   "b": "Regidrago",
+   "win": 63.4,
+   "jogos": 287
   },
   "maiorGanho": {
    "name": "Indeedee",
-   "levado": 56.2,
-   "banco": 49.7
+   "levado": 55.3,
+   "banco": 48.8
   },
   "melhorNoBanco": {
    "name": "Talonflame",
-   "levado": 48.7,
-   "banco": 57.2
+   "levado": 48.9,
+   "banco": 57.1
   },
   "maisNoBanco": {
    "name": "Raichu",
-   "usage": 16.6,
-   "bring": 57.8
+   "usage": 16.7,
+   "bring": 58
   },
   "piorConfronto": {
    "name": "Gholdengo",
-   "win": 50.8,
-   "contra": 37.8,
+   "win": 50.6,
+   "contra": 37.1,
    "rival": "Kingambit",
-   "jogos": 361
+   "jogos": 405
   },
   "joia": {
-   "name": "Basculegion-F",
-   "usage": 2,
-   "win": 57.1
+   "name": "Golisopod",
+   "usage": 5.5,
+   "win": 56.1
   }
  },
  "fonte": "https://www.pikalytics.com/tier-list",
- "geradoEm": "2026-12-24T22:51:39.821Z"
+ "geradoEm": "2026-12-29T07:00:45.267Z"
 }
