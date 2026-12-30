@@ -143,7 +143,7 @@ textarea{width:100%;min-height:160px;font:600 var(--t-sub)/1.4 var(--f-text);col
 <datalist id="dlS"></datalist>
 <script src="../calculadora/calc.min.js?v=1"></script>
 <script src="../hub/hub.js?v=10"></script>
-<script src="../hub/vgc.js?v=3"></script>
+<script src="../hub/vgc.js?v=4"></script>
 <script src="rival.js?v=2"></script>
 <script>
 (async()=>{
@@ -182,7 +182,7 @@ function sugerirHTML(){
  </section>`).join(''):`<div class="card empty muted" style="margin-top:16px">${H.t('Aperte "Sugerir time" para ver 3 opções.','Press "Suggest a team" to see 3 options.')}</div>`}`;}
 
 function teamFromSource(){
- if(st.src==='hand')return RIVAL.lerRival(V,st.hand.filter(Boolean).join(','));
+ if(st.src==='hand'){const t=[];for(const n of st.hand.filter(Boolean)){const sp=V.spOf(n);if(!sp)continue;const s=(/-Mega/.test(sp.n)?null:V.pickBuild(V.baseName(sp.n),t,'auto'))||V.setFrom(sp.n);if(s&&V.spOf(V.megaFor(s.name,s.item)))t.push(s);}return t;}
  if(st.src==='paste')return V.parsePaste(st.paste);
  if(st.src==='gen'&&st.raiox)return st.raiox;
  const my=store.get('ca-meu-time');if(my&&my.length)return my;return [];}

@@ -86,7 +86,7 @@ const NOMES={tailwind:['Tailwind','Tailwind'],'trick-room':['Trick Room','Trick 
 const nomeEstilo=k=>{const n=NOMES[k]||[k,k];return H.lang==='pt'?n[0]:n[1];};
 const load=src=>new Promise((ok,no)=>{const sc=document.createElement('script');sc.src=src;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc);});
 let REAL=null;
-async function carregar(){if(motor)return motor;await load('../calculadora/calc.min.js?v=1');await load('../hub/vgc.js?v=3');await load('plano.js?v=3');REAL=await H.json('planos-reais.json').catch(()=>null);
+async function carregar(){if(motor)return motor;await load('../calculadora/calc.min.js?v=1');await load('../hub/vgc.js?v=4');await load('plano.js?v=3');REAL=await H.json('planos-reais.json').catch(()=>null);
  const [E,M]=await Promise.all([H.especies(),H.json('meta.json')]);VGC.init({calc:window.calc,E,M,T:D});return motor=VGC;}
 const PC={};
 function planHTML(t){if(!motor)return '';const V=motor;const p=PC[t.rank]||(PC[t.rank]=PLANO.plan(V,t));if(!p)return `<p>${H.t('Esse time não tem sets completos para montar um plano.','This team lacks full sets to build a plan.')}</p>`;

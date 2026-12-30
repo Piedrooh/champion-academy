@@ -122,6 +122,7 @@ function pickBuild(name,team,style){const used=new Set(team.map(t=>t.item).filte
  const bs=V.builds(name);for(const b of bs){if(used.has(b.item))continue;if(hasMega&&V.isMega(b.item))continue;return V.setFrom(name,b,style);}
  const mp=V.metaOf(name);if(!mp)return null;const it=(mp.items||[]).map(i=>i[0]).find(i=>!used.has(i)&&!(hasMega&&V.isMega(i)));if(!it)return null;
  const b0=bs[0]||{};return V.setFrom(name,{item:it,ability:b0.ability||(mp.abilities[0]||[''])[0],moves:b0.moves||mp.moves.slice(0,4).map(m=>m[0])},style);}
+V.pickBuild=pickBuild;
 V.makeTeams=({seeds=[],style='auto',n=3,seed=Date.now(),pool=40}={})=>{if(!M)return[];const rnd=rng(seed);const cand=M.pokemon.slice(0,pool).map(p=>p.name);const out=[];const seen=new Map();
  for(let k=0;k<n;k++){let team=[];for(const s of seeds){const st=pickBuild(s,team,style)||V.setFrom(s,null,style);if(st)team.push(st);}
   while(team.length<6){let best=null;

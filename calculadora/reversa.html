@@ -52,7 +52,7 @@ input,select{width:100%;height:var(--hit);border-radius:var(--r-m);border:1px so
 <datalist id="dlS"></datalist><datalist id="dlM"></datalist><datalist id="dlI"></datalist>
 <script src="calc.min.js?v=1"></script>
 <script src="../hub/hub.js?v=10"></script>
-<script src="../hub/vgc.js?v=3"></script>
+<script src="../hub/vgc.js?v=4"></script>
 <script>
 addEventListener('error',e=>{const m=document.getElementById('main');if(m&&/…/.test(m.textContent))m.innerHTML='<div class="card">Erro: '+String(e.message).replace(/</g,'&lt;')+'</div>';});
 addEventListener('unhandledrejection',e=>{const m=document.getElementById('main');if(m&&/…/.test(m.textContent))m.innerHTML='<div class="card">Erro: '+String(e.reason&&e.reason.stack||e.reason).replace(/</g,'&lt;')+'</div>';});
