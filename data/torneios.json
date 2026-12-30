@@ -371,7 +371,7 @@
    "nome": "San Antonio Regional",
    "cidade": null,
    "pais": "USA",
-   "link": null,
+   "link": "https://victoryroad.pro/2027-san-antonio/",
    "grupo": "Regional-level events",
    "subgrupo": "North America",
    "vencedor": null,
@@ -690,7 +690,7 @@
    "nome": "Santiago Regional",
    "cidade": null,
    "pais": "CHL",
-   "link": null,
+   "link": "https://victoryroad.pro/2027-santiago/",
    "grupo": "Regional-level events",
    "subgrupo": "Latin America",
    "vencedor": null,
@@ -1603,5 +1603,5 @@
    "bo1": false
   }
  ],
- "geradoEm": "2026-12-28T22:24:50.881Z"
+ "geradoEm": "2026-12-30T23:37:28.454Z"
 }
