@@ -107,6 +107,31 @@ textarea{width:100%;min-height:160px;font:600 var(--t-sub)/1.4 var(--f-text);col
 .mx td.g2{background:rgba(80,190,120,.55)}.mx td.g1{background:rgba(80,190,120,.25)}
 .mx td small.r{color:#ff9a9a}
 .lr.rv2{background:rgba(255,107,107,.10)}
+/* montar na mão + veredito */
+.slots{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--s-2)}
+.slot{position:relative;display:flex;flex-direction:column;align-items:center;gap:var(--s-1);padding:var(--s-2);border-radius:var(--r-m);background:var(--fill);border:1px dashed var(--line);min-height:120px;justify-content:flex-end}
+.slot.on{border-style:solid;border-color:rgba(212,232,58,.35)}
+.slot .spr{width:56px;height:56px}
+.slot .ph{width:56px;height:56px;border-radius:50%;border:2px dashed var(--line);display:grid;place-items:center;color:var(--muted);font:800 var(--t-title3)/1 var(--f-text)}
+.slot input{width:100%;height:36px;font-size:var(--t-foot);padding:0 var(--s-2);text-align:center}
+.slot .x{position:absolute;top:4px;right:4px;width:28px;height:28px;border-radius:50%;border:0;background:rgba(255,255,255,.08);color:var(--ink);cursor:pointer;font-weight:900}
+.quick{display:flex;flex-wrap:wrap;gap:var(--s-1);margin:var(--s-3) 0 0}
+.quick button{display:inline-flex;align-items:center;gap:4px;height:40px;padding:0 var(--s-2) 0 2px;border-radius:var(--r-l);border:1px solid var(--line);background:var(--fill);color:var(--ink);font:800 var(--t-caption)/1 var(--f-text);cursor:pointer}
+.quick button .spr{width:34px;height:34px}
+.quick button[disabled]{opacity:.35;cursor:default}
+.verd{display:flex;gap:var(--s-4);align-items:flex-start;padding:var(--s-5);border-radius:var(--r-l);margin:var(--s-4) 0 0;border:1px solid var(--line);background:var(--fill)}
+.verd b{display:block;font:900 italic var(--t-title1)/1 var(--f-display);letter-spacing:.01em}
+.verd.ok{border-color:rgba(80,200,120,.5);background:rgba(80,200,120,.08)}.verd.ok b{color:var(--green)}
+.verd.mid{border-color:rgba(246,195,90,.5);background:rgba(246,195,90,.08)}.verd.mid b{color:#f6c35a}
+.verd.bad{border-color:rgba(255,107,107,.5);background:rgba(255,107,107,.08)}.verd.bad b{color:#ff8b8b}
+.verd .ic{flex:0 0 auto;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:900 var(--t-title2)/1 var(--f-text)}
+.verd.ok .ic{background:rgba(80,200,120,.2);color:var(--green)}.verd.mid .ic{background:rgba(246,195,90,.2);color:#f6c35a}.verd.bad .ic{background:rgba(255,107,107,.2);color:#ff8b8b}
+.verd p{margin:var(--s-2) 0 0;font-weight:700}
+.verd ul{margin:var(--s-2) 0 0;padding:0;list-style:none;display:grid;gap:var(--s-1);font-weight:700}
+.stripbar{display:flex;align-items:center;gap:var(--s-3);flex-wrap:wrap}
+.stripbar .sp{flex:1}
+.stripbar .btn{height:var(--hit);font-size:var(--t-sub);padding:0 var(--s-4)}
+@media (max-width:700px){.slots{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:700px){.rv .two{grid-template-columns:1fr}.pk{min-width:0;flex:1 1 40%}}
 @media (max-width:900px){.mems{grid-template-columns:1fr 1fr}.ctl{grid-template-columns:1fr 1fr}.ctl .go{grid-column:1/-1}}
 @media (max-width:560px){.mems{grid-template-columns:1fr}.ctl{grid-template-columns:1fr}.mtab{flex:1;justify-content:center;padding:0 var(--s-2);font-size:var(--t-sub)}.oh .sp{display:none}.oh .acts{width:100%;flex-wrap:nowrap}.oh .btn{flex:1 1 0;min-width:0;font-size:var(--t-sub);padding:0 var(--s-2);white-space:normal;line-height:1.1;height:var(--hit)}.lr{grid-template-columns:44px 34px 1fr auto}}
@@ -124,7 +149,8 @@ textarea{width:100%;min-height:160px;font:600 var(--t-sub)/1.4 var(--f-text);col
 (async()=>{
 const H=HUB,V=VGC,$=id=>document.getElementById(id),main=$('main');
 let E,M,T;const tabDe=()=>location.hash==='#raiox'?'raiox':location.hash==='#rival'?'rival':'sugerir';let tab=tabDe();let G=null;
-const st={rtxt:'',rsel:'',rplan:null,seeds:['',''],style:'auto',opts:null,raiox:null,src:'',paste:'',spd:'normal',busy:false};
+const st={rtxt:'',rsel:'',rplan:null,seeds:['',''],style:'auto',opts:null,raiox:null,src:'',paste:'',spd:'normal',busy:false,hand:['','','','','','']};
+const qp=new URLSearchParams(location.search).get('t');if(qp){st.hand=qp.split(',').map(x=>x.trim()).filter(Boolean).slice(0,6);while(st.hand.length<6)st.hand.push('');st.src='hand';tab='raiox';}
 H.mount({art:'09-montador',titulo:{pt:'Montador de times',en:'Team builder'},render:()=>{if(M)draw();}});
 try{[E,M,T]=await Promise.all([H.especies(),H.json('meta.json'),H.json('times.json').catch(()=>null)]);}catch(e){main.innerHTML=`<div class="card">${H.t('Não consegui carregar os dados agora. Tente de novo em instantes.','Could not load the data right now. Please try again shortly.')}</div>`;return;}
 V.init({calc:window.calc,E,M,T});
@@ -156,24 +182,40 @@ function sugerirHTML(){
  </section>`).join(''):`<div class="card empty muted" style="margin-top:16px">${H.t('Aperte "Sugerir time" para ver 3 opções.','Press "Suggest a team" to see 3 options.')}</div>`}`;}
 
 function teamFromSource(){
+ if(st.src==='hand')return RIVAL.lerRival(V,st.hand.filter(Boolean).join(','));
  if(st.src==='paste')return V.parsePaste(st.paste);
  if(st.src==='gen'&&st.raiox)return st.raiox;
  const my=store.get('ca-meu-time');if(my&&my.length)return my;return [];}
 function srcUI(my){
  const srcBar=`<div class="src">
+  <button class="btn${st.src==='hand'?'':' ghost'}" data-src="hand" type="button">${H.t('Montar na mão','Build by hand')}</button>
   <button class="btn${st.src==='mine'?'':' ghost'}" data-src="mine" type="button"${my&&my.length?'':' disabled style="opacity:.45"'}>${H.t('Meu time da calculadora','My calculator team')}</button>
   ${st.raiox?`<button class="btn${st.src==='gen'?'':' ghost'}" data-src="gen" type="button">${H.t('Time sugerido','Suggested team')}</button>`:''}
   <button class="btn${st.src==='paste'?'':' ghost'}" data-src="paste" type="button">${H.t('Colar do Showdown','Paste from Showdown')}</button>
   <a class="btn ghost" href="../calculadora/">${H.t('Importar por print','Import from screenshot')}</a></div>`;
  const pasteBox=st.src==='paste'?`<div class="card" style="margin:0 0 14px"><textarea id="paste" placeholder="${H.t('Cole aqui o time exportado do Showdown (Teambuilder → Import/Export).','Paste the team exported from Showdown (Teambuilder → Import/Export).')}">${H.esc(st.paste)}</textarea><div style="margin-top:8px"><button class="btn" id="readp" type="button">${H.t('Analisar','Analyze')}</button></div></div>`:'';
+ if(st.src==='hand'){const used=st.hand.filter(Boolean).map(n=>n.toLowerCase());
+  const slots=st.hand.map((n,i)=>`<div class="slot${n?' on':''}">${n?`<button class="x" data-clr="${i}" type="button" aria-label="${H.t('Tirar','Remove')}">×</button>${H.sprite(n)}`:'<span class="ph">+</span>'}<input data-slot="${i}" list="dlS" value="${H.esc(n)}" placeholder="${H.t('Pokémon','Pokémon')} ${i+1}" aria-label="${H.t('Pokémon','Pokémon')} ${i+1}"></div>`).join('');
+  const full=st.hand.every(Boolean);
+  const quick=M.pokemon.slice(0,30).map(p=>`<button type="button" data-add="${H.esc(p.name)}"${full||used.includes(p.name.toLowerCase())?' disabled':''}>${H.sprite(p.name)}${H.esc(p.name)}</button>`).join('');
+  return{srcBar,pasteBox:`<div class="card" style="margin:0 0 14px"><div class="slots">${slots}</div>
+   <p class="muted" style="font-size:13px;margin:12px 0 0">${H.t('Toque nos mais usados do meta ou escreva o nome. Cada um entra com o set mais usado.','Tap the most used in the meta or type a name. Each one comes with its most used set.')}</p><div class="quick">${quick}</div></div>`};}
  return{srcBar,pasteBox};}
 function raioxHTML(){
- const my=store.get('ca-meu-time');if(!st.src)st.src=(st.raiox?'gen':(my&&my.length?'mine':'paste'));
+ const my=store.get('ca-meu-time');if(!st.src)st.src=(st.raiox?'gen':(my&&my.length?'mine':'hand'));
  const team=teamFromSource();
  const {srcBar,pasteBox}=srcUI(my);
- if(!team.length)return srcBar+pasteBox+`<div class="card empty muted">${H.t('Ainda não tem time aqui. Importe o print na calculadora, cole o time do Showdown ou gere um time na aba "Sugerir time".','No team yet. Import a screenshot in the calculator, paste a Showdown team, or build one in "Suggest a team".')}</div>`;
+ if(!team.length)return srcBar+pasteBox+(st.src==='hand'?'':`<div class="card empty muted">${H.t('Ainda não tem time aqui. Importe o print na calculadora, cole o time do Showdown ou gere um time na aba "Sugerir time".','No team yet. Import a screenshot in the calculator, paste a Showdown team, or build one in "Suggest a team".')}</div>`);
  const A=V.analyze(team,{top:20});
  const L2=A.alerts.filter(a=>a.lvl===2).length;
+ const nT=A.team.length,badT=A.defense.filter(d=>d.w>=3&&d.r<=1),iss=badT.length+L2;
+ const vk=iss===0?'ok':iss<=2?'mid':'bad';
+ const vTit=vk==='ok'?H.t('Equilibrado','Balanced'):vk==='mid'?H.t('Quase lá','Almost there'):H.t('Desequilibrado','Unbalanced');
+ const vTxt=vk==='ok'?H.t('Nenhum tipo pega metade do time sem ter quem resista.','No type hits half the team without someone resisting.'):vk==='mid'?H.t('Tem um ou dois buracos. Veja abaixo o que cobrir.','There are one or two gaps. See below what to cover.'):H.t('Um rival com o tipo certo pode passar por cima do time.','A foe with the right type can run through the team.');
+ const vList=badT.slice(0,4).map(d=>`<li>${H.type(d.type)} ${H.t('acerta','hits')} ${d.w} ${H.t('de','of')} ${nT} ${H.t('em cheio','super effectively')}${d.r?`, ${d.r} ${H.t('resiste','resist')}`:`, ${H.t('ninguém resiste','nobody resists')}`}</li>`).join('');
+ const verdict=`<div class="verd ${vk}"><span class="ic">${vk==='ok'?'✓':vk==='mid'?'!':'×'}</span><div><b>${vTit}</b><p>${vTxt}${nT<6?' '+H.t(`Faltam ${6-nT} Pokémon.`,`${6-nT} Pokémon missing.`):''}</p>${vList?`<ul>${vList}</ul>`:''}</div></div>`;
+ const shareNames=st.src==='hand'?st.hand.filter(Boolean):A.team.map(x=>x.name);
+ const shareUrl=location.origin+location.pathname+'?t='+encodeURIComponent(shareNames.join(','))+'#raiox';
  const alerts=A.alerts.length?A.alerts.slice(0,6).map(a=>`<div class="al l${a.lvl}">${H.esc(H.lang==='pt'?a.pt:a.en)}</div>`).join(''):`<div class="al ok">${H.t('Nenhum problema grave encontrado.','No serious problems found.')}</div>`;
  const cls=e=>e===0?'z':e>=4?'x4':e>1?'x2':e<=.25?'q':e<1?'h':'';
  const lab=e=>e===0?'0':e>=4?'×4':e>1?'×2':e<=.25?'¼':e<1?'½':'';
@@ -192,7 +234,8 @@ function raioxHTML(){
  const answers=A.answers.map(a=>{const w=!a.best||a.best.h.pHi<50;return `<div class="an${w?' wall':''}">${H.sprite(disp(a.m))}<span>${H.esc(disp(a.m))}<br><small class="muted">${a.best?`${H.esc(disp(A.team[a.best.i]))}, ${H.esc(a.best.h.move)}`:H.t('nada causa dano','nothing deals damage')}</small></span><span class="k ${a.best&&a.best.h.ko1>=.5?'k1':a.best&&a.best.h.ko2>=.5?'k2':'k0'}">${a.best?a.best.h.pHi.toFixed(0)+'%':'0%'}</span></div>`;}).join('');
  const R=A.roles;const ro=(n,l,ok)=>`<span class="ro${ok?'':' no'}"><b>${n}</b>${l}</span>`;
  const roles=`<div class="roles">${ro(R.fakeout,'Fake Out',R.fakeout>0)}${ro(R.speed,H.t('controle de velocidade','speed control'),R.speed>0)}${ro(R.intimidate,'Intimidate',true)}${ro(R.redirect,H.t('redirecionamento','redirection'),true)}${ro(R.protect+'/'+A.team.length,'Protect',R.protect>=3)}${ro(R.spread,H.t('com golpe em área','with spread moves'),R.spread>0)}${ro(R.priority,H.t('com prioridade','with priority'),true)}${ro(R.megas,'Mega',R.megas<=1)}</div>`;
- return srcBar+pasteBox+`<div class="card"><div class="strip">${A.team.map(s=>H.sprite(disp(s))).join('')}<span class="muted" style="margin-left:8px;font-weight:700">${A.team.length} ${H.t('Pokémon','Pokémon')}</span></div></div>
+ return srcBar+pasteBox+`<div class="card"><div class="stripbar"><div class="strip">${A.team.map(s=>H.sprite(disp(s))).join('')}<span class="muted" style="margin-left:8px;font-weight:700">${A.team.length} ${H.t('Pokémon','Pokémon')}</span></div><span class="sp"></span><button class="btn ghost" id="share" type="button" data-u="${H.esc(shareUrl)}">${H.t('Copiar link do time','Copy team link')}</button></div></div>
+ ${verdict}
  <h2>${H.t('O que olhar primeiro','What to look at first')} <span class="sub">${L2?L2+' '+H.t('pontos de atenção','warnings'):''}</span></h2><div class="alerts">${alerts}</div>
  <h2>${H.t('Funções no time','Team roles')}</h2>${roles}
  <h2>${H.t('Fraquezas de tipo','Type weaknesses')} <span class="sub">${H.t('vermelho = toma mais dano, verde = resiste, azul = imune','red = takes more, green = resists, blue = immune')}</span></h2><div class="card">${grid}</div>
@@ -204,7 +247,7 @@ function raioxHTML(){
 function rivalOpts(){const tt=(T&&T.times)||[];return `<option value="">${H.t('Escolher um time de torneio…','Pick a tournament team…')}</option>`+tt.map((t,i)=>`<option value="${i}"${st.rsel===String(i)?' selected':''}>${H.esc(t.autor)} ${H.esc(t.record||'')}: ${H.esc(t.pokemon.slice(0,3).join(', '))}…</option>`).join('');}
 function rivalTeam(){if(st.rsel!==''&&T&&T.times[+st.rsel])return RIVAL.deTime(V,T.times[+st.rsel]);return RIVAL.lerRival(V,st.rtxt);}
 function rivalHTML(){
- const my=store.get('ca-meu-time');if(!st.src)st.src=(st.raiox?'gen':(my&&my.length?'mine':'paste'));
+ const my=store.get('ca-meu-time');if(!st.src)st.src=(st.raiox?'gen':(my&&my.length?'mine':'hand'));
  const team=teamFromSource();const {srcBar,pasteBox}=srcUI(my);
  const strip=team.length?`<div class="strip">${team.map(s=>H.sprite(disp(s))).join('')}</div>`:`<p class="muted" style="margin:0">${H.t('Escolha ou cole o seu time acima.','Pick or paste your team above.')}</p>`;
  let out=`<div class="rv">
@@ -247,11 +290,16 @@ function bindRival(){
    if(!st.rplan)H.toast(H.t('Não consegui montar o plano com esses times.','Could not build a plan with these teams.'));draw();
    const h=main.querySelector('.rv .pick');if(h)h.closest('.card').previousElementSibling.scrollIntoView({behavior:'smooth',block:'start'});},30);};}
 
+function bindHand(){
+ main.querySelectorAll('[data-slot]').forEach(inp=>inp.onchange=()=>{const v=inp.value.trim();const sp=v&&(V.spOf(v)||V.spOf(v.replace(/\s+/g,'-')));if(v&&!sp){H.toast(H.t('Não achei esse Pokémon. Escreva o nome em inglês.','Pokémon not found.'));return;}st.hand[+inp.dataset.slot]=sp?sp.n:'';st.rplan=null;const y=scrollY;draw();scrollTo(0,y);});
+ main.querySelectorAll('[data-clr]').forEach(b=>b.onclick=()=>{st.hand[+b.dataset.clr]='';st.rplan=null;const y=scrollY;draw();scrollTo(0,y);});
+ main.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{const i=st.hand.indexOf('');if(i<0)return;st.hand[i]=b.dataset.add;st.rplan=null;const y=scrollY;draw();scrollTo(0,y);});
+ const sh=$('share');if(sh)sh.onclick=()=>H.copy(sh.dataset.u,H.t('Link copiado. Quem abrir vê o mesmo Raio-X.','Link copied. Whoever opens it sees the same X-ray.'));}
 function draw(){
  main.innerHTML=`<nav class="mtabs"><button class="mtab${tab==='sugerir'?' on':''}" data-t="sugerir" type="button">${H.t('Sugerir time','Suggest a team')}</button><button class="mtab${tab==='raiox'?' on':''}" data-t="raiox" type="button">${H.t('Raio-X do time','Team X-ray')}</button><button class="mtab${tab==='rival'?' on':''}" data-t="rival" type="button">${H.t('Contra um rival','Against a rival')}</button></nav>
  ${tab==='sugerir'?sugerirHTML():tab==='rival'?rivalHTML():raioxHTML()}`;
  main.querySelectorAll('.mtab').forEach(b=>b.onclick=()=>{tab=b.dataset.t;history.replaceState(null,'',tab==='sugerir'?'#':'#'+tab);H.render();scrollTo({top:0});});
- if(tab==='rival'){bindRival();return;}
+ if(tab==='rival'){bindRival();bindHand();return;}
  if(tab==='sugerir'){
   const go=$('go');go.onclick=()=>{st.seeds=[$('s1').value.trim(),$('s2').value.trim()];st.style=$('sty').value;
    const seeds=st.seeds.filter(n=>n&&V.spOf(n)).map(n=>V.baseName(V.spOf(n).n));
@@ -266,6 +314,7 @@ function draw(){
   main.querySelectorAll('[data-src]').forEach(b=>b.onclick=()=>{st.src=b.dataset.src;draw();});
   const rp=$('readp');if(rp)rp.onclick=()=>{st.paste=$('paste').value;const t=V.parsePaste(st.paste);if(!t.length)H.toast(H.t('Não reconheci nenhum Pokémon nesse texto.','No Pokémon recognized in that text.'));draw();};
   main.querySelectorAll('[data-spd]').forEach(b=>b.onclick=()=>{st.spd=b.dataset.spd;const y=scrollY;draw();scrollTo(0,y);});
+  bindHand();
  }}
 addEventListener('hashchange',()=>{tab=tabDe();H.render();});
 H.render();
