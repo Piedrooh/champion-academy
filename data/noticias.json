@@ -2,6 +2,42 @@
  "fonte": "https://victoryroad.pro",
  "noticias": [
   {
+   "titulo": "Sign-ups for the Sydney Regional are open again!",
+   "tituloPt": "Inscrições reabertas: Sydney Regional",
+   "resumo": "All you need to know about the 2027 Sydney Regional Championships, one of the major VGC events in Oceania, held on 16–17 January 2027!",
+   "resumoPt": "Tudo sobre o Sydney Regional Championships, um dos principais eventos de VGC da Oceania, nos dias 16–17 de janeiro de 2027.",
+   "link": "https://victoryroad.pro/2027-sydney/",
+   "data": "2026-12-31T08:00:00.000Z",
+   "cat": [
+    "Events",
+    "News"
+   ]
+  },
+  {
+   "titulo": "Sign-ups for the San Antonio Regional are open!",
+   "tituloPt": "Inscrições abertas: San Antonio Regional",
+   "resumo": "All you need to know about the 2027 San Antonio Regional Championships, one of the major VGC events in North America, held on 27–28 February 2027!",
+   "resumoPt": "Tudo sobre o San Antonio Regional Championships, um dos principais eventos de VGC da América do Norte, nos dias 27–28 de fevereiro de 2027.",
+   "link": "https://victoryroad.pro/2027-san-antonio/",
+   "data": "2026-12-31T01:00:00.000Z",
+   "cat": [
+    "Events",
+    "News"
+   ]
+  },
+  {
+   "titulo": "Sign-ups for the Santiago Regional are open!",
+   "tituloPt": "Inscrições abertas: Santiago Regional",
+   "resumo": "All you need to know about the 2027 Santiago Regional Championships, one of the major VGC events in Latin America, held on 27–28 February 2027!",
+   "resumoPt": "Tudo sobre o Santiago Regional Championships, um dos principais eventos de VGC da América Latina, nos dias 27–28 de fevereiro de 2027.",
+   "link": "https://victoryroad.pro/2027-santiago/",
+   "data": "2026-12-30T22:00:00.000Z",
+   "cat": [
+    "Events",
+    "News"
+   ]
+  },
+  {
    "titulo": "The VR January Challenge #1 has been announced, and sign-ups are open!",
    "tituloPt": "Anunciado, com inscrições abertas: VR January Challenge #1",
    "resumo": "You can now sign up to the VR January Challenge #1, our next Regulation Set M-D tournament, held online on 2–3 January 2027 as part of this season's VR Circuit!",
@@ -95,31 +131,7 @@
     "News",
     "Online tournaments"
    ]
-  },
-  {
-   "titulo": "Sign-ups for the Seattle Regional are open!",
-   "tituloPt": "Inscrições abertas: Seattle Regional",
-   "resumo": "All you need to know about the 2027 Seattle Regional Championships, one of the major VGC events in North America, held on 6–7 February 2027!",
-   "resumoPt": "Tudo sobre o Seattle Regional Championships, um dos principais eventos de VGC da América do Norte, nos dias 6–7 de fevereiro de 2027.",
-   "link": "https://victoryroad.pro/2027-seattle/",
-   "data": "2026-12-10T03:00:00.000Z",
-   "cat": [
-    "Events",
-    "News"
-   ]
-  },
-  {
-   "titulo": "Sign-ups for the Auckland SC are open!",
-   "tituloPt": "Inscrições abertas: Auckland SC",
-   "resumo": "All you need to know about the 2027 Auckland Special Championships, one of the major VGC events in Oceania, held on 31 January 2027!",
-   "resumoPt": "Tudo sobre o Auckland Special Championships, um dos principais eventos de VGC da Oceania, nos dias 31 de janeiro de 2027.",
-   "link": "https://victoryroad.pro/2027-auckland/",
-   "data": "2026-12-09T06:00:00.000Z",
-   "cat": [
-    "Events",
-    "News"
-   ]
   }
  ],
- "geradoEm": "2026-12-28T22:24:51.919Z"
+ "geradoEm": "2026-12-31T23:33:55.497Z"
 }
